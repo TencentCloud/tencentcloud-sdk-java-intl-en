@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class UpdateDescriptionRequest extends AbstractModel {
 
     /**
-    * Name of a Secret whose description is to be updated.
+    * Specifies the name of the credential whose description is to be updated.
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * New description information, which can be up to 2048 bytes.
+    * New description, with a maximum length of 2048 bytes.
     */
     @SerializedName("Description")
     @Expose
     private String Description;
 
     /**
-     * Get Name of a Secret whose description is to be updated. 
-     * @return SecretName Name of a Secret whose description is to be updated.
+     * Get Specifies the name of the credential whose description is to be updated. 
+     * @return SecretName Specifies the name of the credential whose description is to be updated.
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of a Secret whose description is to be updated.
-     * @param SecretName Name of a Secret whose description is to be updated.
+     * Set Specifies the name of the credential whose description is to be updated.
+     * @param SecretName Specifies the name of the credential whose description is to be updated.
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get New description information, which can be up to 2048 bytes. 
-     * @return Description New description information, which can be up to 2048 bytes.
+     * Get New description, with a maximum length of 2048 bytes. 
+     * @return Description New description, with a maximum length of 2048 bytes.
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set New description information, which can be up to 2048 bytes.
-     * @param Description New description information, which can be up to 2048 bytes.
+     * Set New description, with a maximum length of 2048 bytes.
+     * @param Description New description, with a maximum length of 2048 bytes.
      */
     public void setDescription(String Description) {
         this.Description = Description;

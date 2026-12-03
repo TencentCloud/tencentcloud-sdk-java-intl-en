@@ -31,21 +31,21 @@ public class AvailableType extends AbstractModel {
     private AvailableProtoStatus [] Protocols;
 
     /**
-    * <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
+    * <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
     */
     @SerializedName("Type")
     @Expose
     private String Type;
 
     /**
-    * <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
+    * <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
     */
     @SerializedName("Prepayment")
     @Expose
     private Boolean Prepayment;
 
     /**
-    * <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+    * <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
     */
     @SerializedName("Version")
     @Expose
@@ -68,48 +68,48 @@ public class AvailableType extends AbstractModel {
     }
 
     /**
-     * Get <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p> 
-     * @return Type <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
+     * Get <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p> 
+     * @return Type <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
      */
     public String getType() {
         return this.Type;
     }
 
     /**
-     * Set <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
-     * @param Type <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
+     * Set <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
+     * @param Type <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
      */
     public void setType(String Type) {
         this.Type = Type;
     }
 
     /**
-     * Get <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p> 
-     * @return Prepayment <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
+     * Get <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p> 
+     * @return Prepayment <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
      */
     public Boolean getPrepayment() {
         return this.Prepayment;
     }
 
     /**
-     * Set <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
-     * @param Prepayment <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
+     * Set <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
+     * @param Prepayment <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
      */
     public void setPrepayment(Boolean Prepayment) {
         this.Prepayment = Prepayment;
     }
 
     /**
-     * Get <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul> 
-     * @return Version <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+     * Get <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul> 
+     * @return Version <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
      */
     public String getVersion() {
         return this.Version;
     }
 
     /**
-     * Set <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
-     * @param Version <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+     * Set <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+     * @param Version <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
      */
     public void setVersion(String Version) {
         this.Version = Version;

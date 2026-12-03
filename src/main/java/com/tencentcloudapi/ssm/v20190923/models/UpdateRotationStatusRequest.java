@@ -24,107 +24,107 @@ import java.util.HashMap;
 public class UpdateRotationStatusRequest extends AbstractModel {
 
     /**
-    * Tencent Cloud service credential name.
+    * Name of the cloud product credential.
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
+    * Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
     */
     @SerializedName("EnableRotation")
     @Expose
     private Boolean EnableRotation;
 
     /**
-    * Rotation frequency in days. Value range: 30–365.
+    * Rotation period in days. Valid range: 30 to 365.
     */
     @SerializedName("Frequency")
     @Expose
     private Long Frequency;
 
     /**
-    * User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
+    * User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
     */
     @SerializedName("RotationBeginTime")
     @Expose
     private String RotationBeginTime;
 
     /**
-     * Get Tencent Cloud service credential name. 
-     * @return SecretName Tencent Cloud service credential name.
+     * Get Name of the cloud product credential. 
+     * @return SecretName Name of the cloud product credential.
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Tencent Cloud service credential name.
-     * @param SecretName Tencent Cloud service credential name.
+     * Set Name of the cloud product credential.
+     * @param SecretName Name of the cloud product credential.
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation. 
-     * @return EnableRotation Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
+     * Get Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled. 
+     * @return EnableRotation Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
      */
     public Boolean getEnableRotation() {
         return this.EnableRotation;
     }
 
     /**
-     * Set Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
-     * @param EnableRotation Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
+     * Set Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
+     * @param EnableRotation Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
      */
     public void setEnableRotation(Boolean EnableRotation) {
         this.EnableRotation = EnableRotation;
     }
 
     /**
-     * Get Rotation frequency in days. Value range: 30–365. 
-     * @return Frequency Rotation frequency in days. Value range: 30–365.
+     * Get Rotation period in days. Valid range: 30 to 365. 
+     * @return Frequency Rotation period in days. Valid range: 30 to 365.
      */
     public Long getFrequency() {
         return this.Frequency;
     }
 
     /**
-     * Set Rotation frequency in days. Value range: 30–365.
-     * @param Frequency Rotation frequency in days. Value range: 30–365.
+     * Set Rotation period in days. Valid range: 30 to 365.
+     * @param Frequency Rotation period in days. Valid range: 30 to 365.
      */
     public void setFrequency(Long Frequency) {
         this.Frequency = Frequency;
     }
 
     /**
-     * Get User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default. 
-     * @return RotationBeginTime User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
+     * Get User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default. 
+     * @return RotationBeginTime User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
      */
     public String getRotationBeginTime() {
         return this.RotationBeginTime;
     }
 
     /**
-     * Set User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
-     * @param RotationBeginTime User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
+     * Set User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
+     * @param RotationBeginTime User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
      */
     public void setRotationBeginTime(String RotationBeginTime) {
         this.RotationBeginTime = RotationBeginTime;

@@ -24,51 +24,46 @@ import java.util.HashMap;
 public class UpdateCfsFileSystemNameRequest extends AbstractModel {
 
     /**
-    * File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514)
+    * File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * User-Defined file system name, alphanumeric chinese characters or _,- within 64 bytes. at least one of them or CreationToken must be provided.
+    * User-defined file system name, which consists of Chinese characters, letters, digits, underscores (_), or hyphens (-) within 64 bytes. At least one of this parameter and CreationToken must be specified.
     */
     @SerializedName("FsName")
     @Expose
     private String FsName;
 
     /**
-     * Get File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514) 
-     * @return FileSystemId File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514)
+     * Get File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1). 
+     * @return FileSystemId File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514)
-     * @param FileSystemId File system ID. obtain it by querying the file system interface [DescribeCfsFileSystems
-](https://www.tencentcloud.com/zh/document/product/582/34514)
+     * Set File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
+     * @param FileSystemId File system ID, which can be obtained through the [API for querying file systems](https://www.tencentcloud.com/document/api/582/38170?from_cn_redirect=1).
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get User-Defined file system name, alphanumeric chinese characters or _,- within 64 bytes. at least one of them or CreationToken must be provided. 
-     * @return FsName User-Defined file system name, alphanumeric chinese characters or _,- within 64 bytes. at least one of them or CreationToken must be provided.
+     * Get User-defined file system name, which consists of Chinese characters, letters, digits, underscores (_), or hyphens (-) within 64 bytes. At least one of this parameter and CreationToken must be specified. 
+     * @return FsName User-defined file system name, which consists of Chinese characters, letters, digits, underscores (_), or hyphens (-) within 64 bytes. At least one of this parameter and CreationToken must be specified.
      */
     public String getFsName() {
         return this.FsName;
     }
 
     /**
-     * Set User-Defined file system name, alphanumeric chinese characters or _,- within 64 bytes. at least one of them or CreationToken must be provided.
-     * @param FsName User-Defined file system name, alphanumeric chinese characters or _,- within 64 bytes. at least one of them or CreationToken must be provided.
+     * Set User-defined file system name, which consists of Chinese characters, letters, digits, underscores (_), or hyphens (-) within 64 bytes. At least one of this parameter and CreationToken must be specified.
+     * @param FsName User-defined file system name, which consists of Chinese characters, letters, digits, underscores (_), or hyphens (-) within 64 bytes. At least one of this parameter and CreationToken must be specified.
      */
     public void setFsName(String FsName) {
         this.FsName = FsName;

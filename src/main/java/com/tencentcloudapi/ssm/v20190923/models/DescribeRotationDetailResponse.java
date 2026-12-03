@@ -24,31 +24,28 @@ import java.util.HashMap;
 public class DescribeRotationDetailResponse extends AbstractModel {
 
     /**
-    * Whether to enable rotation. `true`: enabled; `false`: disabled.
+    * Indicates whether rotation is allowed. true indicates that rotation is enabled, and false indicates that rotation is disabled.
     */
     @SerializedName("EnableRotation")
     @Expose
     private Boolean EnableRotation;
 
     /**
-    * Rotation frequency in days. Default value: 1 day.
-Note: this field may return null, indicating that no valid values can be obtained.
+    * Rotation frequency, in days. Default value: 1 day.
     */
     @SerializedName("Frequency")
     @Expose
     private Long Frequency;
 
     /**
-    * Last rotation time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
+    * Time of the latest rotation, displayed as a time string in the format of 2006-01-02 15:04:05.
     */
     @SerializedName("LatestRotateTime")
     @Expose
     private String LatestRotateTime;
 
     /**
-    * Next rotation start time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
+    * Time when the next rotation starts, displayed as a time string in the format of 2006-01-02 15:04:05.
     */
     @SerializedName("NextRotateBeginTime")
     @Expose
@@ -62,76 +59,64 @@ Note: this field may return null, indicating that no valid values can be obtaine
     private String RequestId;
 
     /**
-     * Get Whether to enable rotation. `true`: enabled; `false`: disabled. 
-     * @return EnableRotation Whether to enable rotation. `true`: enabled; `false`: disabled.
+     * Get Indicates whether rotation is allowed. true indicates that rotation is enabled, and false indicates that rotation is disabled. 
+     * @return EnableRotation Indicates whether rotation is allowed. true indicates that rotation is enabled, and false indicates that rotation is disabled.
      */
     public Boolean getEnableRotation() {
         return this.EnableRotation;
     }
 
     /**
-     * Set Whether to enable rotation. `true`: enabled; `false`: disabled.
-     * @param EnableRotation Whether to enable rotation. `true`: enabled; `false`: disabled.
+     * Set Indicates whether rotation is allowed. true indicates that rotation is enabled, and false indicates that rotation is disabled.
+     * @param EnableRotation Indicates whether rotation is allowed. true indicates that rotation is enabled, and false indicates that rotation is disabled.
      */
     public void setEnableRotation(Boolean EnableRotation) {
         this.EnableRotation = EnableRotation;
     }
 
     /**
-     * Get Rotation frequency in days. Default value: 1 day.
-Note: this field may return null, indicating that no valid values can be obtained. 
-     * @return Frequency Rotation frequency in days. Default value: 1 day.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * Get Rotation frequency, in days. Default value: 1 day. 
+     * @return Frequency Rotation frequency, in days. Default value: 1 day.
      */
     public Long getFrequency() {
         return this.Frequency;
     }
 
     /**
-     * Set Rotation frequency in days. Default value: 1 day.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param Frequency Rotation frequency in days. Default value: 1 day.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * Set Rotation frequency, in days. Default value: 1 day.
+     * @param Frequency Rotation frequency, in days. Default value: 1 day.
      */
     public void setFrequency(Long Frequency) {
         this.Frequency = Frequency;
     }
 
     /**
-     * Get Last rotation time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained. 
-     * @return LatestRotateTime Last rotation time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * Get Time of the latest rotation, displayed as a time string in the format of 2006-01-02 15:04:05. 
+     * @return LatestRotateTime Time of the latest rotation, displayed as a time string in the format of 2006-01-02 15:04:05.
      */
     public String getLatestRotateTime() {
         return this.LatestRotateTime;
     }
 
     /**
-     * Set Last rotation time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param LatestRotateTime Last rotation time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * Set Time of the latest rotation, displayed as a time string in the format of 2006-01-02 15:04:05.
+     * @param LatestRotateTime Time of the latest rotation, displayed as a time string in the format of 2006-01-02 15:04:05.
      */
     public void setLatestRotateTime(String LatestRotateTime) {
         this.LatestRotateTime = LatestRotateTime;
     }
 
     /**
-     * Get Next rotation start time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained. 
-     * @return NextRotateBeginTime Next rotation start time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * Get Time when the next rotation starts, displayed as a time string in the format of 2006-01-02 15:04:05. 
+     * @return NextRotateBeginTime Time when the next rotation starts, displayed as a time string in the format of 2006-01-02 15:04:05.
      */
     public String getNextRotateBeginTime() {
         return this.NextRotateBeginTime;
     }
 
     /**
-     * Set Next rotation start time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param NextRotateBeginTime Next rotation start time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * Set Time when the next rotation starts, displayed as a time string in the format of 2006-01-02 15:04:05.
+     * @param NextRotateBeginTime Time when the next rotation starts, displayed as a time string in the format of 2006-01-02 15:04:05.
      */
     public void setNextRotateBeginTime(String NextRotateBeginTime) {
         this.NextRotateBeginTime = NextRotateBeginTime;

@@ -32,7 +32,6 @@ public class BucketInfo extends AbstractModel {
 
     /**
     * Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
     */
     @SerializedName("Region")
     @Expose
@@ -55,10 +54,8 @@ Note: This field may return null, indicating that no valid values can be obtaine
     }
 
     /**
-     * Get Bucket region
-Note: This field may return null, indicating that no valid values can be obtained. 
+     * Get Bucket region 
      * @return Region Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public String getRegion() {
         return this.Region;
@@ -66,9 +63,7 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
     /**
      * Set Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
      * @param Region Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
      */
     public void setRegion(String Region) {
         this.Region = Region;

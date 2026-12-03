@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class ListSecretsResponse extends AbstractModel {
 
     /**
-    * Number of filtered Secrets according to `State` and `SearchSecretName`.
+    * <p>Total number of credentials filtered by State and SearchSecretName.</p>
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * List of Secret information.
+    * <p>Returns the list of credential information.</p>
     */
     @SerializedName("SecretMetadatas")
     @Expose
@@ -45,32 +45,32 @@ public class ListSecretsResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Number of filtered Secrets according to `State` and `SearchSecretName`. 
-     * @return TotalCount Number of filtered Secrets according to `State` and `SearchSecretName`.
+     * Get <p>Total number of credentials filtered by State and SearchSecretName.</p> 
+     * @return TotalCount <p>Total number of credentials filtered by State and SearchSecretName.</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Number of filtered Secrets according to `State` and `SearchSecretName`.
-     * @param TotalCount Number of filtered Secrets according to `State` and `SearchSecretName`.
+     * Set <p>Total number of credentials filtered by State and SearchSecretName.</p>
+     * @param TotalCount <p>Total number of credentials filtered by State and SearchSecretName.</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get List of Secret information. 
-     * @return SecretMetadatas List of Secret information.
+     * Get <p>Returns the list of credential information.</p> 
+     * @return SecretMetadatas <p>Returns the list of credential information.</p>
      */
     public SecretMetadata [] getSecretMetadatas() {
         return this.SecretMetadatas;
     }
 
     /**
-     * Set List of Secret information.
-     * @param SecretMetadatas List of Secret information.
+     * Set <p>Returns the list of credential information.</p>
+     * @param SecretMetadatas <p>Returns the list of credential information.</p>
      */
     public void setSecretMetadatas(SecretMetadata [] SecretMetadatas) {
         this.SecretMetadatas = SecretMetadatas;

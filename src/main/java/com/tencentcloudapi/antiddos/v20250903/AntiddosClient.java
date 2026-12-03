@@ -39,6 +39,29 @@ public class AntiddosClient extends AbstractClient{
     }
 
     /**
+     *<p>This API is used to create a DDoS Defender protection instance.</p><p>A protection instance is the basic unit that carries protection policies and protected resources in DDoS Defender. After creation, you can configure protection policies in the instance and bind cloud resources that need protection.</p><p><strong>Prerequisites:</strong> The current Tencent Cloud root account has subscribed to a DDoS Defender plan. For details, see <a href="https://www.tencentcloud.com/document/product/297/137989?from_cn_redirect=1">Purchase Guide</a>.</p>
+     * @param req CreateProtectionRequest
+     * @return CreateProtectionResponse
+     * @throws TencentCloudSDKException
+     */
+    public CreateProtectionResponse CreateProtection(CreateProtectionRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "CreateProtection", CreateProtectionResponse.class);
+    }
+
+    /**
+     *<p>This API is used to delete a protection instance.</p>
+<p>After deletion, the protection instance and its bound protection policies will no longer take effect. Ensure that no protected resources are in use in the protection instance, or rebind the protected resources to another protection instance in advance.</p>
+     * @param req DeleteProtectionRequest
+     * @return DeleteProtectionResponse
+     * @throws TencentCloudSDKException
+     */
+    public DeleteProtectionResponse DeleteProtection(DeleteProtectionRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DeleteProtection", DeleteProtectionResponse.class);
+    }
+
+    /**
      *Query block unblock records and unblocking quota info.
      * @param req DescribeDDoSBlockRecordsRequest
      * @return DescribeDDoSBlockRecordsResponse
@@ -47,6 +70,83 @@ public class AntiddosClient extends AbstractClient{
     public DescribeDDoSBlockRecordsResponse DescribeDDoSBlockRecords(DescribeDDoSBlockRecordsRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeDDoSBlockRecords", DescribeDDoSBlockRecordsResponse.class);
+    }
+
+    /**
+     *<p>This API is used to query the details of L3/4 DDoS protection policies under a protection instance by instance ID.</p>
+     * @param req DescribeDDoSProtectionPolicyRequest
+     * @return DescribeDDoSProtectionPolicyResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeDDoSProtectionPolicyResponse DescribeDDoSProtectionPolicy(DescribeDDoSProtectionPolicyRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeDDoSProtectionPolicy", DescribeDDoSProtectionPolicyResponse.class);
+    }
+
+    /**
+     *<p>This API is used to query the protected resources bound to a protection instance by the protection instance ID. Pagination and filtering by resource type are supported.</p>
+     * @param req DescribeProtectionResourcesRequest
+     * @return DescribeProtectionResourcesResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeProtectionResourcesResponse DescribeProtectionResources(DescribeProtectionResourcesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeProtectionResources", DescribeProtectionResourcesResponse.class);
+    }
+
+    /**
+     *<p>This API is used to query the DDoS Defender protection instances that the current account has permission to access by filter conditions, with pagination supported.</p>
+     * @param req DescribeProtectionsRequest
+     * @return DescribeProtectionsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeProtectionsResponse DescribeProtections(DescribeProtectionsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeProtections", DescribeProtectionsResponse.class);
+    }
+
+    /**
+     *<p>This API is used to query the DDoS Defender protection instance currently bound to a cloud resource by the six-segment resource format.</p>
+     * @param req DescribeResourceProtectionsRequest
+     * @return DescribeResourceProtectionsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeResourceProtectionsResponse DescribeResourceProtections(DescribeResourceProtectionsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeResourceProtections", DescribeResourceProtectionsResponse.class);
+    }
+
+    /**
+     *<p>This API is used to modify the L3/4 DDoS protection policy of a protection instance by the protection instance ID.</p>
+     * @param req ModifyDDoSProtectionPolicyRequest
+     * @return ModifyDDoSProtectionPolicyResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyDDoSProtectionPolicyResponse ModifyDDoSProtectionPolicy(ModifyDDoSProtectionPolicyRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyDDoSProtectionPolicy", ModifyDDoSProtectionPolicyResponse.class);
+    }
+
+    /**
+     *This API is used to modify a protection instance. You can modify the name of the protection instance.
+     * @param req ModifyProtectionRequest
+     * @return ModifyProtectionResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyProtectionResponse ModifyProtection(ModifyProtectionRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyProtection", ModifyProtectionResponse.class);
+    }
+
+    /**
+     *<p>This API is used to modify the protected resources of a protection instance.</p><p>This API is used to add, replace, or remove protected resources (that is, cloud resources bound to the instance for protection) in a protection instance.</p>
+     * @param req ModifyProtectionResourceRequest
+     * @return ModifyProtectionResourceResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyProtectionResourceResponse ModifyProtectionResource(ModifyProtectionResourceRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyProtectionResource", ModifyProtectionResourceResponse.class);
     }
 
     /**

@@ -24,196 +24,196 @@ import java.util.HashMap;
 public class DescribeCfsSnapshotsRequest extends AbstractModel {
 
     /**
-    * File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+    * File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * Snapshot ID.
+    * Snapshot ID
     */
     @SerializedName("SnapshotId")
     @Expose
     private String SnapshotId;
 
     /**
-    * Paging start position, defaults to 0.
+    * Pagination offset. Default value: 0.
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * Page length. default value 20.
+    * Page size. Default value: 20.
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-    * Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
+    * Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
     */
     @SerializedName("Filters")
     @Expose
     private Filter [] Filters;
 
     /**
-    * Sort by creation time to obtain value.
+    * Sort by creation time.
     */
     @SerializedName("OrderField")
     @Expose
     private String OrderField;
 
     /**
-    * Sorting order; ascending or descending order.
+    * Sort order: ascending or descending.
     */
     @SerializedName("Order")
     @Expose
     private String Order;
 
     /**
-     * Get File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api. 
-     * @return FileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+     * Get File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1). 
+     * @return FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
-     * @param FileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+     * Set File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * @param FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get Snapshot ID. 
-     * @return SnapshotId Snapshot ID.
+     * Get Snapshot ID 
+     * @return SnapshotId Snapshot ID
      */
     public String getSnapshotId() {
         return this.SnapshotId;
     }
 
     /**
-     * Set Snapshot ID.
-     * @param SnapshotId Snapshot ID.
+     * Set Snapshot ID
+     * @param SnapshotId Snapshot ID
      */
     public void setSnapshotId(String SnapshotId) {
         this.SnapshotId = SnapshotId;
     }
 
     /**
-     * Get Paging start position, defaults to 0. 
-     * @return Offset Paging start position, defaults to 0.
+     * Get Pagination offset. Default value: 0. 
+     * @return Offset Pagination offset. Default value: 0.
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set Paging start position, defaults to 0.
-     * @param Offset Paging start position, defaults to 0.
+     * Set Pagination offset. Default value: 0.
+     * @param Offset Pagination offset. Default value: 0.
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get Page length. default value 20. 
-     * @return Limit Page length. default value 20.
+     * Get Page size. Default value: 20. 
+     * @return Limit Page size. Default value: 20.
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set Page length. default value 20.
-     * @param Limit Page length. default value 20.
+     * Set Page size. Default value: 20.
+     * @param Limit Page size. Default value: 20.
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
     }
 
     /**
-     * Get Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key. 
-     * @return Filters Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
+     * Get Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key. 
+     * @return Filters Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
      */
     public Filter [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
-     * @param Filters Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
+     * Set Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
+     * @param Filters Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
      */
     public void setFilters(Filter [] Filters) {
         this.Filters = Filters;
     }
 
     /**
-     * Get Sort by creation time to obtain value. 
-     * @return OrderField Sort by creation time to obtain value.
+     * Get Sort by creation time. 
+     * @return OrderField Sort by creation time.
      */
     public String getOrderField() {
         return this.OrderField;
     }
 
     /**
-     * Set Sort by creation time to obtain value.
-     * @param OrderField Sort by creation time to obtain value.
+     * Set Sort by creation time.
+     * @param OrderField Sort by creation time.
      */
     public void setOrderField(String OrderField) {
         this.OrderField = OrderField;
     }
 
     /**
-     * Get Sorting order; ascending or descending order. 
-     * @return Order Sorting order; ascending or descending order.
+     * Get Sort order: ascending or descending. 
+     * @return Order Sort order: ascending or descending.
      */
     public String getOrder() {
         return this.Order;
     }
 
     /**
-     * Set Sorting order; ascending or descending order.
-     * @param Order Sorting order; ascending or descending order.
+     * Set Sort order: ascending or descending.
+     * @param Order Sort order: ascending or descending.
      */
     public void setOrder(String Order) {
         this.Order = Order;

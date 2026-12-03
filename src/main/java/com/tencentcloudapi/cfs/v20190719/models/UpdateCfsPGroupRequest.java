@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class UpdateCfsPGroupRequest extends AbstractModel {
 
     /**
-    * Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+    * Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
     */
     @SerializedName("PGroupId")
     @Expose
     private String PGroupId;
 
     /**
-    * Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
+    * Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
     */
     @SerializedName("Name")
     @Expose
     private String Name;
 
     /**
-    * Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
+    * Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
     */
     @SerializedName("DescInfo")
     @Expose
     private String DescInfo;
 
     /**
-     * Get Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1). 
-     * @return PGroupId Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+     * Get Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1). 
+     * @return PGroupId Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
      */
     public String getPGroupId() {
         return this.PGroupId;
     }
 
     /**
-     * Set Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
-     * @param PGroupId Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+     * Set Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+     * @param PGroupId Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
      */
     public void setPGroupId(String PGroupId) {
         this.PGroupId = PGroupId;
     }
 
     /**
-     * Get Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes 
-     * @return Name Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
+     * Get Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens. 
+     * @return Name Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
      */
     public String getName() {
         return this.Name;
     }
 
     /**
-     * Set Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
-     * @param Name Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
+     * Set Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
+     * @param Name Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
      */
     public void setName(String Name) {
         this.Name = Name;
     }
 
     /**
-     * Get Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time. 
-     * @return DescInfo Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
+     * Get Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time. 
+     * @return DescInfo Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
      */
     public String getDescInfo() {
         return this.DescInfo;
     }
 
     /**
-     * Set Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
-     * @param DescInfo Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
+     * Set Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
+     * @param DescInfo Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
      */
     public void setDescInfo(String DescInfo) {
         this.DescInfo = DescInfo;

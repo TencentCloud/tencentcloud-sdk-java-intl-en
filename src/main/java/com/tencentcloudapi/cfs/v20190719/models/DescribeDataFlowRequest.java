@@ -24,21 +24,21 @@ import java.util.HashMap;
 public class DescribeDataFlowRequest extends AbstractModel {
 
     /**
-    * File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+    * File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * Data flow ID, returned by creating a data flow.
+    * Data flow ID, which is returned by the data flow creation.
     */
     @SerializedName("DataFlowId")
     @Expose
     private String DataFlowId;
 
     /**
-    * Number of query return values. it is 20 by default, and the maximum value is 100.
+    * Number of returned entries per query. Default value: 20. Maximum value: 100.
     */
     @SerializedName("Limit")
     @Expose
@@ -52,55 +52,55 @@ public class DescribeDataFlowRequest extends AbstractModel {
     private Long Offset;
 
     /**
-    * File system version; version number: v1.5, v3.0, v3.1, v4.0.
+    * File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
     */
     @SerializedName("CfsVersion")
     @Expose
     private String CfsVersion;
 
     /**
-     * Get File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api. 
-     * @return FileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+     * Get File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1). 
+     * @return FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
-     * @param FileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+     * Set File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * @param FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get Data flow ID, returned by creating a data flow. 
-     * @return DataFlowId Data flow ID, returned by creating a data flow.
+     * Get Data flow ID, which is returned by the data flow creation. 
+     * @return DataFlowId Data flow ID, which is returned by the data flow creation.
      */
     public String getDataFlowId() {
         return this.DataFlowId;
     }
 
     /**
-     * Set Data flow ID, returned by creating a data flow.
-     * @param DataFlowId Data flow ID, returned by creating a data flow.
+     * Set Data flow ID, which is returned by the data flow creation.
+     * @param DataFlowId Data flow ID, which is returned by the data flow creation.
      */
     public void setDataFlowId(String DataFlowId) {
         this.DataFlowId = DataFlowId;
     }
 
     /**
-     * Get Number of query return values. it is 20 by default, and the maximum value is 100. 
-     * @return Limit Number of query return values. it is 20 by default, and the maximum value is 100.
+     * Get Number of returned entries per query. Default value: 20. Maximum value: 100. 
+     * @return Limit Number of returned entries per query. Default value: 20. Maximum value: 100.
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set Number of query return values. it is 20 by default, and the maximum value is 100.
-     * @param Limit Number of query return values. it is 20 by default, and the maximum value is 100.
+     * Set Number of returned entries per query. Default value: 20. Maximum value: 100.
+     * @param Limit Number of returned entries per query. Default value: 20. Maximum value: 100.
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
@@ -123,16 +123,16 @@ public class DescribeDataFlowRequest extends AbstractModel {
     }
 
     /**
-     * Get File system version; version number: v1.5, v3.0, v3.1, v4.0. 
-     * @return CfsVersion File system version; version number: v1.5, v3.0, v3.1, v4.0.
+     * Get File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0. 
+     * @return CfsVersion File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
      */
     public String getCfsVersion() {
         return this.CfsVersion;
     }
 
     /**
-     * Set File system version; version number: v1.5, v3.0, v3.1, v4.0.
-     * @param CfsVersion File system version; version number: v1.5, v3.0, v3.1, v4.0.
+     * Set File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
+     * @param CfsVersion File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
      */
     public void setCfsVersion(String CfsVersion) {
         this.CfsVersion = CfsVersion;

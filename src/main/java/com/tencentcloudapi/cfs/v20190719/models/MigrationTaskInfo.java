@@ -24,601 +24,624 @@ import java.util.HashMap;
 public class MigrationTaskInfo extends AbstractModel {
 
     /**
-    * Migration task name
+    * <p>Migration task name.</p>
     */
     @SerializedName("TaskName")
     @Expose
     private String TaskName;
 
     /**
-    * Migration task ID
+    * <p>Migration task ID.</p>
     */
     @SerializedName("TaskId")
     @Expose
     private String TaskId;
 
     /**
-    * Migration type. Valid values: `0` (bucket) and `1` (list). Default value: `0`.
+    * <p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p>
     */
     @SerializedName("MigrationType")
     @Expose
     private Long MigrationType;
 
     /**
-    * Migration mode. Default value: `0` (full migration).
+    * <p>Migration mode. Default value: 0. 0: Full migration.</p>
     */
     @SerializedName("MigrationMode")
     @Expose
     private Long MigrationMode;
 
     /**
-    * Data source bucket name.
+    * <p>Data source bucket name.</p>
     */
     @SerializedName("BucketName")
     @Expose
     private String BucketName;
 
     /**
-    * Source bucket region.
+    * <p>Region of the data source bucket.</p>
     */
     @SerializedName("BucketRegion")
     @Expose
     private String BucketRegion;
 
     /**
-    * Data source bucket address.
+    * <p>Data source bucket address.</p>
     */
     @SerializedName("BucketAddress")
     @Expose
     private String BucketAddress;
 
     /**
-    * Checklist address.
+    * <p>Inventory address.</p>
     */
     @SerializedName("ListAddress")
     @Expose
     private String ListAddress;
 
     /**
-    * File system instance name.
+    * <p>File system instance name</p>
     */
     @SerializedName("FsName")
     @Expose
     private String FsName;
 
     /**
-    * File system instance ID
+    * <p>File system instance Id</p>
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * File system path
+    * <p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p>
     */
     @SerializedName("FsPath")
     @Expose
     private String FsPath;
 
     /**
-    * Overwrite policy for files with the same name. Valid values: `0` (retain the file with the latest modified time), `1` (overwrite); and `2` (not overwrite). Default value: `0`.
+    * <p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p>
     */
     @SerializedName("CoverType")
     @Expose
     private Long CoverType;
 
     /**
-    * Creation time
+    * <p>Creation time.</p>
     */
     @SerializedName("CreateTime")
     @Expose
     private Long CreateTime;
 
     /**
-    * Completion/Termination time.
+    * <p>Completion/termination time.</p>
     */
     @SerializedName("EndTime")
     @Expose
     private Long EndTime;
 
     /**
-    * Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
+    * <p>Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.</p>
     */
     @SerializedName("Status")
     @Expose
     private Long Status;
 
     /**
-    * Number of files.
+    * <p>Number of files</p>
     */
     @SerializedName("FileTotalCount")
     @Expose
     private Long FileTotalCount;
 
     /**
-    * Number of migrated files.
+    * <p>Number of migrated files</p>
     */
     @SerializedName("FileMigratedCount")
     @Expose
     private Long FileMigratedCount;
 
     /**
-    * Number of failed files in migration.
+    * <p>Number of files that failed to migrate</p>
     */
     @SerializedName("FileFailedCount")
     @Expose
     private Long FileFailedCount;
 
     /**
-    * File capacity, in Byte.
+    * <p>File size, in bytes</p>
     */
     @SerializedName("FileTotalSize")
     @Expose
     private Long FileTotalSize;
 
     /**
-    * Migrated file capacity in Byte.
+    * <p>Capacity of migrated files, in bytes</p>
     */
     @SerializedName("FileMigratedSize")
     @Expose
     private Long FileMigratedSize;
 
     /**
-    * Capacity of failed migration files, in Byte.
+    * <p>Capacity of files that failed to migrate, in bytes</p>
     */
     @SerializedName("FileFailedSize")
     @Expose
     private Long FileFailedSize;
 
     /**
-    * Total inventory.
+    * <p>Full inventory.</p>
     */
     @SerializedName("FileTotalList")
     @Expose
     private String FileTotalList;
 
     /**
-    * File list completed.
+    * <p>List of completed files.</p>
     */
     @SerializedName("FileCompletedList")
     @Expose
     private String FileCompletedList;
 
     /**
-    * Failed file list.
+    * <p>List of failed files.</p>
     */
     @SerializedName("FileFailedList")
     @Expose
     private String FileFailedList;
 
     /**
-    * Source bucket path.
+    * <p>Source bucket path</p>
     */
     @SerializedName("BucketPath")
     @Expose
     private String BucketPath;
 
     /**
-    * Migration direction. valid values: 0 (cos migration to file system), 1 (file system migration to cos). default is 0.
+    * <p>Migration direction. 0: From COS to a file system; 1: From a file system to COS. Default value: 0.</p>
     */
     @SerializedName("Direction")
     @Expose
     private Long Direction;
 
     /**
-     * Get Migration task name 
-     * @return TaskName Migration task name
+    * <p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul>
+    */
+    @SerializedName("SrcService")
+    @Expose
+    private String SrcService;
+
+    /**
+     * Get <p>Migration task name.</p> 
+     * @return TaskName <p>Migration task name.</p>
      */
     public String getTaskName() {
         return this.TaskName;
     }
 
     /**
-     * Set Migration task name
-     * @param TaskName Migration task name
+     * Set <p>Migration task name.</p>
+     * @param TaskName <p>Migration task name.</p>
      */
     public void setTaskName(String TaskName) {
         this.TaskName = TaskName;
     }
 
     /**
-     * Get Migration task ID 
-     * @return TaskId Migration task ID
+     * Get <p>Migration task ID.</p> 
+     * @return TaskId <p>Migration task ID.</p>
      */
     public String getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set Migration task ID
-     * @param TaskId Migration task ID
+     * Set <p>Migration task ID.</p>
+     * @param TaskId <p>Migration task ID.</p>
      */
     public void setTaskId(String TaskId) {
         this.TaskId = TaskId;
     }
 
     /**
-     * Get Migration type. Valid values: `0` (bucket) and `1` (list). Default value: `0`. 
-     * @return MigrationType Migration type. Valid values: `0` (bucket) and `1` (list). Default value: `0`.
+     * Get <p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p> 
+     * @return MigrationType <p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p>
      */
     public Long getMigrationType() {
         return this.MigrationType;
     }
 
     /**
-     * Set Migration type. Valid values: `0` (bucket) and `1` (list). Default value: `0`.
-     * @param MigrationType Migration type. Valid values: `0` (bucket) and `1` (list). Default value: `0`.
+     * Set <p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p>
+     * @param MigrationType <p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p>
      */
     public void setMigrationType(Long MigrationType) {
         this.MigrationType = MigrationType;
     }
 
     /**
-     * Get Migration mode. Default value: `0` (full migration). 
-     * @return MigrationMode Migration mode. Default value: `0` (full migration).
+     * Get <p>Migration mode. Default value: 0. 0: Full migration.</p> 
+     * @return MigrationMode <p>Migration mode. Default value: 0. 0: Full migration.</p>
      */
     public Long getMigrationMode() {
         return this.MigrationMode;
     }
 
     /**
-     * Set Migration mode. Default value: `0` (full migration).
-     * @param MigrationMode Migration mode. Default value: `0` (full migration).
+     * Set <p>Migration mode. Default value: 0. 0: Full migration.</p>
+     * @param MigrationMode <p>Migration mode. Default value: 0. 0: Full migration.</p>
      */
     public void setMigrationMode(Long MigrationMode) {
         this.MigrationMode = MigrationMode;
     }
 
     /**
-     * Get Data source bucket name. 
-     * @return BucketName Data source bucket name.
+     * Get <p>Data source bucket name.</p> 
+     * @return BucketName <p>Data source bucket name.</p>
      */
     public String getBucketName() {
         return this.BucketName;
     }
 
     /**
-     * Set Data source bucket name.
-     * @param BucketName Data source bucket name.
+     * Set <p>Data source bucket name.</p>
+     * @param BucketName <p>Data source bucket name.</p>
      */
     public void setBucketName(String BucketName) {
         this.BucketName = BucketName;
     }
 
     /**
-     * Get Source bucket region. 
-     * @return BucketRegion Source bucket region.
+     * Get <p>Region of the data source bucket.</p> 
+     * @return BucketRegion <p>Region of the data source bucket.</p>
      */
     public String getBucketRegion() {
         return this.BucketRegion;
     }
 
     /**
-     * Set Source bucket region.
-     * @param BucketRegion Source bucket region.
+     * Set <p>Region of the data source bucket.</p>
+     * @param BucketRegion <p>Region of the data source bucket.</p>
      */
     public void setBucketRegion(String BucketRegion) {
         this.BucketRegion = BucketRegion;
     }
 
     /**
-     * Get Data source bucket address. 
-     * @return BucketAddress Data source bucket address.
+     * Get <p>Data source bucket address.</p> 
+     * @return BucketAddress <p>Data source bucket address.</p>
      */
     public String getBucketAddress() {
         return this.BucketAddress;
     }
 
     /**
-     * Set Data source bucket address.
-     * @param BucketAddress Data source bucket address.
+     * Set <p>Data source bucket address.</p>
+     * @param BucketAddress <p>Data source bucket address.</p>
      */
     public void setBucketAddress(String BucketAddress) {
         this.BucketAddress = BucketAddress;
     }
 
     /**
-     * Get Checklist address. 
-     * @return ListAddress Checklist address.
+     * Get <p>Inventory address.</p> 
+     * @return ListAddress <p>Inventory address.</p>
      */
     public String getListAddress() {
         return this.ListAddress;
     }
 
     /**
-     * Set Checklist address.
-     * @param ListAddress Checklist address.
+     * Set <p>Inventory address.</p>
+     * @param ListAddress <p>Inventory address.</p>
      */
     public void setListAddress(String ListAddress) {
         this.ListAddress = ListAddress;
     }
 
     /**
-     * Get File system instance name. 
-     * @return FsName File system instance name.
+     * Get <p>File system instance name</p> 
+     * @return FsName <p>File system instance name</p>
      */
     public String getFsName() {
         return this.FsName;
     }
 
     /**
-     * Set File system instance name.
-     * @param FsName File system instance name.
+     * Set <p>File system instance name</p>
+     * @param FsName <p>File system instance name</p>
      */
     public void setFsName(String FsName) {
         this.FsName = FsName;
     }
 
     /**
-     * Get File system instance ID 
-     * @return FileSystemId File system instance ID
+     * Get <p>File system instance Id</p> 
+     * @return FileSystemId <p>File system instance Id</p>
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system instance ID
-     * @param FileSystemId File system instance ID
+     * Set <p>File system instance Id</p>
+     * @param FileSystemId <p>File system instance Id</p>
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get File system path 
-     * @return FsPath File system path
+     * Get <p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p> 
+     * @return FsPath <p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p>
      */
     public String getFsPath() {
         return this.FsPath;
     }
 
     /**
-     * Set File system path
-     * @param FsPath File system path
+     * Set <p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p>
+     * @param FsPath <p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p>
      */
     public void setFsPath(String FsPath) {
         this.FsPath = FsPath;
     }
 
     /**
-     * Get Overwrite policy for files with the same name. Valid values: `0` (retain the file with the latest modified time), `1` (overwrite); and `2` (not overwrite). Default value: `0`. 
-     * @return CoverType Overwrite policy for files with the same name. Valid values: `0` (retain the file with the latest modified time), `1` (overwrite); and `2` (not overwrite). Default value: `0`.
+     * Get <p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p> 
+     * @return CoverType <p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p>
      */
     public Long getCoverType() {
         return this.CoverType;
     }
 
     /**
-     * Set Overwrite policy for files with the same name. Valid values: `0` (retain the file with the latest modified time), `1` (overwrite); and `2` (not overwrite). Default value: `0`.
-     * @param CoverType Overwrite policy for files with the same name. Valid values: `0` (retain the file with the latest modified time), `1` (overwrite); and `2` (not overwrite). Default value: `0`.
+     * Set <p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p>
+     * @param CoverType <p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p>
      */
     public void setCoverType(Long CoverType) {
         this.CoverType = CoverType;
     }
 
     /**
-     * Get Creation time 
-     * @return CreateTime Creation time
+     * Get <p>Creation time.</p> 
+     * @return CreateTime <p>Creation time.</p>
      */
     public Long getCreateTime() {
         return this.CreateTime;
     }
 
     /**
-     * Set Creation time
-     * @param CreateTime Creation time
+     * Set <p>Creation time.</p>
+     * @param CreateTime <p>Creation time.</p>
      */
     public void setCreateTime(Long CreateTime) {
         this.CreateTime = CreateTime;
     }
 
     /**
-     * Get Completion/Termination time. 
-     * @return EndTime Completion/Termination time.
+     * Get <p>Completion/termination time.</p> 
+     * @return EndTime <p>Completion/termination time.</p>
      */
     public Long getEndTime() {
         return this.EndTime;
     }
 
     /**
-     * Set Completion/Termination time.
-     * @param EndTime Completion/Termination time.
+     * Set <p>Completion/termination time.</p>
+     * @param EndTime <p>Completion/termination time.</p>
      */
     public void setEndTime(Long EndTime) {
         this.EndTime = EndTime;
     }
 
     /**
-     * Get Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting. 
-     * @return Status Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
+     * Get <p>Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.</p> 
+     * @return Status <p>Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.</p>
      */
     public Long getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
-     * @param Status Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
+     * Set <p>Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.</p>
+     * @param Status <p>Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.</p>
      */
     public void setStatus(Long Status) {
         this.Status = Status;
     }
 
     /**
-     * Get Number of files. 
-     * @return FileTotalCount Number of files.
+     * Get <p>Number of files</p> 
+     * @return FileTotalCount <p>Number of files</p>
      */
     public Long getFileTotalCount() {
         return this.FileTotalCount;
     }
 
     /**
-     * Set Number of files.
-     * @param FileTotalCount Number of files.
+     * Set <p>Number of files</p>
+     * @param FileTotalCount <p>Number of files</p>
      */
     public void setFileTotalCount(Long FileTotalCount) {
         this.FileTotalCount = FileTotalCount;
     }
 
     /**
-     * Get Number of migrated files. 
-     * @return FileMigratedCount Number of migrated files.
+     * Get <p>Number of migrated files</p> 
+     * @return FileMigratedCount <p>Number of migrated files</p>
      */
     public Long getFileMigratedCount() {
         return this.FileMigratedCount;
     }
 
     /**
-     * Set Number of migrated files.
-     * @param FileMigratedCount Number of migrated files.
+     * Set <p>Number of migrated files</p>
+     * @param FileMigratedCount <p>Number of migrated files</p>
      */
     public void setFileMigratedCount(Long FileMigratedCount) {
         this.FileMigratedCount = FileMigratedCount;
     }
 
     /**
-     * Get Number of failed files in migration. 
-     * @return FileFailedCount Number of failed files in migration.
+     * Get <p>Number of files that failed to migrate</p> 
+     * @return FileFailedCount <p>Number of files that failed to migrate</p>
      */
     public Long getFileFailedCount() {
         return this.FileFailedCount;
     }
 
     /**
-     * Set Number of failed files in migration.
-     * @param FileFailedCount Number of failed files in migration.
+     * Set <p>Number of files that failed to migrate</p>
+     * @param FileFailedCount <p>Number of files that failed to migrate</p>
      */
     public void setFileFailedCount(Long FileFailedCount) {
         this.FileFailedCount = FileFailedCount;
     }
 
     /**
-     * Get File capacity, in Byte. 
-     * @return FileTotalSize File capacity, in Byte.
+     * Get <p>File size, in bytes</p> 
+     * @return FileTotalSize <p>File size, in bytes</p>
      */
     public Long getFileTotalSize() {
         return this.FileTotalSize;
     }
 
     /**
-     * Set File capacity, in Byte.
-     * @param FileTotalSize File capacity, in Byte.
+     * Set <p>File size, in bytes</p>
+     * @param FileTotalSize <p>File size, in bytes</p>
      */
     public void setFileTotalSize(Long FileTotalSize) {
         this.FileTotalSize = FileTotalSize;
     }
 
     /**
-     * Get Migrated file capacity in Byte. 
-     * @return FileMigratedSize Migrated file capacity in Byte.
+     * Get <p>Capacity of migrated files, in bytes</p> 
+     * @return FileMigratedSize <p>Capacity of migrated files, in bytes</p>
      */
     public Long getFileMigratedSize() {
         return this.FileMigratedSize;
     }
 
     /**
-     * Set Migrated file capacity in Byte.
-     * @param FileMigratedSize Migrated file capacity in Byte.
+     * Set <p>Capacity of migrated files, in bytes</p>
+     * @param FileMigratedSize <p>Capacity of migrated files, in bytes</p>
      */
     public void setFileMigratedSize(Long FileMigratedSize) {
         this.FileMigratedSize = FileMigratedSize;
     }
 
     /**
-     * Get Capacity of failed migration files, in Byte. 
-     * @return FileFailedSize Capacity of failed migration files, in Byte.
+     * Get <p>Capacity of files that failed to migrate, in bytes</p> 
+     * @return FileFailedSize <p>Capacity of files that failed to migrate, in bytes</p>
      */
     public Long getFileFailedSize() {
         return this.FileFailedSize;
     }
 
     /**
-     * Set Capacity of failed migration files, in Byte.
-     * @param FileFailedSize Capacity of failed migration files, in Byte.
+     * Set <p>Capacity of files that failed to migrate, in bytes</p>
+     * @param FileFailedSize <p>Capacity of files that failed to migrate, in bytes</p>
      */
     public void setFileFailedSize(Long FileFailedSize) {
         this.FileFailedSize = FileFailedSize;
     }
 
     /**
-     * Get Total inventory. 
-     * @return FileTotalList Total inventory.
+     * Get <p>Full inventory.</p> 
+     * @return FileTotalList <p>Full inventory.</p>
      */
     public String getFileTotalList() {
         return this.FileTotalList;
     }
 
     /**
-     * Set Total inventory.
-     * @param FileTotalList Total inventory.
+     * Set <p>Full inventory.</p>
+     * @param FileTotalList <p>Full inventory.</p>
      */
     public void setFileTotalList(String FileTotalList) {
         this.FileTotalList = FileTotalList;
     }
 
     /**
-     * Get File list completed. 
-     * @return FileCompletedList File list completed.
+     * Get <p>List of completed files.</p> 
+     * @return FileCompletedList <p>List of completed files.</p>
      */
     public String getFileCompletedList() {
         return this.FileCompletedList;
     }
 
     /**
-     * Set File list completed.
-     * @param FileCompletedList File list completed.
+     * Set <p>List of completed files.</p>
+     * @param FileCompletedList <p>List of completed files.</p>
      */
     public void setFileCompletedList(String FileCompletedList) {
         this.FileCompletedList = FileCompletedList;
     }
 
     /**
-     * Get Failed file list. 
-     * @return FileFailedList Failed file list.
+     * Get <p>List of failed files.</p> 
+     * @return FileFailedList <p>List of failed files.</p>
      */
     public String getFileFailedList() {
         return this.FileFailedList;
     }
 
     /**
-     * Set Failed file list.
-     * @param FileFailedList Failed file list.
+     * Set <p>List of failed files.</p>
+     * @param FileFailedList <p>List of failed files.</p>
      */
     public void setFileFailedList(String FileFailedList) {
         this.FileFailedList = FileFailedList;
     }
 
     /**
-     * Get Source bucket path. 
-     * @return BucketPath Source bucket path.
+     * Get <p>Source bucket path</p> 
+     * @return BucketPath <p>Source bucket path</p>
      */
     public String getBucketPath() {
         return this.BucketPath;
     }
 
     /**
-     * Set Source bucket path.
-     * @param BucketPath Source bucket path.
+     * Set <p>Source bucket path</p>
+     * @param BucketPath <p>Source bucket path</p>
      */
     public void setBucketPath(String BucketPath) {
         this.BucketPath = BucketPath;
     }
 
     /**
-     * Get Migration direction. valid values: 0 (cos migration to file system), 1 (file system migration to cos). default is 0. 
-     * @return Direction Migration direction. valid values: 0 (cos migration to file system), 1 (file system migration to cos). default is 0.
+     * Get <p>Migration direction. 0: From COS to a file system; 1: From a file system to COS. Default value: 0.</p> 
+     * @return Direction <p>Migration direction. 0: From COS to a file system; 1: From a file system to COS. Default value: 0.</p>
      */
     public Long getDirection() {
         return this.Direction;
     }
 
     /**
-     * Set Migration direction. valid values: 0 (cos migration to file system), 1 (file system migration to cos). default is 0.
-     * @param Direction Migration direction. valid values: 0 (cos migration to file system), 1 (file system migration to cos). default is 0.
+     * Set <p>Migration direction. 0: From COS to a file system; 1: From a file system to COS. Default value: 0.</p>
+     * @param Direction <p>Migration direction. 0: From COS to a file system; 1: From a file system to COS. Default value: 0.</p>
      */
     public void setDirection(Long Direction) {
         this.Direction = Direction;
+    }
+
+    /**
+     * Get <p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul> 
+     * @return SrcService <p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul>
+     */
+    public String getSrcService() {
+        return this.SrcService;
+    }
+
+    /**
+     * Set <p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul>
+     * @param SrcService <p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul>
+     */
+    public void setSrcService(String SrcService) {
+        this.SrcService = SrcService;
     }
 
     public MigrationTaskInfo() {
@@ -707,6 +730,9 @@ public class MigrationTaskInfo extends AbstractModel {
         if (source.Direction != null) {
             this.Direction = new Long(source.Direction);
         }
+        if (source.SrcService != null) {
+            this.SrcService = new String(source.SrcService);
+        }
     }
 
 
@@ -740,6 +766,7 @@ public class MigrationTaskInfo extends AbstractModel {
         this.setParamSimple(map, prefix + "FileFailedList", this.FileFailedList);
         this.setParamSimple(map, prefix + "BucketPath", this.BucketPath);
         this.setParamSimple(map, prefix + "Direction", this.Direction);
+        this.setParamSimple(map, prefix + "SrcService", this.SrcService);
 
     }
 }

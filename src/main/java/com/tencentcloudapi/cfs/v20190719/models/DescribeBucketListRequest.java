@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeBucketListRequest extends AbstractModel {
 
     /**
-    * Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
+    * Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
     */
     @SerializedName("SrcService")
     @Expose
@@ -38,23 +38,23 @@ public class DescribeBucketListRequest extends AbstractModel {
     private String SrcSecretId;
 
     /**
-    * SecretKey of the data source account
+    * SecretKey of the data source account.
     */
     @SerializedName("SrcSecretKey")
     @Expose
     private String SrcSecretKey;
 
     /**
-     * Get Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS). 
-     * @return SrcService Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
+     * Get Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS. 
+     * @return SrcService Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
      */
     public String getSrcService() {
         return this.SrcService;
     }
 
     /**
-     * Set Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
-     * @param SrcService Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
+     * Set Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
+     * @param SrcService Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
      */
     public void setSrcService(String SrcService) {
         this.SrcService = SrcService;
@@ -77,16 +77,16 @@ public class DescribeBucketListRequest extends AbstractModel {
     }
 
     /**
-     * Get SecretKey of the data source account 
-     * @return SrcSecretKey SecretKey of the data source account
+     * Get SecretKey of the data source account. 
+     * @return SrcSecretKey SecretKey of the data source account.
      */
     public String getSrcSecretKey() {
         return this.SrcSecretKey;
     }
 
     /**
-     * Set SecretKey of the data source account
-     * @param SrcSecretKey SecretKey of the data source account
+     * Set SecretKey of the data source account.
+     * @param SrcSecretKey SecretKey of the data source account.
      */
     public void setSrcSecretKey(String SrcSecretKey) {
         this.SrcSecretKey = SrcSecretKey;

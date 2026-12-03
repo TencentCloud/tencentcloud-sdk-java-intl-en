@@ -38,7 +38,7 @@ public class DescribeCfsSnapshotsResponse extends AbstractModel {
     private SnapshotInfo [] Snapshots;
 
     /**
-    * Total size of snapshots
+    * Snapshot list and summary
     */
     @SerializedName("TotalSize")
     @Expose
@@ -84,16 +84,16 @@ public class DescribeCfsSnapshotsResponse extends AbstractModel {
     }
 
     /**
-     * Get Total size of snapshots 
-     * @return TotalSize Total size of snapshots
+     * Get Snapshot list and summary 
+     * @return TotalSize Snapshot list and summary
      */
     public Long getTotalSize() {
         return this.TotalSize;
     }
 
     /**
-     * Set Total size of snapshots
-     * @param TotalSize Total size of snapshots
+     * Set Snapshot list and summary
+     * @param TotalSize Snapshot list and summary
      */
     public void setTotalSize(Long TotalSize) {
         this.TotalSize = TotalSize;

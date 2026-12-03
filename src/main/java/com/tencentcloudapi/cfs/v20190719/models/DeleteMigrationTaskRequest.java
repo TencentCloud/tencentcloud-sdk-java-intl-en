@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class DeleteMigrationTaskRequest extends AbstractModel {
 
     /**
-    * Migration task ID
+    * Migration Task ID
     */
     @SerializedName("TaskId")
     @Expose
     private String TaskId;
 
     /**
-     * Get Migration task ID 
-     * @return TaskId Migration task ID
+     * Get Migration Task ID 
+     * @return TaskId Migration Task ID
      */
     public String getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set Migration task ID
-     * @param TaskId Migration task ID
+     * Set Migration Task ID
+     * @param TaskId Migration Task ID
      */
     public void setTaskId(String TaskId) {
         this.TaskId = TaskId;

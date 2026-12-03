@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateLifecyclePolicyDownloadTaskResponse extends AbstractModel {
 
     /**
-    * Download path.
+    * Download path
     */
     @SerializedName("DownloadAddress")
     @Expose
@@ -38,16 +38,16 @@ public class CreateLifecyclePolicyDownloadTaskResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Download path. 
-     * @return DownloadAddress Download path.
+     * Get Download path 
+     * @return DownloadAddress Download path
      */
     public String getDownloadAddress() {
         return this.DownloadAddress;
     }
 
     /**
-     * Set Download path.
-     * @param DownloadAddress Download path.
+     * Set Download path
+     * @param DownloadAddress Download path
      */
     public void setDownloadAddress(String DownloadAddress) {
         this.DownloadAddress = DownloadAddress;

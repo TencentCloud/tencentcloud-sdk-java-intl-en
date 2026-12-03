@@ -31,7 +31,7 @@ public class AutoSnapshotPolicyInfo extends AbstractModel {
     private String AutoSnapshotPolicyId;
 
     /**
-    * Snapshot policy name.
+    * Snapshot policy name
     */
     @SerializedName("PolicyName")
     @Expose
@@ -45,42 +45,42 @@ public class AutoSnapshotPolicyInfo extends AbstractModel {
     private String CreationTime;
 
     /**
-    * Number of bound file systems
+    * Number of Associated File Systems
     */
     @SerializedName("FileSystemNums")
     @Expose
     private Long FileSystemNums;
 
     /**
-    * The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
+    * Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
     */
     @SerializedName("DayOfWeek")
     @Expose
     private String DayOfWeek;
 
     /**
-    * The hour of a day at which to regularly back up the snapshot
+    * Hour for scheduled snapshot backups
     */
     @SerializedName("Hour")
     @Expose
     private String Hour;
 
     /**
-    * Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
+    * Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
     */
     @SerializedName("IsActivated")
     @Expose
     private Long IsActivated;
 
     /**
-    * Next time to trigger snapshot
+    * Next snapshot trigger time
     */
     @SerializedName("NextActiveTime")
     @Expose
     private String NextActiveTime;
 
     /**
-    * Snapshot policy status. available represents normal status. only status here.
+    * Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
     */
     @SerializedName("Status")
     @Expose
@@ -94,51 +94,49 @@ public class AutoSnapshotPolicyInfo extends AbstractModel {
     private Long AppId;
 
     /**
-    * Retention period
+    * Retention period.
     */
     @SerializedName("AliveDays")
     @Expose
     private Long AliveDays;
 
     /**
-    * Region
+    * Region.
     */
     @SerializedName("RegionName")
     @Expose
     private String RegionName;
 
     /**
-    * File system information
+    * File System Information
     */
     @SerializedName("FileSystems")
     @Expose
     private FileSystemByPolicy [] FileSystems;
 
     /**
-    * The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
+    * Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
     */
     @SerializedName("DayOfMonth")
     @Expose
     private String DayOfMonth;
 
     /**
-    * The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
+    * Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
     */
     @SerializedName("IntervalDays")
     @Expose
     private Long IntervalDays;
 
     /**
-    * Snapshot retention time for cross-region replication, in days.
+    * Retention period of cross-region snapshot replication, in days.
     */
     @SerializedName("CrossRegionsAliveDays")
     @Expose
     private Long CrossRegionsAliveDays;
 
     /**
-    * Snapshot policy tag.
+    * Snapshot policy tag
     */
     @SerializedName("Tags")
     @Expose
@@ -161,16 +159,16 @@ Note: This field may return null, indicating that no valid values can be obtaine
     }
 
     /**
-     * Get Snapshot policy name. 
-     * @return PolicyName Snapshot policy name.
+     * Get Snapshot policy name 
+     * @return PolicyName Snapshot policy name
      */
     public String getPolicyName() {
         return this.PolicyName;
     }
 
     /**
-     * Set Snapshot policy name.
-     * @param PolicyName Snapshot policy name.
+     * Set Snapshot policy name
+     * @param PolicyName Snapshot policy name
      */
     public void setPolicyName(String PolicyName) {
         this.PolicyName = PolicyName;
@@ -193,96 +191,96 @@ Note: This field may return null, indicating that no valid values can be obtaine
     }
 
     /**
-     * Get Number of bound file systems 
-     * @return FileSystemNums Number of bound file systems
+     * Get Number of Associated File Systems 
+     * @return FileSystemNums Number of Associated File Systems
      */
     public Long getFileSystemNums() {
         return this.FileSystemNums;
     }
 
     /**
-     * Set Number of bound file systems
-     * @param FileSystemNums Number of bound file systems
+     * Set Number of Associated File Systems
+     * @param FileSystemNums Number of Associated File Systems
      */
     public void setFileSystemNums(Long FileSystemNums) {
         this.FileSystemNums = FileSystemNums;
     }
 
     /**
-     * Get The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`. 
-     * @return DayOfWeek The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
+     * Get Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays. 
+     * @return DayOfWeek Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
      */
     public String getDayOfWeek() {
         return this.DayOfWeek;
     }
 
     /**
-     * Set The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
-     * @param DayOfWeek The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
+     * Set Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
+     * @param DayOfWeek Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
      */
     public void setDayOfWeek(String DayOfWeek) {
         this.DayOfWeek = DayOfWeek;
     }
 
     /**
-     * Get The hour of a day at which to regularly back up the snapshot 
-     * @return Hour The hour of a day at which to regularly back up the snapshot
+     * Get Hour for scheduled snapshot backups 
+     * @return Hour Hour for scheduled snapshot backups
      */
     public String getHour() {
         return this.Hour;
     }
 
     /**
-     * Set The hour of a day at which to regularly back up the snapshot
-     * @param Hour The hour of a day at which to regularly back up the snapshot
+     * Set Hour for scheduled snapshot backups
+     * @param Hour Hour for scheduled snapshot backups
      */
     public void setHour(String Hour) {
         this.Hour = Hour;
     }
 
     /**
-     * Get Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive. 
-     * @return IsActivated Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
+     * Get Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated. 
+     * @return IsActivated Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
      */
     public Long getIsActivated() {
         return this.IsActivated;
     }
 
     /**
-     * Set Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
-     * @param IsActivated Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
+     * Set Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
+     * @param IsActivated Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
      */
     public void setIsActivated(Long IsActivated) {
         this.IsActivated = IsActivated;
     }
 
     /**
-     * Get Next time to trigger snapshot 
-     * @return NextActiveTime Next time to trigger snapshot
+     * Get Next snapshot trigger time 
+     * @return NextActiveTime Next snapshot trigger time
      */
     public String getNextActiveTime() {
         return this.NextActiveTime;
     }
 
     /**
-     * Set Next time to trigger snapshot
-     * @param NextActiveTime Next time to trigger snapshot
+     * Set Next snapshot trigger time
+     * @param NextActiveTime Next snapshot trigger time
      */
     public void setNextActiveTime(String NextActiveTime) {
         this.NextActiveTime = NextActiveTime;
     }
 
     /**
-     * Get Snapshot policy status. available represents normal status. only status here. 
-     * @return Status Snapshot policy status. available represents normal status. only status here.
+     * Get Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status. 
+     * @return Status Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Snapshot policy status. available represents normal status. only status here.
-     * @param Status Snapshot policy status. available represents normal status. only status here.
+     * Set Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
+     * @param Status Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
      */
     public void setStatus(String Status) {
         this.Status = Status;
@@ -305,120 +303,112 @@ Note: This field may return null, indicating that no valid values can be obtaine
     }
 
     /**
-     * Get Retention period 
-     * @return AliveDays Retention period
+     * Get Retention period. 
+     * @return AliveDays Retention period.
      */
     public Long getAliveDays() {
         return this.AliveDays;
     }
 
     /**
-     * Set Retention period
-     * @param AliveDays Retention period
+     * Set Retention period.
+     * @param AliveDays Retention period.
      */
     public void setAliveDays(Long AliveDays) {
         this.AliveDays = AliveDays;
     }
 
     /**
-     * Get Region 
-     * @return RegionName Region
+     * Get Region. 
+     * @return RegionName Region.
      */
     public String getRegionName() {
         return this.RegionName;
     }
 
     /**
-     * Set Region
-     * @param RegionName Region
+     * Set Region.
+     * @param RegionName Region.
      */
     public void setRegionName(String RegionName) {
         this.RegionName = RegionName;
     }
 
     /**
-     * Get File system information 
-     * @return FileSystems File system information
+     * Get File System Information 
+     * @return FileSystems File System Information
      */
     public FileSystemByPolicy [] getFileSystems() {
         return this.FileSystems;
     }
 
     /**
-     * Set File system information
-     * @param FileSystems File system information
+     * Set File System Information
+     * @param FileSystems File System Information
      */
     public void setFileSystems(FileSystemByPolicy [] FileSystems) {
         this.FileSystems = FileSystems;
     }
 
     /**
-     * Get The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return DayOfMonth The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Get Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays. 
+     * @return DayOfMonth Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
      */
     public String getDayOfMonth() {
         return this.DayOfMonth;
     }
 
     /**
-     * Set The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param DayOfMonth The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Set Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
+     * @param DayOfMonth Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
      */
     public void setDayOfMonth(String DayOfMonth) {
         this.DayOfMonth = DayOfMonth;
     }
 
     /**
-     * Get The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return IntervalDays The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Get Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek. 
+     * @return IntervalDays Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
      */
     public Long getIntervalDays() {
         return this.IntervalDays;
     }
 
     /**
-     * Set The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param IntervalDays The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Set Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
+     * @param IntervalDays Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
      */
     public void setIntervalDays(Long IntervalDays) {
         this.IntervalDays = IntervalDays;
     }
 
     /**
-     * Get Snapshot retention time for cross-region replication, in days. 
-     * @return CrossRegionsAliveDays Snapshot retention time for cross-region replication, in days.
+     * Get Retention period of cross-region snapshot replication, in days. 
+     * @return CrossRegionsAliveDays Retention period of cross-region snapshot replication, in days.
      */
     public Long getCrossRegionsAliveDays() {
         return this.CrossRegionsAliveDays;
     }
 
     /**
-     * Set Snapshot retention time for cross-region replication, in days.
-     * @param CrossRegionsAliveDays Snapshot retention time for cross-region replication, in days.
+     * Set Retention period of cross-region snapshot replication, in days.
+     * @param CrossRegionsAliveDays Retention period of cross-region snapshot replication, in days.
      */
     public void setCrossRegionsAliveDays(Long CrossRegionsAliveDays) {
         this.CrossRegionsAliveDays = CrossRegionsAliveDays;
     }
 
     /**
-     * Get Snapshot policy tag. 
-     * @return Tags Snapshot policy tag.
+     * Get Snapshot policy tag 
+     * @return Tags Snapshot policy tag
      */
     public TagInfo [] getTags() {
         return this.Tags;
     }
 
     /**
-     * Set Snapshot policy tag.
-     * @param Tags Snapshot policy tag.
+     * Set Snapshot policy tag
+     * @param Tags Snapshot policy tag
      */
     public void setTags(TagInfo [] Tags) {
         this.Tags = Tags;

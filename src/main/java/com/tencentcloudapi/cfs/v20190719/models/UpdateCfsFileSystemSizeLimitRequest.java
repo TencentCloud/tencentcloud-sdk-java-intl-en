@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class UpdateCfsFileSystemSizeLimitRequest extends AbstractModel {
 
     /**
-    * File system capacity limit in GB. Value range: 0-1,073,741,824. If 0 is entered, no limit will be imposed on the file system capacity.
+    * File system capacity limit, in GB. Value range: 0-1073741824, where 0 indicates no limit on file system capacity.
     */
     @SerializedName("FsLimit")
     @Expose
     private Long FsLimit;
 
     /**
-    * File system ID. this feature requires allowlist for usage. please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. currently only common standard file system supports setting the storage capacity limit. this parameter can be obtained by [querying the file system](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+    * File system ID. This feature is not generally available. To use it, please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. Currently, only Standard file systems support setting a storage capacity limit. This parameter can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-     * Get File system capacity limit in GB. Value range: 0-1,073,741,824. If 0 is entered, no limit will be imposed on the file system capacity. 
-     * @return FsLimit File system capacity limit in GB. Value range: 0-1,073,741,824. If 0 is entered, no limit will be imposed on the file system capacity.
+     * Get File system capacity limit, in GB. Value range: 0-1073741824, where 0 indicates no limit on file system capacity. 
+     * @return FsLimit File system capacity limit, in GB. Value range: 0-1073741824, where 0 indicates no limit on file system capacity.
      */
     public Long getFsLimit() {
         return this.FsLimit;
     }
 
     /**
-     * Set File system capacity limit in GB. Value range: 0-1,073,741,824. If 0 is entered, no limit will be imposed on the file system capacity.
-     * @param FsLimit File system capacity limit in GB. Value range: 0-1,073,741,824. If 0 is entered, no limit will be imposed on the file system capacity.
+     * Set File system capacity limit, in GB. Value range: 0-1073741824, where 0 indicates no limit on file system capacity.
+     * @param FsLimit File system capacity limit, in GB. Value range: 0-1073741824, where 0 indicates no limit on file system capacity.
      */
     public void setFsLimit(Long FsLimit) {
         this.FsLimit = FsLimit;
     }
 
     /**
-     * Get File system ID. this feature requires allowlist for usage. please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. currently only common standard file system supports setting the storage capacity limit. this parameter can be obtained by [querying the file system](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1). 
-     * @return FileSystemId File system ID. this feature requires allowlist for usage. please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. currently only common standard file system supports setting the storage capacity limit. this parameter can be obtained by [querying the file system](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * Get File system ID. This feature is not generally available. To use it, please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. Currently, only Standard file systems support setting a storage capacity limit. This parameter can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1). 
+     * @return FileSystemId File system ID. This feature is not generally available. To use it, please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. Currently, only Standard file systems support setting a storage capacity limit. This parameter can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID. this feature requires allowlist for usage. please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. currently only common standard file system supports setting the storage capacity limit. this parameter can be obtained by [querying the file system](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
-     * @param FileSystemId File system ID. this feature requires allowlist for usage. please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. currently only common standard file system supports setting the storage capacity limit. this parameter can be obtained by [querying the file system](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * Set File system ID. This feature is not generally available. To use it, please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. Currently, only Standard file systems support setting a storage capacity limit. This parameter can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * @param FileSystemId File system ID. This feature is not generally available. To use it, please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. Currently, only Standard file systems support setting a storage capacity limit. This parameter can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;

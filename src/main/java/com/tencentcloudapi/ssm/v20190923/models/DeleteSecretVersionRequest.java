@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class DeleteSecretVersionRequest extends AbstractModel {
 
     /**
-    * Name of the Secret.
+    * <p>Specifies the credential name.</p>
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * ID of the Secret version to be deleted.
+    * <p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
     */
     @SerializedName("VersionId")
     @Expose
     private String VersionId;
 
     /**
-     * Get Name of the Secret. 
-     * @return SecretName Name of the Secret.
+     * Get <p>Specifies the credential name.</p> 
+     * @return SecretName <p>Specifies the credential name.</p>
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the Secret.
-     * @param SecretName Name of the Secret.
+     * Set <p>Specifies the credential name.</p>
+     * @param SecretName <p>Specifies the credential name.</p>
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get ID of the Secret version to be deleted. 
-     * @return VersionId ID of the Secret version to be deleted.
+     * Get <p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p> 
+     * @return VersionId <p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
      */
     public String getVersionId() {
         return this.VersionId;
     }
 
     /**
-     * Set ID of the Secret version to be deleted.
-     * @param VersionId ID of the Secret version to be deleted.
+     * Set <p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
+     * @param VersionId <p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
      */
     public void setVersionId(String VersionId) {
         this.VersionId = VersionId;

@@ -31,7 +31,7 @@ public class DescribeCfsFileSystemClientsResponse extends AbstractModel {
     private FileSystemClient [] ClientList;
 
     /**
-    * Total number of file systems.
+    * Total number of file systems
     */
     @SerializedName("TotalCount")
     @Expose
@@ -61,16 +61,16 @@ public class DescribeCfsFileSystemClientsResponse extends AbstractModel {
     }
 
     /**
-     * Get Total number of file systems. 
-     * @return TotalCount Total number of file systems.
+     * Get Total number of file systems 
+     * @return TotalCount Total number of file systems
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Total number of file systems.
-     * @param TotalCount Total number of file systems.
+     * Set Total number of file systems
+     * @param TotalCount Total number of file systems
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;

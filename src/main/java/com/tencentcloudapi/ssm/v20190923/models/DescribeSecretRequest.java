@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class DescribeSecretRequest extends AbstractModel {
 
     /**
-    * Name of a Secret whose detailed information is to be obtained.
+    * <p>Specifies the name of the credential whose details are to be obtained.</p>
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-     * Get Name of a Secret whose detailed information is to be obtained. 
-     * @return SecretName Name of a Secret whose detailed information is to be obtained.
+     * Get <p>Specifies the name of the credential whose details are to be obtained.</p> 
+     * @return SecretName <p>Specifies the name of the credential whose details are to be obtained.</p>
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of a Secret whose detailed information is to be obtained.
-     * @param SecretName Name of a Secret whose detailed information is to be obtained.
+     * Set <p>Specifies the name of the credential whose details are to be obtained.</p>
+     * @param SecretName <p>Specifies the name of the credential whose details are to be obtained.</p>
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;

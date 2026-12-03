@@ -24,37 +24,35 @@ import java.util.HashMap;
 public class CreateSSHKeyPairSecretResponse extends AbstractModel {
 
     /**
-    * Name of the created secret.
+    * <p>Name of the created credential.</p>
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * ID of the created SSH key.
+    * <p>ID of the created SSH key.</p>
     */
     @SerializedName("SSHKeyID")
     @Expose
     private String SSHKeyID;
 
     /**
-    * Name of the created SSH key.
+    * <p>Name of the created SSH key.</p>
     */
     @SerializedName("SSHKeyName")
     @Expose
     private String SSHKeyName;
 
     /**
-    * Tag return code. `0`: success; `1`: internal error; `2`: business processing error.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+    * <p>Return code for tag operation. 0: Success; 1: Internal error; 2: Business processing error</p>
     */
     @SerializedName("TagCode")
     @Expose
     private Long TagCode;
 
     /**
-    * Tag return message.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+    * <p>Return message for tag operation.</p>
     */
     @SerializedName("TagMsg")
     @Expose
@@ -68,88 +66,80 @@ Note: this field may return `null`, indicating that no valid values can be obtai
     private String RequestId;
 
     /**
-     * Get Name of the created secret. 
-     * @return SecretName Name of the created secret.
+     * Get <p>Name of the created credential.</p> 
+     * @return SecretName <p>Name of the created credential.</p>
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the created secret.
-     * @param SecretName Name of the created secret.
+     * Set <p>Name of the created credential.</p>
+     * @param SecretName <p>Name of the created credential.</p>
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get ID of the created SSH key. 
-     * @return SSHKeyID ID of the created SSH key.
+     * Get <p>ID of the created SSH key.</p> 
+     * @return SSHKeyID <p>ID of the created SSH key.</p>
      */
     public String getSSHKeyID() {
         return this.SSHKeyID;
     }
 
     /**
-     * Set ID of the created SSH key.
-     * @param SSHKeyID ID of the created SSH key.
+     * Set <p>ID of the created SSH key.</p>
+     * @param SSHKeyID <p>ID of the created SSH key.</p>
      */
     public void setSSHKeyID(String SSHKeyID) {
         this.SSHKeyID = SSHKeyID;
     }
 
     /**
-     * Get Name of the created SSH key. 
-     * @return SSHKeyName Name of the created SSH key.
+     * Get <p>Name of the created SSH key.</p> 
+     * @return SSHKeyName <p>Name of the created SSH key.</p>
      */
     public String getSSHKeyName() {
         return this.SSHKeyName;
     }
 
     /**
-     * Set Name of the created SSH key.
-     * @param SSHKeyName Name of the created SSH key.
+     * Set <p>Name of the created SSH key.</p>
+     * @param SSHKeyName <p>Name of the created SSH key.</p>
      */
     public void setSSHKeyName(String SSHKeyName) {
         this.SSHKeyName = SSHKeyName;
     }
 
     /**
-     * Get Tag return code. `0`: success; `1`: internal error; `2`: business processing error.
-Note: this field may return `null`, indicating that no valid values can be obtained. 
-     * @return TagCode Tag return code. `0`: success; `1`: internal error; `2`: business processing error.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+     * Get <p>Return code for tag operation. 0: Success; 1: Internal error; 2: Business processing error</p> 
+     * @return TagCode <p>Return code for tag operation. 0: Success; 1: Internal error; 2: Business processing error</p>
      */
     public Long getTagCode() {
         return this.TagCode;
     }
 
     /**
-     * Set Tag return code. `0`: success; `1`: internal error; `2`: business processing error.
-Note: this field may return `null`, indicating that no valid values can be obtained.
-     * @param TagCode Tag return code. `0`: success; `1`: internal error; `2`: business processing error.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+     * Set <p>Return code for tag operation. 0: Success; 1: Internal error; 2: Business processing error</p>
+     * @param TagCode <p>Return code for tag operation. 0: Success; 1: Internal error; 2: Business processing error</p>
      */
     public void setTagCode(Long TagCode) {
         this.TagCode = TagCode;
     }
 
     /**
-     * Get Tag return message.
-Note: this field may return `null`, indicating that no valid values can be obtained. 
-     * @return TagMsg Tag return message.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+     * Get <p>Return message for tag operation.</p> 
+     * @return TagMsg <p>Return message for tag operation.</p>
      */
     public String getTagMsg() {
         return this.TagMsg;
     }
 
     /**
-     * Set Tag return message.
-Note: this field may return `null`, indicating that no valid values can be obtained.
-     * @param TagMsg Tag return message.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+     * Set <p>Return message for tag operation.</p>
+     * @param TagMsg <p>Return message for tag operation.</p>
      */
     public void setTagMsg(String TagMsg) {
         this.TagMsg = TagMsg;

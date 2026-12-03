@@ -24,49 +24,72 @@ import java.util.HashMap;
 public class VersionInfo extends AbstractModel {
 
     /**
-    * Version ID.
+    * <p>Version number</p>
     */
     @SerializedName("VersionId")
     @Expose
     private String VersionId;
 
     /**
-    * Creation time, formatted as a Unix timestamp.
+    * <p>Creation time, unix timestamp.</p>
     */
     @SerializedName("CreateTime")
     @Expose
     private Long CreateTime;
 
     /**
-     * Get Version ID. 
-     * @return VersionId Version ID.
+    * <p>List of public version tags held by this version, used to view tag targets.</p><p>Custom, cloud product, and Redis/MongoDB secrets return this field in the version list, containing only Stage_Current. An empty array [] is returned when there are no tags.</p>
+    */
+    @SerializedName("VersionStages")
+    @Expose
+    private String [] VersionStages;
+
+    /**
+     * Get <p>Version number</p> 
+     * @return VersionId <p>Version number</p>
      */
     public String getVersionId() {
         return this.VersionId;
     }
 
     /**
-     * Set Version ID.
-     * @param VersionId Version ID.
+     * Set <p>Version number</p>
+     * @param VersionId <p>Version number</p>
      */
     public void setVersionId(String VersionId) {
         this.VersionId = VersionId;
     }
 
     /**
-     * Get Creation time, formatted as a Unix timestamp. 
-     * @return CreateTime Creation time, formatted as a Unix timestamp.
+     * Get <p>Creation time, unix timestamp.</p> 
+     * @return CreateTime <p>Creation time, unix timestamp.</p>
      */
     public Long getCreateTime() {
         return this.CreateTime;
     }
 
     /**
-     * Set Creation time, formatted as a Unix timestamp.
-     * @param CreateTime Creation time, formatted as a Unix timestamp.
+     * Set <p>Creation time, unix timestamp.</p>
+     * @param CreateTime <p>Creation time, unix timestamp.</p>
      */
     public void setCreateTime(Long CreateTime) {
         this.CreateTime = CreateTime;
+    }
+
+    /**
+     * Get <p>List of public version tags held by this version, used to view tag targets.</p><p>Custom, cloud product, and Redis/MongoDB secrets return this field in the version list, containing only Stage_Current. An empty array [] is returned when there are no tags.</p> 
+     * @return VersionStages <p>List of public version tags held by this version, used to view tag targets.</p><p>Custom, cloud product, and Redis/MongoDB secrets return this field in the version list, containing only Stage_Current. An empty array [] is returned when there are no tags.</p>
+     */
+    public String [] getVersionStages() {
+        return this.VersionStages;
+    }
+
+    /**
+     * Set <p>List of public version tags held by this version, used to view tag targets.</p><p>Custom, cloud product, and Redis/MongoDB secrets return this field in the version list, containing only Stage_Current. An empty array [] is returned when there are no tags.</p>
+     * @param VersionStages <p>List of public version tags held by this version, used to view tag targets.</p><p>Custom, cloud product, and Redis/MongoDB secrets return this field in the version list, containing only Stage_Current. An empty array [] is returned when there are no tags.</p>
+     */
+    public void setVersionStages(String [] VersionStages) {
+        this.VersionStages = VersionStages;
     }
 
     public VersionInfo() {
@@ -83,6 +106,12 @@ public class VersionInfo extends AbstractModel {
         if (source.CreateTime != null) {
             this.CreateTime = new Long(source.CreateTime);
         }
+        if (source.VersionStages != null) {
+            this.VersionStages = new String[source.VersionStages.length];
+            for (int i = 0; i < source.VersionStages.length; i++) {
+                this.VersionStages[i] = new String(source.VersionStages[i]);
+            }
+        }
     }
 
 
@@ -92,6 +121,7 @@ public class VersionInfo extends AbstractModel {
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "VersionId", this.VersionId);
         this.setParamSimple(map, prefix + "CreateTime", this.CreateTime);
+        this.setParamArraySimple(map, prefix + "VersionStages.", this.VersionStages);
 
     }
 }

@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeCfsPGroupsResponse extends AbstractModel {
 
     /**
-    * Permission group information list
+    * Permission Group Information List
     */
     @SerializedName("PGroupList")
     @Expose
@@ -38,16 +38,16 @@ public class DescribeCfsPGroupsResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Permission group information list 
-     * @return PGroupList Permission group information list
+     * Get Permission Group Information List 
+     * @return PGroupList Permission Group Information List
      */
     public PGroupInfo [] getPGroupList() {
         return this.PGroupList;
     }
 
     /**
-     * Set Permission group information list
-     * @param PGroupList Permission group information list
+     * Set Permission Group Information List
+     * @param PGroupList Permission Group Information List
      */
     public void setPGroupList(PGroupInfo [] PGroupList) {
         this.PGroupList = PGroupList;

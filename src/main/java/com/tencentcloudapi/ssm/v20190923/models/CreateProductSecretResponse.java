@@ -24,31 +24,28 @@ import java.util.HashMap;
 public class CreateProductSecretResponse extends AbstractModel {
 
     /**
-    * Name of the created credential.
+    * <p>Name of the created secret.</p>
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * Tag operation return code. 0: success; 1: internal error; 2: business processing error.
-Note: this field may return null, indicating that no valid values can be obtained.
-Note: this field may return null, indicating that no valid values can be obtained.
+    * <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error.</p>
     */
     @SerializedName("TagCode")
     @Expose
     private Long TagCode;
 
     /**
-    * Tag operation return message.
-Note: this field may return null, indicating that no valid values can be obtained.
+    * <p>Return message of the tag operation.</p>
     */
     @SerializedName("TagMsg")
     @Expose
     private String TagMsg;
 
     /**
-    * ID of the created Tencent Cloud service credential async task.
+    * <p>ID of the asynchronous task for creating the cloud product secret.</p>
     */
     @SerializedName("FlowID")
     @Expose
@@ -62,76 +59,64 @@ Note: this field may return null, indicating that no valid values can be obtaine
     private String RequestId;
 
     /**
-     * Get Name of the created credential. 
-     * @return SecretName Name of the created credential.
+     * Get <p>Name of the created secret.</p> 
+     * @return SecretName <p>Name of the created secret.</p>
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the created credential.
-     * @param SecretName Name of the created credential.
+     * Set <p>Name of the created secret.</p>
+     * @param SecretName <p>Name of the created secret.</p>
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get Tag operation return code. 0: success; 1: internal error; 2: business processing error.
-Note: this field may return null, indicating that no valid values can be obtained.
-Note: this field may return null, indicating that no valid values can be obtained. 
-     * @return TagCode Tag operation return code. 0: success; 1: internal error; 2: business processing error.
-Note: this field may return null, indicating that no valid values can be obtained.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * Get <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error.</p> 
+     * @return TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error.</p>
      */
     public Long getTagCode() {
         return this.TagCode;
     }
 
     /**
-     * Set Tag operation return code. 0: success; 1: internal error; 2: business processing error.
-Note: this field may return null, indicating that no valid values can be obtained.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param TagCode Tag operation return code. 0: success; 1: internal error; 2: business processing error.
-Note: this field may return null, indicating that no valid values can be obtained.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * Set <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error.</p>
+     * @param TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error.</p>
      */
     public void setTagCode(Long TagCode) {
         this.TagCode = TagCode;
     }
 
     /**
-     * Get Tag operation return message.
-Note: this field may return null, indicating that no valid values can be obtained. 
-     * @return TagMsg Tag operation return message.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * Get <p>Return message of the tag operation.</p> 
+     * @return TagMsg <p>Return message of the tag operation.</p>
      */
     public String getTagMsg() {
         return this.TagMsg;
     }
 
     /**
-     * Set Tag operation return message.
-Note: this field may return null, indicating that no valid values can be obtained.
-     * @param TagMsg Tag operation return message.
-Note: this field may return null, indicating that no valid values can be obtained.
+     * Set <p>Return message of the tag operation.</p>
+     * @param TagMsg <p>Return message of the tag operation.</p>
      */
     public void setTagMsg(String TagMsg) {
         this.TagMsg = TagMsg;
     }
 
     /**
-     * Get ID of the created Tencent Cloud service credential async task. 
-     * @return FlowID ID of the created Tencent Cloud service credential async task.
+     * Get <p>ID of the asynchronous task for creating the cloud product secret.</p> 
+     * @return FlowID <p>ID of the asynchronous task for creating the cloud product secret.</p>
      */
     public Long getFlowID() {
         return this.FlowID;
     }
 
     /**
-     * Set ID of the created Tencent Cloud service credential async task.
-     * @param FlowID ID of the created Tencent Cloud service credential async task.
+     * Set <p>ID of the asynchronous task for creating the cloud product secret.</p>
+     * @param FlowID <p>ID of the asynchronous task for creating the cloud product secret.</p>
      */
     public void setFlowID(Long FlowID) {
         this.FlowID = FlowID;

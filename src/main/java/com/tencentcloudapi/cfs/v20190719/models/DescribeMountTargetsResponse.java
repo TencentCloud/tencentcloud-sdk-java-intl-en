@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DescribeMountTargetsResponse extends AbstractModel {
 
     /**
-    * Mount target details
+    * Mount Point Details
     */
     @SerializedName("MountTargets")
     @Expose
     private MountInfo [] MountTargets;
 
     /**
-    * The number of mount targets
+    * Number of Mount Points
     */
     @SerializedName("NumberOfMountTargets")
     @Expose
@@ -45,32 +45,32 @@ public class DescribeMountTargetsResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Mount target details 
-     * @return MountTargets Mount target details
+     * Get Mount Point Details 
+     * @return MountTargets Mount Point Details
      */
     public MountInfo [] getMountTargets() {
         return this.MountTargets;
     }
 
     /**
-     * Set Mount target details
-     * @param MountTargets Mount target details
+     * Set Mount Point Details
+     * @param MountTargets Mount Point Details
      */
     public void setMountTargets(MountInfo [] MountTargets) {
         this.MountTargets = MountTargets;
     }
 
     /**
-     * Get The number of mount targets 
-     * @return NumberOfMountTargets The number of mount targets
+     * Get Number of Mount Points 
+     * @return NumberOfMountTargets Number of Mount Points
      */
     public Long getNumberOfMountTargets() {
         return this.NumberOfMountTargets;
     }
 
     /**
-     * Set The number of mount targets
-     * @param NumberOfMountTargets The number of mount targets
+     * Set Number of Mount Points
+     * @param NumberOfMountTargets Number of Mount Points
      */
     public void setNumberOfMountTargets(Long NumberOfMountTargets) {
         this.NumberOfMountTargets = NumberOfMountTargets;

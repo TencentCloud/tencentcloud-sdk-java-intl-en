@@ -24,15 +24,14 @@ import java.util.HashMap;
 public class ListSecretVersionIdsResponse extends AbstractModel {
 
     /**
-    * Name of the Secret.
+    * Credential name.
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * `VersionId` list.
-Note: This field may return `null`, indicating that no valid value was found.
+    * List of VersionIds.
     */
     @SerializedName("Versions")
     @Expose
@@ -46,36 +45,32 @@ Note: This field may return `null`, indicating that no valid value was found.
     private String RequestId;
 
     /**
-     * Get Name of the Secret. 
-     * @return SecretName Name of the Secret.
+     * Get Credential name. 
+     * @return SecretName Credential name.
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the Secret.
-     * @param SecretName Name of the Secret.
+     * Set Credential name.
+     * @param SecretName Credential name.
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get `VersionId` list.
-Note: This field may return `null`, indicating that no valid value was found. 
-     * @return Versions `VersionId` list.
-Note: This field may return `null`, indicating that no valid value was found.
+     * Get List of VersionIds. 
+     * @return Versions List of VersionIds.
      */
     public VersionInfo [] getVersions() {
         return this.Versions;
     }
 
     /**
-     * Set `VersionId` list.
-Note: This field may return `null`, indicating that no valid value was found.
-     * @param Versions `VersionId` list.
-Note: This field may return `null`, indicating that no valid value was found.
+     * Set List of VersionIds.
+     * @param Versions List of VersionIds.
      */
     public void setVersions(VersionInfo [] Versions) {
         this.Versions = Versions;

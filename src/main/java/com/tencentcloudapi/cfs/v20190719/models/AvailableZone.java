@@ -24,115 +24,115 @@ import java.util.HashMap;
 public class AvailableZone extends AbstractModel {
 
     /**
-    * AZ name
+    * AZ name.
     */
     @SerializedName("Zone")
     @Expose
     private String Zone;
 
     /**
-    * AZ ID
+    * AZ ID.
     */
     @SerializedName("ZoneId")
     @Expose
     private Long ZoneId;
 
     /**
-    * Chinese name of an AZ
+    * AZ Chinese name.
     */
     @SerializedName("ZoneCnName")
     @Expose
     private String ZoneCnName;
 
     /**
-    * Array of classes
+    * Type Array
     */
     @SerializedName("Types")
     @Expose
     private AvailableType [] Types;
 
     /**
-    * Chinese and English names of an AZ
+    * AZ name in Chinese and English.
     */
     @SerializedName("ZoneName")
     @Expose
     private String ZoneName;
 
     /**
-     * Get AZ name 
-     * @return Zone AZ name
+     * Get AZ name. 
+     * @return Zone AZ name.
      */
     public String getZone() {
         return this.Zone;
     }
 
     /**
-     * Set AZ name
-     * @param Zone AZ name
+     * Set AZ name.
+     * @param Zone AZ name.
      */
     public void setZone(String Zone) {
         this.Zone = Zone;
     }
 
     /**
-     * Get AZ ID 
-     * @return ZoneId AZ ID
+     * Get AZ ID. 
+     * @return ZoneId AZ ID.
      */
     public Long getZoneId() {
         return this.ZoneId;
     }
 
     /**
-     * Set AZ ID
-     * @param ZoneId AZ ID
+     * Set AZ ID.
+     * @param ZoneId AZ ID.
      */
     public void setZoneId(Long ZoneId) {
         this.ZoneId = ZoneId;
     }
 
     /**
-     * Get Chinese name of an AZ 
-     * @return ZoneCnName Chinese name of an AZ
+     * Get AZ Chinese name. 
+     * @return ZoneCnName AZ Chinese name.
      */
     public String getZoneCnName() {
         return this.ZoneCnName;
     }
 
     /**
-     * Set Chinese name of an AZ
-     * @param ZoneCnName Chinese name of an AZ
+     * Set AZ Chinese name.
+     * @param ZoneCnName AZ Chinese name.
      */
     public void setZoneCnName(String ZoneCnName) {
         this.ZoneCnName = ZoneCnName;
     }
 
     /**
-     * Get Array of classes 
-     * @return Types Array of classes
+     * Get Type Array 
+     * @return Types Type Array
      */
     public AvailableType [] getTypes() {
         return this.Types;
     }
 
     /**
-     * Set Array of classes
-     * @param Types Array of classes
+     * Set Type Array
+     * @param Types Type Array
      */
     public void setTypes(AvailableType [] Types) {
         this.Types = Types;
     }
 
     /**
-     * Get Chinese and English names of an AZ 
-     * @return ZoneName Chinese and English names of an AZ
+     * Get AZ name in Chinese and English. 
+     * @return ZoneName AZ name in Chinese and English.
      */
     public String getZoneName() {
         return this.ZoneName;
     }
 
     /**
-     * Set Chinese and English names of an AZ
-     * @param ZoneName Chinese and English names of an AZ
+     * Set AZ name in Chinese and English.
+     * @param ZoneName AZ name in Chinese and English.
      */
     public void setZoneName(String ZoneName) {
         this.ZoneName = ZoneName;

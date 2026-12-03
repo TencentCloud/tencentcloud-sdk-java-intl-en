@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class StopMigrationTaskRequest extends AbstractModel {
 
     /**
-    * Migration task Id.
+    * Migration Task Id
     */
     @SerializedName("TaskId")
     @Expose
     private String TaskId;
 
     /**
-     * Get Migration task Id. 
-     * @return TaskId Migration task Id.
+     * Get Migration Task Id 
+     * @return TaskId Migration Task Id
      */
     public String getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set Migration task Id.
-     * @param TaskId Migration task Id.
+     * Set Migration Task Id
+     * @param TaskId Migration Task Id
      */
     public void setTaskId(String TaskId) {
         this.TaskId = TaskId;

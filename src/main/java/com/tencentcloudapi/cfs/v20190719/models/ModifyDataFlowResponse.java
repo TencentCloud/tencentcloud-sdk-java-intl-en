@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class ModifyDataFlowResponse extends AbstractModel {
 
     /**
-    * Data flow manage ID.
+    * Data flow management ID
     */
     @SerializedName("DataFlowId")
     @Expose
@@ -38,16 +38,16 @@ public class ModifyDataFlowResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Data flow manage ID. 
-     * @return DataFlowId Data flow manage ID.
+     * Get Data flow management ID 
+     * @return DataFlowId Data flow management ID
      */
     public String getDataFlowId() {
         return this.DataFlowId;
     }
 
     /**
-     * Set Data flow manage ID.
-     * @param DataFlowId Data flow manage ID.
+     * Set Data flow management ID
+     * @param DataFlowId Data flow management ID
      */
     public void setDataFlowId(String DataFlowId) {
         this.DataFlowId = DataFlowId;

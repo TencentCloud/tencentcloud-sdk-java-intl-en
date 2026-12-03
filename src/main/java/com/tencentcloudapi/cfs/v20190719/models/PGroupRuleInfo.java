@@ -31,24 +31,24 @@ public class PGroupRuleInfo extends AbstractModel {
     private String RuleId;
 
     /**
-    * Client IP allowed for access
+    * Accessible Client IP
     */
     @SerializedName("AuthClientIp")
     @Expose
     private String AuthClientIp;
 
     /**
-    * Read/write permission. ro: read-only; rw: read & write
+    * Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
     */
     @SerializedName("RWPermission")
     @Expose
     private String RWPermission;
 
     /**
-    * All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+    * all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
     */
     @SerializedName("UserPermission")
@@ -56,7 +56,7 @@ no_root_squash: has the same effect as no_all_squash. all accessing users (inclu
     private String UserPermission;
 
     /**
-    * Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+    * Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
     */
     @SerializedName("Priority")
     @Expose
@@ -79,47 +79,47 @@ no_root_squash: has the same effect as no_all_squash. all accessing users (inclu
     }
 
     /**
-     * Get Client IP allowed for access 
-     * @return AuthClientIp Client IP allowed for access
+     * Get Accessible Client IP 
+     * @return AuthClientIp Accessible Client IP
      */
     public String getAuthClientIp() {
         return this.AuthClientIp;
     }
 
     /**
-     * Set Client IP allowed for access
-     * @param AuthClientIp Client IP allowed for access
+     * Set Accessible Client IP
+     * @param AuthClientIp Accessible Client IP
      */
     public void setAuthClientIp(String AuthClientIp) {
         this.AuthClientIp = AuthClientIp;
     }
 
     /**
-     * Get Read/write permission. ro: read-only; rw: read & write 
-     * @return RWPermission Read/write permission. ro: read-only; rw: read & write
+     * Get Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write. 
+     * @return RWPermission Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
      */
     public String getRWPermission() {
         return this.RWPermission;
     }
 
     /**
-     * Set Read/write permission. ro: read-only; rw: read & write
-     * @param RWPermission Read/write permission. ro: read-only; rw: read & write
+     * Set Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
+     * @param RWPermission Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
      */
     public void setRWPermission(String RWPermission) {
         this.RWPermission = RWPermission;
     }
 
     /**
-     * Get All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+     * Get all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
  
-     * @return UserPermission All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+     * @return UserPermission all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
      */
     public String getUserPermission() {
@@ -127,15 +127,15 @@ no_root_squash: has the same effect as no_all_squash. all accessing users (inclu
     }
 
     /**
-     * Set All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+     * Set all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
-     * @param UserPermission All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+     * @param UserPermission all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
      */
     public void setUserPermission(String UserPermission) {
@@ -143,16 +143,16 @@ no_root_squash: has the same effect as no_all_squash. all accessing users (inclu
     }
 
     /**
-     * Get Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest 
-     * @return Priority Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+     * Get Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest. 
+     * @return Priority Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
      */
     public Long getPriority() {
         return this.Priority;
     }
 
     /**
-     * Set Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
-     * @param Priority Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+     * Set Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
+     * @param Priority Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
      */
     public void setPriority(Long Priority) {
         this.Priority = Priority;

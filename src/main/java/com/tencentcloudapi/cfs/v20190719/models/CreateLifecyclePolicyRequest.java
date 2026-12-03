@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateLifecyclePolicyRequest extends AbstractModel {
 
     /**
-    * Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
+    * Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
     */
     @SerializedName("LifecyclePolicyName")
     @Expose
@@ -38,16 +38,16 @@ public class CreateLifecyclePolicyRequest extends AbstractModel {
     private LifecycleRule [] LifecycleRules;
 
     /**
-     * Get Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters. 
-     * @return LifecyclePolicyName Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
+     * Get Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters. 
+     * @return LifecyclePolicyName Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
      */
     public String getLifecyclePolicyName() {
         return this.LifecyclePolicyName;
     }
 
     /**
-     * Set Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
-     * @param LifecyclePolicyName Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
+     * Set Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
+     * @param LifecyclePolicyName Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
      */
     public void setLifecyclePolicyName(String LifecyclePolicyName) {
         this.LifecyclePolicyName = LifecyclePolicyName;

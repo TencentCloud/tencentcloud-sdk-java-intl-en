@@ -24,243 +24,439 @@ import java.util.HashMap;
 public class ProductPrivilegeUnit extends AbstractModel {
 
     /**
-    * Permission name. Valid values:
+    * Permission name. Currently supported options:
 GlobalPrivileges
 DatabasePrivileges
 TablePrivileges
 ColumnPrivileges
 
-When the permission is `DatabasePrivileges`, the database name must be specified by the `Database` parameter;
+When the permission is DatabasePrivileges, the database name must be specified through the Database parameter;
 
-When the permission is `TablePrivileges`, the database name and the table name in the database must be specified by the `Database` and `TableName` parameters;
+When the permission is TablePrivileges, the database name and the table name in the database must be specified through the Database and TableName parameters;
 
-When the permission is `ColumnPrivileges`, the database name, table name in the database, and column name in the table must be specified by the `Database`, `TableName`, and `ColumnName` parameters.
+When the permission is ColumnPrivileges, the database, the table name in the database, and the column name in the table must be specified through the Database, TableName, and CoulmnName parameters.
     */
     @SerializedName("PrivilegeName")
     @Expose
     private String PrivilegeName;
 
     /**
-    * Permission list.
-For the `Mysql` service, optional permission values are:
+    * List of permissions.
+For Mysql, the optional permission values are:
 
-1. Valid values of `GlobalPrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "PROCESS", "DROP","REFERENCES","INDEX","ALTER","SHOW DATABASES","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+1. For GlobalPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "PROCESS", "DROP","REFERENCES","INDEX","ALTER","SHOW DATABASES","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-2. Valid values of `DatabasePrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+2. For DatabasePrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-3. Valid values of `TablePrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE VIEW","SHOW VIEW", "TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+3. For TablePrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE VIEW","SHOW VIEW", "TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-4. Valid values of `ColumnPrivileges`: "SELECT","INSERT","UPDATE","REFERENCES".
-Note: if this parameter is not passed in, it means to clear the permission.
+4. For ColumnPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","REFERENCES".
+Note: If this parameter is not passed, the permission will be cleared.
     */
     @SerializedName("Privileges")
     @Expose
     private String [] Privileges;
 
     /**
-    * This value takes effect only when `PrivilegeName` is `DatabasePrivileges`.
+    * This value is valid only when PrivilegeName is DatabasePrivileges.
     */
     @SerializedName("Database")
     @Expose
     private String Database;
 
     /**
-    * This value takes effect only when `PrivilegeName` is `TablePrivileges`, and the `Database` parameter is required in this case to explicitly indicate the database instance.
+    * This value is valid only when PrivilegeName is TablePrivileges, and in this case, Database must be filled in to explicitly specify the database instance.
     */
     @SerializedName("TableName")
     @Expose
     private String TableName;
 
     /**
-    * This value takes effect only when `PrivilegeName` is `ColumnPrivileges`, and the following parameters are required in this case:
-Database: explicitly indicate the database instance.
-TableName: explicitly indicate the table
+    * This value is valid only when PrivilegeName is ColumnPrivileges, and in this case, the following must be filled in:
+Database - explicitly specifies the database instance.
+TableName - explicitly specifies the table.
     */
     @SerializedName("ColumnName")
     @Expose
     private String ColumnName;
 
     /**
-     * Get Permission name. Valid values:
+    * This value is valid only when PrivilegeName is SchemaPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+    */
+    @SerializedName("SchemaName")
+    @Expose
+    private String SchemaName;
+
+    /**
+    * This value is valid only when PrivilegeName is SequencePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+    */
+    @SerializedName("SequenceName")
+    @Expose
+    private String SequenceName;
+
+    /**
+    * This value is valid only when PrivilegeName is ProcedurePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+    */
+    @SerializedName("ProcedureName")
+    @Expose
+    private String ProcedureName;
+
+    /**
+    * This value is valid only when PrivilegeName is TypePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+    */
+    @SerializedName("TypeName")
+    @Expose
+    private String TypeName;
+
+    /**
+    * This value is valid only when PrivilegeName is FunctionPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+    */
+    @SerializedName("FunctionName")
+    @Expose
+    private String FunctionName;
+
+    /**
+    * This value is valid only when PrivilegeName is ViewPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+    */
+    @SerializedName("ViewName")
+    @Expose
+    private String ViewName;
+
+    /**
+    * This value is valid only when PrivilegeName is MatviewPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+    */
+    @SerializedName("MatviewName")
+    @Expose
+    private String MatviewName;
+
+    /**
+     * Get Permission name. Currently supported options:
 GlobalPrivileges
 DatabasePrivileges
 TablePrivileges
 ColumnPrivileges
 
-When the permission is `DatabasePrivileges`, the database name must be specified by the `Database` parameter;
+When the permission is DatabasePrivileges, the database name must be specified through the Database parameter;
 
-When the permission is `TablePrivileges`, the database name and the table name in the database must be specified by the `Database` and `TableName` parameters;
+When the permission is TablePrivileges, the database name and the table name in the database must be specified through the Database and TableName parameters;
 
-When the permission is `ColumnPrivileges`, the database name, table name in the database, and column name in the table must be specified by the `Database`, `TableName`, and `ColumnName` parameters. 
-     * @return PrivilegeName Permission name. Valid values:
+When the permission is ColumnPrivileges, the database, the table name in the database, and the column name in the table must be specified through the Database, TableName, and CoulmnName parameters. 
+     * @return PrivilegeName Permission name. Currently supported options:
 GlobalPrivileges
 DatabasePrivileges
 TablePrivileges
 ColumnPrivileges
 
-When the permission is `DatabasePrivileges`, the database name must be specified by the `Database` parameter;
+When the permission is DatabasePrivileges, the database name must be specified through the Database parameter;
 
-When the permission is `TablePrivileges`, the database name and the table name in the database must be specified by the `Database` and `TableName` parameters;
+When the permission is TablePrivileges, the database name and the table name in the database must be specified through the Database and TableName parameters;
 
-When the permission is `ColumnPrivileges`, the database name, table name in the database, and column name in the table must be specified by the `Database`, `TableName`, and `ColumnName` parameters.
+When the permission is ColumnPrivileges, the database, the table name in the database, and the column name in the table must be specified through the Database, TableName, and CoulmnName parameters.
      */
     public String getPrivilegeName() {
         return this.PrivilegeName;
     }
 
     /**
-     * Set Permission name. Valid values:
+     * Set Permission name. Currently supported options:
 GlobalPrivileges
 DatabasePrivileges
 TablePrivileges
 ColumnPrivileges
 
-When the permission is `DatabasePrivileges`, the database name must be specified by the `Database` parameter;
+When the permission is DatabasePrivileges, the database name must be specified through the Database parameter;
 
-When the permission is `TablePrivileges`, the database name and the table name in the database must be specified by the `Database` and `TableName` parameters;
+When the permission is TablePrivileges, the database name and the table name in the database must be specified through the Database and TableName parameters;
 
-When the permission is `ColumnPrivileges`, the database name, table name in the database, and column name in the table must be specified by the `Database`, `TableName`, and `ColumnName` parameters.
-     * @param PrivilegeName Permission name. Valid values:
+When the permission is ColumnPrivileges, the database, the table name in the database, and the column name in the table must be specified through the Database, TableName, and CoulmnName parameters.
+     * @param PrivilegeName Permission name. Currently supported options:
 GlobalPrivileges
 DatabasePrivileges
 TablePrivileges
 ColumnPrivileges
 
-When the permission is `DatabasePrivileges`, the database name must be specified by the `Database` parameter;
+When the permission is DatabasePrivileges, the database name must be specified through the Database parameter;
 
-When the permission is `TablePrivileges`, the database name and the table name in the database must be specified by the `Database` and `TableName` parameters;
+When the permission is TablePrivileges, the database name and the table name in the database must be specified through the Database and TableName parameters;
 
-When the permission is `ColumnPrivileges`, the database name, table name in the database, and column name in the table must be specified by the `Database`, `TableName`, and `ColumnName` parameters.
+When the permission is ColumnPrivileges, the database, the table name in the database, and the column name in the table must be specified through the Database, TableName, and CoulmnName parameters.
      */
     public void setPrivilegeName(String PrivilegeName) {
         this.PrivilegeName = PrivilegeName;
     }
 
     /**
-     * Get Permission list.
-For the `Mysql` service, optional permission values are:
+     * Get List of permissions.
+For Mysql, the optional permission values are:
 
-1. Valid values of `GlobalPrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "PROCESS", "DROP","REFERENCES","INDEX","ALTER","SHOW DATABASES","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+1. For GlobalPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "PROCESS", "DROP","REFERENCES","INDEX","ALTER","SHOW DATABASES","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-2. Valid values of `DatabasePrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+2. For DatabasePrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-3. Valid values of `TablePrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE VIEW","SHOW VIEW", "TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+3. For TablePrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE VIEW","SHOW VIEW", "TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-4. Valid values of `ColumnPrivileges`: "SELECT","INSERT","UPDATE","REFERENCES".
-Note: if this parameter is not passed in, it means to clear the permission. 
-     * @return Privileges Permission list.
-For the `Mysql` service, optional permission values are:
+4. For ColumnPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","REFERENCES".
+Note: If this parameter is not passed, the permission will be cleared. 
+     * @return Privileges List of permissions.
+For Mysql, the optional permission values are:
 
-1. Valid values of `GlobalPrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "PROCESS", "DROP","REFERENCES","INDEX","ALTER","SHOW DATABASES","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+1. For GlobalPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "PROCESS", "DROP","REFERENCES","INDEX","ALTER","SHOW DATABASES","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-2. Valid values of `DatabasePrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+2. For DatabasePrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-3. Valid values of `TablePrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE VIEW","SHOW VIEW", "TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+3. For TablePrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE VIEW","SHOW VIEW", "TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-4. Valid values of `ColumnPrivileges`: "SELECT","INSERT","UPDATE","REFERENCES".
-Note: if this parameter is not passed in, it means to clear the permission.
+4. For ColumnPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","REFERENCES".
+Note: If this parameter is not passed, the permission will be cleared.
      */
     public String [] getPrivileges() {
         return this.Privileges;
     }
 
     /**
-     * Set Permission list.
-For the `Mysql` service, optional permission values are:
+     * Set List of permissions.
+For Mysql, the optional permission values are:
 
-1. Valid values of `GlobalPrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "PROCESS", "DROP","REFERENCES","INDEX","ALTER","SHOW DATABASES","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+1. For GlobalPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "PROCESS", "DROP","REFERENCES","INDEX","ALTER","SHOW DATABASES","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-2. Valid values of `DatabasePrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+2. For DatabasePrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-3. Valid values of `TablePrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE VIEW","SHOW VIEW", "TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+3. For TablePrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE VIEW","SHOW VIEW", "TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-4. Valid values of `ColumnPrivileges`: "SELECT","INSERT","UPDATE","REFERENCES".
-Note: if this parameter is not passed in, it means to clear the permission.
-     * @param Privileges Permission list.
-For the `Mysql` service, optional permission values are:
+4. For ColumnPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","REFERENCES".
+Note: If this parameter is not passed, the permission will be cleared.
+     * @param Privileges List of permissions.
+For Mysql, the optional permission values are:
 
-1. Valid values of `GlobalPrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "PROCESS", "DROP","REFERENCES","INDEX","ALTER","SHOW DATABASES","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+1. For GlobalPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "PROCESS", "DROP","REFERENCES","INDEX","ALTER","SHOW DATABASES","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-2. Valid values of `DatabasePrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+2. For DatabasePrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE TEMPORARY TABLES","LOCK TABLES","EXECUTE","CREATE VIEW","SHOW VIEW","CREATE ROUTINE","ALTER ROUTINE","EVENT","TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-3. Valid values of `TablePrivileges`: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE VIEW","SHOW VIEW", "TRIGGER".
-Note: if this parameter is not passed in, it means to clear the permission.
+3. For TablePrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","DELETE","CREATE", "DROP","REFERENCES","INDEX","ALTER","CREATE VIEW","SHOW VIEW", "TRIGGER".
+Note: If this parameter is not passed, the permission will be cleared.
 
-4. Valid values of `ColumnPrivileges`: "SELECT","INSERT","UPDATE","REFERENCES".
-Note: if this parameter is not passed in, it means to clear the permission.
+4. For ColumnPrivileges, the optional permission values are: "SELECT","INSERT","UPDATE","REFERENCES".
+Note: If this parameter is not passed, the permission will be cleared.
      */
     public void setPrivileges(String [] Privileges) {
         this.Privileges = Privileges;
     }
 
     /**
-     * Get This value takes effect only when `PrivilegeName` is `DatabasePrivileges`. 
-     * @return Database This value takes effect only when `PrivilegeName` is `DatabasePrivileges`.
+     * Get This value is valid only when PrivilegeName is DatabasePrivileges. 
+     * @return Database This value is valid only when PrivilegeName is DatabasePrivileges.
      */
     public String getDatabase() {
         return this.Database;
     }
 
     /**
-     * Set This value takes effect only when `PrivilegeName` is `DatabasePrivileges`.
-     * @param Database This value takes effect only when `PrivilegeName` is `DatabasePrivileges`.
+     * Set This value is valid only when PrivilegeName is DatabasePrivileges.
+     * @param Database This value is valid only when PrivilegeName is DatabasePrivileges.
      */
     public void setDatabase(String Database) {
         this.Database = Database;
     }
 
     /**
-     * Get This value takes effect only when `PrivilegeName` is `TablePrivileges`, and the `Database` parameter is required in this case to explicitly indicate the database instance. 
-     * @return TableName This value takes effect only when `PrivilegeName` is `TablePrivileges`, and the `Database` parameter is required in this case to explicitly indicate the database instance.
+     * Get This value is valid only when PrivilegeName is TablePrivileges, and in this case, Database must be filled in to explicitly specify the database instance. 
+     * @return TableName This value is valid only when PrivilegeName is TablePrivileges, and in this case, Database must be filled in to explicitly specify the database instance.
      */
     public String getTableName() {
         return this.TableName;
     }
 
     /**
-     * Set This value takes effect only when `PrivilegeName` is `TablePrivileges`, and the `Database` parameter is required in this case to explicitly indicate the database instance.
-     * @param TableName This value takes effect only when `PrivilegeName` is `TablePrivileges`, and the `Database` parameter is required in this case to explicitly indicate the database instance.
+     * Set This value is valid only when PrivilegeName is TablePrivileges, and in this case, Database must be filled in to explicitly specify the database instance.
+     * @param TableName This value is valid only when PrivilegeName is TablePrivileges, and in this case, Database must be filled in to explicitly specify the database instance.
      */
     public void setTableName(String TableName) {
         this.TableName = TableName;
     }
 
     /**
-     * Get This value takes effect only when `PrivilegeName` is `ColumnPrivileges`, and the following parameters are required in this case:
-Database: explicitly indicate the database instance.
-TableName: explicitly indicate the table 
-     * @return ColumnName This value takes effect only when `PrivilegeName` is `ColumnPrivileges`, and the following parameters are required in this case:
-Database: explicitly indicate the database instance.
-TableName: explicitly indicate the table
+     * Get This value is valid only when PrivilegeName is ColumnPrivileges, and in this case, the following must be filled in:
+Database - explicitly specifies the database instance.
+TableName - explicitly specifies the table. 
+     * @return ColumnName This value is valid only when PrivilegeName is ColumnPrivileges, and in this case, the following must be filled in:
+Database - explicitly specifies the database instance.
+TableName - explicitly specifies the table.
      */
     public String getColumnName() {
         return this.ColumnName;
     }
 
     /**
-     * Set This value takes effect only when `PrivilegeName` is `ColumnPrivileges`, and the following parameters are required in this case:
-Database: explicitly indicate the database instance.
-TableName: explicitly indicate the table
-     * @param ColumnName This value takes effect only when `PrivilegeName` is `ColumnPrivileges`, and the following parameters are required in this case:
-Database: explicitly indicate the database instance.
-TableName: explicitly indicate the table
+     * Set This value is valid only when PrivilegeName is ColumnPrivileges, and in this case, the following must be filled in:
+Database - explicitly specifies the database instance.
+TableName - explicitly specifies the table.
+     * @param ColumnName This value is valid only when PrivilegeName is ColumnPrivileges, and in this case, the following must be filled in:
+Database - explicitly specifies the database instance.
+TableName - explicitly specifies the table.
      */
     public void setColumnName(String ColumnName) {
         this.ColumnName = ColumnName;
+    }
+
+    /**
+     * Get This value is valid only when PrivilegeName is SchemaPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL. 
+     * @return SchemaName This value is valid only when PrivilegeName is SchemaPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public String getSchemaName() {
+        return this.SchemaName;
+    }
+
+    /**
+     * Set This value is valid only when PrivilegeName is SchemaPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     * @param SchemaName This value is valid only when PrivilegeName is SchemaPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public void setSchemaName(String SchemaName) {
+        this.SchemaName = SchemaName;
+    }
+
+    /**
+     * Get This value is valid only when PrivilegeName is SequencePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL. 
+     * @return SequenceName This value is valid only when PrivilegeName is SequencePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public String getSequenceName() {
+        return this.SequenceName;
+    }
+
+    /**
+     * Set This value is valid only when PrivilegeName is SequencePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     * @param SequenceName This value is valid only when PrivilegeName is SequencePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public void setSequenceName(String SequenceName) {
+        this.SequenceName = SequenceName;
+    }
+
+    /**
+     * Get This value is valid only when PrivilegeName is ProcedurePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL. 
+     * @return ProcedureName This value is valid only when PrivilegeName is ProcedurePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public String getProcedureName() {
+        return this.ProcedureName;
+    }
+
+    /**
+     * Set This value is valid only when PrivilegeName is ProcedurePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     * @param ProcedureName This value is valid only when PrivilegeName is ProcedurePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public void setProcedureName(String ProcedureName) {
+        this.ProcedureName = ProcedureName;
+    }
+
+    /**
+     * Get This value is valid only when PrivilegeName is TypePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL. 
+     * @return TypeName This value is valid only when PrivilegeName is TypePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public String getTypeName() {
+        return this.TypeName;
+    }
+
+    /**
+     * Set This value is valid only when PrivilegeName is TypePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     * @param TypeName This value is valid only when PrivilegeName is TypePrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public void setTypeName(String TypeName) {
+        this.TypeName = TypeName;
+    }
+
+    /**
+     * Get This value is valid only when PrivilegeName is FunctionPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL. 
+     * @return FunctionName This value is valid only when PrivilegeName is FunctionPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public String getFunctionName() {
+        return this.FunctionName;
+    }
+
+    /**
+     * Set This value is valid only when PrivilegeName is FunctionPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     * @param FunctionName This value is valid only when PrivilegeName is FunctionPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public void setFunctionName(String FunctionName) {
+        this.FunctionName = FunctionName;
+    }
+
+    /**
+     * Get This value is valid only when PrivilegeName is ViewPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL. 
+     * @return ViewName This value is valid only when PrivilegeName is ViewPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public String getViewName() {
+        return this.ViewName;
+    }
+
+    /**
+     * Set This value is valid only when PrivilegeName is ViewPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     * @param ViewName This value is valid only when PrivilegeName is ViewPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public void setViewName(String ViewName) {
+        this.ViewName = ViewName;
+    }
+
+    /**
+     * Get This value is valid only when PrivilegeName is MatviewPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL. 
+     * @return MatviewName This value is valid only when PrivilegeName is MatviewPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public String getMatviewName() {
+        return this.MatviewName;
+    }
+
+    /**
+     * Set This value is valid only when PrivilegeName is MatviewPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     * @param MatviewName This value is valid only when PrivilegeName is MatviewPrivileges, and in this case, the following must be filled in:
+Currently required only for PostgreSQL.
+     */
+    public void setMatviewName(String MatviewName) {
+        this.MatviewName = MatviewName;
     }
 
     public ProductPrivilegeUnit() {
@@ -289,6 +485,27 @@ TableName: explicitly indicate the table
         if (source.ColumnName != null) {
             this.ColumnName = new String(source.ColumnName);
         }
+        if (source.SchemaName != null) {
+            this.SchemaName = new String(source.SchemaName);
+        }
+        if (source.SequenceName != null) {
+            this.SequenceName = new String(source.SequenceName);
+        }
+        if (source.ProcedureName != null) {
+            this.ProcedureName = new String(source.ProcedureName);
+        }
+        if (source.TypeName != null) {
+            this.TypeName = new String(source.TypeName);
+        }
+        if (source.FunctionName != null) {
+            this.FunctionName = new String(source.FunctionName);
+        }
+        if (source.ViewName != null) {
+            this.ViewName = new String(source.ViewName);
+        }
+        if (source.MatviewName != null) {
+            this.MatviewName = new String(source.MatviewName);
+        }
     }
 
 
@@ -301,6 +518,13 @@ TableName: explicitly indicate the table
         this.setParamSimple(map, prefix + "Database", this.Database);
         this.setParamSimple(map, prefix + "TableName", this.TableName);
         this.setParamSimple(map, prefix + "ColumnName", this.ColumnName);
+        this.setParamSimple(map, prefix + "SchemaName", this.SchemaName);
+        this.setParamSimple(map, prefix + "SequenceName", this.SequenceName);
+        this.setParamSimple(map, prefix + "ProcedureName", this.ProcedureName);
+        this.setParamSimple(map, prefix + "TypeName", this.TypeName);
+        this.setParamSimple(map, prefix + "FunctionName", this.FunctionName);
+        this.setParamSimple(map, prefix + "ViewName", this.ViewName);
+        this.setParamSimple(map, prefix + "MatviewName", this.MatviewName);
 
     }
 }

@@ -1521,7 +1521,7 @@ public enum TeoErrorCode {
      /* The reasoning domain name does not exist. */
      RESOURCENOTFOUND_INFERENCEDOMAIN("ResourceNotFound.InferenceDomain"),
      
-     /* The reasoning service does not exist. */
+     /* The inference service does not exist. */
      RESOURCENOTFOUND_INFERENCESERVICE("ResourceNotFound.InferenceService"),
      
      /* Maximum upload size limit unconfigured */

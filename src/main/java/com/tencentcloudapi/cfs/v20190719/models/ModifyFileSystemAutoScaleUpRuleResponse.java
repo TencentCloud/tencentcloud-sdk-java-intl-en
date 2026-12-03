@@ -24,28 +24,28 @@ import java.util.HashMap;
 public class ModifyFileSystemAutoScaleUpRuleResponse extends AbstractModel {
 
     /**
-    * File system ID
+    * File System ID
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * Rule status 0: turn off, 1: turn on.
+    * Rule status. 0: Disabled; 1: Enabled.
     */
     @SerializedName("Status")
     @Expose
     private Long Status;
 
     /**
-    * Expansion threshold. value range: 10-90.
+    * Scale-up threshold. The valid range is 10–90.
     */
     @SerializedName("ScaleUpThreshold")
     @Expose
     private Long ScaleUpThreshold;
 
     /**
-    * Reach the threshold after expansion. value range: [10-90].
+    * Threshold reached after scale-up. The valid range is 10–90.
     */
     @SerializedName("TargetThreshold")
     @Expose
@@ -59,64 +59,64 @@ public class ModifyFileSystemAutoScaleUpRuleResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get File system ID 
-     * @return FileSystemId File system ID
+     * Get File System ID 
+     * @return FileSystemId File System ID
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID
-     * @param FileSystemId File system ID
+     * Set File System ID
+     * @param FileSystemId File System ID
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get Rule status 0: turn off, 1: turn on. 
-     * @return Status Rule status 0: turn off, 1: turn on.
+     * Get Rule status. 0: Disabled; 1: Enabled. 
+     * @return Status Rule status. 0: Disabled; 1: Enabled.
      */
     public Long getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Rule status 0: turn off, 1: turn on.
-     * @param Status Rule status 0: turn off, 1: turn on.
+     * Set Rule status. 0: Disabled; 1: Enabled.
+     * @param Status Rule status. 0: Disabled; 1: Enabled.
      */
     public void setStatus(Long Status) {
         this.Status = Status;
     }
 
     /**
-     * Get Expansion threshold. value range: 10-90. 
-     * @return ScaleUpThreshold Expansion threshold. value range: 10-90.
+     * Get Scale-up threshold. The valid range is 10–90. 
+     * @return ScaleUpThreshold Scale-up threshold. The valid range is 10–90.
      */
     public Long getScaleUpThreshold() {
         return this.ScaleUpThreshold;
     }
 
     /**
-     * Set Expansion threshold. value range: 10-90.
-     * @param ScaleUpThreshold Expansion threshold. value range: 10-90.
+     * Set Scale-up threshold. The valid range is 10–90.
+     * @param ScaleUpThreshold Scale-up threshold. The valid range is 10–90.
      */
     public void setScaleUpThreshold(Long ScaleUpThreshold) {
         this.ScaleUpThreshold = ScaleUpThreshold;
     }
 
     /**
-     * Get Reach the threshold after expansion. value range: [10-90]. 
-     * @return TargetThreshold Reach the threshold after expansion. value range: [10-90].
+     * Get Threshold reached after scale-up. The valid range is 10–90. 
+     * @return TargetThreshold Threshold reached after scale-up. The valid range is 10–90.
      */
     public Long getTargetThreshold() {
         return this.TargetThreshold;
     }
 
     /**
-     * Set Reach the threshold after expansion. value range: [10-90].
-     * @param TargetThreshold Reach the threshold after expansion. value range: [10-90].
+     * Set Threshold reached after scale-up. The valid range is 10–90.
+     * @param TargetThreshold Threshold reached after scale-up. The valid range is 10–90.
      */
     public void setTargetThreshold(Long TargetThreshold) {
         this.TargetThreshold = TargetThreshold;

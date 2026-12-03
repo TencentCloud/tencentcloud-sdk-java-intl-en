@@ -24,21 +24,21 @@ import java.util.HashMap;
 public class FileSystemByPolicy extends AbstractModel {
 
     /**
-    * File system name
+    * File System Name
     */
     @SerializedName("CreationToken")
     @Expose
     private String CreationToken;
 
     /**
-    * File system ID
+    * File system ID.
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * File system size, in Byte.
+    * File system size, in bytes.
     */
     @SerializedName("SizeByte")
     @Expose
@@ -52,69 +52,69 @@ public class FileSystemByPolicy extends AbstractModel {
     private String StorageType;
 
     /**
-    * Total snapshot size in GiB.
+    * Total snapshot size, in GiB.
     */
     @SerializedName("TotalSnapshotSize")
     @Expose
     private Long TotalSnapshotSize;
 
     /**
-    * File system creation time
+    * File System Creation Time
     */
     @SerializedName("CreationTime")
     @Expose
     private String CreationTime;
 
     /**
-    * Region ID of the file system
+    * ID of the Zone Where the File System Resides
     */
     @SerializedName("ZoneId")
     @Expose
     private Long ZoneId;
 
     /**
-     * Get File system name 
-     * @return CreationToken File system name
+     * Get File System Name 
+     * @return CreationToken File System Name
      */
     public String getCreationToken() {
         return this.CreationToken;
     }
 
     /**
-     * Set File system name
-     * @param CreationToken File system name
+     * Set File System Name
+     * @param CreationToken File System Name
      */
     public void setCreationToken(String CreationToken) {
         this.CreationToken = CreationToken;
     }
 
     /**
-     * Get File system ID 
-     * @return FileSystemId File system ID
+     * Get File system ID. 
+     * @return FileSystemId File system ID.
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID
-     * @param FileSystemId File system ID
+     * Set File system ID.
+     * @param FileSystemId File system ID.
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get File system size, in Byte. 
-     * @return SizeByte File system size, in Byte.
+     * Get File system size, in bytes. 
+     * @return SizeByte File system size, in bytes.
      */
     public Long getSizeByte() {
         return this.SizeByte;
     }
 
     /**
-     * Set File system size, in Byte.
-     * @param SizeByte File system size, in Byte.
+     * Set File system size, in bytes.
+     * @param SizeByte File system size, in bytes.
      */
     public void setSizeByte(Long SizeByte) {
         this.SizeByte = SizeByte;
@@ -137,48 +137,48 @@ public class FileSystemByPolicy extends AbstractModel {
     }
 
     /**
-     * Get Total snapshot size in GiB. 
-     * @return TotalSnapshotSize Total snapshot size in GiB.
+     * Get Total snapshot size, in GiB. 
+     * @return TotalSnapshotSize Total snapshot size, in GiB.
      */
     public Long getTotalSnapshotSize() {
         return this.TotalSnapshotSize;
     }
 
     /**
-     * Set Total snapshot size in GiB.
-     * @param TotalSnapshotSize Total snapshot size in GiB.
+     * Set Total snapshot size, in GiB.
+     * @param TotalSnapshotSize Total snapshot size, in GiB.
      */
     public void setTotalSnapshotSize(Long TotalSnapshotSize) {
         this.TotalSnapshotSize = TotalSnapshotSize;
     }
 
     /**
-     * Get File system creation time 
-     * @return CreationTime File system creation time
+     * Get File System Creation Time 
+     * @return CreationTime File System Creation Time
      */
     public String getCreationTime() {
         return this.CreationTime;
     }
 
     /**
-     * Set File system creation time
-     * @param CreationTime File system creation time
+     * Set File System Creation Time
+     * @param CreationTime File System Creation Time
      */
     public void setCreationTime(String CreationTime) {
         this.CreationTime = CreationTime;
     }
 
     /**
-     * Get Region ID of the file system 
-     * @return ZoneId Region ID of the file system
+     * Get ID of the Zone Where the File System Resides 
+     * @return ZoneId ID of the Zone Where the File System Resides
      */
     public Long getZoneId() {
         return this.ZoneId;
     }
 
     /**
-     * Set Region ID of the file system
-     * @param ZoneId Region ID of the file system
+     * Set ID of the Zone Where the File System Resides
+     * @param ZoneId ID of the Zone Where the File System Resides
      */
     public void setZoneId(Long ZoneId) {
         this.ZoneId = ZoneId;

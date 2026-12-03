@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class GetSSHKeyPairValueRequest extends AbstractModel {
 
     /**
-    * Secret name. This field is only valid for SSH key secrets.
+    * Secret name. This secret can only be of the SSH key pair secret type.
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * ID of the key pair, which is the unique identifier of the key pair in the CVM.
+    * SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
     */
     @SerializedName("SSHKeyId")
     @Expose
     private String SSHKeyId;
 
     /**
-     * Get Secret name. This field is only valid for SSH key secrets. 
-     * @return SecretName Secret name. This field is only valid for SSH key secrets.
+     * Get Secret name. This secret can only be of the SSH key pair secret type. 
+     * @return SecretName Secret name. This secret can only be of the SSH key pair secret type.
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Secret name. This field is only valid for SSH key secrets.
-     * @param SecretName Secret name. This field is only valid for SSH key secrets.
+     * Set Secret name. This secret can only be of the SSH key pair secret type.
+     * @param SecretName Secret name. This secret can only be of the SSH key pair secret type.
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get ID of the key pair, which is the unique identifier of the key pair in the CVM. 
-     * @return SSHKeyId ID of the key pair, which is the unique identifier of the key pair in the CVM.
+     * Get SSH key pair ID, which is the unique identifier of the SSH key pair in CVM. 
+     * @return SSHKeyId SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
      */
     public String getSSHKeyId() {
         return this.SSHKeyId;
     }
 
     /**
-     * Set ID of the key pair, which is the unique identifier of the key pair in the CVM.
-     * @param SSHKeyId ID of the key pair, which is the unique identifier of the key pair in the CVM.
+     * Set SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
+     * @param SSHKeyId SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
      */
     public void setSSHKeyId(String SSHKeyId) {
         this.SSHKeyId = SSHKeyId;

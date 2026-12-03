@@ -24,30 +24,28 @@ import java.util.HashMap;
 public class CreateSecretResponse extends AbstractModel {
 
     /**
-    * Name of the new Secret.
+    * <p>Name of the newly created credential.</p>
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * ID of the new Secret version.
+    * <p>Newly created credential version.</p>
     */
     @SerializedName("VersionId")
     @Expose
     private String VersionId;
 
     /**
-    * Return code of tag operation. `0`: success; `1`: internal error; `2`: business processing error
-Note: This field may return `null`, indicating that no valid value was found.
+    * <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
     */
     @SerializedName("TagCode")
     @Expose
     private Long TagCode;
 
     /**
-    * Return message of tag operation.
-Note: This field may return `null`, indicating that no valid value was found.
+    * <p>Return message of the tag operation</p>
     */
     @SerializedName("TagMsg")
     @Expose
@@ -61,72 +59,64 @@ Note: This field may return `null`, indicating that no valid value was found.
     private String RequestId;
 
     /**
-     * Get Name of the new Secret. 
-     * @return SecretName Name of the new Secret.
+     * Get <p>Name of the newly created credential.</p> 
+     * @return SecretName <p>Name of the newly created credential.</p>
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the new Secret.
-     * @param SecretName Name of the new Secret.
+     * Set <p>Name of the newly created credential.</p>
+     * @param SecretName <p>Name of the newly created credential.</p>
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get ID of the new Secret version. 
-     * @return VersionId ID of the new Secret version.
+     * Get <p>Newly created credential version.</p> 
+     * @return VersionId <p>Newly created credential version.</p>
      */
     public String getVersionId() {
         return this.VersionId;
     }
 
     /**
-     * Set ID of the new Secret version.
-     * @param VersionId ID of the new Secret version.
+     * Set <p>Newly created credential version.</p>
+     * @param VersionId <p>Newly created credential version.</p>
      */
     public void setVersionId(String VersionId) {
         this.VersionId = VersionId;
     }
 
     /**
-     * Get Return code of tag operation. `0`: success; `1`: internal error; `2`: business processing error
-Note: This field may return `null`, indicating that no valid value was found. 
-     * @return TagCode Return code of tag operation. `0`: success; `1`: internal error; `2`: business processing error
-Note: This field may return `null`, indicating that no valid value was found.
+     * Get <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p> 
+     * @return TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
      */
     public Long getTagCode() {
         return this.TagCode;
     }
 
     /**
-     * Set Return code of tag operation. `0`: success; `1`: internal error; `2`: business processing error
-Note: This field may return `null`, indicating that no valid value was found.
-     * @param TagCode Return code of tag operation. `0`: success; `1`: internal error; `2`: business processing error
-Note: This field may return `null`, indicating that no valid value was found.
+     * Set <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
+     * @param TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
      */
     public void setTagCode(Long TagCode) {
         this.TagCode = TagCode;
     }
 
     /**
-     * Get Return message of tag operation.
-Note: This field may return `null`, indicating that no valid value was found. 
-     * @return TagMsg Return message of tag operation.
-Note: This field may return `null`, indicating that no valid value was found.
+     * Get <p>Return message of the tag operation</p> 
+     * @return TagMsg <p>Return message of the tag operation</p>
      */
     public String getTagMsg() {
         return this.TagMsg;
     }
 
     /**
-     * Set Return message of tag operation.
-Note: This field may return `null`, indicating that no valid value was found.
-     * @param TagMsg Return message of tag operation.
-Note: This field may return `null`, indicating that no valid value was found.
+     * Set <p>Return message of the tag operation</p>
+     * @param TagMsg <p>Return message of the tag operation</p>
      */
     public void setTagMsg(String TagMsg) {
         this.TagMsg = TagMsg;

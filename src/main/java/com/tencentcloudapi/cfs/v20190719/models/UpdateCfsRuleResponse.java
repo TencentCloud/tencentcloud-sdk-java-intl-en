@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class UpdateCfsRuleResponse extends AbstractModel {
 
     /**
-    * Permission group ID
+    * Permission Group ID
     */
     @SerializedName("PGroupId")
     @Expose
@@ -38,14 +38,14 @@ public class UpdateCfsRuleResponse extends AbstractModel {
     private String RuleId;
 
     /**
-    * Client IP or IP range allowed for access
+    * Accessible Client IPs or IP Ranges
     */
     @SerializedName("AuthClientIp")
     @Expose
     private String AuthClientIp;
 
     /**
-    * Read & write permission
+    * Read-write permission
     */
     @SerializedName("RWPermission")
     @Expose
@@ -73,16 +73,16 @@ public class UpdateCfsRuleResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Permission group ID 
-     * @return PGroupId Permission group ID
+     * Get Permission Group ID 
+     * @return PGroupId Permission Group ID
      */
     public String getPGroupId() {
         return this.PGroupId;
     }
 
     /**
-     * Set Permission group ID
-     * @param PGroupId Permission group ID
+     * Set Permission Group ID
+     * @param PGroupId Permission Group ID
      */
     public void setPGroupId(String PGroupId) {
         this.PGroupId = PGroupId;
@@ -105,32 +105,32 @@ public class UpdateCfsRuleResponse extends AbstractModel {
     }
 
     /**
-     * Get Client IP or IP range allowed for access 
-     * @return AuthClientIp Client IP or IP range allowed for access
+     * Get Accessible Client IPs or IP Ranges 
+     * @return AuthClientIp Accessible Client IPs or IP Ranges
      */
     public String getAuthClientIp() {
         return this.AuthClientIp;
     }
 
     /**
-     * Set Client IP or IP range allowed for access
-     * @param AuthClientIp Client IP or IP range allowed for access
+     * Set Accessible Client IPs or IP Ranges
+     * @param AuthClientIp Accessible Client IPs or IP Ranges
      */
     public void setAuthClientIp(String AuthClientIp) {
         this.AuthClientIp = AuthClientIp;
     }
 
     /**
-     * Get Read & write permission 
-     * @return RWPermission Read & write permission
+     * Get Read-write permission 
+     * @return RWPermission Read-write permission
      */
     public String getRWPermission() {
         return this.RWPermission;
     }
 
     /**
-     * Set Read & write permission
-     * @param RWPermission Read & write permission
+     * Set Read-write permission
+     * @param RWPermission Read-write permission
      */
     public void setRWPermission(String RWPermission) {
         this.RWPermission = RWPermission;

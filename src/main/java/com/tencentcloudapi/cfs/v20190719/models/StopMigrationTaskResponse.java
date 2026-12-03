@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class StopMigrationTaskResponse extends AbstractModel {
 
     /**
-    * Migration task ID
+    * Migration Task Id
     */
     @SerializedName("TaskId")
     @Expose
     private String TaskId;
 
     /**
-    * Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
+    * Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.
     */
     @SerializedName("Status")
     @Expose
@@ -45,32 +45,32 @@ public class StopMigrationTaskResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Migration task ID 
-     * @return TaskId Migration task ID
+     * Get Migration Task Id 
+     * @return TaskId Migration Task Id
      */
     public String getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set Migration task ID
-     * @param TaskId Migration task ID
+     * Set Migration Task Id
+     * @param TaskId Migration Task Id
      */
     public void setTaskId(String TaskId) {
         this.TaskId = TaskId;
     }
 
     /**
-     * Get Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting. 
-     * @return Status Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
+     * Get Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending. 
+     * @return Status Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.
      */
     public Long getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
-     * @param Status Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
+     * Set Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.
+     * @param Status Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.
      */
     public void setStatus(Long Status) {
         this.Status = Status;

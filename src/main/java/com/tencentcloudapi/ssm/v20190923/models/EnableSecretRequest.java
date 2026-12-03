@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class EnableSecretRequest extends AbstractModel {
 
     /**
-    * Name of the Secret to be enabled.
+    * Specifies the name of the secret to enable.
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-     * Get Name of the Secret to be enabled. 
-     * @return SecretName Name of the Secret to be enabled.
+     * Get Specifies the name of the secret to enable. 
+     * @return SecretName Specifies the name of the secret to enable.
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the Secret to be enabled.
-     * @param SecretName Name of the Secret to be enabled.
+     * Set Specifies the name of the secret to enable.
+     * @param SecretName Specifies the name of the secret to enable.
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;

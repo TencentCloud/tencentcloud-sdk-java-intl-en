@@ -24,44 +24,44 @@ import java.util.HashMap;
 public class GetSSHKeyPairValueResponse extends AbstractModel {
 
     /**
-    * ID of the SSH key.
+    * SSH key pair ID.
     */
     @SerializedName("SSHKeyID")
     @Expose
     private String SSHKeyID;
 
     /**
-    * Plaintext value of the Base64-encoded public key.
+    * Public key in plaintext, encoded in base64.
     */
     @SerializedName("PublicKey")
     @Expose
     private String PublicKey;
 
     /**
-    * Plaintext value of the Base64-encoded private key.
+    * Private key in plaintext, encoded in base64.
     */
     @SerializedName("PrivateKey")
     @Expose
     private String PrivateKey;
 
     /**
-    * ID of the project to which the SSH key belongs.
+    * ID of the project to which the key pair belongs.
     */
     @SerializedName("ProjectID")
     @Expose
     private Long ProjectID;
 
     /**
-    * Description of the SSH key.
-The description can be modified in the CVM console.
+    * Description of the SSH key pair.
+Users can modify the description of the key pair in the CVM console.
     */
     @SerializedName("SSHKeyDescription")
     @Expose
     private String SSHKeyDescription;
 
     /**
-    * Name of the SSH key.
-The name can be modified in the CVM console.
+    * Name of the SSH key pair.
+Users can modify the name of the key pair in the CVM console.
     */
     @SerializedName("SSHKeyName")
     @Expose
@@ -75,104 +75,104 @@ The name can be modified in the CVM console.
     private String RequestId;
 
     /**
-     * Get ID of the SSH key. 
-     * @return SSHKeyID ID of the SSH key.
+     * Get SSH key pair ID. 
+     * @return SSHKeyID SSH key pair ID.
      */
     public String getSSHKeyID() {
         return this.SSHKeyID;
     }
 
     /**
-     * Set ID of the SSH key.
-     * @param SSHKeyID ID of the SSH key.
+     * Set SSH key pair ID.
+     * @param SSHKeyID SSH key pair ID.
      */
     public void setSSHKeyID(String SSHKeyID) {
         this.SSHKeyID = SSHKeyID;
     }
 
     /**
-     * Get Plaintext value of the Base64-encoded public key. 
-     * @return PublicKey Plaintext value of the Base64-encoded public key.
+     * Get Public key in plaintext, encoded in base64. 
+     * @return PublicKey Public key in plaintext, encoded in base64.
      */
     public String getPublicKey() {
         return this.PublicKey;
     }
 
     /**
-     * Set Plaintext value of the Base64-encoded public key.
-     * @param PublicKey Plaintext value of the Base64-encoded public key.
+     * Set Public key in plaintext, encoded in base64.
+     * @param PublicKey Public key in plaintext, encoded in base64.
      */
     public void setPublicKey(String PublicKey) {
         this.PublicKey = PublicKey;
     }
 
     /**
-     * Get Plaintext value of the Base64-encoded private key. 
-     * @return PrivateKey Plaintext value of the Base64-encoded private key.
+     * Get Private key in plaintext, encoded in base64. 
+     * @return PrivateKey Private key in plaintext, encoded in base64.
      */
     public String getPrivateKey() {
         return this.PrivateKey;
     }
 
     /**
-     * Set Plaintext value of the Base64-encoded private key.
-     * @param PrivateKey Plaintext value of the Base64-encoded private key.
+     * Set Private key in plaintext, encoded in base64.
+     * @param PrivateKey Private key in plaintext, encoded in base64.
      */
     public void setPrivateKey(String PrivateKey) {
         this.PrivateKey = PrivateKey;
     }
 
     /**
-     * Get ID of the project to which the SSH key belongs. 
-     * @return ProjectID ID of the project to which the SSH key belongs.
+     * Get ID of the project to which the key pair belongs. 
+     * @return ProjectID ID of the project to which the key pair belongs.
      */
     public Long getProjectID() {
         return this.ProjectID;
     }
 
     /**
-     * Set ID of the project to which the SSH key belongs.
-     * @param ProjectID ID of the project to which the SSH key belongs.
+     * Set ID of the project to which the key pair belongs.
+     * @param ProjectID ID of the project to which the key pair belongs.
      */
     public void setProjectID(Long ProjectID) {
         this.ProjectID = ProjectID;
     }
 
     /**
-     * Get Description of the SSH key.
-The description can be modified in the CVM console. 
-     * @return SSHKeyDescription Description of the SSH key.
-The description can be modified in the CVM console.
+     * Get Description of the SSH key pair.
+Users can modify the description of the key pair in the CVM console. 
+     * @return SSHKeyDescription Description of the SSH key pair.
+Users can modify the description of the key pair in the CVM console.
      */
     public String getSSHKeyDescription() {
         return this.SSHKeyDescription;
     }
 
     /**
-     * Set Description of the SSH key.
-The description can be modified in the CVM console.
-     * @param SSHKeyDescription Description of the SSH key.
-The description can be modified in the CVM console.
+     * Set Description of the SSH key pair.
+Users can modify the description of the key pair in the CVM console.
+     * @param SSHKeyDescription Description of the SSH key pair.
+Users can modify the description of the key pair in the CVM console.
      */
     public void setSSHKeyDescription(String SSHKeyDescription) {
         this.SSHKeyDescription = SSHKeyDescription;
     }
 
     /**
-     * Get Name of the SSH key.
-The name can be modified in the CVM console. 
-     * @return SSHKeyName Name of the SSH key.
-The name can be modified in the CVM console.
+     * Get Name of the SSH key pair.
+Users can modify the name of the key pair in the CVM console. 
+     * @return SSHKeyName Name of the SSH key pair.
+Users can modify the name of the key pair in the CVM console.
      */
     public String getSSHKeyName() {
         return this.SSHKeyName;
     }
 
     /**
-     * Set Name of the SSH key.
-The name can be modified in the CVM console.
-     * @param SSHKeyName Name of the SSH key.
-The name can be modified in the CVM console.
+     * Set Name of the SSH key pair.
+Users can modify the name of the key pair in the CVM console.
+     * @param SSHKeyName Name of the SSH key pair.
+Users can modify the name of the key pair in the CVM console.
      */
     public void setSSHKeyName(String SSHKeyName) {
         this.SSHKeyName = SSHKeyName;

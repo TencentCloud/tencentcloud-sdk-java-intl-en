@@ -25,24 +25,24 @@ public class SnapshotOperateLog extends AbstractModel {
 
     /**
     * Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
     */
     @SerializedName("Action")
     @Expose
     private String Action;
 
     /**
-    * Operation time
+    * Operation time.
     */
     @SerializedName("ActionTime")
     @Expose
     private String ActionTime;
 
     /**
-    * Operation name.
+    * Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
@@ -60,7 +60,7 @@ UpdateCfsSnapshotAttribute
     private String Operator;
 
     /**
-    * 1- task in progress; 2- task success; 3- task failure.
+    * 1-In progress; 2-Succeeded; 3-Failed.
     */
     @SerializedName("Result")
     @Expose
@@ -68,15 +68,15 @@ UpdateCfsSnapshotAttribute
 
     /**
      * Get Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot. 
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot 
      * @return Action Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
      */
     public String getAction() {
         return this.Action;
@@ -84,43 +84,43 @@ UpdateCfsSnapshotAttribute: update snapshot.
 
     /**
      * Set Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
      * @param Action Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
      */
     public void setAction(String Action) {
         this.Action = Action;
     }
 
     /**
-     * Get Operation time 
-     * @return ActionTime Operation time
+     * Get Operation time. 
+     * @return ActionTime Operation time.
      */
     public String getActionTime() {
         return this.ActionTime;
     }
 
     /**
-     * Set Operation time
-     * @param ActionTime Operation time
+     * Set Operation time.
+     * @param ActionTime Operation time.
      */
     public void setActionTime(String ActionTime) {
         this.ActionTime = ActionTime;
     }
 
     /**
-     * Get Operation name.
+     * Get Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
 UpdateCfsSnapshotAttribute 
-     * @return ActionName Operation name.
+     * @return ActionName Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
@@ -131,12 +131,12 @@ UpdateCfsSnapshotAttribute
     }
 
     /**
-     * Set Operation name.
+     * Set Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
 UpdateCfsSnapshotAttribute
-     * @param ActionName Operation name.
+     * @param ActionName Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
@@ -163,16 +163,16 @@ UpdateCfsSnapshotAttribute
     }
 
     /**
-     * Get 1- task in progress; 2- task success; 3- task failure. 
-     * @return Result 1- task in progress; 2- task success; 3- task failure.
+     * Get 1-In progress; 2-Succeeded; 3-Failed. 
+     * @return Result 1-In progress; 2-Succeeded; 3-Failed.
      */
     public Long getResult() {
         return this.Result;
     }
 
     /**
-     * Set 1- task in progress; 2- task success; 3- task failure.
-     * @param Result 1- task in progress; 2- task success; 3- task failure.
+     * Set 1-In progress; 2-Succeeded; 3-Failed.
+     * @param Result 1-In progress; 2-Succeeded; 3-Failed.
      */
     public void setResult(Long Result) {
         this.Result = Result;

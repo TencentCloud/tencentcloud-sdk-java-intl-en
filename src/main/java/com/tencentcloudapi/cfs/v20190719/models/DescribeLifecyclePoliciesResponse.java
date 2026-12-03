@@ -45,7 +45,7 @@ public class DescribeLifecyclePoliciesResponse extends AbstractModel {
     private Long TotalCount;
 
     /**
-    * Lifecycle management policy list.
+    * List of lifecycle management policies.
     */
     @SerializedName("LifecyclePolicies")
     @Expose
@@ -107,16 +107,16 @@ public class DescribeLifecyclePoliciesResponse extends AbstractModel {
     }
 
     /**
-     * Get Lifecycle management policy list. 
-     * @return LifecyclePolicies Lifecycle management policy list.
+     * Get List of lifecycle management policies. 
+     * @return LifecyclePolicies List of lifecycle management policies.
      */
     public LifecyclePolicy [] getLifecyclePolicies() {
         return this.LifecyclePolicies;
     }
 
     /**
-     * Set Lifecycle management policy list.
-     * @param LifecyclePolicies Lifecycle management policy list.
+     * Set List of lifecycle management policies.
+     * @param LifecyclePolicies List of lifecycle management policies.
      */
     public void setLifecyclePolicies(LifecyclePolicy [] LifecyclePolicies) {
         this.LifecyclePolicies = LifecyclePolicies;

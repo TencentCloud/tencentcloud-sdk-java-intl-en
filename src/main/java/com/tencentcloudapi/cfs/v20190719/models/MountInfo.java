@@ -24,289 +24,325 @@ import java.util.HashMap;
 public class MountInfo extends AbstractModel {
 
     /**
-    * File system ID
+    * <p>File system ID</p>
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * Mount target ID
+    * <p>Mount target ID</p>
     */
     @SerializedName("MountTargetId")
     @Expose
     private String MountTargetId;
 
     /**
-    * Mount target IP
+    * <p>Mount target IP</p>
     */
     @SerializedName("IpAddress")
     @Expose
     private String IpAddress;
 
     /**
-    * Mount root-directory
+    * <p>Mount root directory</p>
     */
     @SerializedName("FSID")
     @Expose
     private String FSID;
 
     /**
-    * Mount point status, including creating: under creation; available: running.
-Deleting: deleting.
-Creation failed.
+    * <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
     */
     @SerializedName("LifeCycleState")
     @Expose
     private String LifeCycleState;
 
     /**
-    * Network type, including VPC, CCN.
+    * <p>Network type. Valid values: VPC and CCN.</p>
     */
     @SerializedName("NetworkInterface")
     @Expose
     private String NetworkInterface;
 
     /**
-    * VPC ID
+    * <p>VPC ID</p>
     */
     @SerializedName("VpcId")
     @Expose
     private String VpcId;
 
     /**
-    * VPC name
+    * <p>VPC name</p>
     */
     @SerializedName("VpcName")
     @Expose
     private String VpcName;
 
     /**
-    * Subnet ID
+    * <p>Subnet Id</p>
     */
     @SerializedName("SubnetId")
     @Expose
     private String SubnetId;
 
     /**
-    * Subnet name
+    * <p>Subnet name.</p>
     */
     @SerializedName("SubnetName")
     @Expose
     private String SubnetName;
 
     /**
-    * CCN instance ID used by CFS Turbo
+    * <p>CCN ID used by CFS Turbo</p>
     */
     @SerializedName("CcnID")
     @Expose
     private String CcnID;
 
     /**
-    * CCN IP range used by CFS Turbo
+    * <p>Subnet used by CFS Turbo in CCN</p>
     */
     @SerializedName("CidrBlock")
     @Expose
     private String CidrBlock;
 
     /**
-     * Get File system ID 
-     * @return FileSystemId File system ID
+    * <p>List of occupied user IPs</p>
+    */
+    @SerializedName("ServerList")
+    @Expose
+    private String [] ServerList;
+
+    /**
+    * <p>Whether more than 200 IPs are occupied</p>
+    */
+    @SerializedName("ServerListTruncated")
+    @Expose
+    private Boolean ServerListTruncated;
+
+    /**
+     * Get <p>File system ID</p> 
+     * @return FileSystemId <p>File system ID</p>
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID
-     * @param FileSystemId File system ID
+     * Set <p>File system ID</p>
+     * @param FileSystemId <p>File system ID</p>
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get Mount target ID 
-     * @return MountTargetId Mount target ID
+     * Get <p>Mount target ID</p> 
+     * @return MountTargetId <p>Mount target ID</p>
      */
     public String getMountTargetId() {
         return this.MountTargetId;
     }
 
     /**
-     * Set Mount target ID
-     * @param MountTargetId Mount target ID
+     * Set <p>Mount target ID</p>
+     * @param MountTargetId <p>Mount target ID</p>
      */
     public void setMountTargetId(String MountTargetId) {
         this.MountTargetId = MountTargetId;
     }
 
     /**
-     * Get Mount target IP 
-     * @return IpAddress Mount target IP
+     * Get <p>Mount target IP</p> 
+     * @return IpAddress <p>Mount target IP</p>
      */
     public String getIpAddress() {
         return this.IpAddress;
     }
 
     /**
-     * Set Mount target IP
-     * @param IpAddress Mount target IP
+     * Set <p>Mount target IP</p>
+     * @param IpAddress <p>Mount target IP</p>
      */
     public void setIpAddress(String IpAddress) {
         this.IpAddress = IpAddress;
     }
 
     /**
-     * Get Mount root-directory 
-     * @return FSID Mount root-directory
+     * Get <p>Mount root directory</p> 
+     * @return FSID <p>Mount root directory</p>
      */
     public String getFSID() {
         return this.FSID;
     }
 
     /**
-     * Set Mount root-directory
-     * @param FSID Mount root-directory
+     * Set <p>Mount root directory</p>
+     * @param FSID <p>Mount root directory</p>
      */
     public void setFSID(String FSID) {
         this.FSID = FSID;
     }
 
     /**
-     * Get Mount point status, including creating: under creation; available: running.
-Deleting: deleting.
-Creation failed. 
-     * @return LifeCycleState Mount point status, including creating: under creation; available: running.
-Deleting: deleting.
-Creation failed.
+     * Get <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p> 
+     * @return LifeCycleState <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
      */
     public String getLifeCycleState() {
         return this.LifeCycleState;
     }
 
     /**
-     * Set Mount point status, including creating: under creation; available: running.
-Deleting: deleting.
-Creation failed.
-     * @param LifeCycleState Mount point status, including creating: under creation; available: running.
-Deleting: deleting.
-Creation failed.
+     * Set <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
+     * @param LifeCycleState <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
      */
     public void setLifeCycleState(String LifeCycleState) {
         this.LifeCycleState = LifeCycleState;
     }
 
     /**
-     * Get Network type, including VPC, CCN. 
-     * @return NetworkInterface Network type, including VPC, CCN.
+     * Get <p>Network type. Valid values: VPC and CCN.</p> 
+     * @return NetworkInterface <p>Network type. Valid values: VPC and CCN.</p>
      */
     public String getNetworkInterface() {
         return this.NetworkInterface;
     }
 
     /**
-     * Set Network type, including VPC, CCN.
-     * @param NetworkInterface Network type, including VPC, CCN.
+     * Set <p>Network type. Valid values: VPC and CCN.</p>
+     * @param NetworkInterface <p>Network type. Valid values: VPC and CCN.</p>
      */
     public void setNetworkInterface(String NetworkInterface) {
         this.NetworkInterface = NetworkInterface;
     }
 
     /**
-     * Get VPC ID 
-     * @return VpcId VPC ID
+     * Get <p>VPC ID</p> 
+     * @return VpcId <p>VPC ID</p>
      */
     public String getVpcId() {
         return this.VpcId;
     }
 
     /**
-     * Set VPC ID
-     * @param VpcId VPC ID
+     * Set <p>VPC ID</p>
+     * @param VpcId <p>VPC ID</p>
      */
     public void setVpcId(String VpcId) {
         this.VpcId = VpcId;
     }
 
     /**
-     * Get VPC name 
-     * @return VpcName VPC name
+     * Get <p>VPC name</p> 
+     * @return VpcName <p>VPC name</p>
      */
     public String getVpcName() {
         return this.VpcName;
     }
 
     /**
-     * Set VPC name
-     * @param VpcName VPC name
+     * Set <p>VPC name</p>
+     * @param VpcName <p>VPC name</p>
      */
     public void setVpcName(String VpcName) {
         this.VpcName = VpcName;
     }
 
     /**
-     * Get Subnet ID 
-     * @return SubnetId Subnet ID
+     * Get <p>Subnet Id</p> 
+     * @return SubnetId <p>Subnet Id</p>
      */
     public String getSubnetId() {
         return this.SubnetId;
     }
 
     /**
-     * Set Subnet ID
-     * @param SubnetId Subnet ID
+     * Set <p>Subnet Id</p>
+     * @param SubnetId <p>Subnet Id</p>
      */
     public void setSubnetId(String SubnetId) {
         this.SubnetId = SubnetId;
     }
 
     /**
-     * Get Subnet name 
-     * @return SubnetName Subnet name
+     * Get <p>Subnet name.</p> 
+     * @return SubnetName <p>Subnet name.</p>
      */
     public String getSubnetName() {
         return this.SubnetName;
     }
 
     /**
-     * Set Subnet name
-     * @param SubnetName Subnet name
+     * Set <p>Subnet name.</p>
+     * @param SubnetName <p>Subnet name.</p>
      */
     public void setSubnetName(String SubnetName) {
         this.SubnetName = SubnetName;
     }
 
     /**
-     * Get CCN instance ID used by CFS Turbo 
-     * @return CcnID CCN instance ID used by CFS Turbo
+     * Get <p>CCN ID used by CFS Turbo</p> 
+     * @return CcnID <p>CCN ID used by CFS Turbo</p>
      */
     public String getCcnID() {
         return this.CcnID;
     }
 
     /**
-     * Set CCN instance ID used by CFS Turbo
-     * @param CcnID CCN instance ID used by CFS Turbo
+     * Set <p>CCN ID used by CFS Turbo</p>
+     * @param CcnID <p>CCN ID used by CFS Turbo</p>
      */
     public void setCcnID(String CcnID) {
         this.CcnID = CcnID;
     }
 
     /**
-     * Get CCN IP range used by CFS Turbo 
-     * @return CidrBlock CCN IP range used by CFS Turbo
+     * Get <p>Subnet used by CFS Turbo in CCN</p> 
+     * @return CidrBlock <p>Subnet used by CFS Turbo in CCN</p>
      */
     public String getCidrBlock() {
         return this.CidrBlock;
     }
 
     /**
-     * Set CCN IP range used by CFS Turbo
-     * @param CidrBlock CCN IP range used by CFS Turbo
+     * Set <p>Subnet used by CFS Turbo in CCN</p>
+     * @param CidrBlock <p>Subnet used by CFS Turbo in CCN</p>
      */
     public void setCidrBlock(String CidrBlock) {
         this.CidrBlock = CidrBlock;
+    }
+
+    /**
+     * Get <p>List of occupied user IPs</p> 
+     * @return ServerList <p>List of occupied user IPs</p>
+     */
+    public String [] getServerList() {
+        return this.ServerList;
+    }
+
+    /**
+     * Set <p>List of occupied user IPs</p>
+     * @param ServerList <p>List of occupied user IPs</p>
+     */
+    public void setServerList(String [] ServerList) {
+        this.ServerList = ServerList;
+    }
+
+    /**
+     * Get <p>Whether more than 200 IPs are occupied</p> 
+     * @return ServerListTruncated <p>Whether more than 200 IPs are occupied</p>
+     */
+    public Boolean getServerListTruncated() {
+        return this.ServerListTruncated;
+    }
+
+    /**
+     * Set <p>Whether more than 200 IPs are occupied</p>
+     * @param ServerListTruncated <p>Whether more than 200 IPs are occupied</p>
+     */
+    public void setServerListTruncated(Boolean ServerListTruncated) {
+        this.ServerListTruncated = ServerListTruncated;
     }
 
     public MountInfo() {
@@ -353,6 +389,15 @@ Creation failed.
         if (source.CidrBlock != null) {
             this.CidrBlock = new String(source.CidrBlock);
         }
+        if (source.ServerList != null) {
+            this.ServerList = new String[source.ServerList.length];
+            for (int i = 0; i < source.ServerList.length; i++) {
+                this.ServerList[i] = new String(source.ServerList[i]);
+            }
+        }
+        if (source.ServerListTruncated != null) {
+            this.ServerListTruncated = new Boolean(source.ServerListTruncated);
+        }
     }
 
 
@@ -372,6 +417,8 @@ Creation failed.
         this.setParamSimple(map, prefix + "SubnetName", this.SubnetName);
         this.setParamSimple(map, prefix + "CcnID", this.CcnID);
         this.setParamSimple(map, prefix + "CidrBlock", this.CidrBlock);
+        this.setParamArraySimple(map, prefix + "ServerList.", this.ServerList);
+        this.setParamSimple(map, prefix + "ServerListTruncated", this.ServerListTruncated);
 
     }
 }

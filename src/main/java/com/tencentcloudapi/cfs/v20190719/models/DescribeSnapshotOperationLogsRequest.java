@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class DescribeSnapshotOperationLogsRequest extends AbstractModel {
 
     /**
-    * Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
+    * Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
     */
     @SerializedName("SnapshotId")
     @Expose
     private String SnapshotId;
 
     /**
-    * Start time, format "YYYY-MM-DD hh:MM:ss".
+    * Start time in the format of "YYYY-MM-DD hh:mm:ss".
     */
     @SerializedName("StartTime")
     @Expose
     private String StartTime;
 
     /**
-    * End time, format "YYYY-MM-DD hh:MM:ss".
+    * End time in the format of "YYYY-MM-DD hh:mm:ss".
     */
     @SerializedName("EndTime")
     @Expose
     private String EndTime;
 
     /**
-     * Get Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api. 
-     * @return SnapshotId Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
+     * Get Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1). 
+     * @return SnapshotId Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
      */
     public String getSnapshotId() {
         return this.SnapshotId;
     }
 
     /**
-     * Set Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
-     * @param SnapshotId Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
+     * Set Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
+     * @param SnapshotId Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
      */
     public void setSnapshotId(String SnapshotId) {
         this.SnapshotId = SnapshotId;
     }
 
     /**
-     * Get Start time, format "YYYY-MM-DD hh:MM:ss". 
-     * @return StartTime Start time, format "YYYY-MM-DD hh:MM:ss".
+     * Get Start time in the format of "YYYY-MM-DD hh:mm:ss". 
+     * @return StartTime Start time in the format of "YYYY-MM-DD hh:mm:ss".
      */
     public String getStartTime() {
         return this.StartTime;
     }
 
     /**
-     * Set Start time, format "YYYY-MM-DD hh:MM:ss".
-     * @param StartTime Start time, format "YYYY-MM-DD hh:MM:ss".
+     * Set Start time in the format of "YYYY-MM-DD hh:mm:ss".
+     * @param StartTime Start time in the format of "YYYY-MM-DD hh:mm:ss".
      */
     public void setStartTime(String StartTime) {
         this.StartTime = StartTime;
     }
 
     /**
-     * Get End time, format "YYYY-MM-DD hh:MM:ss". 
-     * @return EndTime End time, format "YYYY-MM-DD hh:MM:ss".
+     * Get End time in the format of "YYYY-MM-DD hh:mm:ss". 
+     * @return EndTime End time in the format of "YYYY-MM-DD hh:mm:ss".
      */
     public String getEndTime() {
         return this.EndTime;
     }
 
     /**
-     * Set End time, format "YYYY-MM-DD hh:MM:ss".
-     * @param EndTime End time, format "YYYY-MM-DD hh:MM:ss".
+     * Set End time in the format of "YYYY-MM-DD hh:mm:ss".
+     * @param EndTime End time in the format of "YYYY-MM-DD hh:mm:ss".
      */
     public void setEndTime(String EndTime) {
         this.EndTime = EndTime;

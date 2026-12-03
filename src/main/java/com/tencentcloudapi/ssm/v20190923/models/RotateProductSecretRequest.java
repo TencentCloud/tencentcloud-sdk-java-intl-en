@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class RotateProductSecretRequest extends AbstractModel {
 
     /**
-    * Name of the credential to be rotated.
+    * Name of the credential to rotate.
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-     * Get Name of the credential to be rotated. 
-     * @return SecretName Name of the credential to be rotated.
+     * Get Name of the credential to rotate. 
+     * @return SecretName Name of the credential to rotate.
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the credential to be rotated.
-     * @param SecretName Name of the credential to be rotated.
+     * Set Name of the credential to rotate.
+     * @param SecretName Name of the credential to rotate.
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;

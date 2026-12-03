@@ -24,21 +24,21 @@ import java.util.HashMap;
 public class UpdateCfsFileSystemNameResponse extends AbstractModel {
 
     /**
-    * Custom file system name
+    * User-Defined File System Name
     */
     @SerializedName("CreationToken")
     @Expose
     private String CreationToken;
 
     /**
-    * File system ID
+    * File system ID.
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * Custom file system name
+    * User-Defined File System Name
     */
     @SerializedName("FsName")
     @Expose
@@ -52,48 +52,48 @@ public class UpdateCfsFileSystemNameResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Custom file system name 
-     * @return CreationToken Custom file system name
+     * Get User-Defined File System Name 
+     * @return CreationToken User-Defined File System Name
      */
     public String getCreationToken() {
         return this.CreationToken;
     }
 
     /**
-     * Set Custom file system name
-     * @param CreationToken Custom file system name
+     * Set User-Defined File System Name
+     * @param CreationToken User-Defined File System Name
      */
     public void setCreationToken(String CreationToken) {
         this.CreationToken = CreationToken;
     }
 
     /**
-     * Get File system ID 
-     * @return FileSystemId File system ID
+     * Get File system ID. 
+     * @return FileSystemId File system ID.
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID
-     * @param FileSystemId File system ID
+     * Set File system ID.
+     * @param FileSystemId File system ID.
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get Custom file system name 
-     * @return FsName Custom file system name
+     * Get User-Defined File System Name 
+     * @return FsName User-Defined File System Name
      */
     public String getFsName() {
         return this.FsName;
     }
 
     /**
-     * Set Custom file system name
-     * @param FsName Custom file system name
+     * Set User-Defined File System Name
+     * @param FsName User-Defined File System Name
      */
     public void setFsName(String FsName) {
         this.FsName = FsName;

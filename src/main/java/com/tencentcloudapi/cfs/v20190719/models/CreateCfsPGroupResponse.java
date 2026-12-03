@@ -24,35 +24,35 @@ import java.util.HashMap;
 public class CreateCfsPGroupResponse extends AbstractModel {
 
     /**
-    * Permission group ID
+    * Permission Group ID
     */
     @SerializedName("PGroupId")
     @Expose
     private String PGroupId;
 
     /**
-    * Permission group name
+    * Permission Group Name
     */
     @SerializedName("Name")
     @Expose
     private String Name;
 
     /**
-    * Permission group description
+    * Permission Group Description Information
     */
     @SerializedName("DescInfo")
     @Expose
     private String DescInfo;
 
     /**
-    * The number of file systems bound to this permission group
+    * Number of File Systems Bound to this Permission Group
     */
     @SerializedName("BindCfsNum")
     @Expose
     private Long BindCfsNum;
 
     /**
-    * Permission group creation time
+    * Permission Group Creation Time
     */
     @SerializedName("CDate")
     @Expose
@@ -66,80 +66,80 @@ public class CreateCfsPGroupResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Permission group ID 
-     * @return PGroupId Permission group ID
+     * Get Permission Group ID 
+     * @return PGroupId Permission Group ID
      */
     public String getPGroupId() {
         return this.PGroupId;
     }
 
     /**
-     * Set Permission group ID
-     * @param PGroupId Permission group ID
+     * Set Permission Group ID
+     * @param PGroupId Permission Group ID
      */
     public void setPGroupId(String PGroupId) {
         this.PGroupId = PGroupId;
     }
 
     /**
-     * Get Permission group name 
-     * @return Name Permission group name
+     * Get Permission Group Name 
+     * @return Name Permission Group Name
      */
     public String getName() {
         return this.Name;
     }
 
     /**
-     * Set Permission group name
-     * @param Name Permission group name
+     * Set Permission Group Name
+     * @param Name Permission Group Name
      */
     public void setName(String Name) {
         this.Name = Name;
     }
 
     /**
-     * Get Permission group description 
-     * @return DescInfo Permission group description
+     * Get Permission Group Description Information 
+     * @return DescInfo Permission Group Description Information
      */
     public String getDescInfo() {
         return this.DescInfo;
     }
 
     /**
-     * Set Permission group description
-     * @param DescInfo Permission group description
+     * Set Permission Group Description Information
+     * @param DescInfo Permission Group Description Information
      */
     public void setDescInfo(String DescInfo) {
         this.DescInfo = DescInfo;
     }
 
     /**
-     * Get The number of file systems bound to this permission group 
-     * @return BindCfsNum The number of file systems bound to this permission group
+     * Get Number of File Systems Bound to this Permission Group 
+     * @return BindCfsNum Number of File Systems Bound to this Permission Group
      */
     public Long getBindCfsNum() {
         return this.BindCfsNum;
     }
 
     /**
-     * Set The number of file systems bound to this permission group
-     * @param BindCfsNum The number of file systems bound to this permission group
+     * Set Number of File Systems Bound to this Permission Group
+     * @param BindCfsNum Number of File Systems Bound to this Permission Group
      */
     public void setBindCfsNum(Long BindCfsNum) {
         this.BindCfsNum = BindCfsNum;
     }
 
     /**
-     * Get Permission group creation time 
-     * @return CDate Permission group creation time
+     * Get Permission Group Creation Time 
+     * @return CDate Permission Group Creation Time
      */
     public String getCDate() {
         return this.CDate;
     }
 
     /**
-     * Set Permission group creation time
-     * @param CDate Permission group creation time
+     * Set Permission Group Creation Time
+     * @param CDate Permission Group Creation Time
      */
     public void setCDate(String CDate) {
         this.CDate = CDate;

@@ -24,143 +24,138 @@ import java.util.HashMap;
 public class FileSystemClient extends AbstractModel {
 
     /**
-    * IP address of the file system
+    * File System IP Address
     */
     @SerializedName("CfsVip")
     @Expose
     private String CfsVip;
 
     /**
-    * Client IP
+    * Client IP Address
     */
     @SerializedName("ClientIp")
     @Expose
     private String ClientIp;
 
     /**
-    * File system VPCID
+    * VPCID That File System Belongs to
     */
     @SerializedName("VpcId")
     @Expose
     private String VpcId;
 
     /**
-    * Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
+    * AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
     */
     @SerializedName("Zone")
     @Expose
     private String Zone;
 
     /**
-    * AZ name
+    * AZ Chinese name.
     */
     @SerializedName("ZoneName")
     @Expose
     private String ZoneName;
 
     /**
-    * Path in which the file system is mounted to the client
+    * Path Information About File System Mounted to the Client
     */
     @SerializedName("MountDirectory")
     @Expose
     private String MountDirectory;
 
     /**
-     * Get IP address of the file system 
-     * @return CfsVip IP address of the file system
+     * Get File System IP Address 
+     * @return CfsVip File System IP Address
      */
     public String getCfsVip() {
         return this.CfsVip;
     }
 
     /**
-     * Set IP address of the file system
-     * @param CfsVip IP address of the file system
+     * Set File System IP Address
+     * @param CfsVip File System IP Address
      */
     public void setCfsVip(String CfsVip) {
         this.CfsVip = CfsVip;
     }
 
     /**
-     * Get Client IP 
-     * @return ClientIp Client IP
+     * Get Client IP Address 
+     * @return ClientIp Client IP Address
      */
     public String getClientIp() {
         return this.ClientIp;
     }
 
     /**
-     * Set Client IP
-     * @param ClientIp Client IP
+     * Set Client IP Address
+     * @param ClientIp Client IP Address
      */
     public void setClientIp(String ClientIp) {
         this.ClientIp = ClientIp;
     }
 
     /**
-     * Get File system VPCID 
-     * @return VpcId File system VPCID
+     * Get VPCID That File System Belongs to 
+     * @return VpcId VPCID That File System Belongs to
      */
     public String getVpcId() {
         return this.VpcId;
     }
 
     /**
-     * Set File system VPCID
-     * @param VpcId File system VPCID
+     * Set VPCID That File System Belongs to
+     * @param VpcId VPCID That File System Belongs to
      */
     public void setVpcId(String VpcId) {
         this.VpcId = VpcId;
     }
 
     /**
-     * Get Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830) 
-     * @return Zone Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
+     * Get AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1). 
+     * @return Zone AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
      */
     public String getZone() {
         return this.Zone;
     }
 
     /**
-     * Set Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
-     * @param Zone Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
+     * Set AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
+     * @param Zone AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
      */
     public void setZone(String Zone) {
         this.Zone = Zone;
     }
 
     /**
-     * Get AZ name 
-     * @return ZoneName AZ name
+     * Get AZ Chinese name. 
+     * @return ZoneName AZ Chinese name.
      */
     public String getZoneName() {
         return this.ZoneName;
     }
 
     /**
-     * Set AZ name
-     * @param ZoneName AZ name
+     * Set AZ Chinese name.
+     * @param ZoneName AZ Chinese name.
      */
     public void setZoneName(String ZoneName) {
         this.ZoneName = ZoneName;
     }
 
     /**
-     * Get Path in which the file system is mounted to the client 
-     * @return MountDirectory Path in which the file system is mounted to the client
+     * Get Path Information About File System Mounted to the Client 
+     * @return MountDirectory Path Information About File System Mounted to the Client
      */
     public String getMountDirectory() {
         return this.MountDirectory;
     }
 
     /**
-     * Set Path in which the file system is mounted to the client
-     * @param MountDirectory Path in which the file system is mounted to the client
+     * Set Path Information About File System Mounted to the Client
+     * @param MountDirectory Path Information About File System Mounted to the Client
      */
     public void setMountDirectory(String MountDirectory) {
         this.MountDirectory = MountDirectory;

@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class ScaleUpFileSystemResponse extends AbstractModel {
 
     /**
-    * File system ID
+    * File System Id
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * Target capacity after scale-out (unit GiB).
+    * Target capacity for scale-out (in GiB)
     */
     @SerializedName("TargetCapacity")
     @Expose
@@ -45,32 +45,32 @@ public class ScaleUpFileSystemResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get File system ID 
-     * @return FileSystemId File system ID
+     * Get File System Id 
+     * @return FileSystemId File System Id
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID
-     * @param FileSystemId File system ID
+     * Set File System Id
+     * @param FileSystemId File System Id
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get Target capacity after scale-out (unit GiB). 
-     * @return TargetCapacity Target capacity after scale-out (unit GiB).
+     * Get Target capacity for scale-out (in GiB) 
+     * @return TargetCapacity Target capacity for scale-out (in GiB)
      */
     public Long getTargetCapacity() {
         return this.TargetCapacity;
     }
 
     /**
-     * Set Target capacity after scale-out (unit GiB).
-     * @param TargetCapacity Target capacity after scale-out (unit GiB).
+     * Set Target capacity for scale-out (in GiB)
+     * @param TargetCapacity Target capacity for scale-out (in GiB)
      */
     public void setTargetCapacity(Long TargetCapacity) {
         this.TargetCapacity = TargetCapacity;

@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DeleteCfsPGroupResponse extends AbstractModel {
 
     /**
-    * Permission group ID
+    * Permission Group ID
     */
     @SerializedName("PGroupId")
     @Expose
     private String PGroupId;
 
     /**
-    * User ID
+    * User ID.
     */
     @SerializedName("AppId")
     @Expose
@@ -45,32 +45,32 @@ public class DeleteCfsPGroupResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Permission group ID 
-     * @return PGroupId Permission group ID
+     * Get Permission Group ID 
+     * @return PGroupId Permission Group ID
      */
     public String getPGroupId() {
         return this.PGroupId;
     }
 
     /**
-     * Set Permission group ID
-     * @param PGroupId Permission group ID
+     * Set Permission Group ID
+     * @param PGroupId Permission Group ID
      */
     public void setPGroupId(String PGroupId) {
         this.PGroupId = PGroupId;
     }
 
     /**
-     * Get User ID 
-     * @return AppId User ID
+     * Get User ID. 
+     * @return AppId User ID.
      */
     public Long getAppId() {
         return this.AppId;
     }
 
     /**
-     * Set User ID
-     * @param AppId User ID
+     * Set User ID.
+     * @param AppId User ID.
      */
     public void setAppId(Long AppId) {
         this.AppId = AppId;

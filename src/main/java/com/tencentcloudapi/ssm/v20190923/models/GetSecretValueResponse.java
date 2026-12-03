@@ -24,30 +24,28 @@ import java.util.HashMap;
 public class GetSecretValueResponse extends AbstractModel {
 
     /**
-    * Name of the Secret.
+    * <p>Credential name.</p>
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * ID of the Secret version.
+    * <p>Version number of the credential.</p>
     */
     @SerializedName("VersionId")
     @Expose
     private String VersionId;
 
     /**
-    * When creating a credential (CreateSecret), if you specify binary data, this field will be the Base64-encoded returned result. The application needs to Base64-decode the result to get the original data.
-Either `SecretBinary` or `SecretString` cannot be empty.
+    * <p>If binary data is specified when creating a credential (CreateSecret), this field is returned and encoded in base64. The application needs to decode the base64 data to obtain the original data.<br>Only one of SecretBinary and SecretString is not empty.</p>
     */
     @SerializedName("SecretBinary")
     @Expose
     private String SecretBinary;
 
     /**
-    * When creating a credential (CreateSecret), if you specify general text data, this field will be the returned result.
-Either `SecretBinary` or `SecretString` cannot be empty.
+    * <p>If plaintext data is specified when creating a credential (CreateSecret), this field is returned.<br>Only one of SecretBinary and SecretString is not empty.</p>
     */
     @SerializedName("SecretString")
     @Expose
@@ -61,72 +59,64 @@ Either `SecretBinary` or `SecretString` cannot be empty.
     private String RequestId;
 
     /**
-     * Get Name of the Secret. 
-     * @return SecretName Name of the Secret.
+     * Get <p>Credential name.</p> 
+     * @return SecretName <p>Credential name.</p>
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the Secret.
-     * @param SecretName Name of the Secret.
+     * Set <p>Credential name.</p>
+     * @param SecretName <p>Credential name.</p>
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get ID of the Secret version. 
-     * @return VersionId ID of the Secret version.
+     * Get <p>Version number of the credential.</p> 
+     * @return VersionId <p>Version number of the credential.</p>
      */
     public String getVersionId() {
         return this.VersionId;
     }
 
     /**
-     * Set ID of the Secret version.
-     * @param VersionId ID of the Secret version.
+     * Set <p>Version number of the credential.</p>
+     * @param VersionId <p>Version number of the credential.</p>
      */
     public void setVersionId(String VersionId) {
         this.VersionId = VersionId;
     }
 
     /**
-     * Get When creating a credential (CreateSecret), if you specify binary data, this field will be the Base64-encoded returned result. The application needs to Base64-decode the result to get the original data.
-Either `SecretBinary` or `SecretString` cannot be empty. 
-     * @return SecretBinary When creating a credential (CreateSecret), if you specify binary data, this field will be the Base64-encoded returned result. The application needs to Base64-decode the result to get the original data.
-Either `SecretBinary` or `SecretString` cannot be empty.
+     * Get <p>If binary data is specified when creating a credential (CreateSecret), this field is returned and encoded in base64. The application needs to decode the base64 data to obtain the original data.<br>Only one of SecretBinary and SecretString is not empty.</p> 
+     * @return SecretBinary <p>If binary data is specified when creating a credential (CreateSecret), this field is returned and encoded in base64. The application needs to decode the base64 data to obtain the original data.<br>Only one of SecretBinary and SecretString is not empty.</p>
      */
     public String getSecretBinary() {
         return this.SecretBinary;
     }
 
     /**
-     * Set When creating a credential (CreateSecret), if you specify binary data, this field will be the Base64-encoded returned result. The application needs to Base64-decode the result to get the original data.
-Either `SecretBinary` or `SecretString` cannot be empty.
-     * @param SecretBinary When creating a credential (CreateSecret), if you specify binary data, this field will be the Base64-encoded returned result. The application needs to Base64-decode the result to get the original data.
-Either `SecretBinary` or `SecretString` cannot be empty.
+     * Set <p>If binary data is specified when creating a credential (CreateSecret), this field is returned and encoded in base64. The application needs to decode the base64 data to obtain the original data.<br>Only one of SecretBinary and SecretString is not empty.</p>
+     * @param SecretBinary <p>If binary data is specified when creating a credential (CreateSecret), this field is returned and encoded in base64. The application needs to decode the base64 data to obtain the original data.<br>Only one of SecretBinary and SecretString is not empty.</p>
      */
     public void setSecretBinary(String SecretBinary) {
         this.SecretBinary = SecretBinary;
     }
 
     /**
-     * Get When creating a credential (CreateSecret), if you specify general text data, this field will be the returned result.
-Either `SecretBinary` or `SecretString` cannot be empty. 
-     * @return SecretString When creating a credential (CreateSecret), if you specify general text data, this field will be the returned result.
-Either `SecretBinary` or `SecretString` cannot be empty.
+     * Get <p>If plaintext data is specified when creating a credential (CreateSecret), this field is returned.<br>Only one of SecretBinary and SecretString is not empty.</p> 
+     * @return SecretString <p>If plaintext data is specified when creating a credential (CreateSecret), this field is returned.<br>Only one of SecretBinary and SecretString is not empty.</p>
      */
     public String getSecretString() {
         return this.SecretString;
     }
 
     /**
-     * Set When creating a credential (CreateSecret), if you specify general text data, this field will be the returned result.
-Either `SecretBinary` or `SecretString` cannot be empty.
-     * @param SecretString When creating a credential (CreateSecret), if you specify general text data, this field will be the returned result.
-Either `SecretBinary` or `SecretString` cannot be empty.
+     * Set <p>If plaintext data is specified when creating a credential (CreateSecret), this field is returned.<br>Only one of SecretBinary and SecretString is not empty.</p>
+     * @param SecretString <p>If plaintext data is specified when creating a credential (CreateSecret), this field is returned.<br>Only one of SecretBinary and SecretString is not empty.</p>
      */
     public void setSecretString(String SecretString) {
         this.SecretString = SecretString;

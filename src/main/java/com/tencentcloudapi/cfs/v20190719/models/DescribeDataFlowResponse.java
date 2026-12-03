@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeDataFlowResponse extends AbstractModel {
 
     /**
-    * Total number of queries.
+    * Total number of queries
     */
     @SerializedName("TotalCount")
     @Expose
@@ -45,16 +45,16 @@ public class DescribeDataFlowResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Total number of queries. 
-     * @return TotalCount Total number of queries.
+     * Get Total number of queries 
+     * @return TotalCount Total number of queries
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Total number of queries.
-     * @param TotalCount Total number of queries.
+     * Set Total number of queries
+     * @param TotalCount Total number of queries
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;

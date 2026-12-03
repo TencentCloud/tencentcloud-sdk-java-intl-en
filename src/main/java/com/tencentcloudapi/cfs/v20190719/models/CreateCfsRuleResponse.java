@@ -31,7 +31,7 @@ public class CreateCfsRuleResponse extends AbstractModel {
     private String RuleId;
 
     /**
-    * Permission group ID
+    * Permission Group ID
     */
     @SerializedName("PGroupId")
     @Expose
@@ -45,7 +45,7 @@ public class CreateCfsRuleResponse extends AbstractModel {
     private String AuthClientIp;
 
     /**
-    * Read & write permissions
+    * Read-write permission
     */
     @SerializedName("RWPermission")
     @Expose
@@ -89,16 +89,16 @@ public class CreateCfsRuleResponse extends AbstractModel {
     }
 
     /**
-     * Get Permission group ID 
-     * @return PGroupId Permission group ID
+     * Get Permission Group ID 
+     * @return PGroupId Permission Group ID
      */
     public String getPGroupId() {
         return this.PGroupId;
     }
 
     /**
-     * Set Permission group ID
-     * @param PGroupId Permission group ID
+     * Set Permission Group ID
+     * @param PGroupId Permission Group ID
      */
     public void setPGroupId(String PGroupId) {
         this.PGroupId = PGroupId;
@@ -121,16 +121,16 @@ public class CreateCfsRuleResponse extends AbstractModel {
     }
 
     /**
-     * Get Read & write permissions 
-     * @return RWPermission Read & write permissions
+     * Get Read-write permission 
+     * @return RWPermission Read-write permission
      */
     public String getRWPermission() {
         return this.RWPermission;
     }
 
     /**
-     * Set Read & write permissions
-     * @param RWPermission Read & write permissions
+     * Set Read-write permission
+     * @param RWPermission Read-write permission
      */
     public void setRWPermission(String RWPermission) {
         this.RWPermission = RWPermission;

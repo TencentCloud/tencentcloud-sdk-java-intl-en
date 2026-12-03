@@ -24,35 +24,35 @@ import java.util.HashMap;
 public class ModifyDataFlowRequest extends AbstractModel {
 
     /**
-    * Data flow manage ID, obtained through the api for querying data flow.
+    * Data flow management ID, obtained through the data flow query API.
     */
     @SerializedName("DataFlowId")
     @Expose
     private String DataFlowId;
 
     /**
-    * File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+    * File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * Data flow name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
+    * Data flow name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
     */
     @SerializedName("DataFlowName")
     @Expose
     private String DataFlowName;
 
     /**
-    * Key ID.
+    * Secret ID.
     */
     @SerializedName("SecretId")
     @Expose
     private String SecretId;
 
     /**
-    * key.
+    * Secret key.
     */
     @SerializedName("SecretKey")
     @Expose
@@ -66,7 +66,7 @@ public class ModifyDataFlowRequest extends AbstractModel {
     private String UserKafkaTopic;
 
     /**
-    * Service address.
+    * Service address
     */
     @SerializedName("ServerAddr")
     @Expose
@@ -80,94 +80,94 @@ public class ModifyDataFlowRequest extends AbstractModel {
     private String UserName;
 
     /**
-    * Kafka consuming user password.
+    * Kafka consumer password
     */
     @SerializedName("Password")
     @Expose
     private String Password;
 
     /**
-    * Metadata incremental update switch; 1 enables, 0 disables.
+    * Metadata incremental update switch. 1: Enable; 0: Disable.
     */
     @SerializedName("AutoRefresh")
     @Expose
     private Long AutoRefresh;
 
     /**
-     * Get Data flow manage ID, obtained through the api for querying data flow. 
-     * @return DataFlowId Data flow manage ID, obtained through the api for querying data flow.
+     * Get Data flow management ID, obtained through the data flow query API. 
+     * @return DataFlowId Data flow management ID, obtained through the data flow query API.
      */
     public String getDataFlowId() {
         return this.DataFlowId;
     }
 
     /**
-     * Set Data flow manage ID, obtained through the api for querying data flow.
-     * @param DataFlowId Data flow manage ID, obtained through the api for querying data flow.
+     * Set Data flow management ID, obtained through the data flow query API.
+     * @param DataFlowId Data flow management ID, obtained through the data flow query API.
      */
     public void setDataFlowId(String DataFlowId) {
         this.DataFlowId = DataFlowId;
     }
 
     /**
-     * Get File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api. 
-     * @return FileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+     * Get File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1). 
+     * @return FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
-     * @param FileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+     * Set File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * @param FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get Data flow name, supports no more than 64 characters in length, supports chinese, numbers, _, and -. 
-     * @return DataFlowName Data flow name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
+     * Get Data flow name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-). 
+     * @return DataFlowName Data flow name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
      */
     public String getDataFlowName() {
         return this.DataFlowName;
     }
 
     /**
-     * Set Data flow name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
-     * @param DataFlowName Data flow name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
+     * Set Data flow name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
+     * @param DataFlowName Data flow name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
      */
     public void setDataFlowName(String DataFlowName) {
         this.DataFlowName = DataFlowName;
     }
 
     /**
-     * Get Key ID. 
-     * @return SecretId Key ID.
+     * Get Secret ID. 
+     * @return SecretId Secret ID.
      */
     public String getSecretId() {
         return this.SecretId;
     }
 
     /**
-     * Set Key ID.
-     * @param SecretId Key ID.
+     * Set Secret ID.
+     * @param SecretId Secret ID.
      */
     public void setSecretId(String SecretId) {
         this.SecretId = SecretId;
     }
 
     /**
-     * Get key. 
-     * @return SecretKey key.
+     * Get Secret key. 
+     * @return SecretKey Secret key.
      */
     public String getSecretKey() {
         return this.SecretKey;
     }
 
     /**
-     * Set key.
-     * @param SecretKey key.
+     * Set Secret key.
+     * @param SecretKey Secret key.
      */
     public void setSecretKey(String SecretKey) {
         this.SecretKey = SecretKey;
@@ -190,16 +190,16 @@ public class ModifyDataFlowRequest extends AbstractModel {
     }
 
     /**
-     * Get Service address. 
-     * @return ServerAddr Service address.
+     * Get Service address 
+     * @return ServerAddr Service address
      */
     public String getServerAddr() {
         return this.ServerAddr;
     }
 
     /**
-     * Set Service address.
-     * @param ServerAddr Service address.
+     * Set Service address
+     * @param ServerAddr Service address
      */
     public void setServerAddr(String ServerAddr) {
         this.ServerAddr = ServerAddr;
@@ -222,32 +222,32 @@ public class ModifyDataFlowRequest extends AbstractModel {
     }
 
     /**
-     * Get Kafka consuming user password. 
-     * @return Password Kafka consuming user password.
+     * Get Kafka consumer password 
+     * @return Password Kafka consumer password
      */
     public String getPassword() {
         return this.Password;
     }
 
     /**
-     * Set Kafka consuming user password.
-     * @param Password Kafka consuming user password.
+     * Set Kafka consumer password
+     * @param Password Kafka consumer password
      */
     public void setPassword(String Password) {
         this.Password = Password;
     }
 
     /**
-     * Get Metadata incremental update switch; 1 enables, 0 disables. 
-     * @return AutoRefresh Metadata incremental update switch; 1 enables, 0 disables.
+     * Get Metadata incremental update switch. 1: Enable; 0: Disable. 
+     * @return AutoRefresh Metadata incremental update switch. 1: Enable; 0: Disable.
      */
     public Long getAutoRefresh() {
         return this.AutoRefresh;
     }
 
     /**
-     * Set Metadata incremental update switch; 1 enables, 0 disables.
-     * @param AutoRefresh Metadata incremental update switch; 1 enables, 0 disables.
+     * Set Metadata incremental update switch. 1: Enable; 0: Disable.
+     * @param AutoRefresh Metadata incremental update switch. 1: Enable; 0: Disable.
      */
     public void setAutoRefresh(Long AutoRefresh) {
         this.AutoRefresh = AutoRefresh;

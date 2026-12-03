@@ -38,7 +38,7 @@ public class UpdateCfsPGroupResponse extends AbstractModel {
     private String Name;
 
     /**
-    * Description
+    * Description information
     */
     @SerializedName("DescInfo")
     @Expose
@@ -84,16 +84,16 @@ public class UpdateCfsPGroupResponse extends AbstractModel {
     }
 
     /**
-     * Get Description 
-     * @return DescInfo Description
+     * Get Description information 
+     * @return DescInfo Description information
      */
     public String getDescInfo() {
         return this.DescInfo;
     }
 
     /**
-     * Set Description
-     * @param DescInfo Description
+     * Set Description information
+     * @param DescInfo Description information
      */
     public void setDescInfo(String DescInfo) {
         this.DescInfo = DescInfo;

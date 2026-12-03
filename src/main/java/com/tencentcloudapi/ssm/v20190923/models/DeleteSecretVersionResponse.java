@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DeleteSecretVersionResponse extends AbstractModel {
 
     /**
-    * Name of the Secret.
+    * <p>Secret name.</p>
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * Version ID of the Secret.
+    * <p>Secret version number.</p>
     */
     @SerializedName("VersionId")
     @Expose
@@ -45,32 +45,32 @@ public class DeleteSecretVersionResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Name of the Secret. 
-     * @return SecretName Name of the Secret.
+     * Get <p>Secret name.</p> 
+     * @return SecretName <p>Secret name.</p>
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the Secret.
-     * @param SecretName Name of the Secret.
+     * Set <p>Secret name.</p>
+     * @param SecretName <p>Secret name.</p>
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get Version ID of the Secret. 
-     * @return VersionId Version ID of the Secret.
+     * Get <p>Secret version number.</p> 
+     * @return VersionId <p>Secret version number.</p>
      */
     public String getVersionId() {
         return this.VersionId;
     }
 
     /**
-     * Set Version ID of the Secret.
-     * @param VersionId Version ID of the Secret.
+     * Set <p>Secret version number.</p>
+     * @param VersionId <p>Secret version number.</p>
      */
     public void setVersionId(String VersionId) {
         this.VersionId = VersionId;

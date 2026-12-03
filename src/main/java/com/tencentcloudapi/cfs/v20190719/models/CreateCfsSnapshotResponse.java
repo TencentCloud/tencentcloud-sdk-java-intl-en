@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateCfsSnapshotResponse extends AbstractModel {
 
     /**
-    * File system snapshot ID
+    * File system snapshot id.
     */
     @SerializedName("SnapshotId")
     @Expose
@@ -38,16 +38,16 @@ public class CreateCfsSnapshotResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get File system snapshot ID 
-     * @return SnapshotId File system snapshot ID
+     * Get File system snapshot id. 
+     * @return SnapshotId File system snapshot id.
      */
     public String getSnapshotId() {
         return this.SnapshotId;
     }
 
     /**
-     * Set File system snapshot ID
-     * @param SnapshotId File system snapshot ID
+     * Set File system snapshot id.
+     * @param SnapshotId File system snapshot id.
      */
     public void setSnapshotId(String SnapshotId) {
         this.SnapshotId = SnapshotId;

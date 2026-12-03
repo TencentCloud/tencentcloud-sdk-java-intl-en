@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class ListSecretVersionIdsRequest extends AbstractModel {
 
     /**
-    * Name of the Secret.
+    * Credential name
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-     * Get Name of the Secret. 
-     * @return SecretName Name of the Secret.
+     * Get Credential name 
+     * @return SecretName Credential name
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the Secret.
-     * @param SecretName Name of the Secret.
+     * Set Credential name
+     * @param SecretName Credential name
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;

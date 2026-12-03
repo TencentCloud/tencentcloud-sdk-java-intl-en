@@ -24,339 +24,371 @@ import java.util.HashMap;
 public class CreateProductSecretRequest extends AbstractModel {
 
     /**
-    * Credential name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens, and underscores and must begin with a letter or digit.
+    * <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * Prefix of the user account name, which is specified by you and can contain up to 8 characters.
-Supported character sets include:
-Digits: [0, 9].
-Lowercase letters: [a, z].
-Uppercase letters: [A, Z].
-Special symbols: underscore.
-The prefix must begin with a letter.
+    * <p>Prefix of the user account name, specified by the user. It can contain up to 8 characters.<br>Valid characters:<br>Digits: [0, 9]<br>Lowercase letters: [a, z]<br>Uppercase letters: [A, Z]<br>Special characters (English symbols): Underscore (_)<br>The prefix must start with an uppercase or lowercase letter.</p>
     */
     @SerializedName("UserNamePrefix")
     @Expose
     private String UserNamePrefix;
 
     /**
-    * Name of the Tencent Cloud service bound to the credential, such as `Mysql`. The `DescribeSupportedProducts` API can be used to get the names of the supported Tencent Cloud services.
+    * <p>Name of the cloud service bound to the credential, such as Mysql. You can call the DescribeSupportedProducts API to obtain the supported cloud service names.</p>
     */
     @SerializedName("ProductName")
     @Expose
     private String ProductName;
 
     /**
-    * Tencent Cloud service instance ID.
+    * <p>Cloud service instance ID.</p>
     */
     @SerializedName("InstanceID")
     @Expose
     private String InstanceID;
 
     /**
-    * Domain name of the account in the form of IP. You can enter `%`.
+    * <p>Domain name of the account, in IP format. % is supported.</p>
     */
     @SerializedName("Domains")
     @Expose
     private String [] Domains;
 
     /**
-    * List of permissions that need to be granted when the credential is bound to a Tencent Cloud service.
+    * <p>List of permissions to grant when binding the credential to a cloud service instance.</p>
     */
     @SerializedName("PrivilegesList")
     @Expose
     private ProductPrivilegeUnit [] PrivilegesList;
 
     /**
-    * Description, which is used to describe the purpose in detail and can contain up to 2,048 bytes.
+    * <p>Description used to describe the purpose in detail, up to 2048 bytes.</p>
     */
     @SerializedName("Description")
     @Expose
     private String Description;
 
     /**
-    * Specifies the KMS CMK that encrypts the credential.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+    * <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
     */
     @SerializedName("KmsKeyId")
     @Expose
     private String KmsKeyId;
 
     /**
-    * List of tags.
+    * <p>Tag list.</p>
     */
     @SerializedName("Tags")
     @Expose
     private Tag [] Tags;
 
     /**
-    * User-Defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `True`, this parameter is required.
+    * <p>User-defined rotation start time in the format of 2006-01-02 15:04:05.<br>This parameter is required when EnableRotation is True.</p>
     */
     @SerializedName("RotationBeginTime")
     @Expose
     private String RotationBeginTime;
 
     /**
-    * Specifies whether to enable rotation
-True - enable
-False - do not enable
-If this parameter is not specified, `False` will be used by default.
+    * <p>Specifies whether to enable rotation.<br>True: Enable<br>False: Disable<br>If this parameter is not specified, False is used by default.</p>
     */
     @SerializedName("EnableRotation")
     @Expose
     private Boolean EnableRotation;
 
     /**
-    * Rotation frequency in days. Default value: 1 day.
+    * <p>Rotation period in days. Default value: 1.</p>
     */
     @SerializedName("RotationFrequency")
     @Expose
     private Long RotationFrequency;
 
     /**
-     * Get Credential name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens, and underscores and must begin with a letter or digit. 
-     * @return SecretName Credential name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens, and underscores and must begin with a letter or digit.
+    * <p>ID of the dedicated KMS cluster. This parameter is valid when KmsKeyId is empty and a valid HsmClusterId exists in the user's KMS.</p>
+    */
+    @SerializedName("KmsHsmClusterId")
+    @Expose
+    private String KmsHsmClusterId;
+
+    /**
+    * <p>Account remarks</p>
+    */
+    @SerializedName("AccountRemark")
+    @Expose
+    private String AccountRemark;
+
+    /**
+    * <p>Database account type. This parameter is used only when creating SQL Server credentials. Only L3 is supported.</p><p>Valid values:</p><ul><li>L3: Account with regular permissions</li></ul>
+    */
+    @SerializedName("AccountType")
+    @Expose
+    private String AccountType;
+
+    /**
+    * <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+    */
+    @SerializedName("EncryptType")
+    @Expose
+    private Long EncryptType;
+
+    /**
+     * Get <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p> 
+     * @return SecretName <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Credential name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens, and underscores and must begin with a letter or digit.
-     * @param SecretName Credential name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens, and underscores and must begin with a letter or digit.
+     * Set <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
+     * @param SecretName <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get Prefix of the user account name, which is specified by you and can contain up to 8 characters.
-Supported character sets include:
-Digits: [0, 9].
-Lowercase letters: [a, z].
-Uppercase letters: [A, Z].
-Special symbols: underscore.
-The prefix must begin with a letter. 
-     * @return UserNamePrefix Prefix of the user account name, which is specified by you and can contain up to 8 characters.
-Supported character sets include:
-Digits: [0, 9].
-Lowercase letters: [a, z].
-Uppercase letters: [A, Z].
-Special symbols: underscore.
-The prefix must begin with a letter.
+     * Get <p>Prefix of the user account name, specified by the user. It can contain up to 8 characters.<br>Valid characters:<br>Digits: [0, 9]<br>Lowercase letters: [a, z]<br>Uppercase letters: [A, Z]<br>Special characters (English symbols): Underscore (_)<br>The prefix must start with an uppercase or lowercase letter.</p> 
+     * @return UserNamePrefix <p>Prefix of the user account name, specified by the user. It can contain up to 8 characters.<br>Valid characters:<br>Digits: [0, 9]<br>Lowercase letters: [a, z]<br>Uppercase letters: [A, Z]<br>Special characters (English symbols): Underscore (_)<br>The prefix must start with an uppercase or lowercase letter.</p>
      */
     public String getUserNamePrefix() {
         return this.UserNamePrefix;
     }
 
     /**
-     * Set Prefix of the user account name, which is specified by you and can contain up to 8 characters.
-Supported character sets include:
-Digits: [0, 9].
-Lowercase letters: [a, z].
-Uppercase letters: [A, Z].
-Special symbols: underscore.
-The prefix must begin with a letter.
-     * @param UserNamePrefix Prefix of the user account name, which is specified by you and can contain up to 8 characters.
-Supported character sets include:
-Digits: [0, 9].
-Lowercase letters: [a, z].
-Uppercase letters: [A, Z].
-Special symbols: underscore.
-The prefix must begin with a letter.
+     * Set <p>Prefix of the user account name, specified by the user. It can contain up to 8 characters.<br>Valid characters:<br>Digits: [0, 9]<br>Lowercase letters: [a, z]<br>Uppercase letters: [A, Z]<br>Special characters (English symbols): Underscore (_)<br>The prefix must start with an uppercase or lowercase letter.</p>
+     * @param UserNamePrefix <p>Prefix of the user account name, specified by the user. It can contain up to 8 characters.<br>Valid characters:<br>Digits: [0, 9]<br>Lowercase letters: [a, z]<br>Uppercase letters: [A, Z]<br>Special characters (English symbols): Underscore (_)<br>The prefix must start with an uppercase or lowercase letter.</p>
      */
     public void setUserNamePrefix(String UserNamePrefix) {
         this.UserNamePrefix = UserNamePrefix;
     }
 
     /**
-     * Get Name of the Tencent Cloud service bound to the credential, such as `Mysql`. The `DescribeSupportedProducts` API can be used to get the names of the supported Tencent Cloud services. 
-     * @return ProductName Name of the Tencent Cloud service bound to the credential, such as `Mysql`. The `DescribeSupportedProducts` API can be used to get the names of the supported Tencent Cloud services.
+     * Get <p>Name of the cloud service bound to the credential, such as Mysql. You can call the DescribeSupportedProducts API to obtain the supported cloud service names.</p> 
+     * @return ProductName <p>Name of the cloud service bound to the credential, such as Mysql. You can call the DescribeSupportedProducts API to obtain the supported cloud service names.</p>
      */
     public String getProductName() {
         return this.ProductName;
     }
 
     /**
-     * Set Name of the Tencent Cloud service bound to the credential, such as `Mysql`. The `DescribeSupportedProducts` API can be used to get the names of the supported Tencent Cloud services.
-     * @param ProductName Name of the Tencent Cloud service bound to the credential, such as `Mysql`. The `DescribeSupportedProducts` API can be used to get the names of the supported Tencent Cloud services.
+     * Set <p>Name of the cloud service bound to the credential, such as Mysql. You can call the DescribeSupportedProducts API to obtain the supported cloud service names.</p>
+     * @param ProductName <p>Name of the cloud service bound to the credential, such as Mysql. You can call the DescribeSupportedProducts API to obtain the supported cloud service names.</p>
      */
     public void setProductName(String ProductName) {
         this.ProductName = ProductName;
     }
 
     /**
-     * Get Tencent Cloud service instance ID. 
-     * @return InstanceID Tencent Cloud service instance ID.
+     * Get <p>Cloud service instance ID.</p> 
+     * @return InstanceID <p>Cloud service instance ID.</p>
      */
     public String getInstanceID() {
         return this.InstanceID;
     }
 
     /**
-     * Set Tencent Cloud service instance ID.
-     * @param InstanceID Tencent Cloud service instance ID.
+     * Set <p>Cloud service instance ID.</p>
+     * @param InstanceID <p>Cloud service instance ID.</p>
      */
     public void setInstanceID(String InstanceID) {
         this.InstanceID = InstanceID;
     }
 
     /**
-     * Get Domain name of the account in the form of IP. You can enter `%`. 
-     * @return Domains Domain name of the account in the form of IP. You can enter `%`.
+     * Get <p>Domain name of the account, in IP format. % is supported.</p> 
+     * @return Domains <p>Domain name of the account, in IP format. % is supported.</p>
      */
     public String [] getDomains() {
         return this.Domains;
     }
 
     /**
-     * Set Domain name of the account in the form of IP. You can enter `%`.
-     * @param Domains Domain name of the account in the form of IP. You can enter `%`.
+     * Set <p>Domain name of the account, in IP format. % is supported.</p>
+     * @param Domains <p>Domain name of the account, in IP format. % is supported.</p>
      */
     public void setDomains(String [] Domains) {
         this.Domains = Domains;
     }
 
     /**
-     * Get List of permissions that need to be granted when the credential is bound to a Tencent Cloud service. 
-     * @return PrivilegesList List of permissions that need to be granted when the credential is bound to a Tencent Cloud service.
+     * Get <p>List of permissions to grant when binding the credential to a cloud service instance.</p> 
+     * @return PrivilegesList <p>List of permissions to grant when binding the credential to a cloud service instance.</p>
      */
     public ProductPrivilegeUnit [] getPrivilegesList() {
         return this.PrivilegesList;
     }
 
     /**
-     * Set List of permissions that need to be granted when the credential is bound to a Tencent Cloud service.
-     * @param PrivilegesList List of permissions that need to be granted when the credential is bound to a Tencent Cloud service.
+     * Set <p>List of permissions to grant when binding the credential to a cloud service instance.</p>
+     * @param PrivilegesList <p>List of permissions to grant when binding the credential to a cloud service instance.</p>
      */
     public void setPrivilegesList(ProductPrivilegeUnit [] PrivilegesList) {
         this.PrivilegesList = PrivilegesList;
     }
 
     /**
-     * Get Description, which is used to describe the purpose in detail and can contain up to 2,048 bytes. 
-     * @return Description Description, which is used to describe the purpose in detail and can contain up to 2,048 bytes.
+     * Get <p>Description used to describe the purpose in detail, up to 2048 bytes.</p> 
+     * @return Description <p>Description used to describe the purpose in detail, up to 2048 bytes.</p>
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set Description, which is used to describe the purpose in detail and can contain up to 2,048 bytes.
-     * @param Description Description, which is used to describe the purpose in detail and can contain up to 2,048 bytes.
+     * Set <p>Description used to describe the purpose in detail, up to 2048 bytes.</p>
+     * @param Description <p>Description used to describe the purpose in detail, up to 2048 bytes.</p>
      */
     public void setDescription(String Description) {
         this.Description = Description;
     }
 
     /**
-     * Get Specifies the KMS CMK that encrypts the credential.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption. 
-     * @return KmsKeyId Specifies the KMS CMK that encrypts the credential.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+     * Get <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p> 
+     * @return KmsKeyId <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
      */
     public String getKmsKeyId() {
         return this.KmsKeyId;
     }
 
     /**
-     * Set Specifies the KMS CMK that encrypts the credential.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
-     * @param KmsKeyId Specifies the KMS CMK that encrypts the credential.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+     * Set <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
+     * @param KmsKeyId <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
      */
     public void setKmsKeyId(String KmsKeyId) {
         this.KmsKeyId = KmsKeyId;
     }
 
     /**
-     * Get List of tags. 
-     * @return Tags List of tags.
+     * Get <p>Tag list.</p> 
+     * @return Tags <p>Tag list.</p>
      */
     public Tag [] getTags() {
         return this.Tags;
     }
 
     /**
-     * Set List of tags.
-     * @param Tags List of tags.
+     * Set <p>Tag list.</p>
+     * @param Tags <p>Tag list.</p>
      */
     public void setTags(Tag [] Tags) {
         this.Tags = Tags;
     }
 
     /**
-     * Get User-Defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `True`, this parameter is required. 
-     * @return RotationBeginTime User-Defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `True`, this parameter is required.
+     * Get <p>User-defined rotation start time in the format of 2006-01-02 15:04:05.<br>This parameter is required when EnableRotation is True.</p> 
+     * @return RotationBeginTime <p>User-defined rotation start time in the format of 2006-01-02 15:04:05.<br>This parameter is required when EnableRotation is True.</p>
      */
     public String getRotationBeginTime() {
         return this.RotationBeginTime;
     }
 
     /**
-     * Set User-Defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `True`, this parameter is required.
-     * @param RotationBeginTime User-Defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `True`, this parameter is required.
+     * Set <p>User-defined rotation start time in the format of 2006-01-02 15:04:05.<br>This parameter is required when EnableRotation is True.</p>
+     * @param RotationBeginTime <p>User-defined rotation start time in the format of 2006-01-02 15:04:05.<br>This parameter is required when EnableRotation is True.</p>
      */
     public void setRotationBeginTime(String RotationBeginTime) {
         this.RotationBeginTime = RotationBeginTime;
     }
 
     /**
-     * Get Specifies whether to enable rotation
-True - enable
-False - do not enable
-If this parameter is not specified, `False` will be used by default. 
-     * @return EnableRotation Specifies whether to enable rotation
-True - enable
-False - do not enable
-If this parameter is not specified, `False` will be used by default.
+     * Get <p>Specifies whether to enable rotation.<br>True: Enable<br>False: Disable<br>If this parameter is not specified, False is used by default.</p> 
+     * @return EnableRotation <p>Specifies whether to enable rotation.<br>True: Enable<br>False: Disable<br>If this parameter is not specified, False is used by default.</p>
      */
     public Boolean getEnableRotation() {
         return this.EnableRotation;
     }
 
     /**
-     * Set Specifies whether to enable rotation
-True - enable
-False - do not enable
-If this parameter is not specified, `False` will be used by default.
-     * @param EnableRotation Specifies whether to enable rotation
-True - enable
-False - do not enable
-If this parameter is not specified, `False` will be used by default.
+     * Set <p>Specifies whether to enable rotation.<br>True: Enable<br>False: Disable<br>If this parameter is not specified, False is used by default.</p>
+     * @param EnableRotation <p>Specifies whether to enable rotation.<br>True: Enable<br>False: Disable<br>If this parameter is not specified, False is used by default.</p>
      */
     public void setEnableRotation(Boolean EnableRotation) {
         this.EnableRotation = EnableRotation;
     }
 
     /**
-     * Get Rotation frequency in days. Default value: 1 day. 
-     * @return RotationFrequency Rotation frequency in days. Default value: 1 day.
+     * Get <p>Rotation period in days. Default value: 1.</p> 
+     * @return RotationFrequency <p>Rotation period in days. Default value: 1.</p>
      */
     public Long getRotationFrequency() {
         return this.RotationFrequency;
     }
 
     /**
-     * Set Rotation frequency in days. Default value: 1 day.
-     * @param RotationFrequency Rotation frequency in days. Default value: 1 day.
+     * Set <p>Rotation period in days. Default value: 1.</p>
+     * @param RotationFrequency <p>Rotation period in days. Default value: 1.</p>
      */
     public void setRotationFrequency(Long RotationFrequency) {
         this.RotationFrequency = RotationFrequency;
+    }
+
+    /**
+     * Get <p>ID of the dedicated KMS cluster. This parameter is valid when KmsKeyId is empty and a valid HsmClusterId exists in the user's KMS.</p> 
+     * @return KmsHsmClusterId <p>ID of the dedicated KMS cluster. This parameter is valid when KmsKeyId is empty and a valid HsmClusterId exists in the user's KMS.</p>
+     */
+    public String getKmsHsmClusterId() {
+        return this.KmsHsmClusterId;
+    }
+
+    /**
+     * Set <p>ID of the dedicated KMS cluster. This parameter is valid when KmsKeyId is empty and a valid HsmClusterId exists in the user's KMS.</p>
+     * @param KmsHsmClusterId <p>ID of the dedicated KMS cluster. This parameter is valid when KmsKeyId is empty and a valid HsmClusterId exists in the user's KMS.</p>
+     */
+    public void setKmsHsmClusterId(String KmsHsmClusterId) {
+        this.KmsHsmClusterId = KmsHsmClusterId;
+    }
+
+    /**
+     * Get <p>Account remarks</p> 
+     * @return AccountRemark <p>Account remarks</p>
+     */
+    public String getAccountRemark() {
+        return this.AccountRemark;
+    }
+
+    /**
+     * Set <p>Account remarks</p>
+     * @param AccountRemark <p>Account remarks</p>
+     */
+    public void setAccountRemark(String AccountRemark) {
+        this.AccountRemark = AccountRemark;
+    }
+
+    /**
+     * Get <p>Database account type. This parameter is used only when creating SQL Server credentials. Only L3 is supported.</p><p>Valid values:</p><ul><li>L3: Account with regular permissions</li></ul> 
+     * @return AccountType <p>Database account type. This parameter is used only when creating SQL Server credentials. Only L3 is supported.</p><p>Valid values:</p><ul><li>L3: Account with regular permissions</li></ul>
+     */
+    public String getAccountType() {
+        return this.AccountType;
+    }
+
+    /**
+     * Set <p>Database account type. This parameter is used only when creating SQL Server credentials. Only L3 is supported.</p><p>Valid values:</p><ul><li>L3: Account with regular permissions</li></ul>
+     * @param AccountType <p>Database account type. This parameter is used only when creating SQL Server credentials. Only L3 is supported.</p><p>Valid values:</p><ul><li>L3: Account with regular permissions</li></ul>
+     */
+    public void setAccountType(String AccountType) {
+        this.AccountType = AccountType;
+    }
+
+    /**
+     * Get <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p> 
+     * @return EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+     */
+    public Long getEncryptType() {
+        return this.EncryptType;
+    }
+
+    /**
+     * Set <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+     * @param EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+     */
+    public void setEncryptType(Long EncryptType) {
+        this.EncryptType = EncryptType;
     }
 
     public CreateProductSecretRequest() {
@@ -412,6 +444,18 @@ If this parameter is not specified, `False` will be used by default.
         if (source.RotationFrequency != null) {
             this.RotationFrequency = new Long(source.RotationFrequency);
         }
+        if (source.KmsHsmClusterId != null) {
+            this.KmsHsmClusterId = new String(source.KmsHsmClusterId);
+        }
+        if (source.AccountRemark != null) {
+            this.AccountRemark = new String(source.AccountRemark);
+        }
+        if (source.AccountType != null) {
+            this.AccountType = new String(source.AccountType);
+        }
+        if (source.EncryptType != null) {
+            this.EncryptType = new Long(source.EncryptType);
+        }
     }
 
 
@@ -431,6 +475,10 @@ If this parameter is not specified, `False` will be used by default.
         this.setParamSimple(map, prefix + "RotationBeginTime", this.RotationBeginTime);
         this.setParamSimple(map, prefix + "EnableRotation", this.EnableRotation);
         this.setParamSimple(map, prefix + "RotationFrequency", this.RotationFrequency);
+        this.setParamSimple(map, prefix + "KmsHsmClusterId", this.KmsHsmClusterId);
+        this.setParamSimple(map, prefix + "AccountRemark", this.AccountRemark);
+        this.setParamSimple(map, prefix + "AccountType", this.AccountType);
+        this.setParamSimple(map, prefix + "EncryptType", this.EncryptType);
 
     }
 }

@@ -24,242 +24,233 @@ import java.util.HashMap;
 public class ListSecretsRequest extends AbstractModel {
 
     /**
-    * Starting position of the list, starting at 0. If not specified, 0 is used by default.
+    * <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
+    * <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-    * Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
+    * <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
     */
     @SerializedName("OrderType")
     @Expose
     private Long OrderType;
 
     /**
-    * Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
+    * <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
     */
     @SerializedName("State")
     @Expose
     private Long State;
 
     /**
-    * Filter according to Secret names. If left empty, this filter is not applied.
+    * <p>Filters by credential name. An empty value indicates no filtering.</p>
     */
     @SerializedName("SearchSecretName")
     @Expose
     private String SearchSecretName;
 
     /**
-    * Tag filter.
+    * <p>Tag filter condition.</p>
     */
     @SerializedName("TagFilters")
     @Expose
     private TagFilter [] TagFilters;
 
     /**
-    * `0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
+    * <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
     */
     @SerializedName("SecretType")
     @Expose
     private Long SecretType;
 
     /**
-    * This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
+    * <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
     */
     @SerializedName("ProductName")
     @Expose
     private String ProductName;
 
     /**
-     * Get Starting position of the list, starting at 0. If not specified, 0 is used by default. 
-     * @return Offset Starting position of the list, starting at 0. If not specified, 0 is used by default.
+    * <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+    */
+    @SerializedName("EncryptType")
+    @Expose
+    private Long EncryptType;
+
+    /**
+    * <p>Cloud product instance ID</p>
+    */
+    @SerializedName("InstanceID")
+    @Expose
+    private String InstanceID;
+
+    /**
+     * Get <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p> 
+     * @return Offset <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set Starting position of the list, starting at 0. If not specified, 0 is used by default.
-     * @param Offset Starting position of the list, starting at 0. If not specified, 0 is used by default.
+     * Set <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
+     * @param Offset <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default. 
-     * @return Limit Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
+     * Get <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p> 
+     * @return Limit <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
-     * @param Limit Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
+     * Set <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
+     * @param Limit <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
     }
 
     /**
-     * Get Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used. 
-     * @return OrderType Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
+     * Get <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p> 
+     * @return OrderType <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
      */
     public Long getOrderType() {
         return this.OrderType;
     }
 
     /**
-     * Set Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
-     * @param OrderType Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
+     * Set <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
+     * @param OrderType <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
      */
     public void setOrderType(Long OrderType) {
         this.OrderType = OrderType;
     }
 
     /**
-     * Get Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential 
-     * @return State Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
+     * Get <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p> 
+     * @return State <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
      */
     public Long getState() {
         return this.State;
     }
 
     /**
-     * Set Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
-     * @param State Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
+     * Set <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
+     * @param State <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
      */
     public void setState(Long State) {
         this.State = State;
     }
 
     /**
-     * Get Filter according to Secret names. If left empty, this filter is not applied. 
-     * @return SearchSecretName Filter according to Secret names. If left empty, this filter is not applied.
+     * Get <p>Filters by credential name. An empty value indicates no filtering.</p> 
+     * @return SearchSecretName <p>Filters by credential name. An empty value indicates no filtering.</p>
      */
     public String getSearchSecretName() {
         return this.SearchSecretName;
     }
 
     /**
-     * Set Filter according to Secret names. If left empty, this filter is not applied.
-     * @param SearchSecretName Filter according to Secret names. If left empty, this filter is not applied.
+     * Set <p>Filters by credential name. An empty value indicates no filtering.</p>
+     * @param SearchSecretName <p>Filters by credential name. An empty value indicates no filtering.</p>
      */
     public void setSearchSecretName(String SearchSecretName) {
         this.SearchSecretName = SearchSecretName;
     }
 
     /**
-     * Get Tag filter. 
-     * @return TagFilters Tag filter.
+     * Get <p>Tag filter condition.</p> 
+     * @return TagFilters <p>Tag filter condition.</p>
      */
     public TagFilter [] getTagFilters() {
         return this.TagFilters;
     }
 
     /**
-     * Set Tag filter.
-     * @param TagFilters Tag filter.
+     * Set <p>Tag filter condition.</p>
+     * @param TagFilters <p>Tag filter condition.</p>
      */
     public void setTagFilters(TagFilter [] TagFilters) {
         this.TagFilters = TagFilters;
     }
 
     /**
-     * Get `0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret. 
-     * @return SecretType `0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
+     * Get <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p> 
+     * @return SecretType <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
      */
     public Long getSecretType() {
         return this.SecretType;
     }
 
     /**
-     * Set `0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
-     * @param SecretType `0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
+     * Set <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
+     * @param SecretType <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
      */
     public void setSecretType(Long SecretType) {
         this.SecretType = SecretType;
     }
 
     /**
-     * Get This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`. 
-     * @return ProductName This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
+     * Get <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p> 
+     * @return ProductName <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
      */
     public String getProductName() {
         return this.ProductName;
     }
 
     /**
-     * Set This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
-     * @param ProductName This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
+     * Set <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
+     * @param ProductName <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
      */
     public void setProductName(String ProductName) {
         this.ProductName = ProductName;
+    }
+
+    /**
+     * Get <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p> 
+     * @return EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+     */
+    public Long getEncryptType() {
+        return this.EncryptType;
+    }
+
+    /**
+     * Set <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+     * @param EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+     */
+    public void setEncryptType(Long EncryptType) {
+        this.EncryptType = EncryptType;
+    }
+
+    /**
+     * Get <p>Cloud product instance ID</p> 
+     * @return InstanceID <p>Cloud product instance ID</p>
+     */
+    public String getInstanceID() {
+        return this.InstanceID;
+    }
+
+    /**
+     * Set <p>Cloud product instance ID</p>
+     * @param InstanceID <p>Cloud product instance ID</p>
+     */
+    public void setInstanceID(String InstanceID) {
+        this.InstanceID = InstanceID;
     }
 
     public ListSecretsRequest() {
@@ -297,6 +288,12 @@ If the ProductName value is empty, it means querying all types of Tencent Cloud 
         if (source.ProductName != null) {
             this.ProductName = new String(source.ProductName);
         }
+        if (source.EncryptType != null) {
+            this.EncryptType = new Long(source.EncryptType);
+        }
+        if (source.InstanceID != null) {
+            this.InstanceID = new String(source.InstanceID);
+        }
     }
 
 
@@ -312,6 +309,8 @@ If the ProductName value is empty, it means querying all types of Tencent Cloud 
         this.setParamArrayObj(map, prefix + "TagFilters.", this.TagFilters);
         this.setParamSimple(map, prefix + "SecretType", this.SecretType);
         this.setParamSimple(map, prefix + "ProductName", this.ProductName);
+        this.setParamSimple(map, prefix + "EncryptType", this.EncryptType);
+        this.setParamSimple(map, prefix + "InstanceID", this.InstanceID);
 
     }
 }

@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeAsyncRequestInfoResponse extends AbstractModel {
 
     /**
-    * 0: processing, 1: processing succeeded, 2: processing failed
+    * 0: Processing, 1: Succeeded, 2: Failed
     */
     @SerializedName("TaskStatus")
     @Expose
@@ -45,16 +45,16 @@ public class DescribeAsyncRequestInfoResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get 0: processing, 1: processing succeeded, 2: processing failed 
-     * @return TaskStatus 0: processing, 1: processing succeeded, 2: processing failed
+     * Get 0: Processing, 1: Succeeded, 2: Failed 
+     * @return TaskStatus 0: Processing, 1: Succeeded, 2: Failed
      */
     public Long getTaskStatus() {
         return this.TaskStatus;
     }
 
     /**
-     * Set 0: processing, 1: processing succeeded, 2: processing failed
-     * @param TaskStatus 0: processing, 1: processing succeeded, 2: processing failed
+     * Set 0: Processing, 1: Succeeded, 2: Failed
+     * @param TaskStatus 0: Processing, 1: Succeeded, 2: Failed
      */
     public void setTaskStatus(Long TaskStatus) {
         this.TaskStatus = TaskStatus;

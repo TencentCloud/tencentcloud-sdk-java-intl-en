@@ -31,7 +31,7 @@ public class DeleteCfsRuleResponse extends AbstractModel {
     private String RuleId;
 
     /**
-    * Permission group ID
+    * Permission Group ID
     */
     @SerializedName("PGroupId")
     @Expose
@@ -61,16 +61,16 @@ public class DeleteCfsRuleResponse extends AbstractModel {
     }
 
     /**
-     * Get Permission group ID 
-     * @return PGroupId Permission group ID
+     * Get Permission Group ID 
+     * @return PGroupId Permission Group ID
      */
     public String getPGroupId() {
         return this.PGroupId;
     }
 
     /**
-     * Set Permission group ID
-     * @param PGroupId Permission group ID
+     * Set Permission Group ID
+     * @param PGroupId Permission Group ID
      */
     public void setPGroupId(String PGroupId) {
         this.PGroupId = PGroupId;

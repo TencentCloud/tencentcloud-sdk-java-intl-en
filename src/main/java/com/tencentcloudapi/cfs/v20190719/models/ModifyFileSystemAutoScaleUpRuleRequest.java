@@ -24,92 +24,92 @@ import java.util.HashMap;
 public class ModifyFileSystemAutoScaleUpRuleRequest extends AbstractModel {
 
     /**
-    * File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+    * File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * Threshold for triggering scaling. Value range: 10-90
+    * Scale-up threshold. The valid range is 10–90.
     */
     @SerializedName("ScaleUpThreshold")
     @Expose
     private Long ScaleUpThreshold;
 
     /**
-    * Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
+    * Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
     */
     @SerializedName("TargetThreshold")
     @Expose
     private Long TargetThreshold;
 
     /**
-    * Rule status 0: turn off, 1: turn on; keep the original status if not specified.
+    * Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
     */
     @SerializedName("Status")
     @Expose
     private Long Status;
 
     /**
-     * Get File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1). 
-     * @return FileSystemId File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * Get File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1). 
+     * @return FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
-     * @param FileSystemId File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * Set File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * @param FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get Threshold for triggering scaling. Value range: 10-90 
-     * @return ScaleUpThreshold Threshold for triggering scaling. Value range: 10-90
+     * Get Scale-up threshold. The valid range is 10–90. 
+     * @return ScaleUpThreshold Scale-up threshold. The valid range is 10–90.
      */
     public Long getScaleUpThreshold() {
         return this.ScaleUpThreshold;
     }
 
     /**
-     * Set Threshold for triggering scaling. Value range: 10-90
-     * @param ScaleUpThreshold Threshold for triggering scaling. Value range: 10-90
+     * Set Scale-up threshold. The valid range is 10–90.
+     * @param ScaleUpThreshold Scale-up threshold. The valid range is 10–90.
      */
     public void setScaleUpThreshold(Long ScaleUpThreshold) {
         this.ScaleUpThreshold = ScaleUpThreshold;
     }
 
     /**
-     * Get Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold. 
-     * @return TargetThreshold Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
+     * Get Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`. 
+     * @return TargetThreshold Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
      */
     public Long getTargetThreshold() {
         return this.TargetThreshold;
     }
 
     /**
-     * Set Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
-     * @param TargetThreshold Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
+     * Set Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
+     * @param TargetThreshold Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
      */
     public void setTargetThreshold(Long TargetThreshold) {
         this.TargetThreshold = TargetThreshold;
     }
 
     /**
-     * Get Rule status 0: turn off, 1: turn on; keep the original status if not specified. 
-     * @return Status Rule status 0: turn off, 1: turn on; keep the original status if not specified.
+     * Get Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained. 
+     * @return Status Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
      */
     public Long getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Rule status 0: turn off, 1: turn on; keep the original status if not specified.
-     * @param Status Rule status 0: turn off, 1: turn on; keep the original status if not specified.
+     * Set Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
+     * @param Status Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
      */
     public void setStatus(Long Status) {
         this.Status = Status;

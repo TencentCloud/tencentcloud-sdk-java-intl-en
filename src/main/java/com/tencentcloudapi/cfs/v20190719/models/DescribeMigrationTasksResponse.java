@@ -31,7 +31,7 @@ public class DescribeMigrationTasksResponse extends AbstractModel {
     private Long TotalCount;
 
     /**
-    * Migration task details
+    * Migration task details.
     */
     @SerializedName("MigrationTasks")
     @Expose
@@ -61,16 +61,16 @@ public class DescribeMigrationTasksResponse extends AbstractModel {
     }
 
     /**
-     * Get Migration task details 
-     * @return MigrationTasks Migration task details
+     * Get Migration task details. 
+     * @return MigrationTasks Migration task details.
      */
     public MigrationTaskInfo [] getMigrationTasks() {
         return this.MigrationTasks;
     }
 
     /**
-     * Set Migration task details
-     * @param MigrationTasks Migration task details
+     * Set Migration task details.
+     * @param MigrationTasks Migration task details.
      */
     public void setMigrationTasks(MigrationTaskInfo [] MigrationTasks) {
         this.MigrationTasks = MigrationTasks;

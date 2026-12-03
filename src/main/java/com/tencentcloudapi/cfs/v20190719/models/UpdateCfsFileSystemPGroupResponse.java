@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class UpdateCfsFileSystemPGroupResponse extends AbstractModel {
 
     /**
-    * Permission group ID
+    * Permission Group ID
     */
     @SerializedName("PGroupId")
     @Expose
     private String PGroupId;
 
     /**
-    * File system ID
+    * File System ID
     */
     @SerializedName("FileSystemId")
     @Expose
@@ -45,32 +45,32 @@ public class UpdateCfsFileSystemPGroupResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Permission group ID 
-     * @return PGroupId Permission group ID
+     * Get Permission Group ID 
+     * @return PGroupId Permission Group ID
      */
     public String getPGroupId() {
         return this.PGroupId;
     }
 
     /**
-     * Set Permission group ID
-     * @param PGroupId Permission group ID
+     * Set Permission Group ID
+     * @param PGroupId Permission Group ID
      */
     public void setPGroupId(String PGroupId) {
         this.PGroupId = PGroupId;
     }
 
     /**
-     * Get File system ID 
-     * @return FileSystemId File system ID
+     * Get File System ID 
+     * @return FileSystemId File System ID
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID
-     * @param FileSystemId File system ID
+     * Set File System ID
+     * @param FileSystemId File System ID
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;

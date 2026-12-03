@@ -31,35 +31,35 @@ public class DescribeAutoSnapshotPoliciesRequest extends AbstractModel {
     private String AutoSnapshotPolicyId;
 
     /**
-    * Page offset
+    * Page number.
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * Page length
+    * Page length.
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-    * Filters
+    * Filter criteria.
     */
     @SerializedName("Filters")
     @Expose
     private Filter [] Filters;
 
     /**
-    * Ascending or descending order
+    * Ascending or descending order.
     */
     @SerializedName("Order")
     @Expose
     private String Order;
 
     /**
-    * Sorting field
+    * Sorting field. Valid values:
     */
     @SerializedName("OrderField")
     @Expose
@@ -82,80 +82,80 @@ public class DescribeAutoSnapshotPoliciesRequest extends AbstractModel {
     }
 
     /**
-     * Get Page offset 
-     * @return Offset Page offset
+     * Get Page number. 
+     * @return Offset Page number.
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set Page offset
-     * @param Offset Page offset
+     * Set Page number.
+     * @param Offset Page number.
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get Page length 
-     * @return Limit Page length
+     * Get Page length. 
+     * @return Limit Page length.
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set Page length
-     * @param Limit Page length
+     * Set Page length.
+     * @param Limit Page length.
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
     }
 
     /**
-     * Get Filters 
-     * @return Filters Filters
+     * Get Filter criteria. 
+     * @return Filters Filter criteria.
      */
     public Filter [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set Filters
-     * @param Filters Filters
+     * Set Filter criteria.
+     * @param Filters Filter criteria.
      */
     public void setFilters(Filter [] Filters) {
         this.Filters = Filters;
     }
 
     /**
-     * Get Ascending or descending order 
-     * @return Order Ascending or descending order
+     * Get Ascending or descending order. 
+     * @return Order Ascending or descending order.
      */
     public String getOrder() {
         return this.Order;
     }
 
     /**
-     * Set Ascending or descending order
-     * @param Order Ascending or descending order
+     * Set Ascending or descending order.
+     * @param Order Ascending or descending order.
      */
     public void setOrder(String Order) {
         this.Order = Order;
     }
 
     /**
-     * Get Sorting field 
-     * @return OrderField Sorting field
+     * Get Sorting field. Valid values: 
+     * @return OrderField Sorting field. Valid values:
      */
     public String getOrderField() {
         return this.OrderField;
     }
 
     /**
-     * Set Sorting field
-     * @param OrderField Sorting field
+     * Set Sorting field. Valid values:
+     * @param OrderField Sorting field. Valid values:
      */
     public void setOrderField(String OrderField) {
         this.OrderField = OrderField;

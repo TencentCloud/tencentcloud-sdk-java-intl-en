@@ -24,380 +24,345 @@ import java.util.HashMap;
 public class DataFlowInfo extends AbstractModel {
 
     /**
-    * Data flow manage ID.
+    * <p>Data flow management ID</p>
     */
     @SerializedName("DataFlowId")
     @Expose
     private String DataFlowId;
 
     /**
-    * Data flow name.
+    * <p>Data flow name</p>
     */
     @SerializedName("DataFlowName")
     @Expose
     private String DataFlowName;
 
     /**
-    * Source data type.
+    * <p>Source data type</p>
     */
     @SerializedName("SourceStorageType")
     @Expose
     private String SourceStorageType;
 
     /**
-    * Source storage address.
+    * <p>Source storage address</p>
     */
     @SerializedName("SourceStorageAddress")
     @Expose
     private String SourceStorageAddress;
 
     /**
-    * Source path.
+    * <p>Source path</p>
     */
     @SerializedName("SourcePath")
     @Expose
     private String SourcePath;
 
     /**
-    * Directory path.
+    * <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
     */
     @SerializedName("TargetPath")
     @Expose
     private String TargetPath;
 
     /**
-    * available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
+    * <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
     */
     @SerializedName("Status")
     @Expose
     private String Status;
 
     /**
-    * Creation time.
+    * <p>Creation time.</p>
     */
     @SerializedName("CreationTime")
     @Expose
     private String CreationTime;
 
     /**
-    * File system ID
+    * <p>File system ID</p>
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * 0: disable auto-update.
-
-1: enable auto-update.
+    * <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
     */
     @SerializedName("AutoRefresh")
     @Expose
     private Long AutoRefresh;
 
     /**
-    * Topic Parameter used by KafkaConsumer during consumption
+    * <p>Topic parameter used by KafkaConsumer for consumption</p>
     */
     @SerializedName("UserKafkaTopic")
     @Expose
     private String UserKafkaTopic;
 
     /**
-    * Service address.
+    * <p>Service address</p>
     */
     @SerializedName("ServerAddr")
     @Expose
     private String ServerAddr;
 
     /**
-    * Kafka consuming user name.
+    * <p>Kafka consumer username</p>
     */
     @SerializedName("UserName")
     @Expose
     private String UserName;
 
     /**
-    * Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
+    * <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
     */
     @SerializedName("AutoRefreshStatus")
     @Expose
     private String AutoRefreshStatus;
 
     /**
-    * Automatically refresh start time.
+    * <p>Time when automatic refresh is enabled</p>
     */
     @SerializedName("AutoRefreshTime")
     @Expose
     private String AutoRefreshTime;
 
     /**
-     * Get Data flow manage ID. 
-     * @return DataFlowId Data flow manage ID.
+     * Get <p>Data flow management ID</p> 
+     * @return DataFlowId <p>Data flow management ID</p>
      */
     public String getDataFlowId() {
         return this.DataFlowId;
     }
 
     /**
-     * Set Data flow manage ID.
-     * @param DataFlowId Data flow manage ID.
+     * Set <p>Data flow management ID</p>
+     * @param DataFlowId <p>Data flow management ID</p>
      */
     public void setDataFlowId(String DataFlowId) {
         this.DataFlowId = DataFlowId;
     }
 
     /**
-     * Get Data flow name. 
-     * @return DataFlowName Data flow name.
+     * Get <p>Data flow name</p> 
+     * @return DataFlowName <p>Data flow name</p>
      */
     public String getDataFlowName() {
         return this.DataFlowName;
     }
 
     /**
-     * Set Data flow name.
-     * @param DataFlowName Data flow name.
+     * Set <p>Data flow name</p>
+     * @param DataFlowName <p>Data flow name</p>
      */
     public void setDataFlowName(String DataFlowName) {
         this.DataFlowName = DataFlowName;
     }
 
     /**
-     * Get Source data type. 
-     * @return SourceStorageType Source data type.
+     * Get <p>Source data type</p> 
+     * @return SourceStorageType <p>Source data type</p>
      */
     public String getSourceStorageType() {
         return this.SourceStorageType;
     }
 
     /**
-     * Set Source data type.
-     * @param SourceStorageType Source data type.
+     * Set <p>Source data type</p>
+     * @param SourceStorageType <p>Source data type</p>
      */
     public void setSourceStorageType(String SourceStorageType) {
         this.SourceStorageType = SourceStorageType;
     }
 
     /**
-     * Get Source storage address. 
-     * @return SourceStorageAddress Source storage address.
+     * Get <p>Source storage address</p> 
+     * @return SourceStorageAddress <p>Source storage address</p>
      */
     public String getSourceStorageAddress() {
         return this.SourceStorageAddress;
     }
 
     /**
-     * Set Source storage address.
-     * @param SourceStorageAddress Source storage address.
+     * Set <p>Source storage address</p>
+     * @param SourceStorageAddress <p>Source storage address</p>
      */
     public void setSourceStorageAddress(String SourceStorageAddress) {
         this.SourceStorageAddress = SourceStorageAddress;
     }
 
     /**
-     * Get Source path. 
-     * @return SourcePath Source path.
+     * Get <p>Source path</p> 
+     * @return SourcePath <p>Source path</p>
      */
     public String getSourcePath() {
         return this.SourcePath;
     }
 
     /**
-     * Set Source path.
-     * @param SourcePath Source path.
+     * Set <p>Source path</p>
+     * @param SourcePath <p>Source path</p>
      */
     public void setSourcePath(String SourcePath) {
         this.SourcePath = SourcePath;
     }
 
     /**
-     * Get Directory path. 
-     * @return TargetPath Directory path.
+     * Get <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul> 
+     * @return TargetPath <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
      */
     public String getTargetPath() {
         return this.TargetPath;
     }
 
     /**
-     * Set Directory path.
-     * @param TargetPath Directory path.
+     * Set <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
+     * @param TargetPath <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
      */
     public void setTargetPath(String TargetPath) {
         this.TargetPath = TargetPath;
     }
 
     /**
-     * Get available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting. 
-     * @return Status available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
+     * Get <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p> 
+     * @return Status <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
-     * @param Status available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
+     * Set <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
+     * @param Status <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
      */
     public void setStatus(String Status) {
         this.Status = Status;
     }
 
     /**
-     * Get Creation time. 
-     * @return CreationTime Creation time.
+     * Get <p>Creation time.</p> 
+     * @return CreationTime <p>Creation time.</p>
      */
     public String getCreationTime() {
         return this.CreationTime;
     }
 
     /**
-     * Set Creation time.
-     * @param CreationTime Creation time.
+     * Set <p>Creation time.</p>
+     * @param CreationTime <p>Creation time.</p>
      */
     public void setCreationTime(String CreationTime) {
         this.CreationTime = CreationTime;
     }
 
     /**
-     * Get File system ID 
-     * @return FileSystemId File system ID
+     * Get <p>File system ID</p> 
+     * @return FileSystemId <p>File system ID</p>
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID
-     * @param FileSystemId File system ID
+     * Set <p>File system ID</p>
+     * @param FileSystemId <p>File system ID</p>
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get 0: disable auto-update.
-
-1: enable auto-update. 
-     * @return AutoRefresh 0: disable auto-update.
-
-1: enable auto-update.
+     * Get <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p> 
+     * @return AutoRefresh <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
      */
     public Long getAutoRefresh() {
         return this.AutoRefresh;
     }
 
     /**
-     * Set 0: disable auto-update.
-
-1: enable auto-update.
-     * @param AutoRefresh 0: disable auto-update.
-
-1: enable auto-update.
+     * Set <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
+     * @param AutoRefresh <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
      */
     public void setAutoRefresh(Long AutoRefresh) {
         this.AutoRefresh = AutoRefresh;
     }
 
     /**
-     * Get Topic Parameter used by KafkaConsumer during consumption 
-     * @return UserKafkaTopic Topic Parameter used by KafkaConsumer during consumption
+     * Get <p>Topic parameter used by KafkaConsumer for consumption</p> 
+     * @return UserKafkaTopic <p>Topic parameter used by KafkaConsumer for consumption</p>
      */
     public String getUserKafkaTopic() {
         return this.UserKafkaTopic;
     }
 
     /**
-     * Set Topic Parameter used by KafkaConsumer during consumption
-     * @param UserKafkaTopic Topic Parameter used by KafkaConsumer during consumption
+     * Set <p>Topic parameter used by KafkaConsumer for consumption</p>
+     * @param UserKafkaTopic <p>Topic parameter used by KafkaConsumer for consumption</p>
      */
     public void setUserKafkaTopic(String UserKafkaTopic) {
         this.UserKafkaTopic = UserKafkaTopic;
     }
 
     /**
-     * Get Service address. 
-     * @return ServerAddr Service address.
+     * Get <p>Service address</p> 
+     * @return ServerAddr <p>Service address</p>
      */
     public String getServerAddr() {
         return this.ServerAddr;
     }
 
     /**
-     * Set Service address.
-     * @param ServerAddr Service address.
+     * Set <p>Service address</p>
+     * @param ServerAddr <p>Service address</p>
      */
     public void setServerAddr(String ServerAddr) {
         this.ServerAddr = ServerAddr;
     }
 
     /**
-     * Get Kafka consuming user name. 
-     * @return UserName Kafka consuming user name.
+     * Get <p>Kafka consumer username</p> 
+     * @return UserName <p>Kafka consumer username</p>
      */
     public String getUserName() {
         return this.UserName;
     }
 
     /**
-     * Set Kafka consuming user name.
-     * @param UserName Kafka consuming user name.
+     * Set <p>Kafka consumer username</p>
+     * @param UserName <p>Kafka consumer username</p>
      */
     public void setUserName(String UserName) {
         this.UserName = UserName;
     }
 
     /**
-     * Get Auto refresh status, available: in effect.
-pending: configuring.
-unavailable. 
-     * @return AutoRefreshStatus Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
+     * Get <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p> 
+     * @return AutoRefreshStatus <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
      */
     public String getAutoRefreshStatus() {
         return this.AutoRefreshStatus;
     }
 
     /**
-     * Set Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
-     * @param AutoRefreshStatus Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
+     * Set <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
+     * @param AutoRefreshStatus <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
      */
     public void setAutoRefreshStatus(String AutoRefreshStatus) {
         this.AutoRefreshStatus = AutoRefreshStatus;
     }
 
     /**
-     * Get Automatically refresh start time. 
-     * @return AutoRefreshTime Automatically refresh start time.
+     * Get <p>Time when automatic refresh is enabled</p> 
+     * @return AutoRefreshTime <p>Time when automatic refresh is enabled</p>
      */
     public String getAutoRefreshTime() {
         return this.AutoRefreshTime;
     }
 
     /**
-     * Set Automatically refresh start time.
-     * @param AutoRefreshTime Automatically refresh start time.
+     * Set <p>Time when automatic refresh is enabled</p>
+     * @param AutoRefreshTime <p>Time when automatic refresh is enabled</p>
      */
     public void setAutoRefreshTime(String AutoRefreshTime) {
         this.AutoRefreshTime = AutoRefreshTime;

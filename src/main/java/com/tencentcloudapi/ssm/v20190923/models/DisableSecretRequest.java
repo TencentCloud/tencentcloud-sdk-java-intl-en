@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class DisableSecretRequest extends AbstractModel {
 
     /**
-    * Name of the Secret to be disabled.
+    * Specifies the name of the secret to disable.
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-     * Get Name of the Secret to be disabled. 
-     * @return SecretName Name of the Secret to be disabled.
+     * Get Specifies the name of the secret to disable. 
+     * @return SecretName Specifies the name of the secret to disable.
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the Secret to be disabled.
-     * @param SecretName Name of the Secret to be disabled.
+     * Set Specifies the name of the secret to disable.
+     * @param SecretName Specifies the name of the secret to disable.
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;

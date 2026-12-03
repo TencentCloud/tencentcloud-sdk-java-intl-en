@@ -94,6 +94,13 @@ public class CreateCfsFileSystemRequest extends AbstractModel {
     private Boolean Encrypted;
 
     /**
+    * <p>Encryption key ID</p><p>Required only when encrypting General series file systems. Encryption for General series file systems is an allowlist feature and is not supported in all regions. To use it, submit a ticket.</p>
+    */
+    @SerializedName("KmsKeyId")
+    @Expose
+    private String KmsKeyId;
+
+    /**
     * <p>File system tag</p>
     */
     @SerializedName("ResourceTags")
@@ -331,6 +338,22 @@ public class CreateCfsFileSystemRequest extends AbstractModel {
     }
 
     /**
+     * Get <p>Encryption key ID</p><p>Required only when encrypting General series file systems. Encryption for General series file systems is an allowlist feature and is not supported in all regions. To use it, submit a ticket.</p> 
+     * @return KmsKeyId <p>Encryption key ID</p><p>Required only when encrypting General series file systems. Encryption for General series file systems is an allowlist feature and is not supported in all regions. To use it, submit a ticket.</p>
+     */
+    public String getKmsKeyId() {
+        return this.KmsKeyId;
+    }
+
+    /**
+     * Set <p>Encryption key ID</p><p>Required only when encrypting General series file systems. Encryption for General series file systems is an allowlist feature and is not supported in all regions. To use it, submit a ticket.</p>
+     * @param KmsKeyId <p>Encryption key ID</p><p>Required only when encrypting General series file systems. Encryption for General series file systems is an allowlist feature and is not supported in all regions. To use it, submit a ticket.</p>
+     */
+    public void setKmsKeyId(String KmsKeyId) {
+        this.KmsKeyId = KmsKeyId;
+    }
+
+    /**
      * Get <p>File system tag</p> 
      * @return ResourceTags <p>File system tag</p>
      */
@@ -544,6 +567,9 @@ public class CreateCfsFileSystemRequest extends AbstractModel {
         if (source.Encrypted != null) {
             this.Encrypted = new Boolean(source.Encrypted);
         }
+        if (source.KmsKeyId != null) {
+            this.KmsKeyId = new String(source.KmsKeyId);
+        }
         if (source.ResourceTags != null) {
             this.ResourceTags = new TagInfo[source.ResourceTags.length];
             for (int i = 0; i < source.ResourceTags.length; i++) {
@@ -597,6 +623,7 @@ public class CreateCfsFileSystemRequest extends AbstractModel {
         this.setParamSimple(map, prefix + "MountIP", this.MountIP);
         this.setParamSimple(map, prefix + "FsName", this.FsName);
         this.setParamSimple(map, prefix + "Encrypted", this.Encrypted);
+        this.setParamSimple(map, prefix + "KmsKeyId", this.KmsKeyId);
         this.setParamArrayObj(map, prefix + "ResourceTags.", this.ResourceTags);
         this.setParamSimple(map, prefix + "ClientToken", this.ClientToken);
         this.setParamSimple(map, prefix + "CcnId", this.CcnId);

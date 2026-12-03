@@ -38,21 +38,21 @@ public class PGroupInfo extends AbstractModel {
     private String Name;
 
     /**
-    * Description
+    * Description information
     */
     @SerializedName("DescInfo")
     @Expose
     private String DescInfo;
 
     /**
-    * Creation time
+    * Creation time.
     */
     @SerializedName("CDate")
     @Expose
     private String CDate;
 
     /**
-    * The number of bound file system
+    * Number of Associated File Systems
     */
     @SerializedName("BindCfsNum")
     @Expose
@@ -91,48 +91,48 @@ public class PGroupInfo extends AbstractModel {
     }
 
     /**
-     * Get Description 
-     * @return DescInfo Description
+     * Get Description information 
+     * @return DescInfo Description information
      */
     public String getDescInfo() {
         return this.DescInfo;
     }
 
     /**
-     * Set Description
-     * @param DescInfo Description
+     * Set Description information
+     * @param DescInfo Description information
      */
     public void setDescInfo(String DescInfo) {
         this.DescInfo = DescInfo;
     }
 
     /**
-     * Get Creation time 
-     * @return CDate Creation time
+     * Get Creation time. 
+     * @return CDate Creation time.
      */
     public String getCDate() {
         return this.CDate;
     }
 
     /**
-     * Set Creation time
-     * @param CDate Creation time
+     * Set Creation time.
+     * @param CDate Creation time.
      */
     public void setCDate(String CDate) {
         this.CDate = CDate;
     }
 
     /**
-     * Get The number of bound file system 
-     * @return BindCfsNum The number of bound file system
+     * Get Number of Associated File Systems 
+     * @return BindCfsNum Number of Associated File Systems
      */
     public Long getBindCfsNum() {
         return this.BindCfsNum;
     }
 
     /**
-     * Set The number of bound file system
-     * @param BindCfsNum The number of bound file system
+     * Set Number of Associated File Systems
+     * @param BindCfsNum Number of Associated File Systems
      */
     public void setBindCfsNum(Long BindCfsNum) {
         this.BindCfsNum = BindCfsNum;

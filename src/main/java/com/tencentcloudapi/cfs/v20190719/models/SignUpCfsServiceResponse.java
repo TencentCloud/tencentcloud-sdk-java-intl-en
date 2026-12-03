@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class SignUpCfsServiceResponse extends AbstractModel {
 
     /**
-    * Current status of the CFS service for this user. Valid values: `creating` (activating); `created` (activated)
+    * The current status of the user's CFS service. "creating" indicates Being Activated; "created" indicates Activated.
     */
     @SerializedName("CfsServiceStatus")
     @Expose
@@ -38,16 +38,16 @@ public class SignUpCfsServiceResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Current status of the CFS service for this user. Valid values: `creating` (activating); `created` (activated) 
-     * @return CfsServiceStatus Current status of the CFS service for this user. Valid values: `creating` (activating); `created` (activated)
+     * Get The current status of the user's CFS service. "creating" indicates Being Activated; "created" indicates Activated. 
+     * @return CfsServiceStatus The current status of the user's CFS service. "creating" indicates Being Activated; "created" indicates Activated.
      */
     public String getCfsServiceStatus() {
         return this.CfsServiceStatus;
     }
 
     /**
-     * Set Current status of the CFS service for this user. Valid values: `creating` (activating); `created` (activated)
-     * @param CfsServiceStatus Current status of the CFS service for this user. Valid values: `creating` (activating); `created` (activated)
+     * Set The current status of the user's CFS service. "creating" indicates Being Activated; "created" indicates Activated.
+     * @param CfsServiceStatus The current status of the user's CFS service. "creating" indicates Being Activated; "created" indicates Activated.
      */
     public void setCfsServiceStatus(String CfsServiceStatus) {
         this.CfsServiceStatus = CfsServiceStatus;

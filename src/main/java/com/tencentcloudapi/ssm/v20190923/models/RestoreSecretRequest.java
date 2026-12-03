@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class RestoreSecretRequest extends AbstractModel {
 
     /**
-    * Name of the Secret to be restored.
+    * Specifies the name of the credential to restore.
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-     * Get Name of the Secret to be restored. 
-     * @return SecretName Name of the Secret to be restored.
+     * Get Specifies the name of the credential to restore. 
+     * @return SecretName Specifies the name of the credential to restore.
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the Secret to be restored.
-     * @param SecretName Name of the Secret to be restored.
+     * Set Specifies the name of the credential to restore.
+     * @param SecretName Specifies the name of the credential to restore.
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;

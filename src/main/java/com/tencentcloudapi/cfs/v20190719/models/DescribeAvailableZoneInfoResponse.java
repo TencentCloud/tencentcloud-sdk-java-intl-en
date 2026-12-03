@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeAvailableZoneInfoResponse extends AbstractModel {
 
     /**
-    * <p>Resource sale status in each availability zone as well as supported storage types, storage protocol, etc.</p>
+    * <p>Resource availability, supported storage types, storage protocols, and other information of each AZ.</p>
     */
     @SerializedName("RegionZones")
     @Expose
@@ -38,16 +38,16 @@ public class DescribeAvailableZoneInfoResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Resource sale status in each availability zone as well as supported storage types, storage protocol, etc.</p> 
-     * @return RegionZones <p>Resource sale status in each availability zone as well as supported storage types, storage protocol, etc.</p>
+     * Get <p>Resource availability, supported storage types, storage protocols, and other information of each AZ.</p> 
+     * @return RegionZones <p>Resource availability, supported storage types, storage protocols, and other information of each AZ.</p>
      */
     public AvailableRegion [] getRegionZones() {
         return this.RegionZones;
     }
 
     /**
-     * Set <p>Resource sale status in each availability zone as well as supported storage types, storage protocol, etc.</p>
-     * @param RegionZones <p>Resource sale status in each availability zone as well as supported storage types, storage protocol, etc.</p>
+     * Set <p>Resource availability, supported storage types, storage protocols, and other information of each AZ.</p>
+     * @param RegionZones <p>Resource availability, supported storage types, storage protocols, and other information of each AZ.</p>
      */
     public void setRegionZones(AvailableRegion [] RegionZones) {
         this.RegionZones = RegionZones;

@@ -31,7 +31,7 @@ public class CreateLifecyclePolicyDownloadTaskRequest extends AbstractModel {
     private String TaskId;
 
     /**
-    * Download file type, including FileSuccessList, FileTotalList, FileFailedList.
+    * Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
     */
     @SerializedName("Type")
     @Expose
@@ -54,16 +54,16 @@ public class CreateLifecyclePolicyDownloadTaskRequest extends AbstractModel {
     }
 
     /**
-     * Get Download file type, including FileSuccessList, FileTotalList, FileFailedList. 
-     * @return Type Download file type, including FileSuccessList, FileTotalList, FileFailedList.
+     * Get Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList. 
+     * @return Type Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
      */
     public String getType() {
         return this.Type;
     }
 
     /**
-     * Set Download file type, including FileSuccessList, FileTotalList, FileFailedList.
-     * @param Type Download file type, including FileSuccessList, FileTotalList, FileFailedList.
+     * Set Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
+     * @param Type Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
      */
     public void setType(String Type) {
         this.Type = Type;

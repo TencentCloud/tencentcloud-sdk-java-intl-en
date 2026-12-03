@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class AvailableProtoStatus extends AbstractModel {
 
     /**
-    * Sale status. Valid values: sale_out (sold out), saling (purchasable), no_saling (non-purchasable)
+    * Sales status. The value can be sale_out, selling, or no_selling. Wherein, "sale_out" indicates Sold Out; "selling" indicates Available for Sale; "no_selling" indicates Not Available for Sale.
     */
     @SerializedName("SaleStatus")
     @Expose
     private String SaleStatus;
 
     /**
-    * Protocol type. optional values: NFS, CIFS, and TURBO.
+    * Protocol type. Valid values: NFS, CIFS, and TURBO.
     */
     @SerializedName("Protocol")
     @Expose
     private String Protocol;
 
     /**
-     * Get Sale status. Valid values: sale_out (sold out), saling (purchasable), no_saling (non-purchasable) 
-     * @return SaleStatus Sale status. Valid values: sale_out (sold out), saling (purchasable), no_saling (non-purchasable)
+     * Get Sales status. The value can be sale_out, selling, or no_selling. Wherein, "sale_out" indicates Sold Out; "selling" indicates Available for Sale; "no_selling" indicates Not Available for Sale. 
+     * @return SaleStatus Sales status. The value can be sale_out, selling, or no_selling. Wherein, "sale_out" indicates Sold Out; "selling" indicates Available for Sale; "no_selling" indicates Not Available for Sale.
      */
     public String getSaleStatus() {
         return this.SaleStatus;
     }
 
     /**
-     * Set Sale status. Valid values: sale_out (sold out), saling (purchasable), no_saling (non-purchasable)
-     * @param SaleStatus Sale status. Valid values: sale_out (sold out), saling (purchasable), no_saling (non-purchasable)
+     * Set Sales status. The value can be sale_out, selling, or no_selling. Wherein, "sale_out" indicates Sold Out; "selling" indicates Available for Sale; "no_selling" indicates Not Available for Sale.
+     * @param SaleStatus Sales status. The value can be sale_out, selling, or no_selling. Wherein, "sale_out" indicates Sold Out; "selling" indicates Available for Sale; "no_selling" indicates Not Available for Sale.
      */
     public void setSaleStatus(String SaleStatus) {
         this.SaleStatus = SaleStatus;
     }
 
     /**
-     * Get Protocol type. optional values: NFS, CIFS, and TURBO. 
-     * @return Protocol Protocol type. optional values: NFS, CIFS, and TURBO.
+     * Get Protocol type. Valid values: NFS, CIFS, and TURBO. 
+     * @return Protocol Protocol type. Valid values: NFS, CIFS, and TURBO.
      */
     public String getProtocol() {
         return this.Protocol;
     }
 
     /**
-     * Set Protocol type. optional values: NFS, CIFS, and TURBO.
-     * @param Protocol Protocol type. optional values: NFS, CIFS, and TURBO.
+     * Set Protocol type. Valid values: NFS, CIFS, and TURBO.
+     * @param Protocol Protocol type. Valid values: NFS, CIFS, and TURBO.
      */
     public void setProtocol(String Protocol) {
         this.Protocol = Protocol;

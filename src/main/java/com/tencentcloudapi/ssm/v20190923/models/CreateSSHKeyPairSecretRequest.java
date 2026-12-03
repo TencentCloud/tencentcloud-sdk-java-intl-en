@@ -24,151 +24,187 @@ import java.util.HashMap;
 public class CreateSSHKeyPairSecretRequest extends AbstractModel {
 
     /**
-    * Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
+    * <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * ID of the project to which the created SSH key belongs.
+    * <p>ID of the project to which the SSH key pair belongs after creation.</p>
     */
     @SerializedName("ProjectId")
     @Expose
     private Long ProjectId;
 
     /**
-    * Description, such as what it is used for. It contains up to 2,048 bytes.
+    * <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
     */
     @SerializedName("Description")
     @Expose
     private String Description;
 
     /**
-    * Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+    * <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
     */
     @SerializedName("KmsKeyId")
     @Expose
     private String KmsKeyId;
 
     /**
-    * List of tags.
+    * <p>Tag list.</p>
     */
     @SerializedName("Tags")
     @Expose
     private Tag [] Tags;
 
     /**
-    * Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
+    * <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
     */
     @SerializedName("SSHKeyName")
     @Expose
     private String SSHKeyName;
 
     /**
-     * Get Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit. 
-     * @return SecretName Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
+    * <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+    */
+    @SerializedName("KmsHsmClusterId")
+    @Expose
+    private String KmsHsmClusterId;
+
+    /**
+    * <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+    */
+    @SerializedName("EncryptType")
+    @Expose
+    private Long EncryptType;
+
+    /**
+     * Get <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p> 
+     * @return SecretName <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
-     * @param SecretName Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
+     * Set <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
+     * @param SecretName <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get ID of the project to which the created SSH key belongs. 
-     * @return ProjectId ID of the project to which the created SSH key belongs.
+     * Get <p>ID of the project to which the SSH key pair belongs after creation.</p> 
+     * @return ProjectId <p>ID of the project to which the SSH key pair belongs after creation.</p>
      */
     public Long getProjectId() {
         return this.ProjectId;
     }
 
     /**
-     * Set ID of the project to which the created SSH key belongs.
-     * @param ProjectId ID of the project to which the created SSH key belongs.
+     * Set <p>ID of the project to which the SSH key pair belongs after creation.</p>
+     * @param ProjectId <p>ID of the project to which the SSH key pair belongs after creation.</p>
      */
     public void setProjectId(Long ProjectId) {
         this.ProjectId = ProjectId;
     }
 
     /**
-     * Get Description, such as what it is used for. It contains up to 2,048 bytes. 
-     * @return Description Description, such as what it is used for. It contains up to 2,048 bytes.
+     * Get <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p> 
+     * @return Description <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set Description, such as what it is used for. It contains up to 2,048 bytes.
-     * @param Description Description, such as what it is used for. It contains up to 2,048 bytes.
+     * Set <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
+     * @param Description <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
      */
     public void setDescription(String Description) {
         this.Description = Description;
     }
 
     /**
-     * Get Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption. 
-     * @return KmsKeyId Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+     * Get <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p> 
+     * @return KmsKeyId <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
      */
     public String getKmsKeyId() {
         return this.KmsKeyId;
     }
 
     /**
-     * Set Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
-     * @param KmsKeyId Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+     * Set <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
+     * @param KmsKeyId <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
      */
     public void setKmsKeyId(String KmsKeyId) {
         this.KmsKeyId = KmsKeyId;
     }
 
     /**
-     * Get List of tags. 
-     * @return Tags List of tags.
+     * Get <p>Tag list.</p> 
+     * @return Tags <p>Tag list.</p>
      */
     public Tag [] getTags() {
         return this.Tags;
     }
 
     /**
-     * Set List of tags.
-     * @param Tags List of tags.
+     * Set <p>Tag list.</p>
+     * @param Tags <p>Tag list.</p>
      */
     public void setTags(Tag [] Tags) {
         this.Tags = Tags;
     }
 
     /**
-     * Get Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters. 
-     * @return SSHKeyName Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
+     * Get <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p> 
+     * @return SSHKeyName <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
      */
     public String getSSHKeyName() {
         return this.SSHKeyName;
     }
 
     /**
-     * Set Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
-     * @param SSHKeyName Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
+     * Set <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
+     * @param SSHKeyName <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
      */
     public void setSSHKeyName(String SSHKeyName) {
         this.SSHKeyName = SSHKeyName;
+    }
+
+    /**
+     * Get <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p> 
+     * @return KmsHsmClusterId <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+     */
+    public String getKmsHsmClusterId() {
+        return this.KmsHsmClusterId;
+    }
+
+    /**
+     * Set <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+     * @param KmsHsmClusterId <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+     */
+    public void setKmsHsmClusterId(String KmsHsmClusterId) {
+        this.KmsHsmClusterId = KmsHsmClusterId;
+    }
+
+    /**
+     * Get <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p> 
+     * @return EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+     */
+    public Long getEncryptType() {
+        return this.EncryptType;
+    }
+
+    /**
+     * Set <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+     * @param EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+     */
+    public void setEncryptType(Long EncryptType) {
+        this.EncryptType = EncryptType;
     }
 
     public CreateSSHKeyPairSecretRequest() {
@@ -200,6 +236,12 @@ You can also specify a custom KMS CMK created in the same region for encryption.
         if (source.SSHKeyName != null) {
             this.SSHKeyName = new String(source.SSHKeyName);
         }
+        if (source.KmsHsmClusterId != null) {
+            this.KmsHsmClusterId = new String(source.KmsHsmClusterId);
+        }
+        if (source.EncryptType != null) {
+            this.EncryptType = new Long(source.EncryptType);
+        }
     }
 
 
@@ -213,6 +255,8 @@ You can also specify a custom KMS CMK created in the same region for encryption.
         this.setParamSimple(map, prefix + "KmsKeyId", this.KmsKeyId);
         this.setParamArrayObj(map, prefix + "Tags.", this.Tags);
         this.setParamSimple(map, prefix + "SSHKeyName", this.SSHKeyName);
+        this.setParamSimple(map, prefix + "KmsHsmClusterId", this.KmsHsmClusterId);
+        this.setParamSimple(map, prefix + "EncryptType", this.EncryptType);
 
     }
 }

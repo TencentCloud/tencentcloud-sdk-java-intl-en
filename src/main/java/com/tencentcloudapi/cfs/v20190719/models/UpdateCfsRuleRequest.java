@@ -24,39 +24,39 @@ import java.util.HashMap;
 public class UpdateCfsRuleRequest extends AbstractModel {
 
     /**
-    * Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+    * Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
     */
     @SerializedName("PGroupId")
     @Expose
     private String PGroupId;
 
     /**
-    * Rule ID, which can be obtained through the [DescribeCfsRules](https://www.tencentcloud.com/document/api/582/38156?from_cn_redirect=1) api.
+    * Rule ID, which can be obtained through the [DescribeCfsRules](https://www.tencentcloud.com/document/api/582/38156?from_cn_redirect=1) API.
     */
     @SerializedName("RuleId")
     @Expose
     private String RuleId;
 
     /**
-    * You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
+    * Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
     */
     @SerializedName("AuthClientIp")
     @Expose
     private String AuthClientIp;
 
     /**
-    * Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
+    * Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
     */
     @SerializedName("RWPermission")
     @Expose
     private String RWPermission;
 
     /**
-    * User permission. valid values: all_squash, no_all_squash, root_squash, no_root_squash. default value: root_squash.
-All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+    * User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
     */
     @SerializedName("UserPermission")
@@ -64,88 +64,88 @@ no_root_squash: has the same effect as no_all_squash. all accessing users (inclu
     private String UserPermission;
 
     /**
-    * Rule priority. value range: 1-100. among them, 1 is the highest and 100 is the minimum. default value: 100.
+    * Rule priority. The parameter range is 1-100. "1" indicates the highest and "100" indicates the lowest. The default value is 100.
     */
     @SerializedName("Priority")
     @Expose
     private Long Priority;
 
     /**
-     * Get Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1). 
-     * @return PGroupId Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+     * Get Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1). 
+     * @return PGroupId Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
      */
     public String getPGroupId() {
         return this.PGroupId;
     }
 
     /**
-     * Set Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
-     * @param PGroupId Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+     * Set Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+     * @param PGroupId Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
      */
     public void setPGroupId(String PGroupId) {
         this.PGroupId = PGroupId;
     }
 
     /**
-     * Get Rule ID, which can be obtained through the [DescribeCfsRules](https://www.tencentcloud.com/document/api/582/38156?from_cn_redirect=1) api. 
-     * @return RuleId Rule ID, which can be obtained through the [DescribeCfsRules](https://www.tencentcloud.com/document/api/582/38156?from_cn_redirect=1) api.
+     * Get Rule ID, which can be obtained through the [DescribeCfsRules](https://www.tencentcloud.com/document/api/582/38156?from_cn_redirect=1) API. 
+     * @return RuleId Rule ID, which can be obtained through the [DescribeCfsRules](https://www.tencentcloud.com/document/api/582/38156?from_cn_redirect=1) API.
      */
     public String getRuleId() {
         return this.RuleId;
     }
 
     /**
-     * Set Rule ID, which can be obtained through the [DescribeCfsRules](https://www.tencentcloud.com/document/api/582/38156?from_cn_redirect=1) api.
-     * @param RuleId Rule ID, which can be obtained through the [DescribeCfsRules](https://www.tencentcloud.com/document/api/582/38156?from_cn_redirect=1) api.
+     * Set Rule ID, which can be obtained through the [DescribeCfsRules](https://www.tencentcloud.com/document/api/582/38156?from_cn_redirect=1) API.
+     * @param RuleId Rule ID, which can be obtained through the [DescribeCfsRules](https://www.tencentcloud.com/document/api/582/38156?from_cn_redirect=1) API.
      */
     public void setRuleId(String RuleId) {
         this.RuleId = RuleId;
     }
 
     /**
-     * Get You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here. 
-     * @return AuthClientIp You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
+     * Get Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP. 
+     * @return AuthClientIp Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
      */
     public String getAuthClientIp() {
         return this.AuthClientIp;
     }
 
     /**
-     * Set You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
-     * @param AuthClientIp You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
+     * Set Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
+     * @param AuthClientIp Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
      */
     public void setAuthClientIp(String AuthClientIp) {
         this.AuthClientIp = AuthClientIp;
     }
 
     /**
-     * Get Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO 
-     * @return RWPermission Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
+     * Get Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified. 
+     * @return RWPermission Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
      */
     public String getRWPermission() {
         return this.RWPermission;
     }
 
     /**
-     * Set Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
-     * @param RWPermission Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
+     * Set Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
+     * @param RWPermission Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
      */
     public void setRWPermission(String RWPermission) {
         this.RWPermission = RWPermission;
     }
 
     /**
-     * Get User permission. valid values: all_squash, no_all_squash, root_squash, no_root_squash. default value: root_squash.
-All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+     * Get User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
  
-     * @return UserPermission User permission. valid values: all_squash, no_all_squash, root_squash, no_root_squash. default value: root_squash.
-All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+     * @return UserPermission User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
      */
     public String getUserPermission() {
@@ -153,17 +153,17 @@ no_root_squash: has the same effect as no_all_squash. all accessing users (inclu
     }
 
     /**
-     * Set User permission. valid values: all_squash, no_all_squash, root_squash, no_root_squash. default value: root_squash.
-All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+     * Set User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
-     * @param UserPermission User permission. valid values: all_squash, no_all_squash, root_squash, no_root_squash. default value: root_squash.
-All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+     * @param UserPermission User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
      */
     public void setUserPermission(String UserPermission) {
@@ -171,16 +171,16 @@ no_root_squash: has the same effect as no_all_squash. all accessing users (inclu
     }
 
     /**
-     * Get Rule priority. value range: 1-100. among them, 1 is the highest and 100 is the minimum. default value: 100. 
-     * @return Priority Rule priority. value range: 1-100. among them, 1 is the highest and 100 is the minimum. default value: 100.
+     * Get Rule priority. The parameter range is 1-100. "1" indicates the highest and "100" indicates the lowest. The default value is 100. 
+     * @return Priority Rule priority. The parameter range is 1-100. "1" indicates the highest and "100" indicates the lowest. The default value is 100.
      */
     public Long getPriority() {
         return this.Priority;
     }
 
     /**
-     * Set Rule priority. value range: 1-100. among them, 1 is the highest and 100 is the minimum. default value: 100.
-     * @param Priority Rule priority. value range: 1-100. among them, 1 is the highest and 100 is the minimum. default value: 100.
+     * Set Rule priority. The parameter range is 1-100. "1" indicates the highest and "100" indicates the lowest. The default value is 100.
+     * @param Priority Rule priority. The parameter range is 1-100. "1" indicates the highest and "100" indicates the lowest. The default value is 100.
      */
     public void setPriority(Long Priority) {
         this.Priority = Priority;

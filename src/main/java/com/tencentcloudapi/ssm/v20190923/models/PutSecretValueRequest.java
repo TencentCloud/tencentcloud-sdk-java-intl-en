@@ -24,100 +24,118 @@ import java.util.HashMap;
 public class PutSecretValueRequest extends AbstractModel {
 
     /**
-    * Name of a Secret where the version is added to.
+    * <p>Specifies the name of the secret to which a version is to be added.</p>
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
+    * <p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
     */
     @SerializedName("VersionId")
     @Expose
     private String VersionId;
 
     /**
-    * Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
+    * <p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
     */
     @SerializedName("SecretBinary")
     @Expose
     private String SecretBinary;
 
     /**
-    * Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
+    * <p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
     */
     @SerializedName("SecretString")
     @Expose
     private String SecretString;
 
     /**
-     * Get Name of a Secret where the version is added to. 
-     * @return SecretName Name of a Secret where the version is added to.
+    * <p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
+    */
+    @SerializedName("VersionStage")
+    @Expose
+    private String VersionStage;
+
+    /**
+     * Get <p>Specifies the name of the secret to which a version is to be added.</p> 
+     * @return SecretName <p>Specifies the name of the secret to which a version is to be added.</p>
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of a Secret where the version is added to.
-     * @param SecretName Name of a Secret where the version is added to.
+     * Set <p>Specifies the name of the secret to which a version is to be added.</p>
+     * @param SecretName <p>Specifies the name of the secret to which a version is to be added.</p>
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit. 
-     * @return VersionId ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
+     * Get <p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p> 
+     * @return VersionId <p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
      */
     public String getVersionId() {
         return this.VersionId;
     }
 
     /**
-     * Set ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
-     * @param VersionId ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
+     * Set <p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
+     * @param VersionId <p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
      */
     public void setVersionId(String VersionId) {
         this.VersionId = VersionId;
     }
 
     /**
-     * Get Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set. 
-     * @return SecretBinary Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
+     * Get <p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p> 
+     * @return SecretBinary <p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
      */
     public String getSecretBinary() {
         return this.SecretBinary;
     }
 
     /**
-     * Set Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
-     * @param SecretBinary Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
+     * Set <p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
+     * @param SecretBinary <p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
      */
     public void setSecretBinary(String SecretBinary) {
         this.SecretBinary = SecretBinary;
     }
 
     /**
-     * Get Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set. 
-     * @return SecretString Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
+     * Get <p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p> 
+     * @return SecretString <p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
      */
     public String getSecretString() {
         return this.SecretString;
     }
 
     /**
-     * Set Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
-     * @param SecretString Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
+     * Set <p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
+     * @param SecretString <p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
      */
     public void setSecretString(String SecretString) {
         this.SecretString = SecretString;
+    }
+
+    /**
+     * Get <p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p> 
+     * @return VersionStage <p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
+     */
+    public String getVersionStage() {
+        return this.VersionStage;
+    }
+
+    /**
+     * Set <p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
+     * @param VersionStage <p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
+     */
+    public void setVersionStage(String VersionStage) {
+        this.VersionStage = VersionStage;
     }
 
     public PutSecretValueRequest() {
@@ -140,6 +158,9 @@ Either `SecretBinary` or `SecretString` must be set.
         if (source.SecretString != null) {
             this.SecretString = new String(source.SecretString);
         }
+        if (source.VersionStage != null) {
+            this.VersionStage = new String(source.VersionStage);
+        }
     }
 
 
@@ -151,6 +172,7 @@ Either `SecretBinary` or `SecretString` must be set.
         this.setParamSimple(map, prefix + "VersionId", this.VersionId);
         this.setParamSimple(map, prefix + "SecretBinary", this.SecretBinary);
         this.setParamSimple(map, prefix + "SecretString", this.SecretString);
+        this.setParamSimple(map, prefix + "VersionStage", this.VersionStage);
 
     }
 }

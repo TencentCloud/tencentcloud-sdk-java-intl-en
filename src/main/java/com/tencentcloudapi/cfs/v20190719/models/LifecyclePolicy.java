@@ -24,130 +24,115 @@ import java.util.HashMap;
 public class LifecyclePolicy extends AbstractModel {
 
     /**
-    * <P>The time when the lifecycle management policy was created</p>.
+    * <p>Time when the lifecycle management policy was created.</p>
     */
     @SerializedName("CreateTime")
     @Expose
     private String CreateTime;
 
     /**
-    * <p>Lifecycle management policy ID.</p>.
+    * <p>Lifecycle management policy ID.</p>
     */
     @SerializedName("LifecyclePolicyID")
     @Expose
     private String LifecyclePolicyID;
 
     /**
-    * <P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+    * <p>Lifecycle management policy name.</p>
     */
     @SerializedName("LifecyclePolicyName")
     @Expose
     private String LifecyclePolicyName;
 
     /**
-    * <P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+    * <p>List of management rules associated with the lifecycle management policy.</p>
     */
     @SerializedName("LifecycleRules")
     @Expose
     private LifecycleRule [] LifecycleRules;
 
     /**
-    * <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+    * <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
     */
     @SerializedName("Paths")
     @Expose
     private PathInfo [] Paths;
 
     /**
-     * Get <P>The time when the lifecycle management policy was created</p>. 
-     * @return CreateTime <P>The time when the lifecycle management policy was created</p>.
+     * Get <p>Time when the lifecycle management policy was created.</p> 
+     * @return CreateTime <p>Time when the lifecycle management policy was created.</p>
      */
     public String getCreateTime() {
         return this.CreateTime;
     }
 
     /**
-     * Set <P>The time when the lifecycle management policy was created</p>.
-     * @param CreateTime <P>The time when the lifecycle management policy was created</p>.
+     * Set <p>Time when the lifecycle management policy was created.</p>
+     * @param CreateTime <p>Time when the lifecycle management policy was created.</p>
      */
     public void setCreateTime(String CreateTime) {
         this.CreateTime = CreateTime;
     }
 
     /**
-     * Get <p>Lifecycle management policy ID.</p>. 
-     * @return LifecyclePolicyID <p>Lifecycle management policy ID.</p>.
+     * Get <p>Lifecycle management policy ID.</p> 
+     * @return LifecyclePolicyID <p>Lifecycle management policy ID.</p>
      */
     public String getLifecyclePolicyID() {
         return this.LifecyclePolicyID;
     }
 
     /**
-     * Set <p>Lifecycle management policy ID.</p>.
-     * @param LifecyclePolicyID <p>Lifecycle management policy ID.</p>.
+     * Set <p>Lifecycle management policy ID.</p>
+     * @param LifecyclePolicyID <p>Lifecycle management policy ID.</p>
      */
     public void setLifecyclePolicyID(String LifecyclePolicyID) {
         this.LifecyclePolicyID = LifecyclePolicyID;
     }
 
     /**
-     * Get <P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return LifecyclePolicyName <P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Get <p>Lifecycle management policy name.</p> 
+     * @return LifecyclePolicyName <p>Lifecycle management policy name.</p>
      */
     public String getLifecyclePolicyName() {
         return this.LifecyclePolicyName;
     }
 
     /**
-     * Set <P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param LifecyclePolicyName <P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Set <p>Lifecycle management policy name.</p>
+     * @param LifecyclePolicyName <p>Lifecycle management policy name.</p>
      */
     public void setLifecyclePolicyName(String LifecyclePolicyName) {
         this.LifecyclePolicyName = LifecyclePolicyName;
     }
 
     /**
-     * Get <P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return LifecycleRules <P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Get <p>List of management rules associated with the lifecycle management policy.</p> 
+     * @return LifecycleRules <p>List of management rules associated with the lifecycle management policy.</p>
      */
     public LifecycleRule [] getLifecycleRules() {
         return this.LifecycleRules;
     }
 
     /**
-     * Set <P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param LifecycleRules <P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Set <p>List of management rules associated with the lifecycle management policy.</p>
+     * @param LifecycleRules <p>List of management rules associated with the lifecycle management policy.</p>
      */
     public void setLifecycleRules(LifecycleRule [] LifecycleRules) {
         this.LifecycleRules = LifecycleRules;
     }
 
     /**
-     * Get <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return Paths <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Get <p>List of absolute paths of directories associated with the lifecycle management policy.</p> 
+     * @return Paths <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
      */
     public PathInfo [] getPaths() {
         return this.Paths;
     }
 
     /**
-     * Set <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param Paths <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Set <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
+     * @param Paths <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
      */
     public void setPaths(PathInfo [] Paths) {
         this.Paths = Paths;

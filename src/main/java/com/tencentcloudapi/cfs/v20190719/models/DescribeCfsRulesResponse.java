@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeCfsRulesResponse extends AbstractModel {
 
     /**
-    * List of permission group rules
+    * Permission Group Rule List
     */
     @SerializedName("RuleList")
     @Expose
@@ -38,16 +38,16 @@ public class DescribeCfsRulesResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get List of permission group rules 
-     * @return RuleList List of permission group rules
+     * Get Permission Group Rule List 
+     * @return RuleList Permission Group Rule List
      */
     public PGroupRuleInfo [] getRuleList() {
         return this.RuleList;
     }
 
     /**
-     * Set List of permission group rules
-     * @param RuleList List of permission group rules
+     * Set Permission Group Rule List
+     * @param RuleList Permission Group Rule List
      */
     public void setRuleList(PGroupRuleInfo [] RuleList) {
         this.RuleList = RuleList;

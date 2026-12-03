@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DeleteCfsSnapshotResponse extends AbstractModel {
 
     /**
-    * File system ID
+    * File system ID.
     */
     @SerializedName("SnapshotId")
     @Expose
@@ -38,16 +38,16 @@ public class DeleteCfsSnapshotResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get File system ID 
-     * @return SnapshotId File system ID
+     * Get File system ID. 
+     * @return SnapshotId File system ID.
      */
     public String getSnapshotId() {
         return this.SnapshotId;
     }
 
     /**
-     * Set File system ID
-     * @param SnapshotId File system ID
+     * Set File system ID.
+     * @param SnapshotId File system ID.
      */
     public void setSnapshotId(String SnapshotId) {
         this.SnapshotId = SnapshotId;

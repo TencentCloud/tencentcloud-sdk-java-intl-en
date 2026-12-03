@@ -24,184 +24,184 @@ import java.util.HashMap;
 public class UpdateAutoSnapshotPolicyRequest extends AbstractModel {
 
     /**
-    * Unbound snapshot policy ID, which can be obtained by querying through the [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1) api.
+    * ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
     */
     @SerializedName("AutoSnapshotPolicyId")
     @Expose
     private String AutoSnapshotPolicyId;
 
     /**
-    * Snapshot policy name, no more than 64 characters.
+    * Snapshot policy name, up to 64 characters.
     */
     @SerializedName("PolicyName")
     @Expose
     private String PolicyName;
 
     /**
-    * Snapshot periodic backup, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+    * Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
     */
     @SerializedName("DayOfWeek")
     @Expose
     private String DayOfWeek;
 
     /**
-    * The hour of a day at which to regularly back up the snapshot
+    * Hour for scheduled snapshot backups
     */
     @SerializedName("Hour")
     @Expose
     private String Hour;
 
     /**
-    * Snapshot retention days.
+    * Snapshot retention period in days.
     */
     @SerializedName("AliveDays")
     @Expose
     private Long AliveDays;
 
     /**
-    * Whether the periodic snapshot function is activated; 1 indicates activate, 0 indicates inactive.
+    * Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
     */
     @SerializedName("IsActivated")
     @Expose
     private Long IsActivated;
 
     /**
-    * Scheduled snapshot creates a snapshot on the day of the month. this parameter is used in combination with DayOfWeek and IntervalDays. choose one of the three.
+    * Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
     */
     @SerializedName("DayOfMonth")
     @Expose
     private String DayOfMonth;
 
     /**
-    * Periodically execute snapshots at interval days. this parameter is used in combination with DayOfWeek and DayOfMonth. choose one of the three.
+    * Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
     */
     @SerializedName("IntervalDays")
     @Expose
     private Long IntervalDays;
 
     /**
-     * Get Unbound snapshot policy ID, which can be obtained by querying through the [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1) api. 
-     * @return AutoSnapshotPolicyId Unbound snapshot policy ID, which can be obtained by querying through the [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1) api.
+     * Get ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1). 
+     * @return AutoSnapshotPolicyId ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
      */
     public String getAutoSnapshotPolicyId() {
         return this.AutoSnapshotPolicyId;
     }
 
     /**
-     * Set Unbound snapshot policy ID, which can be obtained by querying through the [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1) api.
-     * @param AutoSnapshotPolicyId Unbound snapshot policy ID, which can be obtained by querying through the [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1) api.
+     * Set ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
+     * @param AutoSnapshotPolicyId ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
      */
     public void setAutoSnapshotPolicyId(String AutoSnapshotPolicyId) {
         this.AutoSnapshotPolicyId = AutoSnapshotPolicyId;
     }
 
     /**
-     * Get Snapshot policy name, no more than 64 characters. 
-     * @return PolicyName Snapshot policy name, no more than 64 characters.
+     * Get Snapshot policy name, up to 64 characters. 
+     * @return PolicyName Snapshot policy name, up to 64 characters.
      */
     public String getPolicyName() {
         return this.PolicyName;
     }
 
     /**
-     * Set Snapshot policy name, no more than 64 characters.
-     * @param PolicyName Snapshot policy name, no more than 64 characters.
+     * Set Snapshot policy name, up to 64 characters.
+     * @param PolicyName Snapshot policy name, up to 64 characters.
      */
     public void setPolicyName(String PolicyName) {
         this.PolicyName = PolicyName;
     }
 
     /**
-     * Get Snapshot periodic backup, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays. 
-     * @return DayOfWeek Snapshot periodic backup, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+     * Get Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays. 
+     * @return DayOfWeek Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
      */
     public String getDayOfWeek() {
         return this.DayOfWeek;
     }
 
     /**
-     * Set Snapshot periodic backup, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
-     * @param DayOfWeek Snapshot periodic backup, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+     * Set Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
+     * @param DayOfWeek Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
      */
     public void setDayOfWeek(String DayOfWeek) {
         this.DayOfWeek = DayOfWeek;
     }
 
     /**
-     * Get The hour of a day at which to regularly back up the snapshot 
-     * @return Hour The hour of a day at which to regularly back up the snapshot
+     * Get Hour for scheduled snapshot backups 
+     * @return Hour Hour for scheduled snapshot backups
      */
     public String getHour() {
         return this.Hour;
     }
 
     /**
-     * Set The hour of a day at which to regularly back up the snapshot
-     * @param Hour The hour of a day at which to regularly back up the snapshot
+     * Set Hour for scheduled snapshot backups
+     * @param Hour Hour for scheduled snapshot backups
      */
     public void setHour(String Hour) {
         this.Hour = Hour;
     }
 
     /**
-     * Get Snapshot retention days. 
-     * @return AliveDays Snapshot retention days.
+     * Get Snapshot retention period in days. 
+     * @return AliveDays Snapshot retention period in days.
      */
     public Long getAliveDays() {
         return this.AliveDays;
     }
 
     /**
-     * Set Snapshot retention days.
-     * @param AliveDays Snapshot retention days.
+     * Set Snapshot retention period in days.
+     * @param AliveDays Snapshot retention period in days.
      */
     public void setAliveDays(Long AliveDays) {
         this.AliveDays = AliveDays;
     }
 
     /**
-     * Get Whether the periodic snapshot function is activated; 1 indicates activate, 0 indicates inactive. 
-     * @return IsActivated Whether the periodic snapshot function is activated; 1 indicates activate, 0 indicates inactive.
+     * Get Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated. 
+     * @return IsActivated Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
      */
     public Long getIsActivated() {
         return this.IsActivated;
     }
 
     /**
-     * Set Whether the periodic snapshot function is activated; 1 indicates activate, 0 indicates inactive.
-     * @param IsActivated Whether the periodic snapshot function is activated; 1 indicates activate, 0 indicates inactive.
+     * Set Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
+     * @param IsActivated Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
      */
     public void setIsActivated(Long IsActivated) {
         this.IsActivated = IsActivated;
     }
 
     /**
-     * Get Scheduled snapshot creates a snapshot on the day of the month. this parameter is used in combination with DayOfWeek and IntervalDays. choose one of the three. 
-     * @return DayOfMonth Scheduled snapshot creates a snapshot on the day of the month. this parameter is used in combination with DayOfWeek and IntervalDays. choose one of the three.
+     * Get Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays. 
+     * @return DayOfMonth Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
      */
     public String getDayOfMonth() {
         return this.DayOfMonth;
     }
 
     /**
-     * Set Scheduled snapshot creates a snapshot on the day of the month. this parameter is used in combination with DayOfWeek and IntervalDays. choose one of the three.
-     * @param DayOfMonth Scheduled snapshot creates a snapshot on the day of the month. this parameter is used in combination with DayOfWeek and IntervalDays. choose one of the three.
+     * Set Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
+     * @param DayOfMonth Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
      */
     public void setDayOfMonth(String DayOfMonth) {
         this.DayOfMonth = DayOfMonth;
     }
 
     /**
-     * Get Periodically execute snapshots at interval days. this parameter is used in combination with DayOfWeek and DayOfMonth. choose one of the three. 
-     * @return IntervalDays Periodically execute snapshots at interval days. this parameter is used in combination with DayOfWeek and DayOfMonth. choose one of the three.
+     * Get Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth. 
+     * @return IntervalDays Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
      */
     public Long getIntervalDays() {
         return this.IntervalDays;
     }
 
     /**
-     * Set Periodically execute snapshots at interval days. this parameter is used in combination with DayOfWeek and DayOfMonth. choose one of the three.
-     * @param IntervalDays Periodically execute snapshots at interval days. this parameter is used in combination with DayOfWeek and DayOfMonth. choose one of the three.
+     * Set Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
+     * @param IntervalDays Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
      */
     public void setIntervalDays(Long IntervalDays) {
         this.IntervalDays = IntervalDays;

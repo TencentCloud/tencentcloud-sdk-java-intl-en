@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class UpdateDescriptionResponse extends AbstractModel {
 
     /**
-    * Name of the Secret.
+    * Secret name.
     */
     @SerializedName("SecretName")
     @Expose
@@ -38,16 +38,16 @@ public class UpdateDescriptionResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Name of the Secret. 
-     * @return SecretName Name of the Secret.
+     * Get Secret name. 
+     * @return SecretName Secret name.
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the Secret.
-     * @param SecretName Name of the Secret.
+     * Set Secret name.
+     * @param SecretName Secret name.
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;

@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class SnapshotStatistics extends AbstractModel {
 
     /**
-    * Region
+    * Region.
     */
     @SerializedName("Region")
     @Expose
     private String Region;
 
     /**
-    * Total number of snapshots
+    * Total Number of Snapshots
     */
     @SerializedName("SnapshotNumber")
     @Expose
     private Long SnapshotNumber;
 
     /**
-    * Total snapshot capacity in MiB.
+    * Total snapshot capacity, in MiB.
     */
     @SerializedName("SnapshotSize")
     @Expose
     private Long SnapshotSize;
 
     /**
-     * Get Region 
-     * @return Region Region
+     * Get Region. 
+     * @return Region Region.
      */
     public String getRegion() {
         return this.Region;
     }
 
     /**
-     * Set Region
-     * @param Region Region
+     * Set Region.
+     * @param Region Region.
      */
     public void setRegion(String Region) {
         this.Region = Region;
     }
 
     /**
-     * Get Total number of snapshots 
-     * @return SnapshotNumber Total number of snapshots
+     * Get Total Number of Snapshots 
+     * @return SnapshotNumber Total Number of Snapshots
      */
     public Long getSnapshotNumber() {
         return this.SnapshotNumber;
     }
 
     /**
-     * Set Total number of snapshots
-     * @param SnapshotNumber Total number of snapshots
+     * Set Total Number of Snapshots
+     * @param SnapshotNumber Total Number of Snapshots
      */
     public void setSnapshotNumber(Long SnapshotNumber) {
         this.SnapshotNumber = SnapshotNumber;
     }
 
     /**
-     * Get Total snapshot capacity in MiB. 
-     * @return SnapshotSize Total snapshot capacity in MiB.
+     * Get Total snapshot capacity, in MiB. 
+     * @return SnapshotSize Total snapshot capacity, in MiB.
      */
     public Long getSnapshotSize() {
         return this.SnapshotSize;
     }
 
     /**
-     * Set Total snapshot capacity in MiB.
-     * @param SnapshotSize Total snapshot capacity in MiB.
+     * Set Total snapshot capacity, in MiB.
+     * @param SnapshotSize Total snapshot capacity, in MiB.
      */
     public void setSnapshotSize(Long SnapshotSize) {
         this.SnapshotSize = SnapshotSize;

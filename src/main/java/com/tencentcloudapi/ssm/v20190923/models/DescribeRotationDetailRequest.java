@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class DescribeRotationDetailRequest extends AbstractModel {
 
     /**
-    * Specifies the name of the credential for which to get the credential rotation details.
+    * Specifies the name of the credential whose rotation details are to be obtained.
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-     * Get Specifies the name of the credential for which to get the credential rotation details. 
-     * @return SecretName Specifies the name of the credential for which to get the credential rotation details.
+     * Get Specifies the name of the credential whose rotation details are to be obtained. 
+     * @return SecretName Specifies the name of the credential whose rotation details are to be obtained.
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Specifies the name of the credential for which to get the credential rotation details.
-     * @param SecretName Specifies the name of the credential for which to get the credential rotation details.
+     * Set Specifies the name of the credential whose rotation details are to be obtained.
+     * @param SecretName Specifies the name of the credential whose rotation details are to be obtained.
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;

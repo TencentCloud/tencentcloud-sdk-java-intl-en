@@ -24,358 +24,371 @@ import java.util.HashMap;
 public class SnapshotInfo extends AbstractModel {
 
     /**
-    * <P>Snapshot creation time</p>.
+    * <p>Snapshot creation time.</p>
     */
     @SerializedName("CreationTime")
     @Expose
     private String CreationTime;
 
     /**
-    * <P>Snapshot name</p>.
+    * <p>Snapshot name.</p>
     */
     @SerializedName("SnapshotName")
     @Expose
     private String SnapshotName;
 
     /**
-    * <p>Snapshot ID.</p>.
+    * <p>Snapshot ID.</p>
     */
     @SerializedName("SnapshotId")
     @Expose
     private String SnapshotId;
 
     /**
-    * <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
+    * <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
     */
     @SerializedName("Status")
     @Expose
     private String Status;
 
     /**
-    * <P>Region name</p>.
+    * <p>Region name.</p>
     */
     @SerializedName("RegionName")
     @Expose
     private String RegionName;
 
     /**
-    * <p>File system ID</p>.
+    * <p>File system ID</p>
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * <p>Snapshot size</p><p>unit: MiB</p>.
+    * <p>Snapshot size</p><p>Unit: MiB</p>
     */
     @SerializedName("Size")
     @Expose
     private Long Size;
 
     /**
-    * <P>Retention duration days</p>.
+    * <p>Retention period in days</p>
     */
     @SerializedName("AliveDay")
     @Expose
     private Long AliveDay;
 
     /**
-    * <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
+    * <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
     */
     @SerializedName("Percent")
     @Expose
     private Long Percent;
 
     /**
-    * <p>Account ID.</p>.
+    * <p>Account ID</p>
     */
     @SerializedName("AppId")
     @Expose
     private Long AppId;
 
     /**
-    * <P>Snapshot deletion time</p>.
+    * <p>Snapshot deletion time.</p>
     */
     @SerializedName("DeleteTime")
     @Expose
     private String DeleteTime;
 
     /**
-    * <P>File system name</p>.
+    * <p>File system name</p>
     */
     @SerializedName("FsName")
     @Expose
     private String FsName;
 
     /**
-    * <P>Snapshot tag.</p>.
+    * <p>Snapshot tag</p>
     */
     @SerializedName("Tags")
     @Expose
     private TagInfo [] Tags;
 
     /**
-    * <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+    * <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
     */
     @SerializedName("SnapshotType")
     @Expose
     private String SnapshotType;
 
     /**
-    * <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+    * <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
     */
     @SerializedName("SnapshotTime")
     @Expose
     private String SnapshotTime;
 
     /**
-     * Get <P>Snapshot creation time</p>. 
-     * @return CreationTime <P>Snapshot creation time</p>.
+    * <p>Snapshot completion time.</p>
+    */
+    @SerializedName("FinishTime")
+    @Expose
+    private String FinishTime;
+
+    /**
+     * Get <p>Snapshot creation time.</p> 
+     * @return CreationTime <p>Snapshot creation time.</p>
      */
     public String getCreationTime() {
         return this.CreationTime;
     }
 
     /**
-     * Set <P>Snapshot creation time</p>.
-     * @param CreationTime <P>Snapshot creation time</p>.
+     * Set <p>Snapshot creation time.</p>
+     * @param CreationTime <p>Snapshot creation time.</p>
      */
     public void setCreationTime(String CreationTime) {
         this.CreationTime = CreationTime;
     }
 
     /**
-     * Get <P>Snapshot name</p>. 
-     * @return SnapshotName <P>Snapshot name</p>.
+     * Get <p>Snapshot name.</p> 
+     * @return SnapshotName <p>Snapshot name.</p>
      */
     public String getSnapshotName() {
         return this.SnapshotName;
     }
 
     /**
-     * Set <P>Snapshot name</p>.
-     * @param SnapshotName <P>Snapshot name</p>.
+     * Set <p>Snapshot name.</p>
+     * @param SnapshotName <p>Snapshot name.</p>
      */
     public void setSnapshotName(String SnapshotName) {
         this.SnapshotName = SnapshotName;
     }
 
     /**
-     * Get <p>Snapshot ID.</p>. 
-     * @return SnapshotId <p>Snapshot ID.</p>.
+     * Get <p>Snapshot ID.</p> 
+     * @return SnapshotId <p>Snapshot ID.</p>
      */
     public String getSnapshotId() {
         return this.SnapshotId;
     }
 
     /**
-     * Set <p>Snapshot ID.</p>.
-     * @param SnapshotId <p>Snapshot ID.</p>.
+     * Set <p>Snapshot ID.</p>
+     * @param SnapshotId <p>Snapshot ID.</p>
      */
     public void setSnapshotId(String SnapshotId) {
         this.SnapshotId = SnapshotId;
     }
 
     /**
-     * Get <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>. 
-     * @return Status <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
+     * Get <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p> 
+     * @return Status <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
-     * @param Status <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
+     * Set <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
+     * @param Status <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
      */
     public void setStatus(String Status) {
         this.Status = Status;
     }
 
     /**
-     * Get <P>Region name</p>. 
-     * @return RegionName <P>Region name</p>.
+     * Get <p>Region name.</p> 
+     * @return RegionName <p>Region name.</p>
      */
     public String getRegionName() {
         return this.RegionName;
     }
 
     /**
-     * Set <P>Region name</p>.
-     * @param RegionName <P>Region name</p>.
+     * Set <p>Region name.</p>
+     * @param RegionName <p>Region name.</p>
      */
     public void setRegionName(String RegionName) {
         this.RegionName = RegionName;
     }
 
     /**
-     * Get <p>File system ID</p>. 
-     * @return FileSystemId <p>File system ID</p>.
+     * Get <p>File system ID</p> 
+     * @return FileSystemId <p>File system ID</p>
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set <p>File system ID</p>.
-     * @param FileSystemId <p>File system ID</p>.
+     * Set <p>File system ID</p>
+     * @param FileSystemId <p>File system ID</p>
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get <p>Snapshot size</p><p>unit: MiB</p>. 
-     * @return Size <p>Snapshot size</p><p>unit: MiB</p>.
+     * Get <p>Snapshot size</p><p>Unit: MiB</p> 
+     * @return Size <p>Snapshot size</p><p>Unit: MiB</p>
      */
     public Long getSize() {
         return this.Size;
     }
 
     /**
-     * Set <p>Snapshot size</p><p>unit: MiB</p>.
-     * @param Size <p>Snapshot size</p><p>unit: MiB</p>.
+     * Set <p>Snapshot size</p><p>Unit: MiB</p>
+     * @param Size <p>Snapshot size</p><p>Unit: MiB</p>
      */
     public void setSize(Long Size) {
         this.Size = Size;
     }
 
     /**
-     * Get <P>Retention duration days</p>. 
-     * @return AliveDay <P>Retention duration days</p>.
+     * Get <p>Retention period in days</p> 
+     * @return AliveDay <p>Retention period in days</p>
      */
     public Long getAliveDay() {
         return this.AliveDay;
     }
 
     /**
-     * Set <P>Retention duration days</p>.
-     * @param AliveDay <P>Retention duration days</p>.
+     * Set <p>Retention period in days</p>
+     * @param AliveDay <p>Retention period in days</p>
      */
     public void setAliveDay(Long AliveDay) {
         this.AliveDay = AliveDay;
     }
 
     /**
-     * Get <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>. 
-     * @return Percent <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
+     * Get <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p> 
+     * @return Percent <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
      */
     public Long getPercent() {
         return this.Percent;
     }
 
     /**
-     * Set <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
-     * @param Percent <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
+     * Set <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
+     * @param Percent <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
      */
     public void setPercent(Long Percent) {
         this.Percent = Percent;
     }
 
     /**
-     * Get <p>Account ID.</p>. 
-     * @return AppId <p>Account ID.</p>.
+     * Get <p>Account ID</p> 
+     * @return AppId <p>Account ID</p>
      */
     public Long getAppId() {
         return this.AppId;
     }
 
     /**
-     * Set <p>Account ID.</p>.
-     * @param AppId <p>Account ID.</p>.
+     * Set <p>Account ID</p>
+     * @param AppId <p>Account ID</p>
      */
     public void setAppId(Long AppId) {
         this.AppId = AppId;
     }
 
     /**
-     * Get <P>Snapshot deletion time</p>. 
-     * @return DeleteTime <P>Snapshot deletion time</p>.
+     * Get <p>Snapshot deletion time.</p> 
+     * @return DeleteTime <p>Snapshot deletion time.</p>
      */
     public String getDeleteTime() {
         return this.DeleteTime;
     }
 
     /**
-     * Set <P>Snapshot deletion time</p>.
-     * @param DeleteTime <P>Snapshot deletion time</p>.
+     * Set <p>Snapshot deletion time.</p>
+     * @param DeleteTime <p>Snapshot deletion time.</p>
      */
     public void setDeleteTime(String DeleteTime) {
         this.DeleteTime = DeleteTime;
     }
 
     /**
-     * Get <P>File system name</p>. 
-     * @return FsName <P>File system name</p>.
+     * Get <p>File system name</p> 
+     * @return FsName <p>File system name</p>
      */
     public String getFsName() {
         return this.FsName;
     }
 
     /**
-     * Set <P>File system name</p>.
-     * @param FsName <P>File system name</p>.
+     * Set <p>File system name</p>
+     * @param FsName <p>File system name</p>
      */
     public void setFsName(String FsName) {
         this.FsName = FsName;
     }
 
     /**
-     * Get <P>Snapshot tag.</p>. 
-     * @return Tags <P>Snapshot tag.</p>.
+     * Get <p>Snapshot tag</p> 
+     * @return Tags <p>Snapshot tag</p>
      */
     public TagInfo [] getTags() {
         return this.Tags;
     }
 
     /**
-     * Set <P>Snapshot tag.</p>.
-     * @param Tags <P>Snapshot tag.</p>.
+     * Set <p>Snapshot tag</p>
+     * @param Tags <p>Snapshot tag</p>
      */
     public void setTags(TagInfo [] Tags) {
         this.Tags = Tags;
     }
 
     /**
-     * Get <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return SnapshotType <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Get <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p> 
+     * @return SnapshotType <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
      */
     public String getSnapshotType() {
         return this.SnapshotType;
     }
 
     /**
-     * Set <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param SnapshotType <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Set <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
+     * @param SnapshotType <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
      */
     public void setSnapshotType(String SnapshotType) {
         this.SnapshotType = SnapshotType;
     }
 
     /**
-     * Get <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return SnapshotTime <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Get <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p> 
+     * @return SnapshotTime <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
      */
     public String getSnapshotTime() {
         return this.SnapshotTime;
     }
 
     /**
-     * Set <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param SnapshotTime <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Set <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
+     * @param SnapshotTime <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
      */
     public void setSnapshotTime(String SnapshotTime) {
         this.SnapshotTime = SnapshotTime;
+    }
+
+    /**
+     * Get <p>Snapshot completion time.</p> 
+     * @return FinishTime <p>Snapshot completion time.</p>
+     */
+    public String getFinishTime() {
+        return this.FinishTime;
+    }
+
+    /**
+     * Set <p>Snapshot completion time.</p>
+     * @param FinishTime <p>Snapshot completion time.</p>
+     */
+    public void setFinishTime(String FinishTime) {
+        this.FinishTime = FinishTime;
     }
 
     public SnapshotInfo() {
@@ -434,6 +447,9 @@ Note: This field may return null, indicating that no valid values can be obtaine
         if (source.SnapshotTime != null) {
             this.SnapshotTime = new String(source.SnapshotTime);
         }
+        if (source.FinishTime != null) {
+            this.FinishTime = new String(source.FinishTime);
+        }
     }
 
 
@@ -456,6 +472,7 @@ Note: This field may return null, indicating that no valid values can be obtaine
         this.setParamArrayObj(map, prefix + "Tags.", this.Tags);
         this.setParamSimple(map, prefix + "SnapshotType", this.SnapshotType);
         this.setParamSimple(map, prefix + "SnapshotTime", this.SnapshotTime);
+        this.setParamSimple(map, prefix + "FinishTime", this.FinishTime);
 
     }
 }

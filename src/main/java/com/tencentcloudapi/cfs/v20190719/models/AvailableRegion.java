@@ -24,115 +24,115 @@ import java.util.HashMap;
 public class AvailableRegion extends AbstractModel {
 
     /**
-    * Region name, such as "ap-beijing"
+    * Zone name, for example, ap-beijing
     */
     @SerializedName("Region")
     @Expose
     private String Region;
 
     /**
-    * Region name, such as "bj"
+    * Zone name, for example, bj
     */
     @SerializedName("RegionName")
     @Expose
     private String RegionName;
 
     /**
-    * Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
+    * Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
     */
     @SerializedName("RegionStatus")
     @Expose
     private String RegionStatus;
 
     /**
-    * Array of AZs
+    * Availability Zone Array
     */
     @SerializedName("Zones")
     @Expose
     private AvailableZone [] Zones;
 
     /**
-    * Region name, such as "Guangzhou"
+    * Zone name (Chinese), for example, Guangzhou
     */
     @SerializedName("RegionCnName")
     @Expose
     private String RegionCnName;
 
     /**
-     * Get Region name, such as "ap-beijing" 
-     * @return Region Region name, such as "ap-beijing"
+     * Get Zone name, for example, ap-beijing 
+     * @return Region Zone name, for example, ap-beijing
      */
     public String getRegion() {
         return this.Region;
     }
 
     /**
-     * Set Region name, such as "ap-beijing"
-     * @param Region Region name, such as "ap-beijing"
+     * Set Zone name, for example, ap-beijing
+     * @param Region Zone name, for example, ap-beijing
      */
     public void setRegion(String Region) {
         this.Region = Region;
     }
 
     /**
-     * Get Region name, such as "bj" 
-     * @return RegionName Region name, such as "bj"
+     * Get Zone name, for example, bj 
+     * @return RegionName Zone name, for example, bj
      */
     public String getRegionName() {
         return this.RegionName;
     }
 
     /**
-     * Set Region name, such as "bj"
-     * @param RegionName Region name, such as "bj"
+     * Set Zone name, for example, bj
+     * @param RegionName Zone name, for example, bj
      */
     public void setRegionName(String RegionName) {
         this.RegionName = RegionName;
     }
 
     /**
-     * Get Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE` 
-     * @return RegionStatus Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
+     * Get Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable. 
+     * @return RegionStatus Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
      */
     public String getRegionStatus() {
         return this.RegionStatus;
     }
 
     /**
-     * Set Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
-     * @param RegionStatus Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
+     * Set Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
+     * @param RegionStatus Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
      */
     public void setRegionStatus(String RegionStatus) {
         this.RegionStatus = RegionStatus;
     }
 
     /**
-     * Get Array of AZs 
-     * @return Zones Array of AZs
+     * Get Availability Zone Array 
+     * @return Zones Availability Zone Array
      */
     public AvailableZone [] getZones() {
         return this.Zones;
     }
 
     /**
-     * Set Array of AZs
-     * @param Zones Array of AZs
+     * Set Availability Zone Array
+     * @param Zones Availability Zone Array
      */
     public void setZones(AvailableZone [] Zones) {
         this.Zones = Zones;
     }
 
     /**
-     * Get Region name, such as "Guangzhou" 
-     * @return RegionCnName Region name, such as "Guangzhou"
+     * Get Zone name (Chinese), for example, Guangzhou 
+     * @return RegionCnName Zone name (Chinese), for example, Guangzhou
      */
     public String getRegionCnName() {
         return this.RegionCnName;
     }
 
     /**
-     * Set Region name, such as "Guangzhou"
-     * @param RegionCnName Region name, such as "Guangzhou"
+     * Set Zone name (Chinese), for example, Guangzhou
+     * @param RegionCnName Zone name (Chinese), for example, Guangzhou
      */
     public void setRegionCnName(String RegionCnName) {
         this.RegionCnName = RegionCnName;

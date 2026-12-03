@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class CreateCfsSnapshotRequest extends AbstractModel {
 
     /**
-    * File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+    * File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
     */
     @SerializedName("FileSystemId")
     @Expose
     private String FileSystemId;
 
     /**
-    * Snapshot name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
+    * Snapshot name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
     */
     @SerializedName("SnapshotName")
     @Expose
@@ -45,32 +45,32 @@ public class CreateCfsSnapshotRequest extends AbstractModel {
     private TagInfo [] ResourceTags;
 
     /**
-     * Get File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1). 
-     * @return FileSystemId File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * Get File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1). 
+     * @return FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public String getFileSystemId() {
         return this.FileSystemId;
     }
 
     /**
-     * Set File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
-     * @param FileSystemId File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * Set File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+     * @param FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
      */
     public void setFileSystemId(String FileSystemId) {
         this.FileSystemId = FileSystemId;
     }
 
     /**
-     * Get Snapshot name, supports no more than 64 characters in length, supports chinese, numbers, _, and -. 
-     * @return SnapshotName Snapshot name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
+     * Get Snapshot name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-). 
+     * @return SnapshotName Snapshot name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
      */
     public String getSnapshotName() {
         return this.SnapshotName;
     }
 
     /**
-     * Set Snapshot name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
-     * @param SnapshotName Snapshot name, supports no more than 64 characters in length, supports chinese, numbers, _, and -.
+     * Set Snapshot name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
+     * @param SnapshotName Snapshot name. It supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
      */
     public void setSnapshotName(String SnapshotName) {
         this.SnapshotName = SnapshotName;

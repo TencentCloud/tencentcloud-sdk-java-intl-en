@@ -24,87 +24,95 @@ import java.util.HashMap;
 public class DeleteSecretRequest extends AbstractModel {
 
     /**
-    * Name of the Secret to be deleted.
+    * <p>Specifies the name of the credential to delete.</p>
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * Scheduled deletion time (in days), indicating the number of retention days for the secret. Value range: 0-30. If it is `0`, the secret is deleted immediately.
-For an SSH key secret, this field can only be `0`.
+    * <p>Specifies the scheduled deletion date, in days. 0 (default) indicates immediate deletion, and 1-30 indicates the number of days to retain before permanent deletion.<br>When the credential type is SSH key pair credential, this field can only be set to 0.</p>
     */
     @SerializedName("RecoveryWindowInDays")
     @Expose
     private Long RecoveryWindowInDays;
 
     /**
-    * Specifies whether to delete the SSH key from both the secret and the SSH key list in the CVM console. This field is only valid for SSH key secrets. Valid values:
-`True`: deletes SSH key from both the secret and SSH key list in the CVM console. Note that the deletion will fail if the SSH key is already bound to a CVM instance.
-`False`: only deletes the SSH key information in the secret.
+    * <p>This field is valid when the credential type is SSH key pair credential. Valid values:<br>True -- Cleans up not only the SSH key information stored in this credential, but also the SSH key pair on the CVM side. Note that if the SSH key is bound to a CVM instance at this time, the cleanup will fail.<br>False -- Cleans up only the SSH key information stored in this credential, and does not clean up on the CVM side.</p>
     */
     @SerializedName("CleanSSHKey")
     @Expose
     private Boolean CleanSSHKey;
 
     /**
-     * Get Name of the Secret to be deleted. 
-     * @return SecretName Name of the Secret to be deleted.
+    * <p>Deletion mode</p><p>Valid values:</p><ul><li>0: Deletes only the credential.</li><li>1: Deletes both the credential and the account.</li></ul>
+    */
+    @SerializedName("DeleteMode")
+    @Expose
+    private Long DeleteMode;
+
+    /**
+     * Get <p>Specifies the name of the credential to delete.</p> 
+     * @return SecretName <p>Specifies the name of the credential to delete.</p>
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the Secret to be deleted.
-     * @param SecretName Name of the Secret to be deleted.
+     * Set <p>Specifies the name of the credential to delete.</p>
+     * @param SecretName <p>Specifies the name of the credential to delete.</p>
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get Scheduled deletion time (in days), indicating the number of retention days for the secret. Value range: 0-30. If it is `0`, the secret is deleted immediately.
-For an SSH key secret, this field can only be `0`. 
-     * @return RecoveryWindowInDays Scheduled deletion time (in days), indicating the number of retention days for the secret. Value range: 0-30. If it is `0`, the secret is deleted immediately.
-For an SSH key secret, this field can only be `0`.
+     * Get <p>Specifies the scheduled deletion date, in days. 0 (default) indicates immediate deletion, and 1-30 indicates the number of days to retain before permanent deletion.<br>When the credential type is SSH key pair credential, this field can only be set to 0.</p> 
+     * @return RecoveryWindowInDays <p>Specifies the scheduled deletion date, in days. 0 (default) indicates immediate deletion, and 1-30 indicates the number of days to retain before permanent deletion.<br>When the credential type is SSH key pair credential, this field can only be set to 0.</p>
      */
     public Long getRecoveryWindowInDays() {
         return this.RecoveryWindowInDays;
     }
 
     /**
-     * Set Scheduled deletion time (in days), indicating the number of retention days for the secret. Value range: 0-30. If it is `0`, the secret is deleted immediately.
-For an SSH key secret, this field can only be `0`.
-     * @param RecoveryWindowInDays Scheduled deletion time (in days), indicating the number of retention days for the secret. Value range: 0-30. If it is `0`, the secret is deleted immediately.
-For an SSH key secret, this field can only be `0`.
+     * Set <p>Specifies the scheduled deletion date, in days. 0 (default) indicates immediate deletion, and 1-30 indicates the number of days to retain before permanent deletion.<br>When the credential type is SSH key pair credential, this field can only be set to 0.</p>
+     * @param RecoveryWindowInDays <p>Specifies the scheduled deletion date, in days. 0 (default) indicates immediate deletion, and 1-30 indicates the number of days to retain before permanent deletion.<br>When the credential type is SSH key pair credential, this field can only be set to 0.</p>
      */
     public void setRecoveryWindowInDays(Long RecoveryWindowInDays) {
         this.RecoveryWindowInDays = RecoveryWindowInDays;
     }
 
     /**
-     * Get Specifies whether to delete the SSH key from both the secret and the SSH key list in the CVM console. This field is only valid for SSH key secrets. Valid values:
-`True`: deletes SSH key from both the secret and SSH key list in the CVM console. Note that the deletion will fail if the SSH key is already bound to a CVM instance.
-`False`: only deletes the SSH key information in the secret. 
-     * @return CleanSSHKey Specifies whether to delete the SSH key from both the secret and the SSH key list in the CVM console. This field is only valid for SSH key secrets. Valid values:
-`True`: deletes SSH key from both the secret and SSH key list in the CVM console. Note that the deletion will fail if the SSH key is already bound to a CVM instance.
-`False`: only deletes the SSH key information in the secret.
+     * Get <p>This field is valid when the credential type is SSH key pair credential. Valid values:<br>True -- Cleans up not only the SSH key information stored in this credential, but also the SSH key pair on the CVM side. Note that if the SSH key is bound to a CVM instance at this time, the cleanup will fail.<br>False -- Cleans up only the SSH key information stored in this credential, and does not clean up on the CVM side.</p> 
+     * @return CleanSSHKey <p>This field is valid when the credential type is SSH key pair credential. Valid values:<br>True -- Cleans up not only the SSH key information stored in this credential, but also the SSH key pair on the CVM side. Note that if the SSH key is bound to a CVM instance at this time, the cleanup will fail.<br>False -- Cleans up only the SSH key information stored in this credential, and does not clean up on the CVM side.</p>
      */
     public Boolean getCleanSSHKey() {
         return this.CleanSSHKey;
     }
 
     /**
-     * Set Specifies whether to delete the SSH key from both the secret and the SSH key list in the CVM console. This field is only valid for SSH key secrets. Valid values:
-`True`: deletes SSH key from both the secret and SSH key list in the CVM console. Note that the deletion will fail if the SSH key is already bound to a CVM instance.
-`False`: only deletes the SSH key information in the secret.
-     * @param CleanSSHKey Specifies whether to delete the SSH key from both the secret and the SSH key list in the CVM console. This field is only valid for SSH key secrets. Valid values:
-`True`: deletes SSH key from both the secret and SSH key list in the CVM console. Note that the deletion will fail if the SSH key is already bound to a CVM instance.
-`False`: only deletes the SSH key information in the secret.
+     * Set <p>This field is valid when the credential type is SSH key pair credential. Valid values:<br>True -- Cleans up not only the SSH key information stored in this credential, but also the SSH key pair on the CVM side. Note that if the SSH key is bound to a CVM instance at this time, the cleanup will fail.<br>False -- Cleans up only the SSH key information stored in this credential, and does not clean up on the CVM side.</p>
+     * @param CleanSSHKey <p>This field is valid when the credential type is SSH key pair credential. Valid values:<br>True -- Cleans up not only the SSH key information stored in this credential, but also the SSH key pair on the CVM side. Note that if the SSH key is bound to a CVM instance at this time, the cleanup will fail.<br>False -- Cleans up only the SSH key information stored in this credential, and does not clean up on the CVM side.</p>
      */
     public void setCleanSSHKey(Boolean CleanSSHKey) {
         this.CleanSSHKey = CleanSSHKey;
+    }
+
+    /**
+     * Get <p>Deletion mode</p><p>Valid values:</p><ul><li>0: Deletes only the credential.</li><li>1: Deletes both the credential and the account.</li></ul> 
+     * @return DeleteMode <p>Deletion mode</p><p>Valid values:</p><ul><li>0: Deletes only the credential.</li><li>1: Deletes both the credential and the account.</li></ul>
+     */
+    public Long getDeleteMode() {
+        return this.DeleteMode;
+    }
+
+    /**
+     * Set <p>Deletion mode</p><p>Valid values:</p><ul><li>0: Deletes only the credential.</li><li>1: Deletes both the credential and the account.</li></ul>
+     * @param DeleteMode <p>Deletion mode</p><p>Valid values:</p><ul><li>0: Deletes only the credential.</li><li>1: Deletes both the credential and the account.</li></ul>
+     */
+    public void setDeleteMode(Long DeleteMode) {
+        this.DeleteMode = DeleteMode;
     }
 
     public DeleteSecretRequest() {
@@ -124,6 +132,9 @@ For an SSH key secret, this field can only be `0`.
         if (source.CleanSSHKey != null) {
             this.CleanSSHKey = new Boolean(source.CleanSSHKey);
         }
+        if (source.DeleteMode != null) {
+            this.DeleteMode = new Long(source.DeleteMode);
+        }
     }
 
 
@@ -134,6 +145,7 @@ For an SSH key secret, this field can only be `0`.
         this.setParamSimple(map, prefix + "SecretName", this.SecretName);
         this.setParamSimple(map, prefix + "RecoveryWindowInDays", this.RecoveryWindowInDays);
         this.setParamSimple(map, prefix + "CleanSSHKey", this.CleanSSHKey);
+        this.setParamSimple(map, prefix + "DeleteMode", this.DeleteMode);
 
     }
 }

@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class UpdateSecretResponse extends AbstractModel {
 
     /**
-    * Name of the Secret.
+    * <p>Credential name.</p>
     */
     @SerializedName("SecretName")
     @Expose
     private String SecretName;
 
     /**
-    * Version ID of the Secret.
+    * <p>Credential version number.</p>
     */
     @SerializedName("VersionId")
     @Expose
@@ -45,32 +45,32 @@ public class UpdateSecretResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Name of the Secret. 
-     * @return SecretName Name of the Secret.
+     * Get <p>Credential name.</p> 
+     * @return SecretName <p>Credential name.</p>
      */
     public String getSecretName() {
         return this.SecretName;
     }
 
     /**
-     * Set Name of the Secret.
-     * @param SecretName Name of the Secret.
+     * Set <p>Credential name.</p>
+     * @param SecretName <p>Credential name.</p>
      */
     public void setSecretName(String SecretName) {
         this.SecretName = SecretName;
     }
 
     /**
-     * Get Version ID of the Secret. 
-     * @return VersionId Version ID of the Secret.
+     * Get <p>Credential version number.</p> 
+     * @return VersionId <p>Credential version number.</p>
      */
     public String getVersionId() {
         return this.VersionId;
     }
 
     /**
-     * Set Version ID of the Secret.
-     * @param VersionId Version ID of the Secret.
+     * Set <p>Credential version number.</p>
+     * @param VersionId <p>Credential version number.</p>
      */
     public void setVersionId(String VersionId) {
         this.VersionId = VersionId;

@@ -24,161 +24,161 @@ import java.util.HashMap;
 public class CreateAutoSnapshotPolicyRequest extends AbstractModel {
 
     /**
-    * Snapshot repeat time point. value range: 0-23 hr.
+    * Snapshot repeat time point, 0-23, in hours.
     */
     @SerializedName("Hour")
     @Expose
     private String Hour;
 
     /**
-    * Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
+    * Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
     */
     @SerializedName("PolicyName")
     @Expose
     private String PolicyName;
 
     /**
-    * Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+    * Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
     */
     @SerializedName("DayOfWeek")
     @Expose
     private String DayOfWeek;
 
     /**
-    * Specifies the snapshot retention duration in days. the default value is 0 (permanent).
+    * Snapshot retention period in days. Default value: 0, which indicates permanent retention.
     */
     @SerializedName("AliveDays")
     @Expose
     private Long AliveDays;
 
     /**
-    * Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
+    * Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
     */
     @SerializedName("DayOfMonth")
     @Expose
     private String DayOfMonth;
 
     /**
-    * Interval days. choose one of the three with DayOfWeek and DayOfMonth.
+    * Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
     */
     @SerializedName("IntervalDays")
     @Expose
     private Long IntervalDays;
 
     /**
-    * Snapshot policy tag.
+    * Snapshot policy tag
     */
     @SerializedName("ResourceTags")
     @Expose
     private TagInfo [] ResourceTags;
 
     /**
-     * Get Snapshot repeat time point. value range: 0-23 hr. 
-     * @return Hour Snapshot repeat time point. value range: 0-23 hr.
+     * Get Snapshot repeat time point, 0-23, in hours. 
+     * @return Hour Snapshot repeat time point, 0-23, in hours.
      */
     public String getHour() {
         return this.Hour;
     }
 
     /**
-     * Set Snapshot repeat time point. value range: 0-23 hr.
-     * @param Hour Snapshot repeat time point. value range: 0-23 hr.
+     * Set Snapshot repeat time point, 0-23, in hours.
+     * @param Hour Snapshot repeat time point, 0-23, in hours.
      */
     public void setHour(String Hour) {
         this.Hour = Hour;
     }
 
     /**
-     * Get Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -. 
-     * @return PolicyName Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
+     * Get Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-). 
+     * @return PolicyName Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
      */
     public String getPolicyName() {
         return this.PolicyName;
     }
 
     /**
-     * Set Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
-     * @param PolicyName Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
+     * Set Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
+     * @param PolicyName Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
      */
     public void setPolicyName(String PolicyName) {
         this.PolicyName = PolicyName;
     }
 
     /**
-     * Get Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays. 
-     * @return DayOfWeek Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+     * Get Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays. 
+     * @return DayOfWeek Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
      */
     public String getDayOfWeek() {
         return this.DayOfWeek;
     }
 
     /**
-     * Set Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
-     * @param DayOfWeek Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+     * Set Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
+     * @param DayOfWeek Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
      */
     public void setDayOfWeek(String DayOfWeek) {
         this.DayOfWeek = DayOfWeek;
     }
 
     /**
-     * Get Specifies the snapshot retention duration in days. the default value is 0 (permanent). 
-     * @return AliveDays Specifies the snapshot retention duration in days. the default value is 0 (permanent).
+     * Get Snapshot retention period in days. Default value: 0, which indicates permanent retention. 
+     * @return AliveDays Snapshot retention period in days. Default value: 0, which indicates permanent retention.
      */
     public Long getAliveDays() {
         return this.AliveDays;
     }
 
     /**
-     * Set Specifies the snapshot retention duration in days. the default value is 0 (permanent).
-     * @param AliveDays Specifies the snapshot retention duration in days. the default value is 0 (permanent).
+     * Set Snapshot retention period in days. Default value: 0, which indicates permanent retention.
+     * @param AliveDays Snapshot retention period in days. Default value: 0, which indicates permanent retention.
      */
     public void setAliveDays(Long AliveDays) {
         this.AliveDays = AliveDays;
     }
 
     /**
-     * Get Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays. 
-     * @return DayOfMonth Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
+     * Get Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays. 
+     * @return DayOfMonth Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
      */
     public String getDayOfMonth() {
         return this.DayOfMonth;
     }
 
     /**
-     * Set Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
-     * @param DayOfMonth Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
+     * Set Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
+     * @param DayOfMonth Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
      */
     public void setDayOfMonth(String DayOfMonth) {
         this.DayOfMonth = DayOfMonth;
     }
 
     /**
-     * Get Interval days. choose one of the three with DayOfWeek and DayOfMonth. 
-     * @return IntervalDays Interval days. choose one of the three with DayOfWeek and DayOfMonth.
+     * Get Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth. 
+     * @return IntervalDays Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
      */
     public Long getIntervalDays() {
         return this.IntervalDays;
     }
 
     /**
-     * Set Interval days. choose one of the three with DayOfWeek and DayOfMonth.
-     * @param IntervalDays Interval days. choose one of the three with DayOfWeek and DayOfMonth.
+     * Set Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
+     * @param IntervalDays Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
      */
     public void setIntervalDays(Long IntervalDays) {
         this.IntervalDays = IntervalDays;
     }
 
     /**
-     * Get Snapshot policy tag. 
-     * @return ResourceTags Snapshot policy tag.
+     * Get Snapshot policy tag 
+     * @return ResourceTags Snapshot policy tag
      */
     public TagInfo [] getResourceTags() {
         return this.ResourceTags;
     }
 
     /**
-     * Set Snapshot policy tag.
-     * @param ResourceTags Snapshot policy tag.
+     * Set Snapshot policy tag
+     * @param ResourceTags Snapshot policy tag
      */
     public void setResourceTags(TagInfo [] ResourceTags) {
         this.ResourceTags = ResourceTags;
