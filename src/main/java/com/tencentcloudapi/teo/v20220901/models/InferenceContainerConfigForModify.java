@@ -24,95 +24,118 @@ import java.util.HashMap;
 public class InferenceContainerConfigForModify extends AbstractModel {
 
     /**
-    * <p>Image type. Valid values: <li>TCR: an image from Tencent Cloud container mirroring service.</li></p>
+    * <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud Container Registry.</li></p>
     */
     @SerializedName("ImageType")
     @Expose
     private String ImageType;
 
     /**
-    * <p>TCR image repository info. Required when ImageType is TCR.</p>
+    * <p>TCR image repository information. Required when ImageType is TCR.</p>
     */
     @SerializedName("TcrRepositoryConfig")
     @Expose
     private InferenceTCRRepositoryConfig TcrRepositoryConfig;
 
     /**
-    * <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p>
+    * <p>Command executed at container startup. If not specified, the Entrypoint/CMD of the image is used by default. A maximum of 1024 characters is supported.</p>
     */
     @SerializedName("StartupCommand")
     @Expose
     private String StartupCommand;
 
     /**
-    * <p>Environment variables of the container runtime. Supports up to 10 variables.</p>
+    * <p>Environment variables for the container runtime. A maximum of 50 variables is supported.</p>
     */
     @SerializedName("EnvironmentVariables")
     @Expose
     private InferenceEnvironmentVariable [] EnvironmentVariables;
 
     /**
-     * Get <p>Image type. Valid values: <li>TCR: an image from Tencent Cloud container mirroring service.</li></p> 
-     * @return ImageType <p>Image type. Valid values: <li>TCR: an image from Tencent Cloud container mirroring service.</li></p>
+    * <p>Container health check configuration.</p>
+    */
+    @SerializedName("HealthCheckConfig")
+    @Expose
+    private InferenceHealthCheckConfig HealthCheckConfig;
+
+    /**
+     * Get <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud Container Registry.</li></p> 
+     * @return ImageType <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud Container Registry.</li></p>
      */
     public String getImageType() {
         return this.ImageType;
     }
 
     /**
-     * Set <p>Image type. Valid values: <li>TCR: an image from Tencent Cloud container mirroring service.</li></p>
-     * @param ImageType <p>Image type. Valid values: <li>TCR: an image from Tencent Cloud container mirroring service.</li></p>
+     * Set <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud Container Registry.</li></p>
+     * @param ImageType <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud Container Registry.</li></p>
      */
     public void setImageType(String ImageType) {
         this.ImageType = ImageType;
     }
 
     /**
-     * Get <p>TCR image repository info. Required when ImageType is TCR.</p> 
-     * @return TcrRepositoryConfig <p>TCR image repository info. Required when ImageType is TCR.</p>
+     * Get <p>TCR image repository information. Required when ImageType is TCR.</p> 
+     * @return TcrRepositoryConfig <p>TCR image repository information. Required when ImageType is TCR.</p>
      */
     public InferenceTCRRepositoryConfig getTcrRepositoryConfig() {
         return this.TcrRepositoryConfig;
     }
 
     /**
-     * Set <p>TCR image repository info. Required when ImageType is TCR.</p>
-     * @param TcrRepositoryConfig <p>TCR image repository info. Required when ImageType is TCR.</p>
+     * Set <p>TCR image repository information. Required when ImageType is TCR.</p>
+     * @param TcrRepositoryConfig <p>TCR image repository information. Required when ImageType is TCR.</p>
      */
     public void setTcrRepositoryConfig(InferenceTCRRepositoryConfig TcrRepositoryConfig) {
         this.TcrRepositoryConfig = TcrRepositoryConfig;
     }
 
     /**
-     * Get <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p> 
-     * @return StartupCommand <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p>
+     * Get <p>Command executed at container startup. If not specified, the Entrypoint/CMD of the image is used by default. A maximum of 1024 characters is supported.</p> 
+     * @return StartupCommand <p>Command executed at container startup. If not specified, the Entrypoint/CMD of the image is used by default. A maximum of 1024 characters is supported.</p>
      */
     public String getStartupCommand() {
         return this.StartupCommand;
     }
 
     /**
-     * Set <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p>
-     * @param StartupCommand <p>Command executed at container startup. If left empty, the image's Entrypoint/CMD is used by default. Supports up to 1024 characters.</p>
+     * Set <p>Command executed at container startup. If not specified, the Entrypoint/CMD of the image is used by default. A maximum of 1024 characters is supported.</p>
+     * @param StartupCommand <p>Command executed at container startup. If not specified, the Entrypoint/CMD of the image is used by default. A maximum of 1024 characters is supported.</p>
      */
     public void setStartupCommand(String StartupCommand) {
         this.StartupCommand = StartupCommand;
     }
 
     /**
-     * Get <p>Environment variables of the container runtime. Supports up to 10 variables.</p> 
-     * @return EnvironmentVariables <p>Environment variables of the container runtime. Supports up to 10 variables.</p>
+     * Get <p>Environment variables for the container runtime. A maximum of 50 variables is supported.</p> 
+     * @return EnvironmentVariables <p>Environment variables for the container runtime. A maximum of 50 variables is supported.</p>
      */
     public InferenceEnvironmentVariable [] getEnvironmentVariables() {
         return this.EnvironmentVariables;
     }
 
     /**
-     * Set <p>Environment variables of the container runtime. Supports up to 10 variables.</p>
-     * @param EnvironmentVariables <p>Environment variables of the container runtime. Supports up to 10 variables.</p>
+     * Set <p>Environment variables for the container runtime. A maximum of 50 variables is supported.</p>
+     * @param EnvironmentVariables <p>Environment variables for the container runtime. A maximum of 50 variables is supported.</p>
      */
     public void setEnvironmentVariables(InferenceEnvironmentVariable [] EnvironmentVariables) {
         this.EnvironmentVariables = EnvironmentVariables;
+    }
+
+    /**
+     * Get <p>Container health check configuration.</p> 
+     * @return HealthCheckConfig <p>Container health check configuration.</p>
+     */
+    public InferenceHealthCheckConfig getHealthCheckConfig() {
+        return this.HealthCheckConfig;
+    }
+
+    /**
+     * Set <p>Container health check configuration.</p>
+     * @param HealthCheckConfig <p>Container health check configuration.</p>
+     */
+    public void setHealthCheckConfig(InferenceHealthCheckConfig HealthCheckConfig) {
+        this.HealthCheckConfig = HealthCheckConfig;
     }
 
     public InferenceContainerConfigForModify() {
@@ -138,6 +161,9 @@ public class InferenceContainerConfigForModify extends AbstractModel {
                 this.EnvironmentVariables[i] = new InferenceEnvironmentVariable(source.EnvironmentVariables[i]);
             }
         }
+        if (source.HealthCheckConfig != null) {
+            this.HealthCheckConfig = new InferenceHealthCheckConfig(source.HealthCheckConfig);
+        }
     }
 
 
@@ -149,6 +175,7 @@ public class InferenceContainerConfigForModify extends AbstractModel {
         this.setParamObj(map, prefix + "TcrRepositoryConfig.", this.TcrRepositoryConfig);
         this.setParamSimple(map, prefix + "StartupCommand", this.StartupCommand);
         this.setParamArrayObj(map, prefix + "EnvironmentVariables.", this.EnvironmentVariables);
+        this.setParamObj(map, prefix + "HealthCheckConfig.", this.HealthCheckConfig);
 
     }
 }

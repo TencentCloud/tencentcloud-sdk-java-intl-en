@@ -2882,6 +2882,17 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
     }
 
     /**
+     *Host asset fingerprint - port
+     * @param req DescribeCWPMachinePortsRequest
+     * @return DescribeCWPMachinePortsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachinePortsResponse DescribeCWPMachinePorts(DescribeCWPMachinePortsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachinePorts", DescribeCWPMachinePortsResponse.class);
+    }
+
+    /**
      *Host list
      * @param req DescribeCWPMachinesRequest
      * @return DescribeCWPMachinesResponse

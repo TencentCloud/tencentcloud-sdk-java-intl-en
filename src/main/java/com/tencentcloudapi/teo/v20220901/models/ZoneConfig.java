@@ -24,532 +24,555 @@ import java.util.HashMap;
 public class ZoneConfig extends AbstractModel {
 
     /**
-    * Intelligent acceleration configuration.
+    * <p>Intelligent acceleration configuration.</p>
     */
     @SerializedName("SmartRouting")
     @Expose
     private SmartRoutingParameters SmartRouting;
 
     /**
-    * Cache expiration time configuration.
+    * <p>Cache expiration time configuration.</p>
     */
     @SerializedName("Cache")
     @Expose
     private CacheConfigParameters Cache;
 
     /**
-    * Browser cache configuration.
+    * <p>Browser cache configuration.</p>
     */
     @SerializedName("MaxAge")
     @Expose
     private MaxAgeParameters MaxAge;
 
     /**
-    * Node cache key configuration.
+    * <p>Node cache key configuration.</p>
     */
     @SerializedName("CacheKey")
     @Expose
     private CacheKeyConfigParameters CacheKey;
 
     /**
-    * Cache pre-refresh configuration.
+    * <p>Cache prefresh configuration.</p>
     */
     @SerializedName("CachePrefresh")
     @Expose
     private CachePrefreshParameters CachePrefresh;
 
     /**
-    * Offline cache configuration.
+    * <p>Offline cache configuration.</p>
     */
     @SerializedName("OfflineCache")
     @Expose
     private OfflineCacheParameters OfflineCache;
 
     /**
-    * Intelligent compression configuration.
+    * <p>Intelligent compression configuration.</p>
     */
     @SerializedName("Compression")
     @Expose
     private CompressionParameters Compression;
 
     /**
-    * Forced HTTPS redirect configuration for access protocols.
+    * <p>Forced HTTPS redirect configuration for access protocols.</p>
     */
     @SerializedName("ForceRedirectHTTPS")
     @Expose
     private ForceRedirectHTTPSParameters ForceRedirectHTTPS;
 
     /**
-    * HSTS configuration.
+    * <p>HSTS-related configuration.</p>
     */
     @SerializedName("HSTS")
     @Expose
     private HSTSParameters HSTS;
 
     /**
-    * TLS configuration.
+    * <p>TLS-related configuration.</p>
     */
     @SerializedName("TLSConfig")
     @Expose
     private TLSConfigParameters TLSConfig;
 
     /**
-    * OCSP stapling configuration.
+    * <p>OCSP stapling configuration.</p>
     */
     @SerializedName("OCSPStapling")
     @Expose
     private OCSPStaplingParameters OCSPStapling;
 
     /**
-    * HTTP/2 configuration.
+    * <p>HTTP/2-related configuration.</p>
     */
     @SerializedName("HTTP2")
     @Expose
     private HTTP2Parameters HTTP2;
 
     /**
-    * QUIC access configuration.
+    * <p>QUIC access configuration.</p>
     */
     @SerializedName("QUIC")
     @Expose
     private QUICParameters QUIC;
 
     /**
-    * HTTP/2 origin-pull configuration.
+    * <p>HTTP/2 origin-pull configuration.</p>
     */
     @SerializedName("UpstreamHTTP2")
     @Expose
     private UpstreamHTTP2Parameters UpstreamHTTP2;
 
     /**
-    * IPv6 access configuration.
+    * <p>IPv6 access configuration.</p>
     */
     @SerializedName("IPv6")
     @Expose
     private IPv6Parameters IPv6;
 
     /**
-    * WebSocket configuration.
+    * <p>WebSocket configuration.</p>
     */
     @SerializedName("WebSocket")
     @Expose
     private WebSocketParameters WebSocket;
 
     /**
-    * Configuration for POST request transmission.
+    * <p>POST request transmission configuration.</p>
     */
     @SerializedName("PostMaxSize")
     @Expose
     private PostMaxSizeParameters PostMaxSize;
 
     /**
-    * Client IP origin-pull request header configuration.
+    * <p>Client IP origin-pull request header configuration.</p>
     */
     @SerializedName("ClientIPHeader")
     @Expose
     private ClientIPHeaderParameters ClientIPHeader;
 
     /**
-    * Configuration of whether to carry the regional information of the client IP during origin-pull.
+    * <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
     */
     @SerializedName("ClientIPCountry")
     @Expose
     private ClientIPCountryParameters ClientIPCountry;
 
     /**
-    * The gRPC protocol supports configuration.
+    * <p>gRPC protocol support configuration.</p>
     */
     @SerializedName("Grpc")
     @Expose
     private GrpcParameters Grpc;
 
     /**
-    * Network error log configuration.
+    * <p>Network error logging configuration.</p>
     */
     @SerializedName("NetworkErrorLogging")
     @Expose
     private NetworkErrorLoggingParameters NetworkErrorLogging;
 
     /**
-    * Acceleration optimization configuration in the Chinese mainland.
+    * <p>Acceleration optimization configuration for the Chinese mainland.</p>
     */
     @SerializedName("AccelerateMainland")
     @Expose
     private AccelerateMainlandParameters AccelerateMainland;
 
     /**
-    * Standard Debug configuration.
+    * <p>Standard Debug configuration.</p>
     */
     @SerializedName("StandardDebug")
     @Expose
     private StandardDebugParameters StandardDebug;
 
     /**
-     * Get Intelligent acceleration configuration. 
-     * @return SmartRouting Intelligent acceleration configuration.
+    * <p>URL normalization configuration.</p>
+    */
+    @SerializedName("URLNormalization")
+    @Expose
+    private URLNormalizationParameters URLNormalization;
+
+    /**
+     * Get <p>Intelligent acceleration configuration.</p> 
+     * @return SmartRouting <p>Intelligent acceleration configuration.</p>
      */
     public SmartRoutingParameters getSmartRouting() {
         return this.SmartRouting;
     }
 
     /**
-     * Set Intelligent acceleration configuration.
-     * @param SmartRouting Intelligent acceleration configuration.
+     * Set <p>Intelligent acceleration configuration.</p>
+     * @param SmartRouting <p>Intelligent acceleration configuration.</p>
      */
     public void setSmartRouting(SmartRoutingParameters SmartRouting) {
         this.SmartRouting = SmartRouting;
     }
 
     /**
-     * Get Cache expiration time configuration. 
-     * @return Cache Cache expiration time configuration.
+     * Get <p>Cache expiration time configuration.</p> 
+     * @return Cache <p>Cache expiration time configuration.</p>
      */
     public CacheConfigParameters getCache() {
         return this.Cache;
     }
 
     /**
-     * Set Cache expiration time configuration.
-     * @param Cache Cache expiration time configuration.
+     * Set <p>Cache expiration time configuration.</p>
+     * @param Cache <p>Cache expiration time configuration.</p>
      */
     public void setCache(CacheConfigParameters Cache) {
         this.Cache = Cache;
     }
 
     /**
-     * Get Browser cache configuration. 
-     * @return MaxAge Browser cache configuration.
+     * Get <p>Browser cache configuration.</p> 
+     * @return MaxAge <p>Browser cache configuration.</p>
      */
     public MaxAgeParameters getMaxAge() {
         return this.MaxAge;
     }
 
     /**
-     * Set Browser cache configuration.
-     * @param MaxAge Browser cache configuration.
+     * Set <p>Browser cache configuration.</p>
+     * @param MaxAge <p>Browser cache configuration.</p>
      */
     public void setMaxAge(MaxAgeParameters MaxAge) {
         this.MaxAge = MaxAge;
     }
 
     /**
-     * Get Node cache key configuration. 
-     * @return CacheKey Node cache key configuration.
+     * Get <p>Node cache key configuration.</p> 
+     * @return CacheKey <p>Node cache key configuration.</p>
      */
     public CacheKeyConfigParameters getCacheKey() {
         return this.CacheKey;
     }
 
     /**
-     * Set Node cache key configuration.
-     * @param CacheKey Node cache key configuration.
+     * Set <p>Node cache key configuration.</p>
+     * @param CacheKey <p>Node cache key configuration.</p>
      */
     public void setCacheKey(CacheKeyConfigParameters CacheKey) {
         this.CacheKey = CacheKey;
     }
 
     /**
-     * Get Cache pre-refresh configuration. 
-     * @return CachePrefresh Cache pre-refresh configuration.
+     * Get <p>Cache prefresh configuration.</p> 
+     * @return CachePrefresh <p>Cache prefresh configuration.</p>
      */
     public CachePrefreshParameters getCachePrefresh() {
         return this.CachePrefresh;
     }
 
     /**
-     * Set Cache pre-refresh configuration.
-     * @param CachePrefresh Cache pre-refresh configuration.
+     * Set <p>Cache prefresh configuration.</p>
+     * @param CachePrefresh <p>Cache prefresh configuration.</p>
      */
     public void setCachePrefresh(CachePrefreshParameters CachePrefresh) {
         this.CachePrefresh = CachePrefresh;
     }
 
     /**
-     * Get Offline cache configuration. 
-     * @return OfflineCache Offline cache configuration.
+     * Get <p>Offline cache configuration.</p> 
+     * @return OfflineCache <p>Offline cache configuration.</p>
      */
     public OfflineCacheParameters getOfflineCache() {
         return this.OfflineCache;
     }
 
     /**
-     * Set Offline cache configuration.
-     * @param OfflineCache Offline cache configuration.
+     * Set <p>Offline cache configuration.</p>
+     * @param OfflineCache <p>Offline cache configuration.</p>
      */
     public void setOfflineCache(OfflineCacheParameters OfflineCache) {
         this.OfflineCache = OfflineCache;
     }
 
     /**
-     * Get Intelligent compression configuration. 
-     * @return Compression Intelligent compression configuration.
+     * Get <p>Intelligent compression configuration.</p> 
+     * @return Compression <p>Intelligent compression configuration.</p>
      */
     public CompressionParameters getCompression() {
         return this.Compression;
     }
 
     /**
-     * Set Intelligent compression configuration.
-     * @param Compression Intelligent compression configuration.
+     * Set <p>Intelligent compression configuration.</p>
+     * @param Compression <p>Intelligent compression configuration.</p>
      */
     public void setCompression(CompressionParameters Compression) {
         this.Compression = Compression;
     }
 
     /**
-     * Get Forced HTTPS redirect configuration for access protocols. 
-     * @return ForceRedirectHTTPS Forced HTTPS redirect configuration for access protocols.
+     * Get <p>Forced HTTPS redirect configuration for access protocols.</p> 
+     * @return ForceRedirectHTTPS <p>Forced HTTPS redirect configuration for access protocols.</p>
      */
     public ForceRedirectHTTPSParameters getForceRedirectHTTPS() {
         return this.ForceRedirectHTTPS;
     }
 
     /**
-     * Set Forced HTTPS redirect configuration for access protocols.
-     * @param ForceRedirectHTTPS Forced HTTPS redirect configuration for access protocols.
+     * Set <p>Forced HTTPS redirect configuration for access protocols.</p>
+     * @param ForceRedirectHTTPS <p>Forced HTTPS redirect configuration for access protocols.</p>
      */
     public void setForceRedirectHTTPS(ForceRedirectHTTPSParameters ForceRedirectHTTPS) {
         this.ForceRedirectHTTPS = ForceRedirectHTTPS;
     }
 
     /**
-     * Get HSTS configuration. 
-     * @return HSTS HSTS configuration.
+     * Get <p>HSTS-related configuration.</p> 
+     * @return HSTS <p>HSTS-related configuration.</p>
      */
     public HSTSParameters getHSTS() {
         return this.HSTS;
     }
 
     /**
-     * Set HSTS configuration.
-     * @param HSTS HSTS configuration.
+     * Set <p>HSTS-related configuration.</p>
+     * @param HSTS <p>HSTS-related configuration.</p>
      */
     public void setHSTS(HSTSParameters HSTS) {
         this.HSTS = HSTS;
     }
 
     /**
-     * Get TLS configuration. 
-     * @return TLSConfig TLS configuration.
+     * Get <p>TLS-related configuration.</p> 
+     * @return TLSConfig <p>TLS-related configuration.</p>
      */
     public TLSConfigParameters getTLSConfig() {
         return this.TLSConfig;
     }
 
     /**
-     * Set TLS configuration.
-     * @param TLSConfig TLS configuration.
+     * Set <p>TLS-related configuration.</p>
+     * @param TLSConfig <p>TLS-related configuration.</p>
      */
     public void setTLSConfig(TLSConfigParameters TLSConfig) {
         this.TLSConfig = TLSConfig;
     }
 
     /**
-     * Get OCSP stapling configuration. 
-     * @return OCSPStapling OCSP stapling configuration.
+     * Get <p>OCSP stapling configuration.</p> 
+     * @return OCSPStapling <p>OCSP stapling configuration.</p>
      */
     public OCSPStaplingParameters getOCSPStapling() {
         return this.OCSPStapling;
     }
 
     /**
-     * Set OCSP stapling configuration.
-     * @param OCSPStapling OCSP stapling configuration.
+     * Set <p>OCSP stapling configuration.</p>
+     * @param OCSPStapling <p>OCSP stapling configuration.</p>
      */
     public void setOCSPStapling(OCSPStaplingParameters OCSPStapling) {
         this.OCSPStapling = OCSPStapling;
     }
 
     /**
-     * Get HTTP/2 configuration. 
-     * @return HTTP2 HTTP/2 configuration.
+     * Get <p>HTTP/2-related configuration.</p> 
+     * @return HTTP2 <p>HTTP/2-related configuration.</p>
      */
     public HTTP2Parameters getHTTP2() {
         return this.HTTP2;
     }
 
     /**
-     * Set HTTP/2 configuration.
-     * @param HTTP2 HTTP/2 configuration.
+     * Set <p>HTTP/2-related configuration.</p>
+     * @param HTTP2 <p>HTTP/2-related configuration.</p>
      */
     public void setHTTP2(HTTP2Parameters HTTP2) {
         this.HTTP2 = HTTP2;
     }
 
     /**
-     * Get QUIC access configuration. 
-     * @return QUIC QUIC access configuration.
+     * Get <p>QUIC access configuration.</p> 
+     * @return QUIC <p>QUIC access configuration.</p>
      */
     public QUICParameters getQUIC() {
         return this.QUIC;
     }
 
     /**
-     * Set QUIC access configuration.
-     * @param QUIC QUIC access configuration.
+     * Set <p>QUIC access configuration.</p>
+     * @param QUIC <p>QUIC access configuration.</p>
      */
     public void setQUIC(QUICParameters QUIC) {
         this.QUIC = QUIC;
     }
 
     /**
-     * Get HTTP/2 origin-pull configuration. 
-     * @return UpstreamHTTP2 HTTP/2 origin-pull configuration.
+     * Get <p>HTTP/2 origin-pull configuration.</p> 
+     * @return UpstreamHTTP2 <p>HTTP/2 origin-pull configuration.</p>
      */
     public UpstreamHTTP2Parameters getUpstreamHTTP2() {
         return this.UpstreamHTTP2;
     }
 
     /**
-     * Set HTTP/2 origin-pull configuration.
-     * @param UpstreamHTTP2 HTTP/2 origin-pull configuration.
+     * Set <p>HTTP/2 origin-pull configuration.</p>
+     * @param UpstreamHTTP2 <p>HTTP/2 origin-pull configuration.</p>
      */
     public void setUpstreamHTTP2(UpstreamHTTP2Parameters UpstreamHTTP2) {
         this.UpstreamHTTP2 = UpstreamHTTP2;
     }
 
     /**
-     * Get IPv6 access configuration. 
-     * @return IPv6 IPv6 access configuration.
+     * Get <p>IPv6 access configuration.</p> 
+     * @return IPv6 <p>IPv6 access configuration.</p>
      */
     public IPv6Parameters getIPv6() {
         return this.IPv6;
     }
 
     /**
-     * Set IPv6 access configuration.
-     * @param IPv6 IPv6 access configuration.
+     * Set <p>IPv6 access configuration.</p>
+     * @param IPv6 <p>IPv6 access configuration.</p>
      */
     public void setIPv6(IPv6Parameters IPv6) {
         this.IPv6 = IPv6;
     }
 
     /**
-     * Get WebSocket configuration. 
-     * @return WebSocket WebSocket configuration.
+     * Get <p>WebSocket configuration.</p> 
+     * @return WebSocket <p>WebSocket configuration.</p>
      */
     public WebSocketParameters getWebSocket() {
         return this.WebSocket;
     }
 
     /**
-     * Set WebSocket configuration.
-     * @param WebSocket WebSocket configuration.
+     * Set <p>WebSocket configuration.</p>
+     * @param WebSocket <p>WebSocket configuration.</p>
      */
     public void setWebSocket(WebSocketParameters WebSocket) {
         this.WebSocket = WebSocket;
     }
 
     /**
-     * Get Configuration for POST request transmission. 
-     * @return PostMaxSize Configuration for POST request transmission.
+     * Get <p>POST request transmission configuration.</p> 
+     * @return PostMaxSize <p>POST request transmission configuration.</p>
      */
     public PostMaxSizeParameters getPostMaxSize() {
         return this.PostMaxSize;
     }
 
     /**
-     * Set Configuration for POST request transmission.
-     * @param PostMaxSize Configuration for POST request transmission.
+     * Set <p>POST request transmission configuration.</p>
+     * @param PostMaxSize <p>POST request transmission configuration.</p>
      */
     public void setPostMaxSize(PostMaxSizeParameters PostMaxSize) {
         this.PostMaxSize = PostMaxSize;
     }
 
     /**
-     * Get Client IP origin-pull request header configuration. 
-     * @return ClientIPHeader Client IP origin-pull request header configuration.
+     * Get <p>Client IP origin-pull request header configuration.</p> 
+     * @return ClientIPHeader <p>Client IP origin-pull request header configuration.</p>
      */
     public ClientIPHeaderParameters getClientIPHeader() {
         return this.ClientIPHeader;
     }
 
     /**
-     * Set Client IP origin-pull request header configuration.
-     * @param ClientIPHeader Client IP origin-pull request header configuration.
+     * Set <p>Client IP origin-pull request header configuration.</p>
+     * @param ClientIPHeader <p>Client IP origin-pull request header configuration.</p>
      */
     public void setClientIPHeader(ClientIPHeaderParameters ClientIPHeader) {
         this.ClientIPHeader = ClientIPHeader;
     }
 
     /**
-     * Get Configuration of whether to carry the regional information of the client IP during origin-pull. 
-     * @return ClientIPCountry Configuration of whether to carry the regional information of the client IP during origin-pull.
+     * Get <p>Configuration of whether to include the region information of the client IP during origin-pull.</p> 
+     * @return ClientIPCountry <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
      */
     public ClientIPCountryParameters getClientIPCountry() {
         return this.ClientIPCountry;
     }
 
     /**
-     * Set Configuration of whether to carry the regional information of the client IP during origin-pull.
-     * @param ClientIPCountry Configuration of whether to carry the regional information of the client IP during origin-pull.
+     * Set <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
+     * @param ClientIPCountry <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
      */
     public void setClientIPCountry(ClientIPCountryParameters ClientIPCountry) {
         this.ClientIPCountry = ClientIPCountry;
     }
 
     /**
-     * Get The gRPC protocol supports configuration. 
-     * @return Grpc The gRPC protocol supports configuration.
+     * Get <p>gRPC protocol support configuration.</p> 
+     * @return Grpc <p>gRPC protocol support configuration.</p>
      */
     public GrpcParameters getGrpc() {
         return this.Grpc;
     }
 
     /**
-     * Set The gRPC protocol supports configuration.
-     * @param Grpc The gRPC protocol supports configuration.
+     * Set <p>gRPC protocol support configuration.</p>
+     * @param Grpc <p>gRPC protocol support configuration.</p>
      */
     public void setGrpc(GrpcParameters Grpc) {
         this.Grpc = Grpc;
     }
 
     /**
-     * Get Network error log configuration. 
-     * @return NetworkErrorLogging Network error log configuration.
+     * Get <p>Network error logging configuration.</p> 
+     * @return NetworkErrorLogging <p>Network error logging configuration.</p>
      */
     public NetworkErrorLoggingParameters getNetworkErrorLogging() {
         return this.NetworkErrorLogging;
     }
 
     /**
-     * Set Network error log configuration.
-     * @param NetworkErrorLogging Network error log configuration.
+     * Set <p>Network error logging configuration.</p>
+     * @param NetworkErrorLogging <p>Network error logging configuration.</p>
      */
     public void setNetworkErrorLogging(NetworkErrorLoggingParameters NetworkErrorLogging) {
         this.NetworkErrorLogging = NetworkErrorLogging;
     }
 
     /**
-     * Get Acceleration optimization configuration in the Chinese mainland. 
-     * @return AccelerateMainland Acceleration optimization configuration in the Chinese mainland.
+     * Get <p>Acceleration optimization configuration for the Chinese mainland.</p> 
+     * @return AccelerateMainland <p>Acceleration optimization configuration for the Chinese mainland.</p>
      */
     public AccelerateMainlandParameters getAccelerateMainland() {
         return this.AccelerateMainland;
     }
 
     /**
-     * Set Acceleration optimization configuration in the Chinese mainland.
-     * @param AccelerateMainland Acceleration optimization configuration in the Chinese mainland.
+     * Set <p>Acceleration optimization configuration for the Chinese mainland.</p>
+     * @param AccelerateMainland <p>Acceleration optimization configuration for the Chinese mainland.</p>
      */
     public void setAccelerateMainland(AccelerateMainlandParameters AccelerateMainland) {
         this.AccelerateMainland = AccelerateMainland;
     }
 
     /**
-     * Get Standard Debug configuration. 
-     * @return StandardDebug Standard Debug configuration.
+     * Get <p>Standard Debug configuration.</p> 
+     * @return StandardDebug <p>Standard Debug configuration.</p>
      */
     public StandardDebugParameters getStandardDebug() {
         return this.StandardDebug;
     }
 
     /**
-     * Set Standard Debug configuration.
-     * @param StandardDebug Standard Debug configuration.
+     * Set <p>Standard Debug configuration.</p>
+     * @param StandardDebug <p>Standard Debug configuration.</p>
      */
     public void setStandardDebug(StandardDebugParameters StandardDebug) {
         this.StandardDebug = StandardDebug;
+    }
+
+    /**
+     * Get <p>URL normalization configuration.</p> 
+     * @return URLNormalization <p>URL normalization configuration.</p>
+     */
+    public URLNormalizationParameters getURLNormalization() {
+        return this.URLNormalization;
+    }
+
+    /**
+     * Set <p>URL normalization configuration.</p>
+     * @param URLNormalization <p>URL normalization configuration.</p>
+     */
+    public void setURLNormalization(URLNormalizationParameters URLNormalization) {
+        this.URLNormalization = URLNormalization;
     }
 
     public ZoneConfig() {
@@ -629,6 +652,9 @@ public class ZoneConfig extends AbstractModel {
         if (source.StandardDebug != null) {
             this.StandardDebug = new StandardDebugParameters(source.StandardDebug);
         }
+        if (source.URLNormalization != null) {
+            this.URLNormalization = new URLNormalizationParameters(source.URLNormalization);
+        }
     }
 
 
@@ -659,6 +685,7 @@ public class ZoneConfig extends AbstractModel {
         this.setParamObj(map, prefix + "NetworkErrorLogging.", this.NetworkErrorLogging);
         this.setParamObj(map, prefix + "AccelerateMainland.", this.AccelerateMainland);
         this.setParamObj(map, prefix + "StandardDebug.", this.StandardDebug);
+        this.setParamObj(map, prefix + "URLNormalization.", this.URLNormalization);
 
     }
 }

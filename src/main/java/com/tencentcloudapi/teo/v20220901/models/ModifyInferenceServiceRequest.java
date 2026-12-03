@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class ModifyInferenceServiceRequest extends AbstractModel {
 
     /**
-    * <p>Zone ID.</p>
+    * <p>Site ID.</p>
     */
     @SerializedName("ZoneId")
     @Expose
@@ -38,58 +38,58 @@ public class ModifyInferenceServiceRequest extends AbstractModel {
     private String ServiceId;
 
     /**
-    * <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+    * <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
     */
     @SerializedName("ListenPort")
     @Expose
     private Long ListenPort;
 
     /**
-    * <p>Request path list for the inference service. Supports up to 20 paths.</p>
+    * <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
     */
     @SerializedName("RequestPaths")
     @Expose
     private String [] RequestPaths;
 
     /**
-    * <p>Container configuration for the inference service. Currently only support setting 1 container.</p>
+    * <p>Container configuration for the inference service. Currently, only one container can be configured.</p>
     */
     @SerializedName("Containers")
     @Expose
     private InferenceContainerConfigForModify [] Containers;
 
     /**
-    * <p>Resource configuration of the inference service.</p>
+    * <p>Resource configuration for the inference service.</p>
     */
     @SerializedName("ResourceConfig")
     @Expose
     private InferenceResourceConfigForModify ResourceConfig;
 
     /**
-    * <p>Inference service affinity configuration</p>
+    * <p>Affinity configuration for the inference service</p>
     */
     @SerializedName("AffinityConfig")
     @Expose
     private InferenceAffinityConfig AffinityConfig;
 
     /**
-    * <p>Description. Length limit: no more than 60 characters.</p>
+    * <p>Description. The maximum length is 60 characters.</p>
     */
     @SerializedName("Description")
     @Expose
     private String Description;
 
     /**
-     * Get <p>Zone ID.</p> 
-     * @return ZoneId <p>Zone ID.</p>
+     * Get <p>Site ID.</p> 
+     * @return ZoneId <p>Site ID.</p>
      */
     public String getZoneId() {
         return this.ZoneId;
     }
 
     /**
-     * Set <p>Zone ID.</p>
-     * @param ZoneId <p>Zone ID.</p>
+     * Set <p>Site ID.</p>
+     * @param ZoneId <p>Site ID.</p>
      */
     public void setZoneId(String ZoneId) {
         this.ZoneId = ZoneId;
@@ -112,96 +112,96 @@ public class ModifyInferenceServiceRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p> 
-     * @return ListenPort <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+     * Get <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p> 
+     * @return ListenPort <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
      */
     public Long getListenPort() {
         return this.ListenPort;
     }
 
     /**
-     * Set <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
-     * @param ListenPort <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+     * Set <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
+     * @param ListenPort <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
      */
     public void setListenPort(Long ListenPort) {
         this.ListenPort = ListenPort;
     }
 
     /**
-     * Get <p>Request path list for the inference service. Supports up to 20 paths.</p> 
-     * @return RequestPaths <p>Request path list for the inference service. Supports up to 20 paths.</p>
+     * Get <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p> 
+     * @return RequestPaths <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
      */
     public String [] getRequestPaths() {
         return this.RequestPaths;
     }
 
     /**
-     * Set <p>Request path list for the inference service. Supports up to 20 paths.</p>
-     * @param RequestPaths <p>Request path list for the inference service. Supports up to 20 paths.</p>
+     * Set <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
+     * @param RequestPaths <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
      */
     public void setRequestPaths(String [] RequestPaths) {
         this.RequestPaths = RequestPaths;
     }
 
     /**
-     * Get <p>Container configuration for the inference service. Currently only support setting 1 container.</p> 
-     * @return Containers <p>Container configuration for the inference service. Currently only support setting 1 container.</p>
+     * Get <p>Container configuration for the inference service. Currently, only one container can be configured.</p> 
+     * @return Containers <p>Container configuration for the inference service. Currently, only one container can be configured.</p>
      */
     public InferenceContainerConfigForModify [] getContainers() {
         return this.Containers;
     }
 
     /**
-     * Set <p>Container configuration for the inference service. Currently only support setting 1 container.</p>
-     * @param Containers <p>Container configuration for the inference service. Currently only support setting 1 container.</p>
+     * Set <p>Container configuration for the inference service. Currently, only one container can be configured.</p>
+     * @param Containers <p>Container configuration for the inference service. Currently, only one container can be configured.</p>
      */
     public void setContainers(InferenceContainerConfigForModify [] Containers) {
         this.Containers = Containers;
     }
 
     /**
-     * Get <p>Resource configuration of the inference service.</p> 
-     * @return ResourceConfig <p>Resource configuration of the inference service.</p>
+     * Get <p>Resource configuration for the inference service.</p> 
+     * @return ResourceConfig <p>Resource configuration for the inference service.</p>
      */
     public InferenceResourceConfigForModify getResourceConfig() {
         return this.ResourceConfig;
     }
 
     /**
-     * Set <p>Resource configuration of the inference service.</p>
-     * @param ResourceConfig <p>Resource configuration of the inference service.</p>
+     * Set <p>Resource configuration for the inference service.</p>
+     * @param ResourceConfig <p>Resource configuration for the inference service.</p>
      */
     public void setResourceConfig(InferenceResourceConfigForModify ResourceConfig) {
         this.ResourceConfig = ResourceConfig;
     }
 
     /**
-     * Get <p>Inference service affinity configuration</p> 
-     * @return AffinityConfig <p>Inference service affinity configuration</p>
+     * Get <p>Affinity configuration for the inference service</p> 
+     * @return AffinityConfig <p>Affinity configuration for the inference service</p>
      */
     public InferenceAffinityConfig getAffinityConfig() {
         return this.AffinityConfig;
     }
 
     /**
-     * Set <p>Inference service affinity configuration</p>
-     * @param AffinityConfig <p>Inference service affinity configuration</p>
+     * Set <p>Affinity configuration for the inference service</p>
+     * @param AffinityConfig <p>Affinity configuration for the inference service</p>
      */
     public void setAffinityConfig(InferenceAffinityConfig AffinityConfig) {
         this.AffinityConfig = AffinityConfig;
     }
 
     /**
-     * Get <p>Description. Length limit: no more than 60 characters.</p> 
-     * @return Description <p>Description. Length limit: no more than 60 characters.</p>
+     * Get <p>Description. The maximum length is 60 characters.</p> 
+     * @return Description <p>Description. The maximum length is 60 characters.</p>
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set <p>Description. Length limit: no more than 60 characters.</p>
-     * @param Description <p>Description. Length limit: no more than 60 characters.</p>
+     * Set <p>Description. The maximum length is 60 characters.</p>
+     * @param Description <p>Description. The maximum length is 60 characters.</p>
      */
     public void setDescription(String Description) {
         this.Description = Description;

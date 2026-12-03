@@ -38,7 +38,7 @@ public class CreateInferenceServiceRequest extends AbstractModel {
     private String Name;
 
     /**
-    * <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+    * <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
     */
     @SerializedName("ListenPort")
     @Expose
@@ -112,16 +112,16 @@ public class CreateInferenceServiceRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p> 
-     * @return ListenPort <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+     * Get <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p> 
+     * @return ListenPort <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
      */
     public Long getListenPort() {
         return this.ListenPort;
     }
 
     /**
-     * Set <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
-     * @param ListenPort <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+     * Set <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
+     * @param ListenPort <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
      */
     public void setListenPort(Long ListenPort) {
         this.ListenPort = ListenPort;

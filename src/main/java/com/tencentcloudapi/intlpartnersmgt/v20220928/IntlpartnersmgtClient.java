@@ -258,6 +258,18 @@ Invocation roles: reseller, first-level distributor.
     }
 
     /**
+     *This API is used to query the order list of sub-customers.
+Data before November 20, 2026 does not support querying indirect sub-customer data. When querying direct sub-customer data, the data of both direct and indirect sub-customers is included. Second-level resellers are not supported to query sub-customer data.
+     * @param req DescribeCustomerOrderRequest
+     * @return DescribeCustomerOrderResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCustomerOrderResponse DescribeCustomerOrder(DescribeCustomerOrderRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCustomerOrder", DescribeCustomerOrderResponse.class);
+    }
+
+    /**
      *Cost analysis API advanced filtering
      * @param req DescribeCustomerOwnCostExplorerFilterRequest
      * @return DescribeCustomerOwnCostExplorerFilterResponse

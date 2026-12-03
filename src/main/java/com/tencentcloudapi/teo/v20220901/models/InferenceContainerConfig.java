@@ -52,6 +52,13 @@ public class InferenceContainerConfig extends AbstractModel {
     private InferenceEnvironmentVariable [] EnvironmentVariables;
 
     /**
+    * <p>Container health check configuration.</p>
+    */
+    @SerializedName("HealthCheckConfig")
+    @Expose
+    private InferenceHealthCheckConfig HealthCheckConfig;
+
+    /**
      * Get <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud container mirroring service.</li></p> 
      * @return ImageType <p>Image type. Valid values: <li>TCR: Image from Tencent Cloud container mirroring service.</li></p>
      */
@@ -115,6 +122,22 @@ public class InferenceContainerConfig extends AbstractModel {
         this.EnvironmentVariables = EnvironmentVariables;
     }
 
+    /**
+     * Get <p>Container health check configuration.</p> 
+     * @return HealthCheckConfig <p>Container health check configuration.</p>
+     */
+    public InferenceHealthCheckConfig getHealthCheckConfig() {
+        return this.HealthCheckConfig;
+    }
+
+    /**
+     * Set <p>Container health check configuration.</p>
+     * @param HealthCheckConfig <p>Container health check configuration.</p>
+     */
+    public void setHealthCheckConfig(InferenceHealthCheckConfig HealthCheckConfig) {
+        this.HealthCheckConfig = HealthCheckConfig;
+    }
+
     public InferenceContainerConfig() {
     }
 
@@ -138,6 +161,9 @@ public class InferenceContainerConfig extends AbstractModel {
                 this.EnvironmentVariables[i] = new InferenceEnvironmentVariable(source.EnvironmentVariables[i]);
             }
         }
+        if (source.HealthCheckConfig != null) {
+            this.HealthCheckConfig = new InferenceHealthCheckConfig(source.HealthCheckConfig);
+        }
     }
 
 
@@ -149,6 +175,7 @@ public class InferenceContainerConfig extends AbstractModel {
         this.setParamObj(map, prefix + "TcrRepositoryConfig.", this.TcrRepositoryConfig);
         this.setParamSimple(map, prefix + "StartupCommand", this.StartupCommand);
         this.setParamArrayObj(map, prefix + "EnvironmentVariables.", this.EnvironmentVariables);
+        this.setParamObj(map, prefix + "HealthCheckConfig.", this.HealthCheckConfig);
 
     }
 }

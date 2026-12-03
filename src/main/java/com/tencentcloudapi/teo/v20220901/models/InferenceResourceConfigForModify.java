@@ -24,115 +24,115 @@ import java.util.HashMap;
 public class InferenceResourceConfigForModify extends AbstractModel {
 
     /**
-    * <p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
+    * <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
     */
     @SerializedName("ScalingMode")
     @Expose
     private String ScalingMode;
 
     /**
-    * <p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+    * <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
     */
     @SerializedName("AutoScalingConfig")
     @Expose
     private InferenceAutoScalingConfig AutoScalingConfig;
 
     /**
-    * <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
+    * <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
     */
     @SerializedName("ManualInstanceConfig")
     @Expose
     private InferenceManualInstanceConfig ManualInstanceConfig;
 
     /**
-    * <p>Concurrency of a single instance. Default value: 1.</p>
+    * <p>Number of concurrent requests per instance. Default value: 1.</p>
     */
     @SerializedName("Concurrency")
     @Expose
     private Long Concurrency;
 
     /**
-    * <p>Hardware resource configuration of the inference service.</p>
+    * <p>Hardware resource configuration for the inference service.</p>
     */
     @SerializedName("HardwareConfig")
     @Expose
     private InferenceHardwareConfigForModify HardwareConfig;
 
     /**
-     * Get <p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p> 
-     * @return ScalingMode <p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
+     * Get <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p> 
+     * @return ScalingMode <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
      */
     public String getScalingMode() {
         return this.ScalingMode;
     }
 
     /**
-     * Set <p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
-     * @param ScalingMode <p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
+     * Set <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
+     * @param ScalingMode <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
      */
     public void setScalingMode(String ScalingMode) {
         this.ScalingMode = ScalingMode;
     }
 
     /**
-     * Get <p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p> 
-     * @return AutoScalingConfig <p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+     * Get <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p> 
+     * @return AutoScalingConfig <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
      */
     public InferenceAutoScalingConfig getAutoScalingConfig() {
         return this.AutoScalingConfig;
     }
 
     /**
-     * Set <p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
-     * @param AutoScalingConfig <p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+     * Set <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+     * @param AutoScalingConfig <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
      */
     public void setAutoScalingConfig(InferenceAutoScalingConfig AutoScalingConfig) {
         this.AutoScalingConfig = AutoScalingConfig;
     }
 
     /**
-     * Get <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p> 
-     * @return ManualInstanceConfig <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
+     * Get <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p> 
+     * @return ManualInstanceConfig <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
      */
     public InferenceManualInstanceConfig getManualInstanceConfig() {
         return this.ManualInstanceConfig;
     }
 
     /**
-     * Set <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
-     * @param ManualInstanceConfig <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
+     * Set <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
+     * @param ManualInstanceConfig <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
      */
     public void setManualInstanceConfig(InferenceManualInstanceConfig ManualInstanceConfig) {
         this.ManualInstanceConfig = ManualInstanceConfig;
     }
 
     /**
-     * Get <p>Concurrency of a single instance. Default value: 1.</p> 
-     * @return Concurrency <p>Concurrency of a single instance. Default value: 1.</p>
+     * Get <p>Number of concurrent requests per instance. Default value: 1.</p> 
+     * @return Concurrency <p>Number of concurrent requests per instance. Default value: 1.</p>
      */
     public Long getConcurrency() {
         return this.Concurrency;
     }
 
     /**
-     * Set <p>Concurrency of a single instance. Default value: 1.</p>
-     * @param Concurrency <p>Concurrency of a single instance. Default value: 1.</p>
+     * Set <p>Number of concurrent requests per instance. Default value: 1.</p>
+     * @param Concurrency <p>Number of concurrent requests per instance. Default value: 1.</p>
      */
     public void setConcurrency(Long Concurrency) {
         this.Concurrency = Concurrency;
     }
 
     /**
-     * Get <p>Hardware resource configuration of the inference service.</p> 
-     * @return HardwareConfig <p>Hardware resource configuration of the inference service.</p>
+     * Get <p>Hardware resource configuration for the inference service.</p> 
+     * @return HardwareConfig <p>Hardware resource configuration for the inference service.</p>
      */
     public InferenceHardwareConfigForModify getHardwareConfig() {
         return this.HardwareConfig;
     }
 
     /**
-     * Set <p>Hardware resource configuration of the inference service.</p>
-     * @param HardwareConfig <p>Hardware resource configuration of the inference service.</p>
+     * Set <p>Hardware resource configuration for the inference service.</p>
+     * @param HardwareConfig <p>Hardware resource configuration for the inference service.</p>
      */
     public void setHardwareConfig(InferenceHardwareConfigForModify HardwareConfig) {
         this.HardwareConfig = HardwareConfig;

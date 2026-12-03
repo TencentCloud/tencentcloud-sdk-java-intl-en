@@ -24,299 +24,322 @@ import java.util.HashMap;
 public class InferenceService extends AbstractModel {
 
     /**
-    * Inference service ID.
+    * <p>Inference service ID.</p>
     */
     @SerializedName("ServiceId")
     @Expose
     private String ServiceId;
 
     /**
-    * Name of the inference service.
+    * <p>Inference service name.</p>
     */
     @SerializedName("Name")
     @Expose
     private String Name;
 
     /**
-    * Description information.
+    * <p>Description.</p>
     */
     @SerializedName("Description")
     @Expose
     private String Description;
 
     /**
-    * Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
+    * <p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
     */
     @SerializedName("ListenPort")
     @Expose
     private Long ListenPort;
 
     /**
-    * Request path list for the inference service. Supports up to 20 paths.
+    * <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
     */
     @SerializedName("RequestPaths")
     @Expose
     private String [] RequestPaths;
 
     /**
-    * Container configuration of the inference service.
+    * <p>Container configuration of the inference service.</p>
     */
     @SerializedName("Containers")
     @Expose
     private InferenceContainerConfig [] Containers;
 
     /**
-    * Resource configuration of the inference service.
+    * <p>Resource configuration of the inference service.</p>
     */
     @SerializedName("ResourceConfig")
     @Expose
     private InferenceResourceConfig ResourceConfig;
 
     /**
-    * Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
+    * <p>Affinity configuration of the inference service.</p>
+    */
+    @SerializedName("AffinityConfig")
+    @Expose
+    private InferenceAffinityConfig AffinityConfig;
+
+    /**
+    * <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
     */
     @SerializedName("Status")
     @Expose
     private String Status;
 
     /**
-    * Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
+    * <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
     */
     @SerializedName("ScalingStatus")
     @Expose
     private String ScalingStatus;
 
     /**
-    * Number of currently running instances.
+    * <p>Number of currently running instances.</p>
     */
     @SerializedName("CurrentInstanceCount")
     @Expose
     private Long CurrentInstanceCount;
 
     /**
-    * Inference access address. You can access the underlying model for reasoning via links.
+    * <p>Inference access address. You can access the underlying model for inference through this link.</p>
     */
     @SerializedName("InferenceURL")
     @Expose
     private String InferenceURL;
 
     /**
-    * Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+    * <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
     */
     @SerializedName("CreateTime")
     @Expose
     private String CreateTime;
 
     /**
-    * Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+    * <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
     */
     @SerializedName("UpdateTime")
     @Expose
     private String UpdateTime;
 
     /**
-     * Get Inference service ID. 
-     * @return ServiceId Inference service ID.
+     * Get <p>Inference service ID.</p> 
+     * @return ServiceId <p>Inference service ID.</p>
      */
     public String getServiceId() {
         return this.ServiceId;
     }
 
     /**
-     * Set Inference service ID.
-     * @param ServiceId Inference service ID.
+     * Set <p>Inference service ID.</p>
+     * @param ServiceId <p>Inference service ID.</p>
      */
     public void setServiceId(String ServiceId) {
         this.ServiceId = ServiceId;
     }
 
     /**
-     * Get Name of the inference service. 
-     * @return Name Name of the inference service.
+     * Get <p>Inference service name.</p> 
+     * @return Name <p>Inference service name.</p>
      */
     public String getName() {
         return this.Name;
     }
 
     /**
-     * Set Name of the inference service.
-     * @param Name Name of the inference service.
+     * Set <p>Inference service name.</p>
+     * @param Name <p>Inference service name.</p>
      */
     public void setName(String Name) {
         this.Name = Name;
     }
 
     /**
-     * Get Description information. 
-     * @return Description Description information.
+     * Get <p>Description.</p> 
+     * @return Description <p>Description.</p>
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set Description information.
-     * @param Description Description information.
+     * Set <p>Description.</p>
+     * @param Description <p>Description.</p>
      */
     public void setDescription(String Description) {
         this.Description = Description;
     }
 
     /**
-     * Get Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported. 
-     * @return ListenPort Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
+     * Get <p>Model service listening port.</p><p>Value range: [1024, 9999]</p> 
+     * @return ListenPort <p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
      */
     public Long getListenPort() {
         return this.ListenPort;
     }
 
     /**
-     * Set Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
-     * @param ListenPort Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
+     * Set <p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
+     * @param ListenPort <p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
      */
     public void setListenPort(Long ListenPort) {
         this.ListenPort = ListenPort;
     }
 
     /**
-     * Get Request path list for the inference service. Supports up to 20 paths. 
-     * @return RequestPaths Request path list for the inference service. Supports up to 20 paths.
+     * Get <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p> 
+     * @return RequestPaths <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
      */
     public String [] getRequestPaths() {
         return this.RequestPaths;
     }
 
     /**
-     * Set Request path list for the inference service. Supports up to 20 paths.
-     * @param RequestPaths Request path list for the inference service. Supports up to 20 paths.
+     * Set <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
+     * @param RequestPaths <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
      */
     public void setRequestPaths(String [] RequestPaths) {
         this.RequestPaths = RequestPaths;
     }
 
     /**
-     * Get Container configuration of the inference service. 
-     * @return Containers Container configuration of the inference service.
+     * Get <p>Container configuration of the inference service.</p> 
+     * @return Containers <p>Container configuration of the inference service.</p>
      */
     public InferenceContainerConfig [] getContainers() {
         return this.Containers;
     }
 
     /**
-     * Set Container configuration of the inference service.
-     * @param Containers Container configuration of the inference service.
+     * Set <p>Container configuration of the inference service.</p>
+     * @param Containers <p>Container configuration of the inference service.</p>
      */
     public void setContainers(InferenceContainerConfig [] Containers) {
         this.Containers = Containers;
     }
 
     /**
-     * Get Resource configuration of the inference service. 
-     * @return ResourceConfig Resource configuration of the inference service.
+     * Get <p>Resource configuration of the inference service.</p> 
+     * @return ResourceConfig <p>Resource configuration of the inference service.</p>
      */
     public InferenceResourceConfig getResourceConfig() {
         return this.ResourceConfig;
     }
 
     /**
-     * Set Resource configuration of the inference service.
-     * @param ResourceConfig Resource configuration of the inference service.
+     * Set <p>Resource configuration of the inference service.</p>
+     * @param ResourceConfig <p>Resource configuration of the inference service.</p>
      */
     public void setResourceConfig(InferenceResourceConfig ResourceConfig) {
         this.ResourceConfig = ResourceConfig;
     }
 
     /**
-     * Get Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li> 
-     * @return Status Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
+     * Get <p>Affinity configuration of the inference service.</p> 
+     * @return AffinityConfig <p>Affinity configuration of the inference service.</p>
+     */
+    public InferenceAffinityConfig getAffinityConfig() {
+        return this.AffinityConfig;
+    }
+
+    /**
+     * Set <p>Affinity configuration of the inference service.</p>
+     * @param AffinityConfig <p>Affinity configuration of the inference service.</p>
+     */
+    public void setAffinityConfig(InferenceAffinityConfig AffinityConfig) {
+        this.AffinityConfig = AffinityConfig;
+    }
+
+    /**
+     * Get <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p> 
+     * @return Status <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
-     * @param Status Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
+     * Set <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
+     * @param Status <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
      */
     public void setStatus(String Status) {
         this.Status = Status;
     }
 
     /**
-     * Get Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li> 
-     * @return ScalingStatus Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
+     * Get <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p> 
+     * @return ScalingStatus <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
      */
     public String getScalingStatus() {
         return this.ScalingStatus;
     }
 
     /**
-     * Set Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
-     * @param ScalingStatus Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
+     * Set <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
+     * @param ScalingStatus <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
      */
     public void setScalingStatus(String ScalingStatus) {
         this.ScalingStatus = ScalingStatus;
     }
 
     /**
-     * Get Number of currently running instances. 
-     * @return CurrentInstanceCount Number of currently running instances.
+     * Get <p>Number of currently running instances.</p> 
+     * @return CurrentInstanceCount <p>Number of currently running instances.</p>
      */
     public Long getCurrentInstanceCount() {
         return this.CurrentInstanceCount;
     }
 
     /**
-     * Set Number of currently running instances.
-     * @param CurrentInstanceCount Number of currently running instances.
+     * Set <p>Number of currently running instances.</p>
+     * @param CurrentInstanceCount <p>Number of currently running instances.</p>
      */
     public void setCurrentInstanceCount(Long CurrentInstanceCount) {
         this.CurrentInstanceCount = CurrentInstanceCount;
     }
 
     /**
-     * Get Inference access address. You can access the underlying model for reasoning via links. 
-     * @return InferenceURL Inference access address. You can access the underlying model for reasoning via links.
+     * Get <p>Inference access address. You can access the underlying model for inference through this link.</p> 
+     * @return InferenceURL <p>Inference access address. You can access the underlying model for inference through this link.</p>
      */
     public String getInferenceURL() {
         return this.InferenceURL;
     }
 
     /**
-     * Set Inference access address. You can access the underlying model for reasoning via links.
-     * @param InferenceURL Inference access address. You can access the underlying model for reasoning via links.
+     * Set <p>Inference access address. You can access the underlying model for inference through this link.</p>
+     * @param InferenceURL <p>Inference access address. You can access the underlying model for inference through this link.</p>
      */
     public void setInferenceURL(String InferenceURL) {
         this.InferenceURL = InferenceURL;
     }
 
     /**
-     * Get Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
-     * @return CreateTime Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Get <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p> 
+     * @return CreateTime <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     public String getCreateTime() {
         return this.CreateTime;
     }
 
     /**
-     * Set Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param CreateTime Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Set <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+     * @param CreateTime <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     public void setCreateTime(String CreateTime) {
         this.CreateTime = CreateTime;
     }
 
     /**
-     * Get Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
-     * @return UpdateTime Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Get <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p> 
+     * @return UpdateTime <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     public String getUpdateTime() {
         return this.UpdateTime;
     }
 
     /**
-     * Set Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param UpdateTime Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Set <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+     * @param UpdateTime <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
      */
     public void setUpdateTime(String UpdateTime) {
         this.UpdateTime = UpdateTime;
@@ -357,6 +380,9 @@ public class InferenceService extends AbstractModel {
         if (source.ResourceConfig != null) {
             this.ResourceConfig = new InferenceResourceConfig(source.ResourceConfig);
         }
+        if (source.AffinityConfig != null) {
+            this.AffinityConfig = new InferenceAffinityConfig(source.AffinityConfig);
+        }
         if (source.Status != null) {
             this.Status = new String(source.Status);
         }
@@ -389,6 +415,7 @@ public class InferenceService extends AbstractModel {
         this.setParamArraySimple(map, prefix + "RequestPaths.", this.RequestPaths);
         this.setParamArrayObj(map, prefix + "Containers.", this.Containers);
         this.setParamObj(map, prefix + "ResourceConfig.", this.ResourceConfig);
+        this.setParamObj(map, prefix + "AffinityConfig.", this.AffinityConfig);
         this.setParamSimple(map, prefix + "Status", this.Status);
         this.setParamSimple(map, prefix + "ScalingStatus", this.ScalingStatus);
         this.setParamSimple(map, prefix + "CurrentInstanceCount", this.CurrentInstanceCount);
