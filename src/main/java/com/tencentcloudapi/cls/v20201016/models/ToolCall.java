@@ -31,7 +31,7 @@ public class ToolCall extends AbstractModel {
     private String Id;
 
     /**
-    * <p>Invocation type of the tool, currently only support function</p>
+    * <p>Tool call type. Currently, only function is supported.</p>
     */
     @SerializedName("Type")
     @Expose
@@ -52,6 +52,13 @@ public class ToolCall extends AbstractModel {
     private Long Index;
 
     /**
+    * <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
+    */
+    @SerializedName("ThoughtSignature")
+    @Expose
+    private String ThoughtSignature;
+
+    /**
      * Get <p>Tool call id</p> 
      * @return Id <p>Tool call id</p>
      */
@@ -68,16 +75,16 @@ public class ToolCall extends AbstractModel {
     }
 
     /**
-     * Get <p>Invocation type of the tool, currently only support function</p> 
-     * @return Type <p>Invocation type of the tool, currently only support function</p>
+     * Get <p>Tool call type. Currently, only function is supported.</p> 
+     * @return Type <p>Tool call type. Currently, only function is supported.</p>
      */
     public String getType() {
         return this.Type;
     }
 
     /**
-     * Set <p>Invocation type of the tool, currently only support function</p>
-     * @param Type <p>Invocation type of the tool, currently only support function</p>
+     * Set <p>Tool call type. Currently, only function is supported.</p>
+     * @param Type <p>Tool call type. Currently, only function is supported.</p>
      */
     public void setType(String Type) {
         this.Type = Type;
@@ -115,6 +122,22 @@ public class ToolCall extends AbstractModel {
         this.Index = Index;
     }
 
+    /**
+     * Get <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p> 
+     * @return ThoughtSignature <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
+     */
+    public String getThoughtSignature() {
+        return this.ThoughtSignature;
+    }
+
+    /**
+     * Set <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
+     * @param ThoughtSignature <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
+     */
+    public void setThoughtSignature(String ThoughtSignature) {
+        this.ThoughtSignature = ThoughtSignature;
+    }
+
     public ToolCall() {
     }
 
@@ -135,6 +158,9 @@ public class ToolCall extends AbstractModel {
         if (source.Index != null) {
             this.Index = new Long(source.Index);
         }
+        if (source.ThoughtSignature != null) {
+            this.ThoughtSignature = new String(source.ThoughtSignature);
+        }
     }
 
 
@@ -146,6 +172,7 @@ public class ToolCall extends AbstractModel {
         this.setParamSimple(map, prefix + "Type", this.Type);
         this.setParamObj(map, prefix + "Function.", this.Function);
         this.setParamSimple(map, prefix + "Index", this.Index);
+        this.setParamSimple(map, prefix + "ThoughtSignature", this.ThoughtSignature);
 
     }
 }

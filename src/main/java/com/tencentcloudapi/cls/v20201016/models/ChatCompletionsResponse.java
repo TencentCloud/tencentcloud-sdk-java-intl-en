@@ -31,28 +31,28 @@ public class ChatCompletionsResponse extends SSEResponseModel {
     private Long Created;
 
     /**
-    * <p>Token statistical information.</p>
+    * <p>Token usage statistics.</p>
     */
     @SerializedName("Usage")
     @Expose
     private ChatUsage Usage;
 
     /**
-    * <p>Id of the current request.</p>
+    * <p>Id of this request.</p>
     */
     @SerializedName("Id")
     @Expose
     private String Id;
 
     /**
-    * <p>Reply content.</p>
+    * <p>Response content.</p>
     */
     @SerializedName("Choices")
     @Expose
     private Choice [] Choices;
 
     /**
-    * <p>Feature name</p><p>Enumeration value:</p><ul><li>text2sql: Intelligent generation of retrieval analysis statement</li><li>text2sql-reasoning: Intelligent generation of retrieval analysis statement - deep thinking</li></ul>
+    * <p>Feature name</p><p>Valid values:</p><ul><li>text2sql: Intelligently generates search and analysis statements</li><li>text2insight: Intelligently analyzes logs to gain insights into root causes</li></ul>
     */
     @SerializedName("Model")
     @Expose
@@ -82,64 +82,64 @@ public class ChatCompletionsResponse extends SSEResponseModel {
     }
 
     /**
-     * Get <p>Token statistical information.</p> 
-     * @return Usage <p>Token statistical information.</p>
+     * Get <p>Token usage statistics.</p> 
+     * @return Usage <p>Token usage statistics.</p>
      */
     public ChatUsage getUsage() {
         return this.Usage;
     }
 
     /**
-     * Set <p>Token statistical information.</p>
-     * @param Usage <p>Token statistical information.</p>
+     * Set <p>Token usage statistics.</p>
+     * @param Usage <p>Token usage statistics.</p>
      */
     public void setUsage(ChatUsage Usage) {
         this.Usage = Usage;
     }
 
     /**
-     * Get <p>Id of the current request.</p> 
-     * @return Id <p>Id of the current request.</p>
+     * Get <p>Id of this request.</p> 
+     * @return Id <p>Id of this request.</p>
      */
     public String getId() {
         return this.Id;
     }
 
     /**
-     * Set <p>Id of the current request.</p>
-     * @param Id <p>Id of the current request.</p>
+     * Set <p>Id of this request.</p>
+     * @param Id <p>Id of this request.</p>
      */
     public void setId(String Id) {
         this.Id = Id;
     }
 
     /**
-     * Get <p>Reply content.</p> 
-     * @return Choices <p>Reply content.</p>
+     * Get <p>Response content.</p> 
+     * @return Choices <p>Response content.</p>
      */
     public Choice [] getChoices() {
         return this.Choices;
     }
 
     /**
-     * Set <p>Reply content.</p>
-     * @param Choices <p>Reply content.</p>
+     * Set <p>Response content.</p>
+     * @param Choices <p>Response content.</p>
      */
     public void setChoices(Choice [] Choices) {
         this.Choices = Choices;
     }
 
     /**
-     * Get <p>Feature name</p><p>Enumeration value:</p><ul><li>text2sql: Intelligent generation of retrieval analysis statement</li><li>text2sql-reasoning: Intelligent generation of retrieval analysis statement - deep thinking</li></ul> 
-     * @return Model <p>Feature name</p><p>Enumeration value:</p><ul><li>text2sql: Intelligent generation of retrieval analysis statement</li><li>text2sql-reasoning: Intelligent generation of retrieval analysis statement - deep thinking</li></ul>
+     * Get <p>Feature name</p><p>Valid values:</p><ul><li>text2sql: Intelligently generates search and analysis statements</li><li>text2insight: Intelligently analyzes logs to gain insights into root causes</li></ul> 
+     * @return Model <p>Feature name</p><p>Valid values:</p><ul><li>text2sql: Intelligently generates search and analysis statements</li><li>text2insight: Intelligently analyzes logs to gain insights into root causes</li></ul>
      */
     public String getModel() {
         return this.Model;
     }
 
     /**
-     * Set <p>Feature name</p><p>Enumeration value:</p><ul><li>text2sql: Intelligent generation of retrieval analysis statement</li><li>text2sql-reasoning: Intelligent generation of retrieval analysis statement - deep thinking</li></ul>
-     * @param Model <p>Feature name</p><p>Enumeration value:</p><ul><li>text2sql: Intelligent generation of retrieval analysis statement</li><li>text2sql-reasoning: Intelligent generation of retrieval analysis statement - deep thinking</li></ul>
+     * Set <p>Feature name</p><p>Valid values:</p><ul><li>text2sql: Intelligently generates search and analysis statements</li><li>text2insight: Intelligently analyzes logs to gain insights into root causes</li></ul>
+     * @param Model <p>Feature name</p><p>Valid values:</p><ul><li>text2sql: Intelligently generates search and analysis statements</li><li>text2insight: Intelligently analyzes logs to gain insights into root causes</li></ul>
      */
     public void setModel(String Model) {
         this.Model = Model;

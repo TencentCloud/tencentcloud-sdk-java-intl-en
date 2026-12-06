@@ -23,6 +23,39 @@ import java.util.HashMap;
 
 public class DescribeLiveTranscodeTemplatesRequest extends AbstractModel {
 
+    /**
+    * Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
+    */
+    @SerializedName("TemplateType")
+    @Expose
+    private Long TemplateType;
+
+    /**
+     * Get Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template. 
+     * @return TemplateType Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
+     */
+    public Long getTemplateType() {
+        return this.TemplateType;
+    }
+
+    /**
+     * Set Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
+     * @param TemplateType Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
+     */
+    public void setTemplateType(Long TemplateType) {
+        this.TemplateType = TemplateType;
+    }
+
     public DescribeLiveTranscodeTemplatesRequest() {
     }
 
@@ -31,6 +64,9 @@ public class DescribeLiveTranscodeTemplatesRequest extends AbstractModel {
      *       and any explicit key, i.e Foo, set via .setFoo("value") will be a deep copy.
      */
     public DescribeLiveTranscodeTemplatesRequest(DescribeLiveTranscodeTemplatesRequest source) {
+        if (source.TemplateType != null) {
+            this.TemplateType = new Long(source.TemplateType);
+        }
     }
 
 
@@ -38,6 +74,7 @@ public class DescribeLiveTranscodeTemplatesRequest extends AbstractModel {
      * Internal implementation, normal users should not use it.
      */
     public void toMap(HashMap<String, String> map, String prefix) {
+        this.setParamSimple(map, prefix + "TemplateType", this.TemplateType);
 
     }
 }

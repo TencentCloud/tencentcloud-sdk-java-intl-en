@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateEKYCWebhookResponse extends AbstractModel {
 
     /**
-    * <p>Returned results</p>
+    * <p>Response result</p>
     */
     @SerializedName("Result")
     @Expose
@@ -59,16 +59,16 @@ public class CreateEKYCWebhookResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Returned results</p> 
-     * @return Result <p>Returned results</p>
+     * Get <p>Response result</p> 
+     * @return Result <p>Response result</p>
      */
     public String getResult() {
         return this.Result;
     }
 
     /**
-     * Set <p>Returned results</p>
-     * @param Result <p>Returned results</p>
+     * Set <p>Response result</p>
+     * @param Result <p>Response result</p>
      */
     public void setResult(String Result) {
         this.Result = Result;

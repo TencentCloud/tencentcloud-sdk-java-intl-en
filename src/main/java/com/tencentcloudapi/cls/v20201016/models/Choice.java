@@ -24,92 +24,92 @@ import java.util.HashMap;
 public class Choice extends AbstractModel {
 
     /**
-    * <p>End flag, which may be stop, sensitive, or tool_calls.<br>stop means the output ends normally.<br>sensitive means the security review is not passed.<br>tool_calls identifies a function call.</p><p>Note:<br>Partial content may have been output, but if the FinishReason value in the middle of the response is sensitive, it means the security review is not passed. If the business scenario requires real-time text display on the screen, manually withdraw the displayed content and recommend replacing it with a custom reminder, such as "I can't answer this issue. Let's try another topic," to ensure terminal experience.</p>
+    * <p>End flag, which can be stop, sensitive, or tool_calls.<br>stop indicates that the output ended normally.<br>sensitive indicates that the content failed security review.<br>tool_calls indicates a function call.</p><p>Note:<br>Some content may have been output, but the FinishReason value in a middle response segment is sensitive, indicating that the content failed security review. If your business scenario requires real-time text display, you need to withdraw the displayed content and replace it with a custom prompt, such as "I'm not able to answer this question. Let's talk about something else", to ensure the end-user experience.</p>
     */
     @SerializedName("FinishReason")
     @Expose
     private String FinishReason;
 
     /**
-    * <p>Incremental return value. This field is used when streaming.</p>
+    * <p>Incremental return value, used for streaming calls.</p>
     */
     @SerializedName("Delta")
     @Expose
     private Delta Delta;
 
     /**
-    * <p>Return value, used when Non-streaming calls.</p>
+    * <p>Return value, used for non-streaming calls.</p>
     */
     @SerializedName("Message")
     @Expose
     private Message Message;
 
     /**
-    * <p>Index value. This field is used when streaming.</p>
+    * <p>Index value, used for streaming calls.</p>
     */
     @SerializedName("Index")
     @Expose
     private Long Index;
 
     /**
-     * Get <p>End flag, which may be stop, sensitive, or tool_calls.<br>stop means the output ends normally.<br>sensitive means the security review is not passed.<br>tool_calls identifies a function call.</p><p>Note:<br>Partial content may have been output, but if the FinishReason value in the middle of the response is sensitive, it means the security review is not passed. If the business scenario requires real-time text display on the screen, manually withdraw the displayed content and recommend replacing it with a custom reminder, such as "I can't answer this issue. Let's try another topic," to ensure terminal experience.</p> 
-     * @return FinishReason <p>End flag, which may be stop, sensitive, or tool_calls.<br>stop means the output ends normally.<br>sensitive means the security review is not passed.<br>tool_calls identifies a function call.</p><p>Note:<br>Partial content may have been output, but if the FinishReason value in the middle of the response is sensitive, it means the security review is not passed. If the business scenario requires real-time text display on the screen, manually withdraw the displayed content and recommend replacing it with a custom reminder, such as "I can't answer this issue. Let's try another topic," to ensure terminal experience.</p>
+     * Get <p>End flag, which can be stop, sensitive, or tool_calls.<br>stop indicates that the output ended normally.<br>sensitive indicates that the content failed security review.<br>tool_calls indicates a function call.</p><p>Note:<br>Some content may have been output, but the FinishReason value in a middle response segment is sensitive, indicating that the content failed security review. If your business scenario requires real-time text display, you need to withdraw the displayed content and replace it with a custom prompt, such as "I'm not able to answer this question. Let's talk about something else", to ensure the end-user experience.</p> 
+     * @return FinishReason <p>End flag, which can be stop, sensitive, or tool_calls.<br>stop indicates that the output ended normally.<br>sensitive indicates that the content failed security review.<br>tool_calls indicates a function call.</p><p>Note:<br>Some content may have been output, but the FinishReason value in a middle response segment is sensitive, indicating that the content failed security review. If your business scenario requires real-time text display, you need to withdraw the displayed content and replace it with a custom prompt, such as "I'm not able to answer this question. Let's talk about something else", to ensure the end-user experience.</p>
      */
     public String getFinishReason() {
         return this.FinishReason;
     }
 
     /**
-     * Set <p>End flag, which may be stop, sensitive, or tool_calls.<br>stop means the output ends normally.<br>sensitive means the security review is not passed.<br>tool_calls identifies a function call.</p><p>Note:<br>Partial content may have been output, but if the FinishReason value in the middle of the response is sensitive, it means the security review is not passed. If the business scenario requires real-time text display on the screen, manually withdraw the displayed content and recommend replacing it with a custom reminder, such as "I can't answer this issue. Let's try another topic," to ensure terminal experience.</p>
-     * @param FinishReason <p>End flag, which may be stop, sensitive, or tool_calls.<br>stop means the output ends normally.<br>sensitive means the security review is not passed.<br>tool_calls identifies a function call.</p><p>Note:<br>Partial content may have been output, but if the FinishReason value in the middle of the response is sensitive, it means the security review is not passed. If the business scenario requires real-time text display on the screen, manually withdraw the displayed content and recommend replacing it with a custom reminder, such as "I can't answer this issue. Let's try another topic," to ensure terminal experience.</p>
+     * Set <p>End flag, which can be stop, sensitive, or tool_calls.<br>stop indicates that the output ended normally.<br>sensitive indicates that the content failed security review.<br>tool_calls indicates a function call.</p><p>Note:<br>Some content may have been output, but the FinishReason value in a middle response segment is sensitive, indicating that the content failed security review. If your business scenario requires real-time text display, you need to withdraw the displayed content and replace it with a custom prompt, such as "I'm not able to answer this question. Let's talk about something else", to ensure the end-user experience.</p>
+     * @param FinishReason <p>End flag, which can be stop, sensitive, or tool_calls.<br>stop indicates that the output ended normally.<br>sensitive indicates that the content failed security review.<br>tool_calls indicates a function call.</p><p>Note:<br>Some content may have been output, but the FinishReason value in a middle response segment is sensitive, indicating that the content failed security review. If your business scenario requires real-time text display, you need to withdraw the displayed content and replace it with a custom prompt, such as "I'm not able to answer this question. Let's talk about something else", to ensure the end-user experience.</p>
      */
     public void setFinishReason(String FinishReason) {
         this.FinishReason = FinishReason;
     }
 
     /**
-     * Get <p>Incremental return value. This field is used when streaming.</p> 
-     * @return Delta <p>Incremental return value. This field is used when streaming.</p>
+     * Get <p>Incremental return value, used for streaming calls.</p> 
+     * @return Delta <p>Incremental return value, used for streaming calls.</p>
      */
     public Delta getDelta() {
         return this.Delta;
     }
 
     /**
-     * Set <p>Incremental return value. This field is used when streaming.</p>
-     * @param Delta <p>Incremental return value. This field is used when streaming.</p>
+     * Set <p>Incremental return value, used for streaming calls.</p>
+     * @param Delta <p>Incremental return value, used for streaming calls.</p>
      */
     public void setDelta(Delta Delta) {
         this.Delta = Delta;
     }
 
     /**
-     * Get <p>Return value, used when Non-streaming calls.</p> 
-     * @return Message <p>Return value, used when Non-streaming calls.</p>
+     * Get <p>Return value, used for non-streaming calls.</p> 
+     * @return Message <p>Return value, used for non-streaming calls.</p>
      */
     public Message getMessage() {
         return this.Message;
     }
 
     /**
-     * Set <p>Return value, used when Non-streaming calls.</p>
-     * @param Message <p>Return value, used when Non-streaming calls.</p>
+     * Set <p>Return value, used for non-streaming calls.</p>
+     * @param Message <p>Return value, used for non-streaming calls.</p>
      */
     public void setMessage(Message Message) {
         this.Message = Message;
     }
 
     /**
-     * Get <p>Index value. This field is used when streaming.</p> 
-     * @return Index <p>Index value. This field is used when streaming.</p>
+     * Get <p>Index value, used for streaming calls.</p> 
+     * @return Index <p>Index value, used for streaming calls.</p>
      */
     public Long getIndex() {
         return this.Index;
     }
 
     /**
-     * Set <p>Index value. This field is used when streaming.</p>
-     * @param Index <p>Index value. This field is used when streaming.</p>
+     * Set <p>Index value, used for streaming calls.</p>
+     * @param Index <p>Index value, used for streaming calls.</p>
      */
     public void setIndex(Long Index) {
         this.Index = Index;

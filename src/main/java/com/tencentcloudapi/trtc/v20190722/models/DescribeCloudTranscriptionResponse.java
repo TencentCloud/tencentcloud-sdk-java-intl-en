@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeCloudTranscriptionResponse extends AbstractModel {
 
     /**
-    * Time of starting the transcription task.
+    * The time when the transcription task starts.
     */
     @SerializedName("StartTime")
     @Expose
@@ -56,16 +56,16 @@ public class DescribeCloudTranscriptionResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Time of starting the transcription task. 
-     * @return StartTime Time of starting the transcription task.
+     * Get The time when the transcription task starts. 
+     * @return StartTime The time when the transcription task starts.
      */
     public Long getStartTime() {
         return this.StartTime;
     }
 
     /**
-     * Set Time of starting the transcription task.
-     * @param StartTime Time of starting the transcription task.
+     * Set The time when the transcription task starts.
+     * @param StartTime The time when the transcription task starts.
      */
     public void setStartTime(Long StartTime) {
         this.StartTime = StartTime;

@@ -31,7 +31,7 @@ public class ToolCallFunction extends AbstractModel {
     private String Name;
 
     /**
-    * <p>Function parameter, usually a json string</p>
+    * <p>Function parameter, generally a json string</p>
     */
     @SerializedName("Arguments")
     @Expose
@@ -54,16 +54,16 @@ public class ToolCallFunction extends AbstractModel {
     }
 
     /**
-     * Get <p>Function parameter, usually a json string</p> 
-     * @return Arguments <p>Function parameter, usually a json string</p>
+     * Get <p>Function parameter, generally a json string</p> 
+     * @return Arguments <p>Function parameter, generally a json string</p>
      */
     public String getArguments() {
         return this.Arguments;
     }
 
     /**
-     * Set <p>Function parameter, usually a json string</p>
-     * @param Arguments <p>Function parameter, usually a json string</p>
+     * Set <p>Function parameter, generally a json string</p>
+     * @param Arguments <p>Function parameter, generally a json string</p>
      */
     public void setArguments(String Arguments) {
         this.Arguments = Arguments;

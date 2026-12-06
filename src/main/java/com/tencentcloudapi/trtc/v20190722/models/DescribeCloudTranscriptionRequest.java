@@ -31,7 +31,7 @@ public class DescribeCloudTranscriptionRequest extends AbstractModel {
     private Long SdkAppId;
 
     /**
-    * The unique Id of the transcription task will be returned upon successful startup.
+    * The unique Id of the transcription task will be returned upon creation.
     */
     @SerializedName("TaskId")
     @Expose
@@ -54,16 +54,16 @@ public class DescribeCloudTranscriptionRequest extends AbstractModel {
     }
 
     /**
-     * Get The unique Id of the transcription task will be returned upon successful startup. 
-     * @return TaskId The unique Id of the transcription task will be returned upon successful startup.
+     * Get The unique Id of the transcription task will be returned upon creation. 
+     * @return TaskId The unique Id of the transcription task will be returned upon creation.
      */
     public String getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set The unique Id of the transcription task will be returned upon successful startup.
-     * @param TaskId The unique Id of the transcription task will be returned upon successful startup.
+     * Set The unique Id of the transcription task will be returned upon creation.
+     * @param TaskId The unique Id of the transcription task will be returned upon creation.
      */
     public void setTaskId(String TaskId) {
         this.TaskId = TaskId;

@@ -285,8 +285,8 @@ Note: only one screencapturing template can be associated with one domain name.
     }
 
     /**
-     *This API is used to create a transcoding template. Up to 50 transcoding templates can be created in total. To use a template, you need to call [CreateLiveTranscodeRule](https://intl.cloud.tencent.com/document/product/267/32647?from_cn_redirect=1) to bind the template ID returned by this API to a stream.
-<br>For more information about transcoding, see [Live Remuxing and Transcoding](https://intl.cloud.tencent.com/document/product/267/32736?from_cn_redirect=1).
+     *This API is used to create a transcoding template. The maximum number of templates is 50. After the template id is returned, call [CreateLiveTranscodeRule](https://www.tencentcloud.com/document/product/267/32647?from_cn_redirect=1) to bind the returned template id to a stream for use.
+<br>Transcoding-related documentation: [Live Remuxing and Transcoding](https://www.tencentcloud.com/document/product/267/32736?from_cn_redirect=1).
      * @param req CreateLiveTranscodeTemplateRequest
      * @return CreateLiveTranscodeTemplateResponse
      * @throws TencentCloudSDKException
@@ -342,6 +342,28 @@ Note: only one screencapturing template can be associated with one domain name.
     public CreateScreenshotTaskResponse CreateScreenshotTask(CreateScreenshotTaskRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "CreateScreenshotTask", CreateScreenshotTaskResponse.class);
+    }
+
+    /**
+     *This API is used to create a single subtitle template.
+     * @param req CreateSubtitleTemplateRequest
+     * @return CreateSubtitleTemplateResponse
+     * @throws TencentCloudSDKException
+     */
+    public CreateSubtitleTemplateResponse CreateSubtitleTemplate(CreateSubtitleTemplateRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "CreateSubtitleTemplate", CreateSubtitleTemplateResponse.class);
+    }
+
+    /**
+     *This API is used to delete a subtitle hotword template.
+     * @param req DeleteCustomDictTemplateRequest
+     * @return DeleteCustomDictTemplateResponse
+     * @throws TencentCloudSDKException
+     */
+    public DeleteCustomDictTemplateResponse DeleteCustomDictTemplate(DeleteCustomDictTemplateRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DeleteCustomDictTemplate", DeleteCustomDictTemplateResponse.class);
     }
 
     /**
@@ -525,6 +547,17 @@ Notes:
     }
 
     /**
+     *This API is used to delete a subtitle template.
+     * @param req DeleteSubtitleTemplateRequest
+     * @return DeleteSubtitleTemplateResponse
+     * @throws TencentCloudSDKException
+     */
+    public DeleteSubtitleTemplateResponse DeleteSubtitleTemplate(DeleteSubtitleTemplateRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DeleteSubtitleTemplate", DeleteSubtitleTemplateResponse.class);
+    }
+
+    /**
      *This API is used to get the playback data of all streams at a specified time point (accurate to the minute).
      * @param req DescribeAllStreamPlayInfoListRequest
      * @return DescribeAllStreamPlayInfoListResponse
@@ -555,6 +588,17 @@ Notes:
     public DescribeConcurrentRecordStreamNumResponse DescribeConcurrentRecordStreamNum(DescribeConcurrentRecordStreamNumRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeConcurrentRecordStreamNum", DescribeConcurrentRecordStreamNumResponse.class);
+    }
+
+    /**
+     *This API is used to return the subtitle hotword template list of the current user.
+     * @param req DescribeCustomDictTemplatesRequest
+     * @return DescribeCustomDictTemplatesResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCustomDictTemplatesResponse DescribeCustomDictTemplates(DescribeCustomDictTemplatesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCustomDictTemplates", DescribeCustomDictTemplatesResponse.class);
     }
 
     /**
@@ -943,7 +987,7 @@ This API allows you to query the status of a stream in real time. Given external
     }
 
     /**
-     *This API is used to get a single transcoding template.
+     *This API is used to obtain a single transcoding template.
      * @param req DescribeLiveTranscodeTemplateRequest
      * @return DescribeLiveTranscodeTemplateResponse
      * @throws TencentCloudSDKException
@@ -954,7 +998,7 @@ This API allows you to query the status of a stream in real time. Given external
     }
 
     /**
-     *This API is used to get the transcoding template list.
+     *This API is used to obtain the transcoding template list.
      * @param req DescribeLiveTranscodeTemplatesRequest
      * @return DescribeLiveTranscodeTemplatesResponse
      * @throws TencentCloudSDKException
@@ -1126,6 +1170,28 @@ Note: to query by `AppName`, you need to submit a ticket first. After your appli
     }
 
     /**
+     *This API is used to obtain a single subtitle template.
+     * @param req DescribeSubtitleTemplateRequest
+     * @return DescribeSubtitleTemplateResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeSubtitleTemplateResponse DescribeSubtitleTemplate(DescribeSubtitleTemplateRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeSubtitleTemplate", DescribeSubtitleTemplateResponse.class);
+    }
+
+    /**
+     *This API is used to return the subtitle template list of the current user.
+     * @param req DescribeSubtitleTemplatesRequest
+     * @return DescribeSubtitleTemplatesResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeSubtitleTemplatesResponse DescribeSubtitleTemplates(DescribeSubtitleTemplatesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeSubtitleTemplates", DescribeSubtitleTemplatesResponse.class);
+    }
+
+    /**
      *This API is used to query the time shifting details of a specific time period (up to 24 hours). You need to call `DescribeTimeShiftStreamList` first to get the request parameters of this API.
      * @param req DescribeTimeShiftRecordDetailRequest
      * @return DescribeTimeShiftRecordDetailResponse
@@ -1238,6 +1304,17 @@ Note:
     public ForbidLiveStreamResponse ForbidLiveStream(ForbidLiveStreamRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ForbidLiveStream", ForbidLiveStreamResponse.class);
+    }
+
+    /**
+     *This API is used to create a custom lexicon template.
+     * @param req ModifyCustomDictTemplateRequest
+     * @return ModifyCustomDictTemplateResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyCustomDictTemplateResponse ModifyCustomDictTemplate(ModifyCustomDictTemplateRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyCustomDictTemplate", ModifyCustomDictTemplateResponse.class);
     }
 
     /**
@@ -1355,7 +1432,7 @@ Referer information is included in HTTP requests. After you enable referer confi
     }
 
     /**
-     *This API is used to modify the transcoding template configuration.
+     *This API is used to modify a transcoding template configuration.
      * @param req ModifyLiveTranscodeTemplateRequest
      * @return ModifyLiveTranscodeTemplateResponse
      * @throws TencentCloudSDKException
@@ -1363,6 +1440,17 @@ Referer information is included in HTTP requests. After you enable referer confi
     public ModifyLiveTranscodeTemplateResponse ModifyLiveTranscodeTemplate(ModifyLiveTranscodeTemplateRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifyLiveTranscodeTemplate", ModifyLiveTranscodeTemplateResponse.class);
+    }
+
+    /**
+     *This API is used to modify a subtitle template.
+     * @param req ModifySubtitleTemplateRequest
+     * @return ModifySubtitleTemplateResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifySubtitleTemplateResponse ModifySubtitleTemplate(ModifySubtitleTemplateRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifySubtitleTemplate", ModifySubtitleTemplateResponse.class);
     }
 
     /**
