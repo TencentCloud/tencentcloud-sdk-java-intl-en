@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class IncrementalMigrationOriginFixedFileConfig extends AbstractModel {
 
     /**
-    * Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
+    * Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
     */
     @SerializedName("FixedFilePath")
     @Expose
     private String FixedFilePath;
 
     /**
-     * Get Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`. 
-     * @return FixedFilePath Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
+     * Get Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`. 
+     * @return FixedFilePath Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
      */
     public String getFixedFilePath() {
         return this.FixedFilePath;
     }
 
     /**
-     * Set Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
-     * @param FixedFilePath Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
+     * Set Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
+     * @param FixedFilePath Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
      */
     public void setFixedFilePath(String FixedFilePath) {
         this.FixedFilePath = FixedFilePath;

@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class ImageWatermarkInputForUpdate extends AbstractModel {
 
     /**
-    * Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. Supports jpeg and png image formats.
+    * Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. jpeg and png image formats are supported.
     */
     @SerializedName("ImageContent")
     @Expose
@@ -40,7 +40,7 @@ public class ImageWatermarkInputForUpdate extends AbstractModel {
     private String Width;
 
     /**
-    * Height of a watermark, supporting two formats: % and px.
+    * Height of the watermark. Supports two formats: % and px.
 <li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
 <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. Value range: 0 or [8, 4096].</li>
     */
@@ -50,9 +50,9 @@ public class ImageWatermarkInputForUpdate extends AbstractModel {
 
     /**
     * Watermark repeat type. Usage scenario: the watermark is a dynamic image. Value range:
-<li>once: The dynamic watermark no longer appears after it is finished playing;</li>
-<li>repeat_last_frame: After the watermark finished playing, stay on the last frame;</li>
-<li>repeat: The watermark loops until the video ends.</li>
+<li>once: The dynamic watermark will no longer appear after it has finished playing;</li>
+<li>repeat_last_frame: After the watermark finishes playing, stay on the last frame;</li>
+<li>repeat: Watermark loops until the video ends.</li>
     */
     @SerializedName("RepeatType")
     @Expose
@@ -68,16 +68,16 @@ public class ImageWatermarkInputForUpdate extends AbstractModel {
     private Long Transparency;
 
     /**
-     * Get Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. Supports jpeg and png image formats. 
-     * @return ImageContent Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. Supports jpeg and png image formats.
+     * Get Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. jpeg and png image formats are supported. 
+     * @return ImageContent Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. jpeg and png image formats are supported.
      */
     public String getImageContent() {
         return this.ImageContent;
     }
 
     /**
-     * Set Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. Supports jpeg and png image formats.
-     * @param ImageContent Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. Supports jpeg and png image formats.
+     * Set Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. jpeg and png image formats are supported.
+     * @param ImageContent Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. jpeg and png image formats are supported.
      */
     public void setImageContent(String ImageContent) {
         this.ImageContent = ImageContent;
@@ -108,10 +108,10 @@ public class ImageWatermarkInputForUpdate extends AbstractModel {
     }
 
     /**
-     * Get Height of a watermark, supporting two formats: % and px.
+     * Get Height of the watermark. Supports two formats: % and px.
 <li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
 <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. Value range: 0 or [8, 4096].</li> 
-     * @return Height Height of a watermark, supporting two formats: % and px.
+     * @return Height Height of the watermark. Supports two formats: % and px.
 <li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
 <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. Value range: 0 or [8, 4096].</li>
      */
@@ -120,10 +120,10 @@ public class ImageWatermarkInputForUpdate extends AbstractModel {
     }
 
     /**
-     * Set Height of a watermark, supporting two formats: % and px.
+     * Set Height of the watermark. Supports two formats: % and px.
 <li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
 <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. Value range: 0 or [8, 4096].</li>
-     * @param Height Height of a watermark, supporting two formats: % and px.
+     * @param Height Height of the watermark. Supports two formats: % and px.
 <li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
 <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. Value range: 0 or [8, 4096].</li>
      */
@@ -133,13 +133,13 @@ public class ImageWatermarkInputForUpdate extends AbstractModel {
 
     /**
      * Get Watermark repeat type. Usage scenario: the watermark is a dynamic image. Value range:
-<li>once: The dynamic watermark no longer appears after it is finished playing;</li>
-<li>repeat_last_frame: After the watermark finished playing, stay on the last frame;</li>
-<li>repeat: The watermark loops until the video ends.</li> 
+<li>once: The dynamic watermark will no longer appear after it has finished playing;</li>
+<li>repeat_last_frame: After the watermark finishes playing, stay on the last frame;</li>
+<li>repeat: Watermark loops until the video ends.</li> 
      * @return RepeatType Watermark repeat type. Usage scenario: the watermark is a dynamic image. Value range:
-<li>once: The dynamic watermark no longer appears after it is finished playing;</li>
-<li>repeat_last_frame: After the watermark finished playing, stay on the last frame;</li>
-<li>repeat: The watermark loops until the video ends.</li>
+<li>once: The dynamic watermark will no longer appear after it has finished playing;</li>
+<li>repeat_last_frame: After the watermark finishes playing, stay on the last frame;</li>
+<li>repeat: Watermark loops until the video ends.</li>
      */
     public String getRepeatType() {
         return this.RepeatType;
@@ -147,13 +147,13 @@ public class ImageWatermarkInputForUpdate extends AbstractModel {
 
     /**
      * Set Watermark repeat type. Usage scenario: the watermark is a dynamic image. Value range:
-<li>once: The dynamic watermark no longer appears after it is finished playing;</li>
-<li>repeat_last_frame: After the watermark finished playing, stay on the last frame;</li>
-<li>repeat: The watermark loops until the video ends.</li>
+<li>once: The dynamic watermark will no longer appear after it has finished playing;</li>
+<li>repeat_last_frame: After the watermark finishes playing, stay on the last frame;</li>
+<li>repeat: Watermark loops until the video ends.</li>
      * @param RepeatType Watermark repeat type. Usage scenario: the watermark is a dynamic image. Value range:
-<li>once: The dynamic watermark no longer appears after it is finished playing;</li>
-<li>repeat_last_frame: After the watermark finished playing, stay on the last frame;</li>
-<li>repeat: The watermark loops until the video ends.</li>
+<li>once: The dynamic watermark will no longer appear after it has finished playing;</li>
+<li>repeat_last_frame: After the watermark finishes playing, stay on the last frame;</li>
+<li>repeat: Watermark loops until the video ends.</li>
      */
     public void setRepeatType(String RepeatType) {
         this.RepeatType = RepeatType;

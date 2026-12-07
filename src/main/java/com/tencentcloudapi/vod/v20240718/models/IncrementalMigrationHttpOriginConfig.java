@@ -24,102 +24,102 @@ import java.util.HashMap;
 public class IncrementalMigrationHttpOriginConfig extends AbstractModel {
 
     /**
-    * Origin information for back-to-source.
+    * Origin server information.
     */
     @SerializedName("OriginInfo")
     @Expose
     private IncrementalMigrationHttpOriginInfo OriginInfo;
 
     /**
-    * Back-to-source parameters.
+    * Origin parameters.
     */
     @SerializedName("OriginParameter")
     @Expose
     private IncrementalMigrationHttpOriginParameter OriginParameter;
 
     /**
-    * Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
+    * Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
     */
     @SerializedName("Mode")
     @Expose
     private String Mode;
 
     /**
-    * Back-to-source conditions.
+    * Origin-pull condition.
     */
     @SerializedName("OriginCondition")
     @Expose
     private IncrementalMigrationHttpOriginCondition OriginCondition;
 
     /**
-     * Get Origin information for back-to-source. 
-     * @return OriginInfo Origin information for back-to-source.
+     * Get Origin server information. 
+     * @return OriginInfo Origin server information.
      */
     public IncrementalMigrationHttpOriginInfo getOriginInfo() {
         return this.OriginInfo;
     }
 
     /**
-     * Set Origin information for back-to-source.
-     * @param OriginInfo Origin information for back-to-source.
+     * Set Origin server information.
+     * @param OriginInfo Origin server information.
      */
     public void setOriginInfo(IncrementalMigrationHttpOriginInfo OriginInfo) {
         this.OriginInfo = OriginInfo;
     }
 
     /**
-     * Get Back-to-source parameters. 
-     * @return OriginParameter Back-to-source parameters.
+     * Get Origin parameters. 
+     * @return OriginParameter Origin parameters.
      */
     public IncrementalMigrationHttpOriginParameter getOriginParameter() {
         return this.OriginParameter;
     }
 
     /**
-     * Set Back-to-source parameters.
-     * @param OriginParameter Back-to-source parameters.
+     * Set Origin parameters.
+     * @param OriginParameter Origin parameters.
      */
     public void setOriginParameter(IncrementalMigrationHttpOriginParameter OriginParameter) {
         this.OriginParameter = OriginParameter;
     }
 
     /**
-     * Get Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li> 
-     * @return Mode Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
+     * Get Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull. 
+     * @return Mode Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
      */
     public String getMode() {
         return this.Mode;
     }
 
     /**
-     * Set Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
-     * @param Mode Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
+     * Set Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
+     * @param Mode Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
      */
     public void setMode(String Mode) {
         this.Mode = Mode;
     }
 
     /**
-     * Get Back-to-source conditions. 
-     * @return OriginCondition Back-to-source conditions.
+     * Get Origin-pull condition. 
+     * @return OriginCondition Origin-pull condition.
      */
     public IncrementalMigrationHttpOriginCondition getOriginCondition() {
         return this.OriginCondition;
     }
 
     /**
-     * Set Back-to-source conditions.
-     * @param OriginCondition Back-to-source conditions.
+     * Set Origin-pull condition.
+     * @param OriginCondition Origin-pull condition.
      */
     public void setOriginCondition(IncrementalMigrationHttpOriginCondition OriginCondition) {
         this.OriginCondition = OriginCondition;

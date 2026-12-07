@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateStorageResponse extends AbstractModel {
 
     /**
-    * The unique identifier ID of the storage bucket.
+    * Bucket ID.
     */
     @SerializedName("BucketId")
     @Expose
@@ -38,16 +38,16 @@ public class CreateStorageResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get The unique identifier ID of the storage bucket. 
-     * @return BucketId The unique identifier ID of the storage bucket.
+     * Get Bucket ID. 
+     * @return BucketId Bucket ID.
      */
     public String getBucketId() {
         return this.BucketId;
     }
 
     /**
-     * Set The unique identifier ID of the storage bucket.
-     * @param BucketId The unique identifier ID of the storage bucket.
+     * Set Bucket ID.
+     * @param BucketId Bucket ID.
      */
     public void setBucketId(String BucketId) {
         this.BucketId = BucketId;

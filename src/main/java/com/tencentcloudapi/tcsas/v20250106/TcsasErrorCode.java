@@ -132,6 +132,9 @@ public enum TcsasErrorCode {
      /* Incorrect parameter. */
      INVALIDPARAMETER("InvalidParameter"),
      
+     /* The superapp ID does not exist. */
+     INVALIDPARAMETER_APPLICATIONIDNOTEXISTS("InvalidParameter.ApplicationIdNotExists"),
+     
      /* Duplicate superapp package names exist. */
      INVALIDPARAMETER_INVALIDEXISTSAMEAPPKEY("InvalidParameter.InvalidExistSameAppKey"),
      
@@ -149,6 +152,9 @@ public enum TcsasErrorCode {
      
      /* Superapp URL length exceeds the limit. */
      INVALIDPARAMETERVALUE_APPURLLENGTHEXCEEDLIMIT("InvalidParameterValue.AppURLLengthExceedLimit"),
+     
+     /* Application ID does not exist */
+     INVALIDPARAMETERVALUE_APPLICATIONIDNOTEXISTS("InvalidParameterValue.ApplicationIdNotExists"),
      
      /* Approval note cannot be empty. */
      INVALIDPARAMETERVALUE_APPROVALNOTEREQUIRED("InvalidParameterValue.ApprovalNoteRequired"),
@@ -201,6 +207,18 @@ public enum TcsasErrorCode {
      /* Invalid approval type. */
      INVALIDPARAMETERVALUE_INVALIDAPPROVALTYPE("InvalidParameterValue.InvalidApprovalType"),
      
+     /* Invalid Data Type */
+     INVALIDPARAMETERVALUE_INVALIDDATATYPE("InvalidParameterValue.InvalidDataType"),
+     
+     /* Start date must not be later than end date */
+     INVALIDPARAMETERVALUE_INVALIDDATERANGE("InvalidParameterValue.InvalidDateRange"),
+     
+     /* EndDate Error */
+     INVALIDPARAMETERVALUE_INVALIDENDDATE("InvalidParameterValue.InvalidEndDate"),
+     
+     /* Invalid MNP EngineType */
+     INVALIDPARAMETERVALUE_INVALIDMNPENGINETYPE("InvalidParameterValue.InvalidMNPEngineType"),
+     
      /* Invalid multi-language language code. */
      INVALIDPARAMETERVALUE_INVALIDMNPI18NLANG("InvalidParameterValue.InvalidMNPI18NLang"),
      
@@ -245,6 +263,9 @@ public enum TcsasErrorCode {
      
      /* InvalidParameterValue.InvalidRoleId */
      INVALIDPARAMETERVALUE_INVALIDROLEID("InvalidParameterValue.InvalidRoleId"),
+     
+     /* StartDate Error */
+     INVALIDPARAMETERVALUE_INVALIDSTARTDATE("InvalidParameterValue.InvalidStartDate"),
      
      /* InvalidParameterValue.InvalidTeamId */
      INVALIDPARAMETERVALUE_INVALIDTEAMID("InvalidParameterValue.InvalidTeamId"),

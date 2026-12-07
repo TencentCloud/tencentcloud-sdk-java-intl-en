@@ -24,145 +24,130 @@ import java.util.HashMap;
 public class DescribeStorageRequest extends AbstractModel {
 
     /**
-    * <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+    * <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
     */
     @SerializedName("SubAppId")
     @Expose
     private Long SubAppId;
 
     /**
-    * Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
+    * Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
     */
     @SerializedName("Filters")
     @Expose
     private Filter [] Filters;
 
     /**
-    * Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
+    * Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
     */
     @SerializedName("SortBy")
     @Expose
     private SortBy SortBy;
 
     /**
-    * Offset for paginated queries. Default value: `0`.
+    * Starting offset amount for pagination return. Default value: 0.
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
+    * Number of records returned in pages. Default value is 20. Maximum value is 1000.
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-     * Get <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b> 
-     * @return SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * Get <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b> 
+     * @return SubAppId <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public Long getSubAppId() {
         return this.SubAppId;
     }
 
     /**
-     * Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * Set <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+     * @param SubAppId <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public void setSubAppId(Long SubAppId) {
         this.SubAppId = SubAppId;
     }
 
     /**
-     * Get Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li> 
-     * @return Filters Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
+     * Get Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li> 
+     * @return Filters Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
      */
     public Filter [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
-     * @param Filters Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
+     * Set Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
+     * @param Filters Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
      */
     public void setFilters(Filter [] Filters) {
         this.Filters = Filters;
     }
 
     /**
-     * Get Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
- 
-     * @return SortBy Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
+     * Get Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc. 
+     * @return SortBy Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
      */
     public SortBy getSortBy() {
         return this.SortBy;
     }
 
     /**
-     * Set Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
-     * @param SortBy Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
+     * Set Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
+     * @param SortBy Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
      */
     public void setSortBy(SortBy SortBy) {
         this.SortBy = SortBy;
     }
 
     /**
-     * Get Offset for paginated queries. Default value: `0`. 
-     * @return Offset Offset for paginated queries. Default value: `0`.
+     * Get Starting offset amount for pagination return. Default value: 0. 
+     * @return Offset Starting offset amount for pagination return. Default value: 0.
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set Offset for paginated queries. Default value: `0`.
-     * @param Offset Offset for paginated queries. Default value: `0`.
+     * Set Starting offset amount for pagination return. Default value: 0.
+     * @param Offset Starting offset amount for pagination return. Default value: 0.
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get Limit on paginated queries. Default value: `20`. Maximum value: `1000`. 
-     * @return Limit Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
+     * Get Number of records returned in pages. Default value is 20. Maximum value is 1000. 
+     * @return Limit Number of records returned in pages. Default value is 20. Maximum value is 1000.
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
-     * @param Limit Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
+     * Set Number of records returned in pages. Default value is 20. Maximum value is 1000.
+     * @param Limit Number of records returned in pages. Default value is 20. Maximum value is 1000.
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;

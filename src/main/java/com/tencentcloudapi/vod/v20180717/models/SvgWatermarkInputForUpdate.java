@@ -25,12 +25,12 @@ public class SvgWatermarkInputForUpdate extends AbstractModel {
 
     /**
     * Width of a watermark, supporting six formats: px, %, W%, H%, S%, and L%.
-<li>If a string ends with px, it means the watermark Width is in pixels. For example, 100px means the Width is 100 pixels. If 0px is entered and
-When Height is not 0px, it means the width of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are set to 0px, it means the width of the watermark is the width of the original SVG image.</li>
+<li>If a string ends with px, it means the watermark Width is in pixels. For example, 100px means Width is 100 pixels. If you enter 0px and
+When Height is not 0px, it means the width of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are 0px, it means the width of the watermark is the width of the original SVG image.</li>
 <li>If a string ends with W%, it indicates that the `Width` of a watermark is a percentage of a video's width. For example, `10W%` means that `Width` is 10% of a video's width.</li>
 <li>If a string ends with H%, it indicates that the `Width` of a watermark is a percentage of a video's height. For example, `10H%` means that `Width` is 10% of a video's height.</li>
 <li>If a string ends with S%, it indicates that the `Width` of a watermark is a percentage of a video's short side. For example, `10S%` means that `Width` is 10% of a video's short side.</li>
-<li>If a string ends with L%, it indicates that the `Width` of a watermark is a percentage of the long side of the video. For example, `10L%` means that `Width` is 10% of the long side of the video.</li>
+<li>If a string ends with L%, it indicates that the `Width` of a watermark is a percentage of the long side of a video. For example, `10L%` means that `Width` is 10% of the long side of a video.</li>
 <li>When the string ends with %, it has the same meaning as W%.</li>
 Default value: 10W%.
     */
@@ -40,11 +40,11 @@ Default value: 10W%.
 
     /**
     * Height of a watermark, supporting six formats: px, %, W%, H%, S%, and L%.
-<li>If a string ends with px, the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. If 0px is entered and
+<li>If a string ends with px, it means the watermark Height is in pixels; for example, 100px means the Height is 100 pixels. If 0px is entered and
 When Width is not 0px, it means the height of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are 0px, it means the height of the watermark is the height of the original SVG image.</li>
 <li>If a string ends with W%, it indicates that the `Height` of a watermark is a percentage of a video's width. For example, `10W%` means that `Height` is 10% of a video's width.</li>
 <li>If a string ends with H%, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10H%` means that `Height` is 10% of a video's height.</li>
-<li>If a string ends with S%, it indicates that the `Height` of a watermark is a percentage of the video's short side. For example, `10S%` means that `Height` is 10% of the video's short side.</li>
+<li>If a string ends with S%, it indicates that the `Height` of a watermark is a percentage of the video short side. For example, `10S%` means that `Height` is 10% of the video short side.</li>
 <li>If a string ends with L%, it indicates that the `Height` of a watermark is a percentage of the long side of a video. For example, `10L%` means that `Height` is 10% of the long side of a video.</li>
 <li>When the string ends with %, it has the same meaning as H%.</li>
 Default value: 0px.
@@ -54,10 +54,10 @@ Default value: 0px.
     private String Height;
 
     /**
-    * Watermark period configuration, which is used to configure the periodic display and hiding of watermarks.
-Main usage scenarios: to prevent watermark occlusion in videos, set watermarks in multiple places. These watermarks are displayed and hidden periodically in a fixed sequence.
+    * Watermark cycle configuration, for configuring the periodic display and hiding of watermarks.
+Main usage scenarios: to prevent video occlusion, set watermarks in multiple places in the video. These watermarks are displayed and hidden periodically in a fixed sequence.
 For example, set four watermarks A, B, C, and D at the top-left corner, top-right corner, bottom-right corner, and bottom-left corner of the video respectively. When the video starts, { A displays for 5 seconds -> B displays for 5 seconds -> C displays for 5 seconds -> D displays for 5 seconds } -> A displays for 5 seconds -> B displays for 5 seconds -> ..., and only one watermark is displayed at any time.
-Curly braces {} indicate a long cycle consisting of four watermarks: A, B, C, and D. You can see each long cycle lasts 20 seconds.
+Curly braces {} represent a long cycle consisting of four watermarks: A, B, C, and D. You can see each long cycle lasts 20 seconds.
 You can see that A, B, C, and D are all displayed for 5 seconds and hidden for 15 seconds periodically, and they have a fixed display order.
 This configuration item is used to describe the periodic configuration of each watermark.
     */
@@ -67,21 +67,21 @@ This configuration item is used to describe the periodic configuration of each w
 
     /**
      * Get Width of a watermark, supporting six formats: px, %, W%, H%, S%, and L%.
-<li>If a string ends with px, it means the watermark Width is in pixels. For example, 100px means the Width is 100 pixels. If 0px is entered and
-When Height is not 0px, it means the width of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are set to 0px, it means the width of the watermark is the width of the original SVG image.</li>
+<li>If a string ends with px, it means the watermark Width is in pixels. For example, 100px means Width is 100 pixels. If you enter 0px and
+When Height is not 0px, it means the width of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are 0px, it means the width of the watermark is the width of the original SVG image.</li>
 <li>If a string ends with W%, it indicates that the `Width` of a watermark is a percentage of a video's width. For example, `10W%` means that `Width` is 10% of a video's width.</li>
 <li>If a string ends with H%, it indicates that the `Width` of a watermark is a percentage of a video's height. For example, `10H%` means that `Width` is 10% of a video's height.</li>
 <li>If a string ends with S%, it indicates that the `Width` of a watermark is a percentage of a video's short side. For example, `10S%` means that `Width` is 10% of a video's short side.</li>
-<li>If a string ends with L%, it indicates that the `Width` of a watermark is a percentage of the long side of the video. For example, `10L%` means that `Width` is 10% of the long side of the video.</li>
+<li>If a string ends with L%, it indicates that the `Width` of a watermark is a percentage of the long side of a video. For example, `10L%` means that `Width` is 10% of the long side of a video.</li>
 <li>When the string ends with %, it has the same meaning as W%.</li>
 Default value: 10W%. 
      * @return Width Width of a watermark, supporting six formats: px, %, W%, H%, S%, and L%.
-<li>If a string ends with px, it means the watermark Width is in pixels. For example, 100px means the Width is 100 pixels. If 0px is entered and
-When Height is not 0px, it means the width of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are set to 0px, it means the width of the watermark is the width of the original SVG image.</li>
+<li>If a string ends with px, it means the watermark Width is in pixels. For example, 100px means Width is 100 pixels. If you enter 0px and
+When Height is not 0px, it means the width of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are 0px, it means the width of the watermark is the width of the original SVG image.</li>
 <li>If a string ends with W%, it indicates that the `Width` of a watermark is a percentage of a video's width. For example, `10W%` means that `Width` is 10% of a video's width.</li>
 <li>If a string ends with H%, it indicates that the `Width` of a watermark is a percentage of a video's height. For example, `10H%` means that `Width` is 10% of a video's height.</li>
 <li>If a string ends with S%, it indicates that the `Width` of a watermark is a percentage of a video's short side. For example, `10S%` means that `Width` is 10% of a video's short side.</li>
-<li>If a string ends with L%, it indicates that the `Width` of a watermark is a percentage of the long side of the video. For example, `10L%` means that `Width` is 10% of the long side of the video.</li>
+<li>If a string ends with L%, it indicates that the `Width` of a watermark is a percentage of the long side of a video. For example, `10L%` means that `Width` is 10% of the long side of a video.</li>
 <li>When the string ends with %, it has the same meaning as W%.</li>
 Default value: 10W%.
      */
@@ -91,21 +91,21 @@ Default value: 10W%.
 
     /**
      * Set Width of a watermark, supporting six formats: px, %, W%, H%, S%, and L%.
-<li>If a string ends with px, it means the watermark Width is in pixels. For example, 100px means the Width is 100 pixels. If 0px is entered and
-When Height is not 0px, it means the width of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are set to 0px, it means the width of the watermark is the width of the original SVG image.</li>
+<li>If a string ends with px, it means the watermark Width is in pixels. For example, 100px means Width is 100 pixels. If you enter 0px and
+When Height is not 0px, it means the width of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are 0px, it means the width of the watermark is the width of the original SVG image.</li>
 <li>If a string ends with W%, it indicates that the `Width` of a watermark is a percentage of a video's width. For example, `10W%` means that `Width` is 10% of a video's width.</li>
 <li>If a string ends with H%, it indicates that the `Width` of a watermark is a percentage of a video's height. For example, `10H%` means that `Width` is 10% of a video's height.</li>
 <li>If a string ends with S%, it indicates that the `Width` of a watermark is a percentage of a video's short side. For example, `10S%` means that `Width` is 10% of a video's short side.</li>
-<li>If a string ends with L%, it indicates that the `Width` of a watermark is a percentage of the long side of the video. For example, `10L%` means that `Width` is 10% of the long side of the video.</li>
+<li>If a string ends with L%, it indicates that the `Width` of a watermark is a percentage of the long side of a video. For example, `10L%` means that `Width` is 10% of the long side of a video.</li>
 <li>When the string ends with %, it has the same meaning as W%.</li>
 Default value: 10W%.
      * @param Width Width of a watermark, supporting six formats: px, %, W%, H%, S%, and L%.
-<li>If a string ends with px, it means the watermark Width is in pixels. For example, 100px means the Width is 100 pixels. If 0px is entered and
-When Height is not 0px, it means the width of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are set to 0px, it means the width of the watermark is the width of the original SVG image.</li>
+<li>If a string ends with px, it means the watermark Width is in pixels. For example, 100px means Width is 100 pixels. If you enter 0px and
+When Height is not 0px, it means the width of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are 0px, it means the width of the watermark is the width of the original SVG image.</li>
 <li>If a string ends with W%, it indicates that the `Width` of a watermark is a percentage of a video's width. For example, `10W%` means that `Width` is 10% of a video's width.</li>
 <li>If a string ends with H%, it indicates that the `Width` of a watermark is a percentage of a video's height. For example, `10H%` means that `Width` is 10% of a video's height.</li>
 <li>If a string ends with S%, it indicates that the `Width` of a watermark is a percentage of a video's short side. For example, `10S%` means that `Width` is 10% of a video's short side.</li>
-<li>If a string ends with L%, it indicates that the `Width` of a watermark is a percentage of the long side of the video. For example, `10L%` means that `Width` is 10% of the long side of the video.</li>
+<li>If a string ends with L%, it indicates that the `Width` of a watermark is a percentage of the long side of a video. For example, `10L%` means that `Width` is 10% of the long side of a video.</li>
 <li>When the string ends with %, it has the same meaning as W%.</li>
 Default value: 10W%.
      */
@@ -115,20 +115,20 @@ Default value: 10W%.
 
     /**
      * Get Height of a watermark, supporting six formats: px, %, W%, H%, S%, and L%.
-<li>If a string ends with px, the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. If 0px is entered and
+<li>If a string ends with px, it means the watermark Height is in pixels; for example, 100px means the Height is 100 pixels. If 0px is entered and
 When Width is not 0px, it means the height of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are 0px, it means the height of the watermark is the height of the original SVG image.</li>
 <li>If a string ends with W%, it indicates that the `Height` of a watermark is a percentage of a video's width. For example, `10W%` means that `Height` is 10% of a video's width.</li>
 <li>If a string ends with H%, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10H%` means that `Height` is 10% of a video's height.</li>
-<li>If a string ends with S%, it indicates that the `Height` of a watermark is a percentage of the video's short side. For example, `10S%` means that `Height` is 10% of the video's short side.</li>
+<li>If a string ends with S%, it indicates that the `Height` of a watermark is a percentage of the video short side. For example, `10S%` means that `Height` is 10% of the video short side.</li>
 <li>If a string ends with L%, it indicates that the `Height` of a watermark is a percentage of the long side of a video. For example, `10L%` means that `Height` is 10% of the long side of a video.</li>
 <li>When the string ends with %, it has the same meaning as H%.</li>
 Default value: 0px. 
      * @return Height Height of a watermark, supporting six formats: px, %, W%, H%, S%, and L%.
-<li>If a string ends with px, the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. If 0px is entered and
+<li>If a string ends with px, it means the watermark Height is in pixels; for example, 100px means the Height is 100 pixels. If 0px is entered and
 When Width is not 0px, it means the height of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are 0px, it means the height of the watermark is the height of the original SVG image.</li>
 <li>If a string ends with W%, it indicates that the `Height` of a watermark is a percentage of a video's width. For example, `10W%` means that `Height` is 10% of a video's width.</li>
 <li>If a string ends with H%, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10H%` means that `Height` is 10% of a video's height.</li>
-<li>If a string ends with S%, it indicates that the `Height` of a watermark is a percentage of the video's short side. For example, `10S%` means that `Height` is 10% of the video's short side.</li>
+<li>If a string ends with S%, it indicates that the `Height` of a watermark is a percentage of the video short side. For example, `10S%` means that `Height` is 10% of the video short side.</li>
 <li>If a string ends with L%, it indicates that the `Height` of a watermark is a percentage of the long side of a video. For example, `10L%` means that `Height` is 10% of the long side of a video.</li>
 <li>When the string ends with %, it has the same meaning as H%.</li>
 Default value: 0px.
@@ -139,20 +139,20 @@ Default value: 0px.
 
     /**
      * Set Height of a watermark, supporting six formats: px, %, W%, H%, S%, and L%.
-<li>If a string ends with px, the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. If 0px is entered and
+<li>If a string ends with px, it means the watermark Height is in pixels; for example, 100px means the Height is 100 pixels. If 0px is entered and
 When Width is not 0px, it means the height of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are 0px, it means the height of the watermark is the height of the original SVG image.</li>
 <li>If a string ends with W%, it indicates that the `Height` of a watermark is a percentage of a video's width. For example, `10W%` means that `Height` is 10% of a video's width.</li>
 <li>If a string ends with H%, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10H%` means that `Height` is 10% of a video's height.</li>
-<li>If a string ends with S%, it indicates that the `Height` of a watermark is a percentage of the video's short side. For example, `10S%` means that `Height` is 10% of the video's short side.</li>
+<li>If a string ends with S%, it indicates that the `Height` of a watermark is a percentage of the video short side. For example, `10S%` means that `Height` is 10% of the video short side.</li>
 <li>If a string ends with L%, it indicates that the `Height` of a watermark is a percentage of the long side of a video. For example, `10L%` means that `Height` is 10% of the long side of a video.</li>
 <li>When the string ends with %, it has the same meaning as H%.</li>
 Default value: 0px.
      * @param Height Height of a watermark, supporting six formats: px, %, W%, H%, S%, and L%.
-<li>If a string ends with px, the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. If 0px is entered and
+<li>If a string ends with px, it means the watermark Height is in pixels; for example, 100px means the Height is 100 pixels. If 0px is entered and
 When Width is not 0px, it means the height of the watermark is proportionally scaled based on the original SVG image. When both Width and Height are 0px, it means the height of the watermark is the height of the original SVG image.</li>
 <li>If a string ends with W%, it indicates that the `Height` of a watermark is a percentage of a video's width. For example, `10W%` means that `Height` is 10% of a video's width.</li>
 <li>If a string ends with H%, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10H%` means that `Height` is 10% of a video's height.</li>
-<li>If a string ends with S%, it indicates that the `Height` of a watermark is a percentage of the video's short side. For example, `10S%` means that `Height` is 10% of the video's short side.</li>
+<li>If a string ends with S%, it indicates that the `Height` of a watermark is a percentage of the video short side. For example, `10S%` means that `Height` is 10% of the video short side.</li>
 <li>If a string ends with L%, it indicates that the `Height` of a watermark is a percentage of the long side of a video. For example, `10L%` means that `Height` is 10% of the long side of a video.</li>
 <li>When the string ends with %, it has the same meaning as H%.</li>
 Default value: 0px.
@@ -162,16 +162,16 @@ Default value: 0px.
     }
 
     /**
-     * Get Watermark period configuration, which is used to configure the periodic display and hiding of watermarks.
-Main usage scenarios: to prevent watermark occlusion in videos, set watermarks in multiple places. These watermarks are displayed and hidden periodically in a fixed sequence.
+     * Get Watermark cycle configuration, for configuring the periodic display and hiding of watermarks.
+Main usage scenarios: to prevent video occlusion, set watermarks in multiple places in the video. These watermarks are displayed and hidden periodically in a fixed sequence.
 For example, set four watermarks A, B, C, and D at the top-left corner, top-right corner, bottom-right corner, and bottom-left corner of the video respectively. When the video starts, { A displays for 5 seconds -> B displays for 5 seconds -> C displays for 5 seconds -> D displays for 5 seconds } -> A displays for 5 seconds -> B displays for 5 seconds -> ..., and only one watermark is displayed at any time.
-Curly braces {} indicate a long cycle consisting of four watermarks: A, B, C, and D. You can see each long cycle lasts 20 seconds.
+Curly braces {} represent a long cycle consisting of four watermarks: A, B, C, and D. You can see each long cycle lasts 20 seconds.
 You can see that A, B, C, and D are all displayed for 5 seconds and hidden for 15 seconds periodically, and they have a fixed display order.
 This configuration item is used to describe the periodic configuration of each watermark. 
-     * @return CycleConfig Watermark period configuration, which is used to configure the periodic display and hiding of watermarks.
-Main usage scenarios: to prevent watermark occlusion in videos, set watermarks in multiple places. These watermarks are displayed and hidden periodically in a fixed sequence.
+     * @return CycleConfig Watermark cycle configuration, for configuring the periodic display and hiding of watermarks.
+Main usage scenarios: to prevent video occlusion, set watermarks in multiple places in the video. These watermarks are displayed and hidden periodically in a fixed sequence.
 For example, set four watermarks A, B, C, and D at the top-left corner, top-right corner, bottom-right corner, and bottom-left corner of the video respectively. When the video starts, { A displays for 5 seconds -> B displays for 5 seconds -> C displays for 5 seconds -> D displays for 5 seconds } -> A displays for 5 seconds -> B displays for 5 seconds -> ..., and only one watermark is displayed at any time.
-Curly braces {} indicate a long cycle consisting of four watermarks: A, B, C, and D. You can see each long cycle lasts 20 seconds.
+Curly braces {} represent a long cycle consisting of four watermarks: A, B, C, and D. You can see each long cycle lasts 20 seconds.
 You can see that A, B, C, and D are all displayed for 5 seconds and hidden for 15 seconds periodically, and they have a fixed display order.
 This configuration item is used to describe the periodic configuration of each watermark.
      * @deprecated
@@ -182,16 +182,16 @@ This configuration item is used to describe the periodic configuration of each w
     }
 
     /**
-     * Set Watermark period configuration, which is used to configure the periodic display and hiding of watermarks.
-Main usage scenarios: to prevent watermark occlusion in videos, set watermarks in multiple places. These watermarks are displayed and hidden periodically in a fixed sequence.
+     * Set Watermark cycle configuration, for configuring the periodic display and hiding of watermarks.
+Main usage scenarios: to prevent video occlusion, set watermarks in multiple places in the video. These watermarks are displayed and hidden periodically in a fixed sequence.
 For example, set four watermarks A, B, C, and D at the top-left corner, top-right corner, bottom-right corner, and bottom-left corner of the video respectively. When the video starts, { A displays for 5 seconds -> B displays for 5 seconds -> C displays for 5 seconds -> D displays for 5 seconds } -> A displays for 5 seconds -> B displays for 5 seconds -> ..., and only one watermark is displayed at any time.
-Curly braces {} indicate a long cycle consisting of four watermarks: A, B, C, and D. You can see each long cycle lasts 20 seconds.
+Curly braces {} represent a long cycle consisting of four watermarks: A, B, C, and D. You can see each long cycle lasts 20 seconds.
 You can see that A, B, C, and D are all displayed for 5 seconds and hidden for 15 seconds periodically, and they have a fixed display order.
 This configuration item is used to describe the periodic configuration of each watermark.
-     * @param CycleConfig Watermark period configuration, which is used to configure the periodic display and hiding of watermarks.
-Main usage scenarios: to prevent watermark occlusion in videos, set watermarks in multiple places. These watermarks are displayed and hidden periodically in a fixed sequence.
+     * @param CycleConfig Watermark cycle configuration, for configuring the periodic display and hiding of watermarks.
+Main usage scenarios: to prevent video occlusion, set watermarks in multiple places in the video. These watermarks are displayed and hidden periodically in a fixed sequence.
 For example, set four watermarks A, B, C, and D at the top-left corner, top-right corner, bottom-right corner, and bottom-left corner of the video respectively. When the video starts, { A displays for 5 seconds -> B displays for 5 seconds -> C displays for 5 seconds -> D displays for 5 seconds } -> A displays for 5 seconds -> B displays for 5 seconds -> ..., and only one watermark is displayed at any time.
-Curly braces {} indicate a long cycle consisting of four watermarks: A, B, C, and D. You can see each long cycle lasts 20 seconds.
+Curly braces {} represent a long cycle consisting of four watermarks: A, B, C, and D. You can see each long cycle lasts 20 seconds.
 You can see that A, B, C, and D are all displayed for 5 seconds and hidden for 15 seconds periodically, and they have a fixed display order.
 This configuration item is used to describe the periodic configuration of each watermark.
      * @deprecated

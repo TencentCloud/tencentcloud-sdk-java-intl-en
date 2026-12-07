@@ -24,107 +24,92 @@ import java.util.HashMap;
 public class ReportDataResult extends AbstractModel {
 
     /**
-    * Result data in Base64 encoding.
+    * <p>Base64-encoded result data.</p>
     */
     @SerializedName("DataResult")
     @Expose
     private String DataResult;
 
     /**
-    * Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
+    * <p>Executed SQL statement.</p>
     */
     @SerializedName("ExecSql")
     @Expose
     private String ExecSql;
 
     /**
-    * Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
+    * <p>Execution duration, in milliseconds.</p>
     */
     @SerializedName("ExecTime")
     @Expose
     private Long ExecTime;
 
     /**
-    * Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
+    * <p>Metric ID.</p>
     */
     @SerializedName("IndexId")
     @Expose
     private String IndexId;
 
     /**
-     * Get Result data in Base64 encoding. 
-     * @return DataResult Result data in Base64 encoding.
+     * Get <p>Base64-encoded result data.</p> 
+     * @return DataResult <p>Base64-encoded result data.</p>
      */
     public String getDataResult() {
         return this.DataResult;
     }
 
     /**
-     * Set Result data in Base64 encoding.
-     * @param DataResult Result data in Base64 encoding.
+     * Set <p>Base64-encoded result data.</p>
+     * @param DataResult <p>Base64-encoded result data.</p>
      */
     public void setDataResult(String DataResult) {
         this.DataResult = DataResult;
     }
 
     /**
-     * Get Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return ExecSql Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Get <p>Executed SQL statement.</p> 
+     * @return ExecSql <p>Executed SQL statement.</p>
      */
     public String getExecSql() {
         return this.ExecSql;
     }
 
     /**
-     * Set Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ExecSql Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Set <p>Executed SQL statement.</p>
+     * @param ExecSql <p>Executed SQL statement.</p>
      */
     public void setExecSql(String ExecSql) {
         this.ExecSql = ExecSql;
     }
 
     /**
-     * Get Execution time.
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return ExecTime Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Get <p>Execution duration, in milliseconds.</p> 
+     * @return ExecTime <p>Execution duration, in milliseconds.</p>
      */
     public Long getExecTime() {
         return this.ExecTime;
     }
 
     /**
-     * Set Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param ExecTime Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Set <p>Execution duration, in milliseconds.</p>
+     * @param ExecTime <p>Execution duration, in milliseconds.</p>
      */
     public void setExecTime(Long ExecTime) {
         this.ExecTime = ExecTime;
     }
 
     /**
-     * Get Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return IndexId Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Get <p>Metric ID.</p> 
+     * @return IndexId <p>Metric ID.</p>
      */
     public String getIndexId() {
         return this.IndexId;
     }
 
     /**
-     * Set Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param IndexId Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Set <p>Metric ID.</p>
+     * @param IndexId <p>Metric ID.</p>
      */
     public void setIndexId(String IndexId) {
         this.IndexId = IndexId;

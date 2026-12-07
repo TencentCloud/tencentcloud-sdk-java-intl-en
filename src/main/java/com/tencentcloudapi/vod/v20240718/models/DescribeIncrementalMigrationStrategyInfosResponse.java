@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DescribeIncrementalMigrationStrategyInfosResponse extends AbstractModel {
 
     /**
-    * Total count of matched strategies.
+    * Total quantity.
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * Information of all matched strategies.
+    * Policy information collection.
     */
     @SerializedName("StrategyInfoSet")
     @Expose
@@ -45,32 +45,32 @@ public class DescribeIncrementalMigrationStrategyInfosResponse extends AbstractM
     private String RequestId;
 
     /**
-     * Get Total count of matched strategies. 
-     * @return TotalCount Total count of matched strategies.
+     * Get Total quantity. 
+     * @return TotalCount Total quantity.
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Total count of matched strategies.
-     * @param TotalCount Total count of matched strategies.
+     * Set Total quantity.
+     * @param TotalCount Total quantity.
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get Information of all matched strategies. 
-     * @return StrategyInfoSet Information of all matched strategies.
+     * Get Policy information collection. 
+     * @return StrategyInfoSet Policy information collection.
      */
     public IncrementalMigrationStrategyInfo [] getStrategyInfoSet() {
         return this.StrategyInfoSet;
     }
 
     /**
-     * Set Information of all matched strategies.
-     * @param StrategyInfoSet Information of all matched strategies.
+     * Set Policy information collection.
+     * @param StrategyInfoSet Policy information collection.
      */
     public void setStrategyInfoSet(IncrementalMigrationStrategyInfo [] StrategyInfoSet) {
         this.StrategyInfoSet = StrategyInfoSet;

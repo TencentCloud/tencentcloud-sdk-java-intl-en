@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class IncrementalMigrationHttpOriginInfo extends AbstractModel {
 
     /**
-    * Incremental migration source address information.
+    * Incremental migration origin server address info.
     */
     @SerializedName("EndpointInfo")
     @Expose
     private IncrementalMigrationHttpEndpointInfo EndpointInfo;
 
     /**
-    * Incremental migration source file information.
+    * Incremental migration origin server file info.
     */
     @SerializedName("FileInfo")
     @Expose
     private IncrementalMigrationOriginFileInfo FileInfo;
 
     /**
-     * Get Incremental migration source address information. 
-     * @return EndpointInfo Incremental migration source address information.
+     * Get Incremental migration origin server address info. 
+     * @return EndpointInfo Incremental migration origin server address info.
      */
     public IncrementalMigrationHttpEndpointInfo getEndpointInfo() {
         return this.EndpointInfo;
     }
 
     /**
-     * Set Incremental migration source address information.
-     * @param EndpointInfo Incremental migration source address information.
+     * Set Incremental migration origin server address info.
+     * @param EndpointInfo Incremental migration origin server address info.
      */
     public void setEndpointInfo(IncrementalMigrationHttpEndpointInfo EndpointInfo) {
         this.EndpointInfo = EndpointInfo;
     }
 
     /**
-     * Get Incremental migration source file information. 
-     * @return FileInfo Incremental migration source file information.
+     * Get Incremental migration origin server file info. 
+     * @return FileInfo Incremental migration origin server file info.
      */
     public IncrementalMigrationOriginFileInfo getFileInfo() {
         return this.FileInfo;
     }
 
     /**
-     * Set Incremental migration source file information.
-     * @param FileInfo Incremental migration source file information.
+     * Set Incremental migration origin server file info.
+     * @param FileInfo Incremental migration origin server file info.
      */
     public void setFileInfo(IncrementalMigrationOriginFileInfo FileInfo) {
         this.FileInfo = FileInfo;

@@ -31,7 +31,7 @@ public class IncrementalMigrationOriginFileInfo extends AbstractModel {
     private IncrementalMigrationOriginPrefixConfig PrefixConfig;
 
     /**
-    * File 	suffix configuration.
+    * File suffix configuration.
     */
     @SerializedName("SuffixConfig")
     @Expose
@@ -61,16 +61,16 @@ public class IncrementalMigrationOriginFileInfo extends AbstractModel {
     }
 
     /**
-     * Get File 	suffix configuration. 
-     * @return SuffixConfig File 	suffix configuration.
+     * Get File suffix configuration. 
+     * @return SuffixConfig File suffix configuration.
      */
     public IncrementalMigrationOriginSuffixConfig getSuffixConfig() {
         return this.SuffixConfig;
     }
 
     /**
-     * Set File 	suffix configuration.
-     * @param SuffixConfig File 	suffix configuration.
+     * Set File suffix configuration.
+     * @param SuffixConfig File suffix configuration.
      */
     public void setSuffixConfig(IncrementalMigrationOriginSuffixConfig SuffixConfig) {
         this.SuffixConfig = SuffixConfig;

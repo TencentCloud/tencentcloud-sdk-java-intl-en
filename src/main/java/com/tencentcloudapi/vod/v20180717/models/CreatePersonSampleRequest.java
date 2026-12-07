@@ -56,7 +56,7 @@ public class CreatePersonSampleRequest extends AbstractModel {
 
     /**
     * String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
-Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200*200.
     */
     @SerializedName("FaceContents")
     @Expose
@@ -149,9 +149,9 @@ Note: The image must be a single portrait with clear facial features, with pixel
 
     /**
      * Get String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
-Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200. 
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200*200. 
      * @return FaceContents String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
-Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200*200.
      */
     public String [] getFaceContents() {
         return this.FaceContents;
@@ -159,9 +159,9 @@ Note: The image must be a single portrait with clear facial features, with pixel
 
     /**
      * Set String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
-Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200*200.
      * @param FaceContents String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
-Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200*200.
      */
     public void setFaceContents(String [] FaceContents) {
         this.FaceContents = FaceContents;

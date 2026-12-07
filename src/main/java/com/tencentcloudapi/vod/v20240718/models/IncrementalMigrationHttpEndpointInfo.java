@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class IncrementalMigrationHttpEndpointInfo extends AbstractModel {
 
     /**
-    * Address information, supporting domain names or IP addresses.
+    * Address information supports IP address.
     */
     @SerializedName("Endpoint")
     @Expose
     private String Endpoint;
 
     /**
-    * Backup address information.
+    * Backup address info.
     */
     @SerializedName("StandbyEndpointSet")
     @Expose
     private String [] StandbyEndpointSet;
 
     /**
-     * Get Address information, supporting domain names or IP addresses. 
-     * @return Endpoint Address information, supporting domain names or IP addresses.
+     * Get Address information supports IP address. 
+     * @return Endpoint Address information supports IP address.
      */
     public String getEndpoint() {
         return this.Endpoint;
     }
 
     /**
-     * Set Address information, supporting domain names or IP addresses.
-     * @param Endpoint Address information, supporting domain names or IP addresses.
+     * Set Address information supports IP address.
+     * @param Endpoint Address information supports IP address.
      */
     public void setEndpoint(String Endpoint) {
         this.Endpoint = Endpoint;
     }
 
     /**
-     * Get Backup address information. 
-     * @return StandbyEndpointSet Backup address information.
+     * Get Backup address info. 
+     * @return StandbyEndpointSet Backup address info.
      */
     public String [] getStandbyEndpointSet() {
         return this.StandbyEndpointSet;
     }
 
     /**
-     * Set Backup address information.
-     * @param StandbyEndpointSet Backup address information.
+     * Set Backup address info.
+     * @param StandbyEndpointSet Backup address info.
      */
     public void setStandbyEndpointSet(String [] StandbyEndpointSet) {
         this.StandbyEndpointSet = StandbyEndpointSet;

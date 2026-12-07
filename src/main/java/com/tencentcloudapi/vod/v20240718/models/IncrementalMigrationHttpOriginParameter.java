@@ -24,33 +24,33 @@ import java.util.HashMap;
 public class IncrementalMigrationHttpOriginParameter extends AbstractModel {
 
     /**
-    * HTTP header passthrough information.
+    * HTTP header transparent transmission info.
     */
     @SerializedName("HttpHeaderInfo")
     @Expose
     private IncrementalMigrationHttpHeaderInfo HttpHeaderInfo;
 
     /**
-    * Back-to-source protocol. Valid values:
+    * Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
     */
     @SerializedName("Protocol")
     @Expose
     private String Protocol;
 
     /**
-    * Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
+    * Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
     */
     @SerializedName("QueryStringFollowMode")
     @Expose
     private String QueryStringFollowMode;
 
     /**
-    * HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
+    * HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
     */
     @SerializedName("HttpRedirectCode")
     @Expose
@@ -58,92 +58,92 @@ public class IncrementalMigrationHttpOriginParameter extends AbstractModel {
 
     /**
     * Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
     */
     @SerializedName("OriginRedirectionFollowMode")
     @Expose
     private String OriginRedirectionFollowMode;
 
     /**
-     * Get HTTP header passthrough information. 
-     * @return HttpHeaderInfo HTTP header passthrough information.
+     * Get HTTP header transparent transmission info. 
+     * @return HttpHeaderInfo HTTP header transparent transmission info.
      */
     public IncrementalMigrationHttpHeaderInfo getHttpHeaderInfo() {
         return this.HttpHeaderInfo;
     }
 
     /**
-     * Set HTTP header passthrough information.
-     * @param HttpHeaderInfo HTTP header passthrough information.
+     * Set HTTP header transparent transmission info.
+     * @param HttpHeaderInfo HTTP header transparent transmission info.
      */
     public void setHttpHeaderInfo(IncrementalMigrationHttpHeaderInfo HttpHeaderInfo) {
         this.HttpHeaderInfo = HttpHeaderInfo;
     }
 
     /**
-     * Get Back-to-source protocol. Valid values:
+     * Get Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li> 
-     * @return Protocol Back-to-source protocol. Valid values:
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`. 
+     * @return Protocol Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
      */
     public String getProtocol() {
         return this.Protocol;
     }
 
     /**
-     * Set Back-to-source protocol. Valid values:
+     * Set Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
-     * @param Protocol Back-to-source protocol. Valid values:
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
+     * @param Protocol Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
      */
     public void setProtocol(String Protocol) {
         this.Protocol = Protocol;
     }
 
     /**
-     * Get Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li> 
-     * @return QueryStringFollowMode Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
+     * Get Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`. 
+     * @return QueryStringFollowMode Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
      */
     public String getQueryStringFollowMode() {
         return this.QueryStringFollowMode;
     }
 
     /**
-     * Set Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
-     * @param QueryStringFollowMode Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
+     * Set Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
+     * @param QueryStringFollowMode Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
      */
     public void setQueryStringFollowMode(String QueryStringFollowMode) {
         this.QueryStringFollowMode = QueryStringFollowMode;
     }
 
     /**
-     * Get HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`. 
-     * @return HttpRedirectCode HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
+     * Get HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`. 
+     * @return HttpRedirectCode HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
      */
     public Long getHttpRedirectCode() {
         return this.HttpRedirectCode;
     }
 
     /**
-     * Set HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
-     * @param HttpRedirectCode HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
+     * Set HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
+     * @param HttpRedirectCode HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
      */
     public void setHttpRedirectCode(Long HttpRedirectCode) {
         this.HttpRedirectCode = HttpRedirectCode;
@@ -151,11 +151,11 @@ public class IncrementalMigrationHttpOriginParameter extends AbstractModel {
 
     /**
      * Get Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li> 
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default. 
      * @return OriginRedirectionFollowMode Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
      */
     public String getOriginRedirectionFollowMode() {
         return this.OriginRedirectionFollowMode;
@@ -163,11 +163,11 @@ public class IncrementalMigrationHttpOriginParameter extends AbstractModel {
 
     /**
      * Set Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
      * @param OriginRedirectionFollowMode Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
      */
     public void setOriginRedirectionFollowMode(String OriginRedirectionFollowMode) {
         this.OriginRedirectionFollowMode = OriginRedirectionFollowMode;

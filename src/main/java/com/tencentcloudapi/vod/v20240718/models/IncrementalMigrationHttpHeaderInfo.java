@@ -24,84 +24,84 @@ import java.util.HashMap;
 public class IncrementalMigrationHttpHeaderInfo extends AbstractModel {
 
     /**
-    * HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
+    * Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
     */
     @SerializedName("HeaderFollowMode")
     @Expose
     private String HeaderFollowMode;
 
     /**
-    * Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
+    * Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
     */
     @SerializedName("FollowHttpHeaderKeySet")
     @Expose
     private String [] FollowHttpHeaderKeySet;
 
     /**
-    * Add Header Key-Value Pair Collection.
+    * Add new collection of key-value pairs for Header.
     */
     @SerializedName("NewHttpHeaderSet")
     @Expose
     private IncrementalMigrationHttpHeader [] NewHttpHeaderSet;
 
     /**
-     * Get HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li> 
-     * @return HeaderFollowMode HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
+     * Get Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required. 
+     * @return HeaderFollowMode Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
      */
     public String getHeaderFollowMode() {
         return this.HeaderFollowMode;
     }
 
     /**
-     * Set HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
-     * @param HeaderFollowMode HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
+     * Set Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
+     * @param HeaderFollowMode Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
      */
     public void setHeaderFollowMode(String HeaderFollowMode) {
         this.HeaderFollowMode = HeaderFollowMode;
     }
 
     /**
-     * Get Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`. 
-     * @return FollowHttpHeaderKeySet Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
+     * Get Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`. 
+     * @return FollowHttpHeaderKeySet Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
      */
     public String [] getFollowHttpHeaderKeySet() {
         return this.FollowHttpHeaderKeySet;
     }
 
     /**
-     * Set Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
-     * @param FollowHttpHeaderKeySet Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
+     * Set Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
+     * @param FollowHttpHeaderKeySet Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
      */
     public void setFollowHttpHeaderKeySet(String [] FollowHttpHeaderKeySet) {
         this.FollowHttpHeaderKeySet = FollowHttpHeaderKeySet;
     }
 
     /**
-     * Get Add Header Key-Value Pair Collection. 
-     * @return NewHttpHeaderSet Add Header Key-Value Pair Collection.
+     * Get Add new collection of key-value pairs for Header. 
+     * @return NewHttpHeaderSet Add new collection of key-value pairs for Header.
      */
     public IncrementalMigrationHttpHeader [] getNewHttpHeaderSet() {
         return this.NewHttpHeaderSet;
     }
 
     /**
-     * Set Add Header Key-Value Pair Collection.
-     * @param NewHttpHeaderSet Add Header Key-Value Pair Collection.
+     * Set Add new collection of key-value pairs for Header.
+     * @param NewHttpHeaderSet Add new collection of key-value pairs for Header.
      */
     public void setNewHttpHeaderSet(IncrementalMigrationHttpHeader [] NewHttpHeaderSet) {
         this.NewHttpHeaderSet = NewHttpHeaderSet;

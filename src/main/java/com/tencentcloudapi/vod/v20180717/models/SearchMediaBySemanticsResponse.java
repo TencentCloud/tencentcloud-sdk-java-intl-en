@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class SearchMediaBySemanticsResponse extends AbstractModel {
 
     /**
-    * <p>Media list.</p>
+    * <p>List of media.</p>
     */
     @SerializedName("SearchResults")
     @Expose
@@ -38,16 +38,16 @@ public class SearchMediaBySemanticsResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Media list.</p> 
-     * @return SearchResults <p>Media list.</p>
+     * Get <p>List of media.</p> 
+     * @return SearchResults <p>List of media.</p>
      */
     public SemanticsSearchResult [] getSearchResults() {
         return this.SearchResults;
     }
 
     /**
-     * Set <p>Media list.</p>
-     * @param SearchResults <p>Media list.</p>
+     * Set <p>List of media.</p>
+     * @param SearchResults <p>List of media.</p>
      */
     public void setSearchResults(SemanticsSearchResult [] SearchResults) {
         this.SearchResults = SearchResults;

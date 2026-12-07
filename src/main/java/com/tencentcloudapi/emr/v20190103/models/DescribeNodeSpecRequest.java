@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeNodeSpecRequest extends AbstractModel {
 
     /**
-    * <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
+    * <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
     */
     @SerializedName("ZoneId")
     @Expose
@@ -80,16 +80,23 @@ public class DescribeNodeSpecRequest extends AbstractModel {
     private String ComputeResourceId;
 
     /**
-     * Get <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p> 
-     * @return ZoneId <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
+    * <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
+    */
+    @SerializedName("NativeNodeType")
+    @Expose
+    private String NativeNodeType;
+
+    /**
+     * Get <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p> 
+     * @return ZoneId <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
      */
     public Long getZoneId() {
         return this.ZoneId;
     }
 
     /**
-     * Set <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
-     * @param ZoneId <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
+     * Set <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
+     * @param ZoneId <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
      */
     public void setZoneId(Long ZoneId) {
         this.ZoneId = ZoneId;
@@ -207,6 +214,22 @@ public class DescribeNodeSpecRequest extends AbstractModel {
         this.ComputeResourceId = ComputeResourceId;
     }
 
+    /**
+     * Get <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul> 
+     * @return NativeNodeType <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
+     */
+    public String getNativeNodeType() {
+        return this.NativeNodeType;
+    }
+
+    /**
+     * Set <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
+     * @param NativeNodeType <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
+     */
+    public void setNativeNodeType(String NativeNodeType) {
+        this.NativeNodeType = NativeNodeType;
+    }
+
     public DescribeNodeSpecRequest() {
     }
 
@@ -239,6 +262,9 @@ public class DescribeNodeSpecRequest extends AbstractModel {
         if (source.ComputeResourceId != null) {
             this.ComputeResourceId = new String(source.ComputeResourceId);
         }
+        if (source.NativeNodeType != null) {
+            this.NativeNodeType = new String(source.NativeNodeType);
+        }
     }
 
 
@@ -254,6 +280,7 @@ public class DescribeNodeSpecRequest extends AbstractModel {
         this.setParamSimple(map, prefix + "SceneName", this.SceneName);
         this.setParamSimple(map, prefix + "ResourceBaseType", this.ResourceBaseType);
         this.setParamSimple(map, prefix + "ComputeResourceId", this.ComputeResourceId);
+        this.setParamSimple(map, prefix + "NativeNodeType", this.NativeNodeType);
 
     }
 }

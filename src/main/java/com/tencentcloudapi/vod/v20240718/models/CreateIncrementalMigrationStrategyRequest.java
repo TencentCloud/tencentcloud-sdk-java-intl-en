@@ -24,120 +24,120 @@ import java.util.HashMap;
 public class CreateIncrementalMigrationStrategyRequest extends AbstractModel {
 
     /**
-    * <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+    * <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
     */
     @SerializedName("SubAppId")
     @Expose
     private Long SubAppId;
 
     /**
-    * The bucket ID where the strategy takes effect.
+    * Bucket ID for policy enforcement.
     */
     @SerializedName("BucketId")
     @Expose
     private String BucketId;
 
     /**
-    * Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
+    * Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
     */
     @SerializedName("StrategyName")
     @Expose
     private String StrategyName;
 
     /**
-    * Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
+    * Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
     */
     @SerializedName("OriginType")
     @Expose
     private String OriginType;
 
     /**
-    * Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
+    * Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
     */
     @SerializedName("HttpOriginConfig")
     @Expose
     private IncrementalMigrationHttpOriginConfig HttpOriginConfig;
 
     /**
-     * Get <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b> 
-     * @return SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * Get <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b> 
+     * @return SubAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public Long getSubAppId() {
         return this.SubAppId;
     }
 
     /**
-     * Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * Set <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+     * @param SubAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public void setSubAppId(Long SubAppId) {
         this.SubAppId = SubAppId;
     }
 
     /**
-     * Get The bucket ID where the strategy takes effect. 
-     * @return BucketId The bucket ID where the strategy takes effect.
+     * Get Bucket ID for policy enforcement. 
+     * @return BucketId Bucket ID for policy enforcement.
      */
     public String getBucketId() {
         return this.BucketId;
     }
 
     /**
-     * Set The bucket ID where the strategy takes effect.
-     * @param BucketId The bucket ID where the strategy takes effect.
+     * Set Bucket ID for policy enforcement.
+     * @param BucketId Bucket ID for policy enforcement.
      */
     public void setBucketId(String BucketId) {
         this.BucketId = BucketId;
     }
 
     /**
-     * Get Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`. 
-     * @return StrategyName Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
+     * Get Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`. 
+     * @return StrategyName Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
      */
     public String getStrategyName() {
         return this.StrategyName;
     }
 
     /**
-     * Set Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
-     * @param StrategyName Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
+     * Set Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
+     * @param StrategyName Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
      */
     public void setStrategyName(String StrategyName) {
         this.StrategyName = StrategyName;
     }
 
     /**
-     * Get Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li> 
-     * @return OriginType Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
+     * Get Origin server type. Valid values:
+<li>HTTP: HTTP source.</li> 
+     * @return OriginType Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
      */
     public String getOriginType() {
         return this.OriginType;
     }
 
     /**
-     * Set Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
-     * @param OriginType Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
+     * Set Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
+     * @param OriginType Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
      */
     public void setOriginType(String OriginType) {
         this.OriginType = OriginType;
     }
 
     /**
-     * Get Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`. 
-     * @return HttpOriginConfig Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
+     * Get Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`. 
+     * @return HttpOriginConfig Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
      */
     public IncrementalMigrationHttpOriginConfig getHttpOriginConfig() {
         return this.HttpOriginConfig;
     }
 
     /**
-     * Set Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
-     * @param HttpOriginConfig Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
+     * Set Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
+     * @param HttpOriginConfig Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
      */
     public void setHttpOriginConfig(IncrementalMigrationHttpOriginConfig HttpOriginConfig) {
         this.HttpOriginConfig = HttpOriginConfig;

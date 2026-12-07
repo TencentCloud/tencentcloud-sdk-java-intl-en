@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class Filter extends AbstractModel {
 
     /**
-    * Fields to be filtered.
+    * Fields that need to be filtered.
     */
     @SerializedName("Name")
     @Expose
     private String Name;
 
     /**
-    * Value of the filtered field.
+    * Filter value of the field.
     */
     @SerializedName("Values")
     @Expose
     private String [] Values;
 
     /**
-     * Get Fields to be filtered. 
-     * @return Name Fields to be filtered.
+     * Get Fields that need to be filtered. 
+     * @return Name Fields that need to be filtered.
      */
     public String getName() {
         return this.Name;
     }
 
     /**
-     * Set Fields to be filtered.
-     * @param Name Fields to be filtered.
+     * Set Fields that need to be filtered.
+     * @param Name Fields that need to be filtered.
      */
     public void setName(String Name) {
         this.Name = Name;
     }
 
     /**
-     * Get Value of the filtered field. 
-     * @return Values Value of the filtered field.
+     * Get Filter value of the field. 
+     * @return Values Filter value of the field.
      */
     public String [] getValues() {
         return this.Values;
     }
 
     /**
-     * Set Value of the filtered field.
-     * @param Values Value of the filtered field.
+     * Set Filter value of the field.
+     * @param Values Filter value of the field.
      */
     public void setValues(String [] Values) {
         this.Values = Values;

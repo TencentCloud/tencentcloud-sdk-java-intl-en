@@ -24,92 +24,92 @@ import java.util.HashMap;
 public class Credentials extends AbstractModel {
 
     /**
-    * Access Key ID.
+    * <p>Access credential ID.</p>
     */
     @SerializedName("AccessKeyId")
     @Expose
     private String AccessKeyId;
 
     /**
-    * Secret Access Key.
+    * <p>Access credential Key.</p>
     */
     @SerializedName("SecretAccessKey")
     @Expose
     private String SecretAccessKey;
 
     /**
-    * The session token length depends on the binding policy and is no longer than 4096 bytes.
+    * <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
     */
     @SerializedName("SessionToken")
     @Expose
     private String SessionToken;
 
     /**
-    * The expiration time of the credentials.
+    * <p>Expiration time of the access credential.</p>
     */
     @SerializedName("Expiration")
     @Expose
     private String Expiration;
 
     /**
-     * Get Access Key ID. 
-     * @return AccessKeyId Access Key ID.
+     * Get <p>Access credential ID.</p> 
+     * @return AccessKeyId <p>Access credential ID.</p>
      */
     public String getAccessKeyId() {
         return this.AccessKeyId;
     }
 
     /**
-     * Set Access Key ID.
-     * @param AccessKeyId Access Key ID.
+     * Set <p>Access credential ID.</p>
+     * @param AccessKeyId <p>Access credential ID.</p>
      */
     public void setAccessKeyId(String AccessKeyId) {
         this.AccessKeyId = AccessKeyId;
     }
 
     /**
-     * Get Secret Access Key. 
-     * @return SecretAccessKey Secret Access Key.
+     * Get <p>Access credential Key.</p> 
+     * @return SecretAccessKey <p>Access credential Key.</p>
      */
     public String getSecretAccessKey() {
         return this.SecretAccessKey;
     }
 
     /**
-     * Set Secret Access Key.
-     * @param SecretAccessKey Secret Access Key.
+     * Set <p>Access credential Key.</p>
+     * @param SecretAccessKey <p>Access credential Key.</p>
      */
     public void setSecretAccessKey(String SecretAccessKey) {
         this.SecretAccessKey = SecretAccessKey;
     }
 
     /**
-     * Get The session token length depends on the binding policy and is no longer than 4096 bytes. 
-     * @return SessionToken The session token length depends on the binding policy and is no longer than 4096 bytes.
+     * Get <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p> 
+     * @return SessionToken <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
      */
     public String getSessionToken() {
         return this.SessionToken;
     }
 
     /**
-     * Set The session token length depends on the binding policy and is no longer than 4096 bytes.
-     * @param SessionToken The session token length depends on the binding policy and is no longer than 4096 bytes.
+     * Set <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
+     * @param SessionToken <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
      */
     public void setSessionToken(String SessionToken) {
         this.SessionToken = SessionToken;
     }
 
     /**
-     * Get The expiration time of the credentials. 
-     * @return Expiration The expiration time of the credentials.
+     * Get <p>Expiration time of the access credential.</p> 
+     * @return Expiration <p>Expiration time of the access credential.</p>
      */
     public String getExpiration() {
         return this.Expiration;
     }
 
     /**
-     * Set The expiration time of the credentials.
-     * @param Expiration The expiration time of the credentials.
+     * Set <p>Expiration time of the access credential.</p>
+     * @param Expiration <p>Expiration time of the access credential.</p>
      */
     public void setExpiration(String Expiration) {
         this.Expiration = Expiration;

@@ -24,84 +24,89 @@ import java.util.HashMap;
 public class CreateStorageRequest extends AbstractModel {
 
     /**
-    * <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+    * <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
     */
     @SerializedName("SubAppId")
     @Expose
     private Long SubAppId;
 
     /**
-    * Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
+    * Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
     */
     @SerializedName("StorageRegion")
     @Expose
     private String StorageRegion;
 
     /**
-    * The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
+    * Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
     */
     @SerializedName("StorageName")
     @Expose
     private String StorageName;
 
     /**
-     * Get <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b> 
-     * @return SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * Get <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b> 
+     * @return SubAppId <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public Long getSubAppId() {
         return this.SubAppId;
     }
 
     /**
-     * Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * Set <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+     * @param SubAppId <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public void setSubAppId(Long SubAppId) {
         this.SubAppId = SubAppId;
     }
 
     /**
-     * Get Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API. 
-     * @return StorageRegion Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
+     * Get Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API. 
+     * @return StorageRegion Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
      */
     public String getStorageRegion() {
         return this.StorageRegion;
     }
 
     /**
-     * Set Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
-     * @param StorageRegion Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
+     * Set Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
+     * @param StorageRegion Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
      */
     public void setStorageRegion(String StorageRegion) {
         this.StorageRegion = StorageRegion;
     }
 
     /**
-     * Get The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li> 
-     * @return StorageName The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
+     * Get Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li> 
+     * @return StorageName Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
      */
     public String getStorageName() {
         return this.StorageName;
     }
 
     /**
-     * Set The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
-     * @param StorageName The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
+     * Set Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
+     * @param StorageName Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
      */
     public void setStorageName(String StorageName) {
         this.StorageName = StorageName;

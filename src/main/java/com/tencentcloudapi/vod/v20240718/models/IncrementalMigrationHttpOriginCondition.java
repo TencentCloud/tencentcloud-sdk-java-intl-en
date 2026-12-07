@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class IncrementalMigrationHttpOriginCondition extends AbstractModel {
 
     /**
-    * HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
+    * HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
     */
     @SerializedName("HttpStatusCode")
     @Expose
     private Long HttpStatusCode;
 
     /**
-    * Object key prefix to trigger back-to-source conditions
+    * Object key prefix that triggers the origin-pull condition.
     */
     @SerializedName("Prefix")
     @Expose
     private String Prefix;
 
     /**
-     * Get HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`. 
-     * @return HttpStatusCode HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
+     * Get HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`. 
+     * @return HttpStatusCode HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
      */
     public Long getHttpStatusCode() {
         return this.HttpStatusCode;
     }
 
     /**
-     * Set HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
-     * @param HttpStatusCode HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
+     * Set HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
+     * @param HttpStatusCode HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
      */
     public void setHttpStatusCode(Long HttpStatusCode) {
         this.HttpStatusCode = HttpStatusCode;
     }
 
     /**
-     * Get Object key prefix to trigger back-to-source conditions 
-     * @return Prefix Object key prefix to trigger back-to-source conditions
+     * Get Object key prefix that triggers the origin-pull condition. 
+     * @return Prefix Object key prefix that triggers the origin-pull condition.
      */
     public String getPrefix() {
         return this.Prefix;
     }
 
     /**
-     * Set Object key prefix to trigger back-to-source conditions
-     * @param Prefix Object key prefix to trigger back-to-source conditions
+     * Set Object key prefix that triggers the origin-pull condition.
+     * @param Prefix Object key prefix that triggers the origin-pull condition.
      */
     public void setPrefix(String Prefix) {
         this.Prefix = Prefix;

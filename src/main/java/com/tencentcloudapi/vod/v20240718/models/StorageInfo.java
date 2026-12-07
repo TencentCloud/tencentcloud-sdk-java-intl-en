@@ -24,138 +24,148 @@ import java.util.HashMap;
 public class StorageInfo extends AbstractModel {
 
     /**
-    * The ID of bucket.
+    * Bucket ID.
     */
     @SerializedName("BucketId")
     @Expose
     private String BucketId;
 
     /**
-    * The name of bucket.
+    * Storage name.
     */
     @SerializedName("StorageName")
     @Expose
     private String StorageName;
 
     /**
-    * The region of storage.
+    * Storage region.
     */
     @SerializedName("StorageRegion")
     @Expose
     private String StorageRegion;
 
     /**
-    * The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
+    * Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
     */
     @SerializedName("InternetAccessDomainStatus")
     @Expose
     private String InternetAccessDomainStatus;
 
     /**
-    * The internet access domain name of storage.
+    * Access domain of the public network origin server.
     */
     @SerializedName("InternetAccessDomain")
     @Expose
     private String InternetAccessDomain;
 
     /**
-    * The creation time of the storage.
+    * Creation time of the storage.
     */
     @SerializedName("CreateTime")
     @Expose
     private String CreateTime;
 
     /**
-     * Get The ID of bucket. 
-     * @return BucketId The ID of bucket.
+     * Get Bucket ID. 
+     * @return BucketId Bucket ID.
      */
     public String getBucketId() {
         return this.BucketId;
     }
 
     /**
-     * Set The ID of bucket.
-     * @param BucketId The ID of bucket.
+     * Set Bucket ID.
+     * @param BucketId Bucket ID.
      */
     public void setBucketId(String BucketId) {
         this.BucketId = BucketId;
     }
 
     /**
-     * Get The name of bucket. 
-     * @return StorageName The name of bucket.
+     * Get Storage name. 
+     * @return StorageName Storage name.
      */
     public String getStorageName() {
         return this.StorageName;
     }
 
     /**
-     * Set The name of bucket.
-     * @param StorageName The name of bucket.
+     * Set Storage name.
+     * @param StorageName Storage name.
      */
     public void setStorageName(String StorageName) {
         this.StorageName = StorageName;
     }
 
     /**
-     * Get The region of storage. 
-     * @return StorageRegion The region of storage.
+     * Get Storage region. 
+     * @return StorageRegion Storage region.
      */
     public String getStorageRegion() {
         return this.StorageRegion;
     }
 
     /**
-     * Set The region of storage.
-     * @param StorageRegion The region of storage.
+     * Set Storage region.
+     * @param StorageRegion Storage region.
      */
     public void setStorageRegion(String StorageRegion) {
         this.StorageRegion = StorageRegion;
     }
 
     /**
-     * Get The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li> 
-     * @return InternetAccessDomainStatus The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
+     * Get Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li> 
+     * @return InternetAccessDomainStatus Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
      */
     public String getInternetAccessDomainStatus() {
         return this.InternetAccessDomainStatus;
     }
 
     /**
-     * Set The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
-     * @param InternetAccessDomainStatus The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
+     * Set Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
+     * @param InternetAccessDomainStatus Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
      */
     public void setInternetAccessDomainStatus(String InternetAccessDomainStatus) {
         this.InternetAccessDomainStatus = InternetAccessDomainStatus;
     }
 
     /**
-     * Get The internet access domain name of storage. 
-     * @return InternetAccessDomain The internet access domain name of storage.
+     * Get Access domain of the public network origin server. 
+     * @return InternetAccessDomain Access domain of the public network origin server.
      */
     public String getInternetAccessDomain() {
         return this.InternetAccessDomain;
     }
 
     /**
-     * Set The internet access domain name of storage.
-     * @param InternetAccessDomain The internet access domain name of storage.
+     * Set Access domain of the public network origin server.
+     * @param InternetAccessDomain Access domain of the public network origin server.
      */
     public void setInternetAccessDomain(String InternetAccessDomain) {
         this.InternetAccessDomain = InternetAccessDomain;
     }
 
     /**
-     * Get The creation time of the storage. 
-     * @return CreateTime The creation time of the storage.
+     * Get Creation time of the storage. 
+     * @return CreateTime Creation time of the storage.
      */
     public String getCreateTime() {
         return this.CreateTime;
     }
 
     /**
-     * Set The creation time of the storage.
-     * @param CreateTime The creation time of the storage.
+     * Set Creation time of the storage.
+     * @param CreateTime Creation time of the storage.
      */
     public void setCreateTime(String CreateTime) {
         this.CreateTime = CreateTime;

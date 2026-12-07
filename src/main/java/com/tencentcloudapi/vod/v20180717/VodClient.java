@@ -2899,7 +2899,7 @@ If event notification is used, its type is [audio/video moderation completed](ht
     }
 
     /**
-     *Use natural language to conduct semantic search on media.
+     *This API is used to perform semantic search on media using natural language.
      * @param req SearchMediaBySemanticsRequest
      * @return SearchMediaBySemanticsResponse
      * @throws TencentCloudSDKException
@@ -3063,6 +3063,17 @@ Note: Newly designed or cloned voice types cannot be updated before activation. 
     public VerifyDomainRecordResponse VerifyDomainRecord(VerifyDomainRecordRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "VerifyDomainRecord", VerifyDomainRecordResponse.class);
+    }
+
+    /**
+     *This API is used to estimate the depth of a video. It takes a video as input and outputs a grayscale depth video, where white indicates near and black indicates far. The depth values are relative depths normalized within a single video. The output storage is controlled by OutputConfig, and the default temporary storage expires after 7 days. After the task is submitted successfully, a task ID is returned, and the result can be queried through DescribeTaskDetail.
+     * @param req VideoDepthEstimationRequest
+     * @return VideoDepthEstimationResponse
+     * @throws TencentCloudSDKException
+     */
+    public VideoDepthEstimationResponse VideoDepthEstimation(VideoDepthEstimationRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "VideoDepthEstimation", VideoDepthEstimationResponse.class);
     }
 
 }

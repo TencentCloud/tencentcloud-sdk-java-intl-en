@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateIncrementalMigrationStrategyResponse extends AbstractModel {
 
     /**
-    * The ID of the incremental migration strategy.
+    * Incremental migration policy ID.
     */
     @SerializedName("StrategyId")
     @Expose
@@ -38,16 +38,16 @@ public class CreateIncrementalMigrationStrategyResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get The ID of the incremental migration strategy. 
-     * @return StrategyId The ID of the incremental migration strategy.
+     * Get Incremental migration policy ID. 
+     * @return StrategyId Incremental migration policy ID.
      */
     public String getStrategyId() {
         return this.StrategyId;
     }
 
     /**
-     * Set The ID of the incremental migration strategy.
-     * @param StrategyId The ID of the incremental migration strategy.
+     * Set Incremental migration policy ID.
+     * @param StrategyId Incremental migration policy ID.
      */
     public void setStrategyId(String StrategyId) {
         this.StrategyId = StrategyId;

@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateStorageCredentialsResponse extends AbstractModel {
 
     /**
-    * Credentials.
+    * <p>Temporary access credentials.</p>
     */
     @SerializedName("Credentials")
     @Expose
@@ -38,16 +38,16 @@ public class CreateStorageCredentialsResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Credentials. 
-     * @return Credentials Credentials.
+     * Get <p>Temporary access credentials.</p> 
+     * @return Credentials <p>Temporary access credentials.</p>
      */
     public Credentials getCredentials() {
         return this.Credentials;
     }
 
     /**
-     * Set Credentials.
-     * @param Credentials Credentials.
+     * Set <p>Temporary access credentials.</p>
+     * @param Credentials <p>Temporary access credentials.</p>
      */
     public void setCredentials(Credentials Credentials) {
         this.Credentials = Credentials;

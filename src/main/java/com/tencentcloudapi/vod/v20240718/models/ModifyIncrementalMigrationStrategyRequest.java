@@ -24,143 +24,138 @@ import java.util.HashMap;
 public class ModifyIncrementalMigrationStrategyRequest extends AbstractModel {
 
     /**
-    * <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+    * <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
     */
     @SerializedName("SubAppId")
     @Expose
     private Long SubAppId;
 
     /**
-    * The bucket ID where the strategy takes effect.
+    * Bucket ID for policy enforcement.
     */
     @SerializedName("BucketId")
     @Expose
     private String BucketId;
 
     /**
-    * The ID of the incremental migration strategy.
+    * Incremental migration policy ID.
     */
     @SerializedName("StrategyId")
     @Expose
     private String StrategyId;
 
     /**
-    * The name of the incremental migration strategy.
+    * Policy Name. If not filled or filled with an empty string, do not modify.
     */
     @SerializedName("StrategyName")
     @Expose
     private String StrategyName;
 
     /**
-    * Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
+    * Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
     */
     @SerializedName("OriginType")
     @Expose
     private String OriginType;
 
     /**
-    * Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
+    * HTTP origin server configuration, unchanged by default if left blank.
     */
     @SerializedName("HttpOriginConfig")
     @Expose
     private IncrementalMigrationHttpOriginConfig HttpOriginConfig;
 
     /**
-     * Get <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b> 
-     * @return SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * Get <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b> 
+     * @return SubAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public Long getSubAppId() {
         return this.SubAppId;
     }
 
     /**
-     * Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * Set <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+     * @param SubAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
      */
     public void setSubAppId(Long SubAppId) {
         this.SubAppId = SubAppId;
     }
 
     /**
-     * Get The bucket ID where the strategy takes effect. 
-     * @return BucketId The bucket ID where the strategy takes effect.
+     * Get Bucket ID for policy enforcement. 
+     * @return BucketId Bucket ID for policy enforcement.
      */
     public String getBucketId() {
         return this.BucketId;
     }
 
     /**
-     * Set The bucket ID where the strategy takes effect.
-     * @param BucketId The bucket ID where the strategy takes effect.
+     * Set Bucket ID for policy enforcement.
+     * @param BucketId Bucket ID for policy enforcement.
      */
     public void setBucketId(String BucketId) {
         this.BucketId = BucketId;
     }
 
     /**
-     * Get The ID of the incremental migration strategy. 
-     * @return StrategyId The ID of the incremental migration strategy.
+     * Get Incremental migration policy ID. 
+     * @return StrategyId Incremental migration policy ID.
      */
     public String getStrategyId() {
         return this.StrategyId;
     }
 
     /**
-     * Set The ID of the incremental migration strategy.
-     * @param StrategyId The ID of the incremental migration strategy.
+     * Set Incremental migration policy ID.
+     * @param StrategyId Incremental migration policy ID.
      */
     public void setStrategyId(String StrategyId) {
         this.StrategyId = StrategyId;
     }
 
     /**
-     * Get The name of the incremental migration strategy. 
-     * @return StrategyName The name of the incremental migration strategy.
+     * Get Policy Name. If not filled or filled with an empty string, do not modify. 
+     * @return StrategyName Policy Name. If not filled or filled with an empty string, do not modify.
      */
     public String getStrategyName() {
         return this.StrategyName;
     }
 
     /**
-     * Set The name of the incremental migration strategy.
-     * @param StrategyName The name of the incremental migration strategy.
+     * Set Policy Name. If not filled or filled with an empty string, do not modify.
+     * @param StrategyName Policy Name. If not filled or filled with an empty string, do not modify.
      */
     public void setStrategyName(String StrategyName) {
         this.StrategyName = StrategyName;
     }
 
     /**
-     * Get Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li> 
-     * @return OriginType Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
+     * Get Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made. 
+     * @return OriginType Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
      */
     public String getOriginType() {
         return this.OriginType;
     }
 
     /**
-     * Set Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
-     * @param OriginType Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
+     * Set Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
+     * @param OriginType Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
      */
     public void setOriginType(String OriginType) {
         this.OriginType = OriginType;
     }
 
     /**
-     * Get Incremental migration HTTP origin source configuration. If left blank, it will default to no modification. 
-     * @return HttpOriginConfig Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
+     * Get HTTP origin server configuration, unchanged by default if left blank. 
+     * @return HttpOriginConfig HTTP origin server configuration, unchanged by default if left blank.
      */
     public IncrementalMigrationHttpOriginConfig getHttpOriginConfig() {
         return this.HttpOriginConfig;
     }
 
     /**
-     * Set Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
-     * @param HttpOriginConfig Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
+     * Set HTTP origin server configuration, unchanged by default if left blank.
+     * @param HttpOriginConfig HTTP origin server configuration, unchanged by default if left blank.
      */
     public void setHttpOriginConfig(IncrementalMigrationHttpOriginConfig HttpOriginConfig) {
         this.HttpOriginConfig = HttpOriginConfig;

@@ -25,7 +25,7 @@ public class TextWatermarkTemplateInputForUpdate extends AbstractModel {
 
     /**
     * Font type. Currently two are supported:
-<li>simkai.ttf: support Chinese and English;</li>
+<li>simkai.ttf: Chinese and English supported;</li>
 <li>arial.ttf: English only.</li>
     */
     @SerializedName("FontType")
@@ -40,7 +40,7 @@ public class TextWatermarkTemplateInputForUpdate extends AbstractModel {
     private String FontSize;
 
     /**
-    * Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
+    * Font color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
     */
     @SerializedName("FontColor")
     @Expose
@@ -57,10 +57,10 @@ public class TextWatermarkTemplateInputForUpdate extends AbstractModel {
 
     /**
      * Get Font type. Currently two are supported:
-<li>simkai.ttf: support Chinese and English;</li>
+<li>simkai.ttf: Chinese and English supported;</li>
 <li>arial.ttf: English only.</li> 
      * @return FontType Font type. Currently two are supported:
-<li>simkai.ttf: support Chinese and English;</li>
+<li>simkai.ttf: Chinese and English supported;</li>
 <li>arial.ttf: English only.</li>
      */
     public String getFontType() {
@@ -69,10 +69,10 @@ public class TextWatermarkTemplateInputForUpdate extends AbstractModel {
 
     /**
      * Set Font type. Currently two are supported:
-<li>simkai.ttf: support Chinese and English;</li>
+<li>simkai.ttf: Chinese and English supported;</li>
 <li>arial.ttf: English only.</li>
      * @param FontType Font type. Currently two are supported:
-<li>simkai.ttf: support Chinese and English;</li>
+<li>simkai.ttf: Chinese and English supported;</li>
 <li>arial.ttf: English only.</li>
      */
     public void setFontType(String FontType) {
@@ -96,16 +96,16 @@ public class TextWatermarkTemplateInputForUpdate extends AbstractModel {
     }
 
     /**
-     * Get Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white). 
-     * @return FontColor Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
+     * Get Font color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white). 
+     * @return FontColor Font color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
      */
     public String getFontColor() {
         return this.FontColor;
     }
 
     /**
-     * Set Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
-     * @param FontColor Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
+     * Set Font color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
+     * @param FontColor Font color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
      */
     public void setFontColor(String FontColor) {
         this.FontColor = FontColor;

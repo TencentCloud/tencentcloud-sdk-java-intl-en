@@ -24,138 +24,138 @@ import java.util.HashMap;
 public class IncrementalMigrationStrategyInfo extends AbstractModel {
 
     /**
-    * The ID of the incremental migration strategy.
+    * Policy ID.
     */
     @SerializedName("StrategyId")
     @Expose
     private String StrategyId;
 
     /**
-    * The name of the incremental migration strategy.
+    * Policy name.
     */
     @SerializedName("StrategyName")
     @Expose
     private String StrategyName;
 
     /**
-    * <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+    * <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
     */
     @SerializedName("SubAppId")
     @Expose
     private Long SubAppId;
 
     /**
-    * The bucket ID where the strategy takes effect.
+    * Bucket ID for policy enforcement.
     */
     @SerializedName("BucketId")
     @Expose
     private String BucketId;
 
     /**
-    * Source type.
+    * Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
     */
     @SerializedName("OriginType")
     @Expose
     private String OriginType;
 
     /**
-    * Incremental migration HTTP origin source configuration.
+    * Origin server configuration.
     */
     @SerializedName("HttpOriginConfig")
     @Expose
     private IncrementalMigrationHttpOriginConfig HttpOriginConfig;
 
     /**
-     * Get The ID of the incremental migration strategy. 
-     * @return StrategyId The ID of the incremental migration strategy.
+     * Get Policy ID. 
+     * @return StrategyId Policy ID.
      */
     public String getStrategyId() {
         return this.StrategyId;
     }
 
     /**
-     * Set The ID of the incremental migration strategy.
-     * @param StrategyId The ID of the incremental migration strategy.
+     * Set Policy ID.
+     * @param StrategyId Policy ID.
      */
     public void setStrategyId(String StrategyId) {
         this.StrategyId = StrategyId;
     }
 
     /**
-     * Get The name of the incremental migration strategy. 
-     * @return StrategyName The name of the incremental migration strategy.
+     * Get Policy name. 
+     * @return StrategyName Policy name.
      */
     public String getStrategyName() {
         return this.StrategyName;
     }
 
     /**
-     * Set The name of the incremental migration strategy.
-     * @param StrategyName The name of the incremental migration strategy.
+     * Set Policy name.
+     * @param StrategyName Policy name.
      */
     public void setStrategyName(String StrategyName) {
         this.StrategyName = StrategyName;
     }
 
     /**
-     * Get <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b> 
-     * @return SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * Get <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b> 
+     * @return SubAppId <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
      */
     public Long getSubAppId() {
         return this.SubAppId;
     }
 
     /**
-     * Set <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-     * @param SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+     * Set <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
+     * @param SubAppId <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
      */
     public void setSubAppId(Long SubAppId) {
         this.SubAppId = SubAppId;
     }
 
     /**
-     * Get The bucket ID where the strategy takes effect. 
-     * @return BucketId The bucket ID where the strategy takes effect.
+     * Get Bucket ID for policy enforcement. 
+     * @return BucketId Bucket ID for policy enforcement.
      */
     public String getBucketId() {
         return this.BucketId;
     }
 
     /**
-     * Set The bucket ID where the strategy takes effect.
-     * @param BucketId The bucket ID where the strategy takes effect.
+     * Set Bucket ID for policy enforcement.
+     * @param BucketId Bucket ID for policy enforcement.
      */
     public void setBucketId(String BucketId) {
         this.BucketId = BucketId;
     }
 
     /**
-     * Get Source type. 
-     * @return OriginType Source type.
+     * Get Origin server type. Valid values: <li>HTTP: HTTP origin.</li> 
+     * @return OriginType Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
      */
     public String getOriginType() {
         return this.OriginType;
     }
 
     /**
-     * Set Source type.
-     * @param OriginType Source type.
+     * Set Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
+     * @param OriginType Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
      */
     public void setOriginType(String OriginType) {
         this.OriginType = OriginType;
     }
 
     /**
-     * Get Incremental migration HTTP origin source configuration. 
-     * @return HttpOriginConfig Incremental migration HTTP origin source configuration.
+     * Get Origin server configuration. 
+     * @return HttpOriginConfig Origin server configuration.
      */
     public IncrementalMigrationHttpOriginConfig getHttpOriginConfig() {
         return this.HttpOriginConfig;
     }
 
     /**
-     * Set Incremental migration HTTP origin source configuration.
-     * @param HttpOriginConfig Incremental migration HTTP origin source configuration.
+     * Set Origin server configuration.
+     * @param HttpOriginConfig Origin server configuration.
      */
     public void setHttpOriginConfig(IncrementalMigrationHttpOriginConfig HttpOriginConfig) {
         this.HttpOriginConfig = HttpOriginConfig;

@@ -501,6 +501,72 @@ public class TcsasClient extends AbstractClient{
     }
 
     /**
+     *This API is used to query the time series data of ad metrics for a superapp within a specified date range.
+     * @param req DescribeAppAdvertChartRequest
+     * @return DescribeAppAdvertChartResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeAppAdvertChartResponse DescribeAppAdvertChart(DescribeAppAdvertChartRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeAppAdvertChart", DescribeAppAdvertChartResponse.class);
+    }
+
+    /**
+     *This API is used to query the rankings of mini programs and mini games in a superapp by the number of active devices and the number of new devices within a specified time range.
+     * @param req DescribeAppDeviceRankingRequest
+     * @return DescribeAppDeviceRankingResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeAppDeviceRankingResponse DescribeAppDeviceRanking(DescribeAppDeviceRankingRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeAppDeviceRanking", DescribeAppDeviceRankingResponse.class);
+    }
+
+    /**
+     *This API is used to query the daily report data of a superapp within a specified time range.
+     * @param req DescribeAppReportDetailedDataRequest
+     * @return DescribeAppReportDetailedDataResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeAppReportDetailedDataResponse DescribeAppReportDetailedData(DescribeAppReportDetailedDataRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeAppReportDetailedData", DescribeAppReportDetailedDataResponse.class);
+    }
+
+    /**
+     *This API is used to query overview data for a specified superapp.
+     * @param req DescribeAppReportOverviewDataRequest
+     * @return DescribeAppReportOverviewDataResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeAppReportOverviewDataResponse DescribeAppReportOverviewData(DescribeAppReportOverviewDataRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeAppReportOverviewData", DescribeAppReportOverviewDataResponse.class);
+    }
+
+    /**
+     *This API is used to query the time-series data of specified metrics in the superapp overview.
+     * @param req DescribeAppReportOverviewTrendChartRequest
+     * @return DescribeAppReportOverviewTrendChartResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeAppReportOverviewTrendChartResponse DescribeAppReportOverviewTrendChart(DescribeAppReportOverviewTrendChartRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeAppReportOverviewTrendChart", DescribeAppReportOverviewTrendChartResponse.class);
+    }
+
+    /**
+     *This API is used to query the time-series data of a specified usage metric for a superapp within a specified time range.
+     * @param req DescribeAppUsageAnalysisTrendChartRequest
+     * @return DescribeAppUsageAnalysisTrendChartResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeAppUsageAnalysisTrendChartResponse DescribeAppUsageAnalysisTrendChart(DescribeAppUsageAnalysisTrendChartRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeAppUsageAnalysisTrendChart", DescribeAppUsageAnalysisTrendChartResponse.class);
+    }
+
+    /**
      *This API is used to query the superapp details.
      * @param req DescribeApplicationRequest
      * @return DescribeApplicationResponse
@@ -564,6 +630,17 @@ public class TcsasClient extends AbstractClient{
     public DescribeApplicationSensitiveAPIListResponse DescribeApplicationSensitiveAPIList(DescribeApplicationSensitiveAPIListRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeApplicationSensitiveAPIList", DescribeApplicationSensitiveAPIListResponse.class);
+    }
+
+    /**
+     *This API is used to query usage analytics for a specified superapp within a specified date range.
+     * @param req DescribeApplicationUsageAnalysisRequest
+     * @return DescribeApplicationUsageAnalysisResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeApplicationUsageAnalysisResponse DescribeApplicationUsageAnalysis(DescribeApplicationUsageAnalysisRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeApplicationUsageAnalysis", DescribeApplicationUsageAnalysisResponse.class);
     }
 
     /**

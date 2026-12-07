@@ -24,46 +24,56 @@ import java.util.HashMap;
 public class SortBy extends AbstractModel {
 
     /**
-    * Sort by field
+    * Order field.
     */
     @SerializedName("Field")
     @Expose
     private String Field;
 
     /**
-    * Sorting order. Valid values: Asc (ascending), Desc (descending)
+    * Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
     */
     @SerializedName("Order")
     @Expose
     private String Order;
 
     /**
-     * Get Sort by field 
-     * @return Field Sort by field
+     * Get Order field. 
+     * @return Field Order field.
      */
     public String getField() {
         return this.Field;
     }
 
     /**
-     * Set Sort by field
-     * @param Field Sort by field
+     * Set Order field.
+     * @param Field Order field.
      */
     public void setField(String Field) {
         this.Field = Field;
     }
 
     /**
-     * Get Sorting order. Valid values: Asc (ascending), Desc (descending) 
-     * @return Order Sorting order. Valid values: Asc (ascending), Desc (descending)
+     * Get Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li> 
+     * @return Order Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
      */
     public String getOrder() {
         return this.Order;
     }
 
     /**
-     * Set Sorting order. Valid values: Asc (ascending), Desc (descending)
-     * @param Order Sorting order. Valid values: Asc (ascending), Desc (descending)
+     * Set Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
+     * @param Order Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
      */
     public void setOrder(String Order) {
         this.Order = Order;

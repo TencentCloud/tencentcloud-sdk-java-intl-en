@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class IncrementalMigrationHttpHeader extends AbstractModel {
 
     /**
-    * Header Key.
+    * Header key.
     */
     @SerializedName("Key")
     @Expose
     private String Key;
 
     /**
-    * Header Value.
+    * Header value.
     */
     @SerializedName("Value")
     @Expose
     private String Value;
 
     /**
-     * Get Header Key. 
-     * @return Key Header Key.
+     * Get Header key. 
+     * @return Key Header key.
      */
     public String getKey() {
         return this.Key;
     }
 
     /**
-     * Set Header Key.
-     * @param Key Header Key.
+     * Set Header key.
+     * @param Key Header key.
      */
     public void setKey(String Key) {
         this.Key = Key;
     }
 
     /**
-     * Get Header Value. 
-     * @return Value Header Value.
+     * Get Header value. 
+     * @return Value Header value.
      */
     public String getValue() {
         return this.Value;
     }
 
     /**
-     * Set Header Value.
-     * @param Value Header Value.
+     * Set Header value.
+     * @param Value Header value.
      */
     public void setValue(String Value) {
         this.Value = Value;

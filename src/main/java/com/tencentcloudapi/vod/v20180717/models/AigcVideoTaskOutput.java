@@ -38,6 +38,13 @@ public class AigcVideoTaskOutput extends AbstractModel {
     private String [] ProcedureTaskIds;
 
     /**
+    * <p>Input video duration.</p>
+    */
+    @SerializedName("TotalInputVideoDuration")
+    @Expose
+    private Long TotalInputVideoDuration;
+
+    /**
     * <p>Usage information of AIGC video tasks.</p>
     */
     @SerializedName("Usage")
@@ -77,6 +84,22 @@ public class AigcVideoTaskOutput extends AbstractModel {
     }
 
     /**
+     * Get <p>Input video duration.</p> 
+     * @return TotalInputVideoDuration <p>Input video duration.</p>
+     */
+    public Long getTotalInputVideoDuration() {
+        return this.TotalInputVideoDuration;
+    }
+
+    /**
+     * Set <p>Input video duration.</p>
+     * @param TotalInputVideoDuration <p>Input video duration.</p>
+     */
+    public void setTotalInputVideoDuration(Long TotalInputVideoDuration) {
+        this.TotalInputVideoDuration = TotalInputVideoDuration;
+    }
+
+    /**
      * Get <p>Usage information of AIGC video tasks.</p> 
      * @return Usage <p>Usage information of AIGC video tasks.</p>
      */
@@ -112,6 +135,9 @@ public class AigcVideoTaskOutput extends AbstractModel {
                 this.ProcedureTaskIds[i] = new String(source.ProcedureTaskIds[i]);
             }
         }
+        if (source.TotalInputVideoDuration != null) {
+            this.TotalInputVideoDuration = new Long(source.TotalInputVideoDuration);
+        }
         if (source.Usage != null) {
             this.Usage = new AigcVideoTaskUsage(source.Usage);
         }
@@ -124,6 +150,7 @@ public class AigcVideoTaskOutput extends AbstractModel {
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamArrayObj(map, prefix + "FileInfos.", this.FileInfos);
         this.setParamArraySimple(map, prefix + "ProcedureTaskIds.", this.ProcedureTaskIds);
+        this.setParamSimple(map, prefix + "TotalInputVideoDuration", this.TotalInputVideoDuration);
         this.setParamObj(map, prefix + "Usage.", this.Usage);
 
     }

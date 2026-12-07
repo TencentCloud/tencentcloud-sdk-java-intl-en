@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DescribeStorageResponse extends AbstractModel {
 
     /**
-    * Total count of matched storage.
+    * The number of eligible storage entries.
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * Information of all matched storage.
+    * List of eligible storage information.
     */
     @SerializedName("StorageInfoSet")
     @Expose
@@ -45,32 +45,32 @@ public class DescribeStorageResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Total count of matched storage. 
-     * @return TotalCount Total count of matched storage.
+     * Get The number of eligible storage entries. 
+     * @return TotalCount The number of eligible storage entries.
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Total count of matched storage.
-     * @param TotalCount Total count of matched storage.
+     * Set The number of eligible storage entries.
+     * @param TotalCount The number of eligible storage entries.
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get Information of all matched storage. 
-     * @return StorageInfoSet Information of all matched storage.
+     * Get List of eligible storage information. 
+     * @return StorageInfoSet List of eligible storage information.
      */
     public StorageInfo [] getStorageInfoSet() {
         return this.StorageInfoSet;
     }
 
     /**
-     * Set Information of all matched storage.
-     * @param StorageInfoSet Information of all matched storage.
+     * Set List of eligible storage information.
+     * @param StorageInfoSet List of eligible storage information.
      */
     public void setStorageInfoSet(StorageInfo [] StorageInfoSet) {
         this.StorageInfoSet = StorageInfoSet;

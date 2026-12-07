@@ -24,28 +24,23 @@ import java.util.HashMap;
 public class IncrementalMigrationOriginSuffixConfig extends AbstractModel {
 
     /**
-    * File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
+    * File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
     */
     @SerializedName("Suffix")
     @Expose
     private String Suffix;
 
     /**
-     * Get File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`. 
-     * @return Suffix File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
+     * Get File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`. 
+     * @return Suffix File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
      */
     public String getSuffix() {
         return this.Suffix;
     }
 
     /**
-     * Set File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
-     * @param Suffix File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
+     * Set File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
+     * @param Suffix File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
      */
     public void setSuffix(String Suffix) {
         this.Suffix = Suffix;

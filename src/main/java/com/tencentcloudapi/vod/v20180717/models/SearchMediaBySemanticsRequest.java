@@ -24,184 +24,253 @@ import java.util.HashMap;
 public class SearchMediaBySemanticsRequest extends AbstractModel {
 
     /**
-    * <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled with the app ID.</b></p>
+    * <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. Customers who activate VOD on or after December 25, 2023 must set this field to the application ID when accessing resources in a VOD application (whether the default application or a newly created application).</b></p>
     */
     @SerializedName("SubAppId")
     @Expose
     private Long SubAppId;
 
     /**
-    * <p>Content to search</p>
+    * <p>Content to search for</p>
     */
     @SerializedName("Text")
     @Expose
     private String Text;
 
     /**
-    * <p>Knowledge base ID. If left empty, the default knowledge base will be used</p>
+    * <p>Image FileId to search for.</p><p>Input restriction: The media asset must be of the <strong>image</strong> type, and this parameter, <code>Text</code>, and <code>Url</code> are <strong>mutually exclusive and only one of them can be specified</strong>.</p>
+    */
+    @SerializedName("FileId")
+    @Expose
+    private String FileId;
+
+    /**
+    * <p>Image Url to search for.</p><p>Input restriction: The Url must point to an <strong>image</strong>, and this parameter, <code>Text</code>, and <code>FileId</code> are <strong>mutually exclusive and only one of them can be specified</strong>.</p>
+    */
+    @SerializedName("Url")
+    @Expose
+    private String Url;
+
+    /**
+    * <p>Knowledge base ID. If this parameter is left empty, the default knowledge base is used.</p>
     */
     @SerializedName("KnowledgeBaseId")
     @Expose
     private String KnowledgeBaseId;
 
     /**
-    * <p>Number of returned records. Default value: 20.</p><p>Value range: [1, 100]</p>
+    * <p>Number of records to return. Default value: 20.</p><p>Value range: [1, 100]</p>
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-    * <p>File type. Match any element in the collection: <li>Video: video file</li> <li>Audio: audio file</li> <li>Image: image file</li></p>
+    * <p>File type. Match any element in the set: <li>Video: video file</li> <li>Audio: audio file</li> <li>Image: image file</li></p>
     */
     @SerializedName("Categories")
     @Expose
     private String [] Categories;
 
     /**
-    * <p>Tag set, match any element in the collection.</p><p>Input parameter limits: Single tag length limit: 32 characters. Array length limit: 16.</p>
+    * <p>Set of category IDs. Match the categories with the specified IDs and all their subcategories.</p><li>Array length limit: 10.</li>
+    */
+    @SerializedName("ClassIds")
+    @Expose
+    private Long [] ClassIds;
+
+    /**
+    * <p>Set of tags. Match any element in the set.</p><p>Input restriction: Length limit of a single tag: 32 characters. Array length limit: 16.</p>
     */
     @SerializedName("Tags")
     @Expose
     private String [] Tags;
 
     /**
-    * <p>Collection of people, matching recording clips where all input people appear</p><p>Input limit: array length limit: 16</p>
+    * <p>Set of persons. Match segments where all the specified persons appear.</p><p>Input restriction: Array length limit: 16</p>
     */
     @SerializedName("Persons")
     @Expose
     private String [] Persons;
 
     /**
-    * <p>Task type to search. Optional values: </p><ul><li>AiAnalysis.DescriptionTask </li><li>SmartSubtitle.AsrFullTextTask</li></ul>
+    * <p>Type of task to search for. Valid values:</p><ul><li>AiAnalysis.DescriptionTask </li><li>SmartSubtitle.AsrFullTextTask</li></ul>
     */
     @SerializedName("TaskTypes")
     @Expose
     private String [] TaskTypes;
 
     /**
-     * Get <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled with the app ID.</b></p> 
-     * @return SubAppId <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled with the app ID.</b></p>
+     * Get <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. Customers who activate VOD on or after December 25, 2023 must set this field to the application ID when accessing resources in a VOD application (whether the default application or a newly created application).</b></p> 
+     * @return SubAppId <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. Customers who activate VOD on or after December 25, 2023 must set this field to the application ID when accessing resources in a VOD application (whether the default application or a newly created application).</b></p>
      */
     public Long getSubAppId() {
         return this.SubAppId;
     }
 
     /**
-     * Set <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled with the app ID.</b></p>
-     * @param SubAppId <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, if they access resources in on-demand applications (whether the default application or a newly created application), this field must be filled with the app ID.</b></p>
+     * Set <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. Customers who activate VOD on or after December 25, 2023 must set this field to the application ID when accessing resources in a VOD application (whether the default application or a newly created application).</b></p>
+     * @param SubAppId <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. Customers who activate VOD on or after December 25, 2023 must set this field to the application ID when accessing resources in a VOD application (whether the default application or a newly created application).</b></p>
      */
     public void setSubAppId(Long SubAppId) {
         this.SubAppId = SubAppId;
     }
 
     /**
-     * Get <p>Content to search</p> 
-     * @return Text <p>Content to search</p>
+     * Get <p>Content to search for</p> 
+     * @return Text <p>Content to search for</p>
      */
     public String getText() {
         return this.Text;
     }
 
     /**
-     * Set <p>Content to search</p>
-     * @param Text <p>Content to search</p>
+     * Set <p>Content to search for</p>
+     * @param Text <p>Content to search for</p>
      */
     public void setText(String Text) {
         this.Text = Text;
     }
 
     /**
-     * Get <p>Knowledge base ID. If left empty, the default knowledge base will be used</p> 
-     * @return KnowledgeBaseId <p>Knowledge base ID. If left empty, the default knowledge base will be used</p>
+     * Get <p>Image FileId to search for.</p><p>Input restriction: The media asset must be of the <strong>image</strong> type, and this parameter, <code>Text</code>, and <code>Url</code> are <strong>mutually exclusive and only one of them can be specified</strong>.</p> 
+     * @return FileId <p>Image FileId to search for.</p><p>Input restriction: The media asset must be of the <strong>image</strong> type, and this parameter, <code>Text</code>, and <code>Url</code> are <strong>mutually exclusive and only one of them can be specified</strong>.</p>
+     */
+    public String getFileId() {
+        return this.FileId;
+    }
+
+    /**
+     * Set <p>Image FileId to search for.</p><p>Input restriction: The media asset must be of the <strong>image</strong> type, and this parameter, <code>Text</code>, and <code>Url</code> are <strong>mutually exclusive and only one of them can be specified</strong>.</p>
+     * @param FileId <p>Image FileId to search for.</p><p>Input restriction: The media asset must be of the <strong>image</strong> type, and this parameter, <code>Text</code>, and <code>Url</code> are <strong>mutually exclusive and only one of them can be specified</strong>.</p>
+     */
+    public void setFileId(String FileId) {
+        this.FileId = FileId;
+    }
+
+    /**
+     * Get <p>Image Url to search for.</p><p>Input restriction: The Url must point to an <strong>image</strong>, and this parameter, <code>Text</code>, and <code>FileId</code> are <strong>mutually exclusive and only one of them can be specified</strong>.</p> 
+     * @return Url <p>Image Url to search for.</p><p>Input restriction: The Url must point to an <strong>image</strong>, and this parameter, <code>Text</code>, and <code>FileId</code> are <strong>mutually exclusive and only one of them can be specified</strong>.</p>
+     */
+    public String getUrl() {
+        return this.Url;
+    }
+
+    /**
+     * Set <p>Image Url to search for.</p><p>Input restriction: The Url must point to an <strong>image</strong>, and this parameter, <code>Text</code>, and <code>FileId</code> are <strong>mutually exclusive and only one of them can be specified</strong>.</p>
+     * @param Url <p>Image Url to search for.</p><p>Input restriction: The Url must point to an <strong>image</strong>, and this parameter, <code>Text</code>, and <code>FileId</code> are <strong>mutually exclusive and only one of them can be specified</strong>.</p>
+     */
+    public void setUrl(String Url) {
+        this.Url = Url;
+    }
+
+    /**
+     * Get <p>Knowledge base ID. If this parameter is left empty, the default knowledge base is used.</p> 
+     * @return KnowledgeBaseId <p>Knowledge base ID. If this parameter is left empty, the default knowledge base is used.</p>
      */
     public String getKnowledgeBaseId() {
         return this.KnowledgeBaseId;
     }
 
     /**
-     * Set <p>Knowledge base ID. If left empty, the default knowledge base will be used</p>
-     * @param KnowledgeBaseId <p>Knowledge base ID. If left empty, the default knowledge base will be used</p>
+     * Set <p>Knowledge base ID. If this parameter is left empty, the default knowledge base is used.</p>
+     * @param KnowledgeBaseId <p>Knowledge base ID. If this parameter is left empty, the default knowledge base is used.</p>
      */
     public void setKnowledgeBaseId(String KnowledgeBaseId) {
         this.KnowledgeBaseId = KnowledgeBaseId;
     }
 
     /**
-     * Get <p>Number of returned records. Default value: 20.</p><p>Value range: [1, 100]</p> 
-     * @return Limit <p>Number of returned records. Default value: 20.</p><p>Value range: [1, 100]</p>
+     * Get <p>Number of records to return. Default value: 20.</p><p>Value range: [1, 100]</p> 
+     * @return Limit <p>Number of records to return. Default value: 20.</p><p>Value range: [1, 100]</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set <p>Number of returned records. Default value: 20.</p><p>Value range: [1, 100]</p>
-     * @param Limit <p>Number of returned records. Default value: 20.</p><p>Value range: [1, 100]</p>
+     * Set <p>Number of records to return. Default value: 20.</p><p>Value range: [1, 100]</p>
+     * @param Limit <p>Number of records to return. Default value: 20.</p><p>Value range: [1, 100]</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
     }
 
     /**
-     * Get <p>File type. Match any element in the collection: <li>Video: video file</li> <li>Audio: audio file</li> <li>Image: image file</li></p> 
-     * @return Categories <p>File type. Match any element in the collection: <li>Video: video file</li> <li>Audio: audio file</li> <li>Image: image file</li></p>
+     * Get <p>File type. Match any element in the set: <li>Video: video file</li> <li>Audio: audio file</li> <li>Image: image file</li></p> 
+     * @return Categories <p>File type. Match any element in the set: <li>Video: video file</li> <li>Audio: audio file</li> <li>Image: image file</li></p>
      */
     public String [] getCategories() {
         return this.Categories;
     }
 
     /**
-     * Set <p>File type. Match any element in the collection: <li>Video: video file</li> <li>Audio: audio file</li> <li>Image: image file</li></p>
-     * @param Categories <p>File type. Match any element in the collection: <li>Video: video file</li> <li>Audio: audio file</li> <li>Image: image file</li></p>
+     * Set <p>File type. Match any element in the set: <li>Video: video file</li> <li>Audio: audio file</li> <li>Image: image file</li></p>
+     * @param Categories <p>File type. Match any element in the set: <li>Video: video file</li> <li>Audio: audio file</li> <li>Image: image file</li></p>
      */
     public void setCategories(String [] Categories) {
         this.Categories = Categories;
     }
 
     /**
-     * Get <p>Tag set, match any element in the collection.</p><p>Input parameter limits: Single tag length limit: 32 characters. Array length limit: 16.</p> 
-     * @return Tags <p>Tag set, match any element in the collection.</p><p>Input parameter limits: Single tag length limit: 32 characters. Array length limit: 16.</p>
+     * Get <p>Set of category IDs. Match the categories with the specified IDs and all their subcategories.</p><li>Array length limit: 10.</li> 
+     * @return ClassIds <p>Set of category IDs. Match the categories with the specified IDs and all their subcategories.</p><li>Array length limit: 10.</li>
+     */
+    public Long [] getClassIds() {
+        return this.ClassIds;
+    }
+
+    /**
+     * Set <p>Set of category IDs. Match the categories with the specified IDs and all their subcategories.</p><li>Array length limit: 10.</li>
+     * @param ClassIds <p>Set of category IDs. Match the categories with the specified IDs and all their subcategories.</p><li>Array length limit: 10.</li>
+     */
+    public void setClassIds(Long [] ClassIds) {
+        this.ClassIds = ClassIds;
+    }
+
+    /**
+     * Get <p>Set of tags. Match any element in the set.</p><p>Input restriction: Length limit of a single tag: 32 characters. Array length limit: 16.</p> 
+     * @return Tags <p>Set of tags. Match any element in the set.</p><p>Input restriction: Length limit of a single tag: 32 characters. Array length limit: 16.</p>
      */
     public String [] getTags() {
         return this.Tags;
     }
 
     /**
-     * Set <p>Tag set, match any element in the collection.</p><p>Input parameter limits: Single tag length limit: 32 characters. Array length limit: 16.</p>
-     * @param Tags <p>Tag set, match any element in the collection.</p><p>Input parameter limits: Single tag length limit: 32 characters. Array length limit: 16.</p>
+     * Set <p>Set of tags. Match any element in the set.</p><p>Input restriction: Length limit of a single tag: 32 characters. Array length limit: 16.</p>
+     * @param Tags <p>Set of tags. Match any element in the set.</p><p>Input restriction: Length limit of a single tag: 32 characters. Array length limit: 16.</p>
      */
     public void setTags(String [] Tags) {
         this.Tags = Tags;
     }
 
     /**
-     * Get <p>Collection of people, matching recording clips where all input people appear</p><p>Input limit: array length limit: 16</p> 
-     * @return Persons <p>Collection of people, matching recording clips where all input people appear</p><p>Input limit: array length limit: 16</p>
+     * Get <p>Set of persons. Match segments where all the specified persons appear.</p><p>Input restriction: Array length limit: 16</p> 
+     * @return Persons <p>Set of persons. Match segments where all the specified persons appear.</p><p>Input restriction: Array length limit: 16</p>
      */
     public String [] getPersons() {
         return this.Persons;
     }
 
     /**
-     * Set <p>Collection of people, matching recording clips where all input people appear</p><p>Input limit: array length limit: 16</p>
-     * @param Persons <p>Collection of people, matching recording clips where all input people appear</p><p>Input limit: array length limit: 16</p>
+     * Set <p>Set of persons. Match segments where all the specified persons appear.</p><p>Input restriction: Array length limit: 16</p>
+     * @param Persons <p>Set of persons. Match segments where all the specified persons appear.</p><p>Input restriction: Array length limit: 16</p>
      */
     public void setPersons(String [] Persons) {
         this.Persons = Persons;
     }
 
     /**
-     * Get <p>Task type to search. Optional values: </p><ul><li>AiAnalysis.DescriptionTask </li><li>SmartSubtitle.AsrFullTextTask</li></ul> 
-     * @return TaskTypes <p>Task type to search. Optional values: </p><ul><li>AiAnalysis.DescriptionTask </li><li>SmartSubtitle.AsrFullTextTask</li></ul>
+     * Get <p>Type of task to search for. Valid values:</p><ul><li>AiAnalysis.DescriptionTask </li><li>SmartSubtitle.AsrFullTextTask</li></ul> 
+     * @return TaskTypes <p>Type of task to search for. Valid values:</p><ul><li>AiAnalysis.DescriptionTask </li><li>SmartSubtitle.AsrFullTextTask</li></ul>
      */
     public String [] getTaskTypes() {
         return this.TaskTypes;
     }
 
     /**
-     * Set <p>Task type to search. Optional values: </p><ul><li>AiAnalysis.DescriptionTask </li><li>SmartSubtitle.AsrFullTextTask</li></ul>
-     * @param TaskTypes <p>Task type to search. Optional values: </p><ul><li>AiAnalysis.DescriptionTask </li><li>SmartSubtitle.AsrFullTextTask</li></ul>
+     * Set <p>Type of task to search for. Valid values:</p><ul><li>AiAnalysis.DescriptionTask </li><li>SmartSubtitle.AsrFullTextTask</li></ul>
+     * @param TaskTypes <p>Type of task to search for. Valid values:</p><ul><li>AiAnalysis.DescriptionTask </li><li>SmartSubtitle.AsrFullTextTask</li></ul>
      */
     public void setTaskTypes(String [] TaskTypes) {
         this.TaskTypes = TaskTypes;
@@ -221,6 +290,12 @@ public class SearchMediaBySemanticsRequest extends AbstractModel {
         if (source.Text != null) {
             this.Text = new String(source.Text);
         }
+        if (source.FileId != null) {
+            this.FileId = new String(source.FileId);
+        }
+        if (source.Url != null) {
+            this.Url = new String(source.Url);
+        }
         if (source.KnowledgeBaseId != null) {
             this.KnowledgeBaseId = new String(source.KnowledgeBaseId);
         }
@@ -231,6 +306,12 @@ public class SearchMediaBySemanticsRequest extends AbstractModel {
             this.Categories = new String[source.Categories.length];
             for (int i = 0; i < source.Categories.length; i++) {
                 this.Categories[i] = new String(source.Categories[i]);
+            }
+        }
+        if (source.ClassIds != null) {
+            this.ClassIds = new Long[source.ClassIds.length];
+            for (int i = 0; i < source.ClassIds.length; i++) {
+                this.ClassIds[i] = new Long(source.ClassIds[i]);
             }
         }
         if (source.Tags != null) {
@@ -260,9 +341,12 @@ public class SearchMediaBySemanticsRequest extends AbstractModel {
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "SubAppId", this.SubAppId);
         this.setParamSimple(map, prefix + "Text", this.Text);
+        this.setParamSimple(map, prefix + "FileId", this.FileId);
+        this.setParamSimple(map, prefix + "Url", this.Url);
         this.setParamSimple(map, prefix + "KnowledgeBaseId", this.KnowledgeBaseId);
         this.setParamSimple(map, prefix + "Limit", this.Limit);
         this.setParamArraySimple(map, prefix + "Categories.", this.Categories);
+        this.setParamArraySimple(map, prefix + "ClassIds.", this.ClassIds);
         this.setParamArraySimple(map, prefix + "Tags.", this.Tags);
         this.setParamArraySimple(map, prefix + "Persons.", this.Persons);
         this.setParamArraySimple(map, prefix + "TaskTypes.", this.TaskTypes);
