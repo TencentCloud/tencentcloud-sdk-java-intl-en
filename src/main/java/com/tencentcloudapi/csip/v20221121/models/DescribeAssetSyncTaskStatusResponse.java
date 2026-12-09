@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeAssetSyncTaskStatusResponse extends AbstractModel {
 
     /**
-    * Asset sync task status
+    * <p>Asset sync task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
     */
     @SerializedName("TaskStatus")
     @Expose
@@ -38,16 +38,16 @@ public class DescribeAssetSyncTaskStatusResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Asset sync task status 
-     * @return TaskStatus Asset sync task status
+     * Get <p>Asset sync task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul> 
+     * @return TaskStatus <p>Asset sync task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
      */
     public String getTaskStatus() {
         return this.TaskStatus;
     }
 
     /**
-     * Set Asset sync task status
-     * @param TaskStatus Asset sync task status
+     * Set <p>Asset sync task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
+     * @param TaskStatus <p>Asset sync task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
      */
     public void setTaskStatus(String TaskStatus) {
         this.TaskStatus = TaskStatus;

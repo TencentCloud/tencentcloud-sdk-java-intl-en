@@ -24,207 +24,207 @@ import java.util.HashMap;
 public class RiskRuleInfo extends AbstractModel {
 
     /**
-    * Risk check item ID
+    * <p>Risk check item ID</p>
     */
     @SerializedName("RuleID")
     @Expose
     private String RuleID;
 
     /**
-    * Vendor name
+    * <p>Cloud vendor name</p>
     */
     @SerializedName("Provider")
     @Expose
     private String Provider;
 
     /**
-    * Instance type
+    * <p>Instance type</p>
     */
     @SerializedName("InstanceType")
     @Expose
     private String InstanceType;
 
     /**
-    * Risk name
+    * <p>Risk name</p>
     */
     @SerializedName("RiskTitle")
     @Expose
     private String RiskTitle;
 
     /**
-    * Check type
+    * <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
     */
     @SerializedName("CheckType")
     @Expose
     private String CheckType;
 
     /**
-    * Risk level
+    * <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
     */
     @SerializedName("RiskLevel")
     @Expose
     private String RiskLevel;
 
     /**
-    * Risk damage
+    * <p>Risk impact</p>
     */
     @SerializedName("RiskInfluence")
     @Expose
     private String RiskInfluence;
 
     /**
-    * Risk remediation guide report link
+    * <p>Link to the risk remediation guide report</p>
     */
     @SerializedName("RiskFixAdvance")
     @Expose
     private String RiskFixAdvance;
 
     /**
-    * Boundary management and control
+    * <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
     */
     @SerializedName("DispositionType")
     @Expose
     private String DispositionType;
 
     /**
-     * Get Risk check item ID 
-     * @return RuleID Risk check item ID
+     * Get <p>Risk check item ID</p> 
+     * @return RuleID <p>Risk check item ID</p>
      */
     public String getRuleID() {
         return this.RuleID;
     }
 
     /**
-     * Set Risk check item ID
-     * @param RuleID Risk check item ID
+     * Set <p>Risk check item ID</p>
+     * @param RuleID <p>Risk check item ID</p>
      */
     public void setRuleID(String RuleID) {
         this.RuleID = RuleID;
     }
 
     /**
-     * Get Vendor name 
-     * @return Provider Vendor name
+     * Get <p>Cloud vendor name</p> 
+     * @return Provider <p>Cloud vendor name</p>
      */
     public String getProvider() {
         return this.Provider;
     }
 
     /**
-     * Set Vendor name
-     * @param Provider Vendor name
+     * Set <p>Cloud vendor name</p>
+     * @param Provider <p>Cloud vendor name</p>
      */
     public void setProvider(String Provider) {
         this.Provider = Provider;
     }
 
     /**
-     * Get Instance type 
-     * @return InstanceType Instance type
+     * Get <p>Instance type</p> 
+     * @return InstanceType <p>Instance type</p>
      */
     public String getInstanceType() {
         return this.InstanceType;
     }
 
     /**
-     * Set Instance type
-     * @param InstanceType Instance type
+     * Set <p>Instance type</p>
+     * @param InstanceType <p>Instance type</p>
      */
     public void setInstanceType(String InstanceType) {
         this.InstanceType = InstanceType;
     }
 
     /**
-     * Get Risk name 
-     * @return RiskTitle Risk name
+     * Get <p>Risk name</p> 
+     * @return RiskTitle <p>Risk name</p>
      */
     public String getRiskTitle() {
         return this.RiskTitle;
     }
 
     /**
-     * Set Risk name
-     * @param RiskTitle Risk name
+     * Set <p>Risk name</p>
+     * @param RiskTitle <p>Risk name</p>
      */
     public void setRiskTitle(String RiskTitle) {
         this.RiskTitle = RiskTitle;
     }
 
     /**
-     * Get Check type 
-     * @return CheckType Check type
+     * Get <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul> 
+     * @return CheckType <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
      */
     public String getCheckType() {
         return this.CheckType;
     }
 
     /**
-     * Set Check type
-     * @param CheckType Check type
+     * Set <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
+     * @param CheckType <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
      */
     public void setCheckType(String CheckType) {
         this.CheckType = CheckType;
     }
 
     /**
-     * Get Risk level 
-     * @return RiskLevel Risk level
+     * Get <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul> 
+     * @return RiskLevel <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      */
     public String getRiskLevel() {
         return this.RiskLevel;
     }
 
     /**
-     * Set Risk level
-     * @param RiskLevel Risk level
+     * Set <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+     * @param RiskLevel <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      */
     public void setRiskLevel(String RiskLevel) {
         this.RiskLevel = RiskLevel;
     }
 
     /**
-     * Get Risk damage 
-     * @return RiskInfluence Risk damage
+     * Get <p>Risk impact</p> 
+     * @return RiskInfluence <p>Risk impact</p>
      */
     public String getRiskInfluence() {
         return this.RiskInfluence;
     }
 
     /**
-     * Set Risk damage
-     * @param RiskInfluence Risk damage
+     * Set <p>Risk impact</p>
+     * @param RiskInfluence <p>Risk impact</p>
      */
     public void setRiskInfluence(String RiskInfluence) {
         this.RiskInfluence = RiskInfluence;
     }
 
     /**
-     * Get Risk remediation guide report link 
-     * @return RiskFixAdvance Risk remediation guide report link
+     * Get <p>Link to the risk remediation guide report</p> 
+     * @return RiskFixAdvance <p>Link to the risk remediation guide report</p>
      */
     public String getRiskFixAdvance() {
         return this.RiskFixAdvance;
     }
 
     /**
-     * Set Risk remediation guide report link
-     * @param RiskFixAdvance Risk remediation guide report link
+     * Set <p>Link to the risk remediation guide report</p>
+     * @param RiskFixAdvance <p>Link to the risk remediation guide report</p>
      */
     public void setRiskFixAdvance(String RiskFixAdvance) {
         this.RiskFixAdvance = RiskFixAdvance;
     }
 
     /**
-     * Get Boundary management and control 
-     * @return DispositionType Boundary management and control
+     * Get <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul> 
+     * @return DispositionType <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
      */
     public String getDispositionType() {
         return this.DispositionType;
     }
 
     /**
-     * Set Boundary management and control
-     * @param DispositionType Boundary management and control
+     * Set <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
+     * @param DispositionType <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
      */
     public void setDispositionType(String DispositionType) {
         this.DispositionType = DispositionType;

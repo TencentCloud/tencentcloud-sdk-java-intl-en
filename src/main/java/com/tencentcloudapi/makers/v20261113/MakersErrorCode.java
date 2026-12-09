@@ -3,13 +3,25 @@ public enum MakersErrorCode {
      /* Operation failed. */
      FAILEDOPERATION("FailedOperation"),
      
+     /* FailedOperation.DatabaseCreating */
+     FAILEDOPERATION_DATABASECREATING("FailedOperation.DatabaseCreating"),
+     
+     /* FailedOperation.DatabaseNotReady */
+     FAILEDOPERATION_DATABASENOTREADY("FailedOperation.DatabaseNotReady"),
+     
      /* Git authorization has expired. */
      FAILEDOPERATION_GITAUTHEXPIRED("FailedOperation.GitAuthExpired"),
+     
+     /* FailedOperation.ZoneNotReady */
+     FAILEDOPERATION_ZONENOTREADY("FailedOperation.ZoneNotReady"),
+     
+     /* Internal error. */
+     INTERNALERROR("InternalError"),
      
      /* Parameter error. */
      INVALIDPARAMETER("InvalidParameter"),
      
-     /* Parameter value is invalid, or the requested resources do not belong to the current account. */
+     /* Invalid parameter value, or the requested resource does not belong to the current account. */
      INVALIDPARAMETER_SECURITY("InvalidParameter.Security"),
      
      /* The quota limit is exceeded. */
@@ -18,11 +30,26 @@ public enum MakersErrorCode {
      /* The current plan does not support this operation, or the plan quota limit has been reached. */
      LIMITEXCEEDED_QUOTA("LimitExceeded.Quota"),
      
-     /* The resource does not exist. */
+     /* OperationDenied.DatabaseAccessNotApproved */
+     OPERATIONDENIED_DATABASEACCESSNOTAPPROVED("OperationDenied.DatabaseAccessNotApproved"),
+     
+     /* ResourceInUse.Alias */
+     RESOURCEINUSE_ALIAS("ResourceInUse.Alias"),
+     
+     /* ResourceInUse.Binding */
+     RESOURCEINUSE_BINDING("ResourceInUse.Binding"),
+     
+     /* ResourceInUse.DatabaseName */
+     RESOURCEINUSE_DATABASENAME("ResourceInUse.DatabaseName"),
+     
+     /* Resources do not exist. */
      RESOURCENOTFOUND("ResourceNotFound"),
      
-     /* Resources are unavailable. */
-     RESOURCEUNAVAILABLE("ResourceUnavailable");
+     /* The resource is unavailable. */
+     RESOURCEUNAVAILABLE("ResourceUnavailable"),
+     
+     /* Unauthorized operation. */
+     UNAUTHORIZEDOPERATION("UnauthorizedOperation");
      
     private String value;
     private MakersErrorCode (String value){

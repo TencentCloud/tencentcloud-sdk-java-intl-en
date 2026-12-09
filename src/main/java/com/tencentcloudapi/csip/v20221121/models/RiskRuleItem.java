@@ -24,184 +24,184 @@ import java.util.HashMap;
 public class RiskRuleItem extends AbstractModel {
 
     /**
-    * Risk check item ID
+    * <p>Risk check item ID</p>
     */
     @SerializedName("ItemId")
     @Expose
     private String ItemId;
 
     /**
-    * Vendor name
+    * <p>Cloud vendor name</p>
     */
     @SerializedName("Provider")
     @Expose
     private String Provider;
 
     /**
-    * Instance type
+    * <p>Instance type</p>
     */
     @SerializedName("InstanceType")
     @Expose
     private String InstanceType;
 
     /**
-    * Instance Type Name
+    * <p>Instance type name</p>
     */
     @SerializedName("InstanceName")
     @Expose
     private String InstanceName;
 
     /**
-    * Risk name
+    * <p>Risk name</p>
     */
     @SerializedName("RiskTitle")
     @Expose
     private String RiskTitle;
 
     /**
-    * Check type
+    * <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Authentication control</li></ul>
     */
     @SerializedName("CheckType")
     @Expose
     private String CheckType;
 
     /**
-    * Risk level
+    * <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
     */
     @SerializedName("Severity")
     @Expose
     private String Severity;
 
     /**
-    * Risk damage
+    * <p>Risk impact</p>
     */
     @SerializedName("RiskInfluence")
     @Expose
     private String RiskInfluence;
 
     /**
-     * Get Risk check item ID 
-     * @return ItemId Risk check item ID
+     * Get <p>Risk check item ID</p> 
+     * @return ItemId <p>Risk check item ID</p>
      */
     public String getItemId() {
         return this.ItemId;
     }
 
     /**
-     * Set Risk check item ID
-     * @param ItemId Risk check item ID
+     * Set <p>Risk check item ID</p>
+     * @param ItemId <p>Risk check item ID</p>
      */
     public void setItemId(String ItemId) {
         this.ItemId = ItemId;
     }
 
     /**
-     * Get Vendor name 
-     * @return Provider Vendor name
+     * Get <p>Cloud vendor name</p> 
+     * @return Provider <p>Cloud vendor name</p>
      */
     public String getProvider() {
         return this.Provider;
     }
 
     /**
-     * Set Vendor name
-     * @param Provider Vendor name
+     * Set <p>Cloud vendor name</p>
+     * @param Provider <p>Cloud vendor name</p>
      */
     public void setProvider(String Provider) {
         this.Provider = Provider;
     }
 
     /**
-     * Get Instance type 
-     * @return InstanceType Instance type
+     * Get <p>Instance type</p> 
+     * @return InstanceType <p>Instance type</p>
      */
     public String getInstanceType() {
         return this.InstanceType;
     }
 
     /**
-     * Set Instance type
-     * @param InstanceType Instance type
+     * Set <p>Instance type</p>
+     * @param InstanceType <p>Instance type</p>
      */
     public void setInstanceType(String InstanceType) {
         this.InstanceType = InstanceType;
     }
 
     /**
-     * Get Instance Type Name 
-     * @return InstanceName Instance Type Name
+     * Get <p>Instance type name</p> 
+     * @return InstanceName <p>Instance type name</p>
      */
     public String getInstanceName() {
         return this.InstanceName;
     }
 
     /**
-     * Set Instance Type Name
-     * @param InstanceName Instance Type Name
+     * Set <p>Instance type name</p>
+     * @param InstanceName <p>Instance type name</p>
      */
     public void setInstanceName(String InstanceName) {
         this.InstanceName = InstanceName;
     }
 
     /**
-     * Get Risk name 
-     * @return RiskTitle Risk name
+     * Get <p>Risk name</p> 
+     * @return RiskTitle <p>Risk name</p>
      */
     public String getRiskTitle() {
         return this.RiskTitle;
     }
 
     /**
-     * Set Risk name
-     * @param RiskTitle Risk name
+     * Set <p>Risk name</p>
+     * @param RiskTitle <p>Risk name</p>
      */
     public void setRiskTitle(String RiskTitle) {
         this.RiskTitle = RiskTitle;
     }
 
     /**
-     * Get Check type 
-     * @return CheckType Check type
+     * Get <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Authentication control</li></ul> 
+     * @return CheckType <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Authentication control</li></ul>
      */
     public String getCheckType() {
         return this.CheckType;
     }
 
     /**
-     * Set Check type
-     * @param CheckType Check type
+     * Set <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Authentication control</li></ul>
+     * @param CheckType <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Authentication control</li></ul>
      */
     public void setCheckType(String CheckType) {
         this.CheckType = CheckType;
     }
 
     /**
-     * Get Risk level 
-     * @return Severity Risk level
+     * Get <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul> 
+     * @return Severity <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      */
     public String getSeverity() {
         return this.Severity;
     }
 
     /**
-     * Set Risk level
-     * @param Severity Risk level
+     * Set <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+     * @param Severity <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      */
     public void setSeverity(String Severity) {
         this.Severity = Severity;
     }
 
     /**
-     * Get Risk damage 
-     * @return RiskInfluence Risk damage
+     * Get <p>Risk impact</p> 
+     * @return RiskInfluence <p>Risk impact</p>
      */
     public String getRiskInfluence() {
         return this.RiskInfluence;
     }
 
     /**
-     * Set Risk damage
-     * @param RiskInfluence Risk damage
+     * Set <p>Risk impact</p>
+     * @param RiskInfluence <p>Risk impact</p>
      */
     public void setRiskInfluence(String RiskInfluence) {
         this.RiskInfluence = RiskInfluence;

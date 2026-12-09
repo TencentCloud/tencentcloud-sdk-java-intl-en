@@ -24,115 +24,115 @@ import java.util.HashMap;
 public class EnvVar extends AbstractModel {
 
     /**
-    * <p>Variable name, up to 255 characters</p>
+    * <p>Variable name, up to 255 characters.</p>
     */
     @SerializedName("Key")
     @Expose
     private String Key;
 
     /**
-    * <p>Variable value, up to 1000</p>
+    * <p>Variable value, up to 1000 characters.</p>
     */
     @SerializedName("Value")
     @Expose
     private String Value;
 
     /**
-    * <p>Variable ID. It is not passed in upon creation.</p>
+    * <p>Variable ID. Do not pass this parameter when creating.</p>
     */
     @SerializedName("Id")
     @Expose
     private Long Id;
 
     /**
-    * <p>Remark. Up to 255 characters</p>
+    * <p>Remarks, up to 255 characters.</p>
     */
     @SerializedName("Comment")
     @Expose
     private String Comment;
 
     /**
-    * <p>Effective environment slug, for example, Production, Preview. Multi-line environments with the same Key must not overlap</p>
+    * <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
     */
     @SerializedName("Env")
     @Expose
     private String [] Env;
 
     /**
-     * Get <p>Variable name, up to 255 characters</p> 
-     * @return Key <p>Variable name, up to 255 characters</p>
+     * Get <p>Variable name, up to 255 characters.</p> 
+     * @return Key <p>Variable name, up to 255 characters.</p>
      */
     public String getKey() {
         return this.Key;
     }
 
     /**
-     * Set <p>Variable name, up to 255 characters</p>
-     * @param Key <p>Variable name, up to 255 characters</p>
+     * Set <p>Variable name, up to 255 characters.</p>
+     * @param Key <p>Variable name, up to 255 characters.</p>
      */
     public void setKey(String Key) {
         this.Key = Key;
     }
 
     /**
-     * Get <p>Variable value, up to 1000</p> 
-     * @return Value <p>Variable value, up to 1000</p>
+     * Get <p>Variable value, up to 1000 characters.</p> 
+     * @return Value <p>Variable value, up to 1000 characters.</p>
      */
     public String getValue() {
         return this.Value;
     }
 
     /**
-     * Set <p>Variable value, up to 1000</p>
-     * @param Value <p>Variable value, up to 1000</p>
+     * Set <p>Variable value, up to 1000 characters.</p>
+     * @param Value <p>Variable value, up to 1000 characters.</p>
      */
     public void setValue(String Value) {
         this.Value = Value;
     }
 
     /**
-     * Get <p>Variable ID. It is not passed in upon creation.</p> 
-     * @return Id <p>Variable ID. It is not passed in upon creation.</p>
+     * Get <p>Variable ID. Do not pass this parameter when creating.</p> 
+     * @return Id <p>Variable ID. Do not pass this parameter when creating.</p>
      */
     public Long getId() {
         return this.Id;
     }
 
     /**
-     * Set <p>Variable ID. It is not passed in upon creation.</p>
-     * @param Id <p>Variable ID. It is not passed in upon creation.</p>
+     * Set <p>Variable ID. Do not pass this parameter when creating.</p>
+     * @param Id <p>Variable ID. Do not pass this parameter when creating.</p>
      */
     public void setId(Long Id) {
         this.Id = Id;
     }
 
     /**
-     * Get <p>Remark. Up to 255 characters</p> 
-     * @return Comment <p>Remark. Up to 255 characters</p>
+     * Get <p>Remarks, up to 255 characters.</p> 
+     * @return Comment <p>Remarks, up to 255 characters.</p>
      */
     public String getComment() {
         return this.Comment;
     }
 
     /**
-     * Set <p>Remark. Up to 255 characters</p>
-     * @param Comment <p>Remark. Up to 255 characters</p>
+     * Set <p>Remarks, up to 255 characters.</p>
+     * @param Comment <p>Remarks, up to 255 characters.</p>
      */
     public void setComment(String Comment) {
         this.Comment = Comment;
     }
 
     /**
-     * Get <p>Effective environment slug, for example, Production, Preview. Multi-line environments with the same Key must not overlap</p> 
-     * @return Env <p>Effective environment slug, for example, Production, Preview. Multi-line environments with the same Key must not overlap</p>
+     * Get <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p> 
+     * @return Env <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
      */
     public String [] getEnv() {
         return this.Env;
     }
 
     /**
-     * Set <p>Effective environment slug, for example, Production, Preview. Multi-line environments with the same Key must not overlap</p>
-     * @param Env <p>Effective environment slug, for example, Production, Preview. Multi-line environments with the same Key must not overlap</p>
+     * Set <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
+     * @param Env <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
      */
     public void setEnv(String [] Env) {
         this.Env = Env;

@@ -24,42 +24,42 @@ import java.util.HashMap;
 public class DescribeConfigCheckRulesResponse extends AbstractModel {
 
     /**
-    * Number of risk rules
+    * <p>Number of risk rules.</p>
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * List of risk rules
+    * <p>List of risk rules.</p>
     */
     @SerializedName("RuleList")
     @Expose
     private RiskRuleInfo [] RuleList;
 
     /**
-    * Cloud vendor type option
+    * <p>Cloud vendor type options.</p>
     */
     @SerializedName("ProviderList")
     @Expose
     private AttributeOptionSet [] ProviderList;
 
     /**
-    * Risk level type option
+    * <p>Risk level type options.</p>
     */
     @SerializedName("RiskLevelList")
     @Expose
     private AttributeOptionSet [] RiskLevelList;
 
     /**
-    * Disposal category options
+    * <p>Disposal category options.</p>
     */
     @SerializedName("DispositionTypeList")
     @Expose
     private AttributeOptionSet [] DispositionTypeList;
 
     /**
-    * Check type options
+    * <p>Check type options.</p>
     */
     @SerializedName("CheckTypeList")
     @Expose
@@ -73,96 +73,96 @@ public class DescribeConfigCheckRulesResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Number of risk rules 
-     * @return TotalCount Number of risk rules
+     * Get <p>Number of risk rules.</p> 
+     * @return TotalCount <p>Number of risk rules.</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Number of risk rules
-     * @param TotalCount Number of risk rules
+     * Set <p>Number of risk rules.</p>
+     * @param TotalCount <p>Number of risk rules.</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get List of risk rules 
-     * @return RuleList List of risk rules
+     * Get <p>List of risk rules.</p> 
+     * @return RuleList <p>List of risk rules.</p>
      */
     public RiskRuleInfo [] getRuleList() {
         return this.RuleList;
     }
 
     /**
-     * Set List of risk rules
-     * @param RuleList List of risk rules
+     * Set <p>List of risk rules.</p>
+     * @param RuleList <p>List of risk rules.</p>
      */
     public void setRuleList(RiskRuleInfo [] RuleList) {
         this.RuleList = RuleList;
     }
 
     /**
-     * Get Cloud vendor type option 
-     * @return ProviderList Cloud vendor type option
+     * Get <p>Cloud vendor type options.</p> 
+     * @return ProviderList <p>Cloud vendor type options.</p>
      */
     public AttributeOptionSet [] getProviderList() {
         return this.ProviderList;
     }
 
     /**
-     * Set Cloud vendor type option
-     * @param ProviderList Cloud vendor type option
+     * Set <p>Cloud vendor type options.</p>
+     * @param ProviderList <p>Cloud vendor type options.</p>
      */
     public void setProviderList(AttributeOptionSet [] ProviderList) {
         this.ProviderList = ProviderList;
     }
 
     /**
-     * Get Risk level type option 
-     * @return RiskLevelList Risk level type option
+     * Get <p>Risk level type options.</p> 
+     * @return RiskLevelList <p>Risk level type options.</p>
      */
     public AttributeOptionSet [] getRiskLevelList() {
         return this.RiskLevelList;
     }
 
     /**
-     * Set Risk level type option
-     * @param RiskLevelList Risk level type option
+     * Set <p>Risk level type options.</p>
+     * @param RiskLevelList <p>Risk level type options.</p>
      */
     public void setRiskLevelList(AttributeOptionSet [] RiskLevelList) {
         this.RiskLevelList = RiskLevelList;
     }
 
     /**
-     * Get Disposal category options 
-     * @return DispositionTypeList Disposal category options
+     * Get <p>Disposal category options.</p> 
+     * @return DispositionTypeList <p>Disposal category options.</p>
      */
     public AttributeOptionSet [] getDispositionTypeList() {
         return this.DispositionTypeList;
     }
 
     /**
-     * Set Disposal category options
-     * @param DispositionTypeList Disposal category options
+     * Set <p>Disposal category options.</p>
+     * @param DispositionTypeList <p>Disposal category options.</p>
      */
     public void setDispositionTypeList(AttributeOptionSet [] DispositionTypeList) {
         this.DispositionTypeList = DispositionTypeList;
     }
 
     /**
-     * Get Check type options 
-     * @return CheckTypeList Check type options
+     * Get <p>Check type options.</p> 
+     * @return CheckTypeList <p>Check type options.</p>
      */
     public AttributeOptionSet [] getCheckTypeList() {
         return this.CheckTypeList;
     }
 
     /**
-     * Set Check type options
-     * @param CheckTypeList Check type options
+     * Set <p>Check type options.</p>
+     * @param CheckTypeList <p>Check type options.</p>
      */
     public void setCheckTypeList(AttributeOptionSet [] CheckTypeList) {
         this.CheckTypeList = CheckTypeList;

@@ -36,7 +36,7 @@ public enum WedataErrorCode {
      /* Duplicate Name. */
      INVALIDPARAMETER_DUPLICATENAME("InvalidParameter.DuplicateName"),
      
-     /* Incorrect Query Filter Parameter. */
+     /* Incorrect query filter parameter. */
      INVALIDPARAMETER_INVALIDFILTERPARAMETER("InvalidParameter.InvalidFilterParameter"),
      
      /* Rule does not exist. */
@@ -66,7 +66,7 @@ public enum WedataErrorCode {
      /* Operation denied. */
      OPERATIONDENIED("OperationDenied"),
      
-     /* The user is not in the allowlist. */
+     /* User not in allowlist. */
      OPERATIONDENIED_USERNOTINWHITELISTERROR("OperationDenied.UserNotInWhitelistError"),
      
      /* The number of requests exceeded the frequency limit. */
@@ -90,7 +90,7 @@ public enum WedataErrorCode {
      /* Unauthorized operation. */
      UNAUTHORIZEDOPERATION("UnauthorizedOperation"),
      
-     /* User is not a member of the current project. */
+     /* The user is not a member of the current project. */
      UNAUTHORIZEDOPERATION_USERNOTINPROJECT("UnauthorizedOperation.UserNotInProject"),
      
      /* Unknown parameter error. */

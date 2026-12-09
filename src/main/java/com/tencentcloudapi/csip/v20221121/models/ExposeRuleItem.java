@@ -24,92 +24,92 @@ import java.util.HashMap;
 public class ExposeRuleItem extends AbstractModel {
 
     /**
-    * Rule type
+    * <p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
     */
     @SerializedName("RuleType")
     @Expose
     private String RuleType;
 
     /**
-    * Risk level
+    * <p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
     */
     @SerializedName("Severity")
     @Expose
     private String Severity;
 
     /**
-    * Rule name
+    * <p>rule name</p>
     */
     @SerializedName("Title")
     @Expose
     private String Title;
 
     /**
-    * Fixing suggestion
+    * <p>Fix suggestion.</p>
     */
     @SerializedName("FixAdvice")
     @Expose
     private String FixAdvice;
 
     /**
-     * Get Rule type 
-     * @return RuleType Rule type
+     * Get <p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul> 
+     * @return RuleType <p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
      */
     public String getRuleType() {
         return this.RuleType;
     }
 
     /**
-     * Set Rule type
-     * @param RuleType Rule type
+     * Set <p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
+     * @param RuleType <p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
      */
     public void setRuleType(String RuleType) {
         this.RuleType = RuleType;
     }
 
     /**
-     * Get Risk level 
-     * @return Severity Risk level
+     * Get <p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul> 
+     * @return Severity <p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      */
     public String getSeverity() {
         return this.Severity;
     }
 
     /**
-     * Set Risk level
-     * @param Severity Risk level
+     * Set <p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+     * @param Severity <p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      */
     public void setSeverity(String Severity) {
         this.Severity = Severity;
     }
 
     /**
-     * Get Rule name 
-     * @return Title Rule name
+     * Get <p>rule name</p> 
+     * @return Title <p>rule name</p>
      */
     public String getTitle() {
         return this.Title;
     }
 
     /**
-     * Set Rule name
-     * @param Title Rule name
+     * Set <p>rule name</p>
+     * @param Title <p>rule name</p>
      */
     public void setTitle(String Title) {
         this.Title = Title;
     }
 
     /**
-     * Get Fixing suggestion 
-     * @return FixAdvice Fixing suggestion
+     * Get <p>Fix suggestion.</p> 
+     * @return FixAdvice <p>Fix suggestion.</p>
      */
     public String getFixAdvice() {
         return this.FixAdvice;
     }
 
     /**
-     * Set Fixing suggestion
-     * @param FixAdvice Fixing suggestion
+     * Set <p>Fix suggestion.</p>
+     * @param FixAdvice <p>Fix suggestion.</p>
      */
     public void setFixAdvice(String FixAdvice) {
         this.FixAdvice = FixAdvice;

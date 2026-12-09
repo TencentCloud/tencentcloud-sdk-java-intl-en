@@ -897,17 +897,6 @@ public class WedataClient extends AbstractClient{
     }
 
     /**
-     *Paginated Query of Trial Run Instance List
-     * @param req DescribeDrInstancePageRequest
-     * @return DescribeDrInstancePageResponse
-     * @throws TencentCloudSDKException
-     */
-    public DescribeDrInstancePageResponse DescribeDrInstancePage(DescribeDrInstancePageRequest req) throws TencentCloudSDKException{
-        req.setSkipSign(false);
-        return this.internalRequest(req, "DescribeDrInstancePage", DescribeDrInstancePageResponse.class);
-    }
-
-    /**
      *Query Directory Tree
      * @param req DescribeDsFolderTreeRequest
      * @return DescribeDsFolderTreeResponse
@@ -1777,17 +1766,6 @@ public class WedataClient extends AbstractClient{
     public DescribeTaskByCycleResponse DescribeTaskByCycle(DescribeTaskByCycleRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeTaskByCycle", DescribeTaskByCycleResponse.class);
-    }
-
-    /**
-     *Task Status Cycle Growth Trend
-     * @param req DescribeTaskByCycleReportRequest
-     * @return DescribeTaskByCycleReportResponse
-     * @throws TencentCloudSDKException
-     */
-    public DescribeTaskByCycleReportResponse DescribeTaskByCycleReport(DescribeTaskByCycleReportRequest req) throws TencentCloudSDKException{
-        req.setSkipSign(false);
-        return this.internalRequest(req, "DescribeTaskByCycleReport", DescribeTaskByCycleReportResponse.class);
     }
 
     /**

@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeExposeRulesResponse extends AbstractModel {
 
     /**
-    * List of boundary rules
+    * <p>List of boundary rules.</p>
     */
     @SerializedName("ExposeRuleList")
     @Expose
@@ -38,16 +38,16 @@ public class DescribeExposeRulesResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get List of boundary rules 
-     * @return ExposeRuleList List of boundary rules
+     * Get <p>List of boundary rules.</p> 
+     * @return ExposeRuleList <p>List of boundary rules.</p>
      */
     public ExposeRuleItem [] getExposeRuleList() {
         return this.ExposeRuleList;
     }
 
     /**
-     * Set List of boundary rules
-     * @param ExposeRuleList List of boundary rules
+     * Set <p>List of boundary rules.</p>
+     * @param ExposeRuleList <p>List of boundary rules.</p>
      */
     public void setExposeRuleList(ExposeRuleItem [] ExposeRuleList) {
         this.ExposeRuleList = ExposeRuleList;

@@ -24,54 +24,72 @@ import java.util.HashMap;
 public class PairDto extends AbstractModel {
 
     /**
-    * Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
+    * Key name
     */
     @SerializedName("Key")
     @Expose
     private String Key;
 
     /**
-    * ValueNote: This field may return null, indicating that no valid value can be obtained.
+    * Value.
     */
     @SerializedName("Value")
     @Expose
     private String Value;
 
     /**
-     * Get Key Name
-Note: This field may return null, indicating that no valid value can be obtained. 
-     * @return Key Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
+    * Description.
+    */
+    @SerializedName("Description")
+    @Expose
+    private String Description;
+
+    /**
+     * Get Key name 
+     * @return Key Key name
      */
     public String getKey() {
         return this.Key;
     }
 
     /**
-     * Set Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param Key Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
+     * Set Key name
+     * @param Key Key name
      */
     public void setKey(String Key) {
         this.Key = Key;
     }
 
     /**
-     * Get ValueNote: This field may return null, indicating that no valid value can be obtained. 
-     * @return Value ValueNote: This field may return null, indicating that no valid value can be obtained.
+     * Get Value. 
+     * @return Value Value.
      */
     public String getValue() {
         return this.Value;
     }
 
     /**
-     * Set ValueNote: This field may return null, indicating that no valid value can be obtained.
-     * @param Value ValueNote: This field may return null, indicating that no valid value can be obtained.
+     * Set Value.
+     * @param Value Value.
      */
     public void setValue(String Value) {
         this.Value = Value;
+    }
+
+    /**
+     * Get Description. 
+     * @return Description Description.
+     */
+    public String getDescription() {
+        return this.Description;
+    }
+
+    /**
+     * Set Description.
+     * @param Description Description.
+     */
+    public void setDescription(String Description) {
+        this.Description = Description;
     }
 
     public PairDto() {
@@ -88,6 +106,9 @@ Note: This field may return null, indicating that no valid value can be obtained
         if (source.Value != null) {
             this.Value = new String(source.Value);
         }
+        if (source.Description != null) {
+            this.Description = new String(source.Description);
+        }
     }
 
 
@@ -97,6 +118,7 @@ Note: This field may return null, indicating that no valid value can be obtained
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "Key", this.Key);
         this.setParamSimple(map, prefix + "Value", this.Value);
+        this.setParamSimple(map, prefix + "Description", this.Description);
 
     }
 }

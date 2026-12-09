@@ -264,6 +264,17 @@ After successful check, if the migration task needs to be modified, a new check 
     }
 
     /**
+     *This API is used to query all accounts and permissions of an instance.
+     * @param req DescribeMigrateAccountListRequest
+     * @return DescribeMigrateAccountListResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeMigrateAccountListResponse DescribeMigrateAccountList(DescribeMigrateAccountListRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeMigrateAccountList", DescribeMigrateAccountListResponse.class);
+    }
+
+    /**
      *This API is used to query migratable database instances.
      * @param req DescribeMigrateDBInstancesRequest
      * @return DescribeMigrateDBInstancesResponse

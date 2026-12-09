@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class ModifyProjectRequest extends AbstractModel {
 
     /**
-    * <p>Makers site ID</p>
+    * <p>Makers site ID.</p>
     */
     @SerializedName("ZoneId")
     @Expose
     private String ZoneId;
 
     /**
-    * <p>Project ID</p>
+    * <p>Project ID.</p>
     */
     @SerializedName("ProjectId")
     @Expose
@@ -45,81 +45,88 @@ public class ModifyProjectRequest extends AbstractModel {
     private String Name;
 
     /**
-    * <p>Project root directory</p>
+    * <p>Project root directory.</p>
     */
     @SerializedName("RootDir")
     @Expose
     private String RootDir;
 
     /**
-    * <p>Build artifact directory</p>
+    * <p>Build artifact directory.</p>
     */
     @SerializedName("OutputDir")
     @Expose
     private String OutputDir;
 
     /**
-    * <p>Build command</p>
+    * <p>Build command.</p>
     */
     @SerializedName("BuildCmd")
     @Expose
     private String BuildCmd;
 
     /**
-    * <p>Installation command</p>
+    * <p>Install command.</p>
     */
     @SerializedName("InstallCmd")
     @Expose
     private String InstallCmd;
 
     /**
-    * <p>Framework</p>
+    * <p>Framework.</p>
     */
     @SerializedName("Framework")
     @Expose
     private String Framework;
 
     /**
-    * <p>Address of a cover</p>
+    * <p>Cover URL.</p>
     */
     @SerializedName("CoverUrl")
     @Expose
     private String CoverUrl;
 
     /**
-    * <p>Node.js version</p>
+    * <p>Node.js version.</p>
     */
     @SerializedName("NodeJsVersion")
     @Expose
     private String NodeJsVersion;
 
     /**
-     * Get <p>Makers site ID</p> 
-     * @return ZoneId <p>Makers site ID</p>
+    * <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+    */
+    @SerializedName("BuildMachine")
+    @Expose
+    private String BuildMachine;
+
+    /**
+     * Get <p>Makers site ID.</p> 
+     * @return ZoneId <p>Makers site ID.</p>
      */
     public String getZoneId() {
         return this.ZoneId;
     }
 
     /**
-     * Set <p>Makers site ID</p>
-     * @param ZoneId <p>Makers site ID</p>
+     * Set <p>Makers site ID.</p>
+     * @param ZoneId <p>Makers site ID.</p>
      */
     public void setZoneId(String ZoneId) {
         this.ZoneId = ZoneId;
     }
 
     /**
-     * Get <p>Project ID</p> 
-     * @return ProjectId <p>Project ID</p>
+     * Get <p>Project ID.</p> 
+     * @return ProjectId <p>Project ID.</p>
      */
     public String getProjectId() {
         return this.ProjectId;
     }
 
     /**
-     * Set <p>Project ID</p>
-     * @param ProjectId <p>Project ID</p>
+     * Set <p>Project ID.</p>
+     * @param ProjectId <p>Project ID.</p>
      */
     public void setProjectId(String ProjectId) {
         this.ProjectId = ProjectId;
@@ -142,115 +149,131 @@ public class ModifyProjectRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Project root directory</p> 
-     * @return RootDir <p>Project root directory</p>
+     * Get <p>Project root directory.</p> 
+     * @return RootDir <p>Project root directory.</p>
      */
     public String getRootDir() {
         return this.RootDir;
     }
 
     /**
-     * Set <p>Project root directory</p>
-     * @param RootDir <p>Project root directory</p>
+     * Set <p>Project root directory.</p>
+     * @param RootDir <p>Project root directory.</p>
      */
     public void setRootDir(String RootDir) {
         this.RootDir = RootDir;
     }
 
     /**
-     * Get <p>Build artifact directory</p> 
-     * @return OutputDir <p>Build artifact directory</p>
+     * Get <p>Build artifact directory.</p> 
+     * @return OutputDir <p>Build artifact directory.</p>
      */
     public String getOutputDir() {
         return this.OutputDir;
     }
 
     /**
-     * Set <p>Build artifact directory</p>
-     * @param OutputDir <p>Build artifact directory</p>
+     * Set <p>Build artifact directory.</p>
+     * @param OutputDir <p>Build artifact directory.</p>
      */
     public void setOutputDir(String OutputDir) {
         this.OutputDir = OutputDir;
     }
 
     /**
-     * Get <p>Build command</p> 
-     * @return BuildCmd <p>Build command</p>
+     * Get <p>Build command.</p> 
+     * @return BuildCmd <p>Build command.</p>
      */
     public String getBuildCmd() {
         return this.BuildCmd;
     }
 
     /**
-     * Set <p>Build command</p>
-     * @param BuildCmd <p>Build command</p>
+     * Set <p>Build command.</p>
+     * @param BuildCmd <p>Build command.</p>
      */
     public void setBuildCmd(String BuildCmd) {
         this.BuildCmd = BuildCmd;
     }
 
     /**
-     * Get <p>Installation command</p> 
-     * @return InstallCmd <p>Installation command</p>
+     * Get <p>Install command.</p> 
+     * @return InstallCmd <p>Install command.</p>
      */
     public String getInstallCmd() {
         return this.InstallCmd;
     }
 
     /**
-     * Set <p>Installation command</p>
-     * @param InstallCmd <p>Installation command</p>
+     * Set <p>Install command.</p>
+     * @param InstallCmd <p>Install command.</p>
      */
     public void setInstallCmd(String InstallCmd) {
         this.InstallCmd = InstallCmd;
     }
 
     /**
-     * Get <p>Framework</p> 
-     * @return Framework <p>Framework</p>
+     * Get <p>Framework.</p> 
+     * @return Framework <p>Framework.</p>
      */
     public String getFramework() {
         return this.Framework;
     }
 
     /**
-     * Set <p>Framework</p>
-     * @param Framework <p>Framework</p>
+     * Set <p>Framework.</p>
+     * @param Framework <p>Framework.</p>
      */
     public void setFramework(String Framework) {
         this.Framework = Framework;
     }
 
     /**
-     * Get <p>Address of a cover</p> 
-     * @return CoverUrl <p>Address of a cover</p>
+     * Get <p>Cover URL.</p> 
+     * @return CoverUrl <p>Cover URL.</p>
      */
     public String getCoverUrl() {
         return this.CoverUrl;
     }
 
     /**
-     * Set <p>Address of a cover</p>
-     * @param CoverUrl <p>Address of a cover</p>
+     * Set <p>Cover URL.</p>
+     * @param CoverUrl <p>Cover URL.</p>
      */
     public void setCoverUrl(String CoverUrl) {
         this.CoverUrl = CoverUrl;
     }
 
     /**
-     * Get <p>Node.js version</p> 
-     * @return NodeJsVersion <p>Node.js version</p>
+     * Get <p>Node.js version.</p> 
+     * @return NodeJsVersion <p>Node.js version.</p>
      */
     public String getNodeJsVersion() {
         return this.NodeJsVersion;
     }
 
     /**
-     * Set <p>Node.js version</p>
-     * @param NodeJsVersion <p>Node.js version</p>
+     * Set <p>Node.js version.</p>
+     * @param NodeJsVersion <p>Node.js version.</p>
      */
     public void setNodeJsVersion(String NodeJsVersion) {
         this.NodeJsVersion = NodeJsVersion;
+    }
+
+    /**
+     * Get <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul> 
+     * @return BuildMachine <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+     */
+    public String getBuildMachine() {
+        return this.BuildMachine;
+    }
+
+    /**
+     * Set <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+     * @param BuildMachine <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+     */
+    public void setBuildMachine(String BuildMachine) {
+        this.BuildMachine = BuildMachine;
     }
 
     public ModifyProjectRequest() {
@@ -291,6 +314,9 @@ public class ModifyProjectRequest extends AbstractModel {
         if (source.NodeJsVersion != null) {
             this.NodeJsVersion = new String(source.NodeJsVersion);
         }
+        if (source.BuildMachine != null) {
+            this.BuildMachine = new String(source.BuildMachine);
+        }
     }
 
 
@@ -308,6 +334,7 @@ public class ModifyProjectRequest extends AbstractModel {
         this.setParamSimple(map, prefix + "Framework", this.Framework);
         this.setParamSimple(map, prefix + "CoverUrl", this.CoverUrl);
         this.setParamSimple(map, prefix + "NodeJsVersion", this.NodeJsVersion);
+        this.setParamSimple(map, prefix + "BuildMachine", this.BuildMachine);
 
     }
 }

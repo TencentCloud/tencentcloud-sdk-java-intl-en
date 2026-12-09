@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DescribeAlertListRequest extends AbstractModel {
 
     /**
-    * Filter criteria for tag search
+    * <p>Tag search filter.</p>
     */
     @SerializedName("Filter")
     @Expose
     private Filter Filter;
 
     /**
-    * Group Account Member ID
+    * <p>Member id of the organization account.</p>
     */
     @SerializedName("MemberId")
     @Expose
@@ -45,39 +45,39 @@ public class DescribeAlertListRequest extends AbstractModel {
     private String [] OperatedMemberId;
 
     /**
-    * 0: Default: All; 1: Asset ID; 2: Domain name
+    * <p>0: all by default; 1: asset ID; 2: domain.</p>
     */
     @SerializedName("AssetType")
     @Expose
     private Long AssetType;
 
     /**
-     * Get Filter criteria for tag search 
-     * @return Filter Filter criteria for tag search
+     * Get <p>Tag search filter.</p> 
+     * @return Filter <p>Tag search filter.</p>
      */
     public Filter getFilter() {
         return this.Filter;
     }
 
     /**
-     * Set Filter criteria for tag search
-     * @param Filter Filter criteria for tag search
+     * Set <p>Tag search filter.</p>
+     * @param Filter <p>Tag search filter.</p>
      */
     public void setFilter(Filter Filter) {
         this.Filter = Filter;
     }
 
     /**
-     * Get Group Account Member ID 
-     * @return MemberId Group Account Member ID
+     * Get <p>Member id of the organization account.</p> 
+     * @return MemberId <p>Member id of the organization account.</p>
      */
     public String [] getMemberId() {
         return this.MemberId;
     }
 
     /**
-     * Set Group Account Member ID
-     * @param MemberId Group Account Member ID
+     * Set <p>Member id of the organization account.</p>
+     * @param MemberId <p>Member id of the organization account.</p>
      */
     public void setMemberId(String [] MemberId) {
         this.MemberId = MemberId;
@@ -100,16 +100,16 @@ public class DescribeAlertListRequest extends AbstractModel {
     }
 
     /**
-     * Get 0: Default: All; 1: Asset ID; 2: Domain name 
-     * @return AssetType 0: Default: All; 1: Asset ID; 2: Domain name
+     * Get <p>0: all by default; 1: asset ID; 2: domain.</p> 
+     * @return AssetType <p>0: all by default; 1: asset ID; 2: domain.</p>
      */
     public Long getAssetType() {
         return this.AssetType;
     }
 
     /**
-     * Set 0: Default: All; 1: Asset ID; 2: Domain name
-     * @param AssetType 0: Default: All; 1: Asset ID; 2: Domain name
+     * Set <p>0: all by default; 1: asset ID; 2: domain.</p>
+     * @param AssetType <p>0: all by default; 1: asset ID; 2: domain.</p>
      */
     public void setAssetType(Long AssetType) {
         this.AssetType = AssetType;

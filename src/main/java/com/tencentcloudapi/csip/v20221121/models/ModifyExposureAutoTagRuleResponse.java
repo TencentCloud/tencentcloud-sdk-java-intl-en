@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class ModifyExposureAutoTagRuleResponse extends AbstractModel {
 
     /**
-    * <p>Operation result</p>
+    * <p>Operation result.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
     */
     @SerializedName("Message")
     @Expose
@@ -45,16 +45,16 @@ public class ModifyExposureAutoTagRuleResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Operation result</p> 
-     * @return Message <p>Operation result</p>
+     * Get <p>Operation result.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul> 
+     * @return Message <p>Operation result.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
      */
     public String getMessage() {
         return this.Message;
     }
 
     /**
-     * Set <p>Operation result</p>
-     * @param Message <p>Operation result</p>
+     * Set <p>Operation result.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
+     * @param Message <p>Operation result.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
      */
     public void setMessage(String Message) {
         this.Message = Message;

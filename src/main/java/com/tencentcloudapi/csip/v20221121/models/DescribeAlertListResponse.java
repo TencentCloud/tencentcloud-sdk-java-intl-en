@@ -24,35 +24,35 @@ import java.util.HashMap;
 public class DescribeAlertListResponse extends AbstractModel {
 
     /**
-    * All Alarm List
+    * <p>Full alarm list</p>
     */
     @SerializedName("AlertList")
     @Expose
     private AlertInfo [] AlertList;
 
     /**
-    * Number of major alarm categories
+    * <p>Number of alarm categories</p>
     */
     @SerializedName("AlertTypeCount")
     @Expose
     private TagCount [] AlertTypeCount;
 
     /**
-    * Total number of alarms
+    * <p>Total number of alarms</p>
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * 0:succeed 1:timeout
+    * <p>0:succeed 1:timeout</p>
     */
     @SerializedName("ReturnCode")
     @Expose
     private Long ReturnCode;
 
     /**
-    * Returned status information.
+    * <p>Returned status information</p>
     */
     @SerializedName("ReturnMsg")
     @Expose
@@ -66,80 +66,80 @@ public class DescribeAlertListResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get All Alarm List 
-     * @return AlertList All Alarm List
+     * Get <p>Full alarm list</p> 
+     * @return AlertList <p>Full alarm list</p>
      */
     public AlertInfo [] getAlertList() {
         return this.AlertList;
     }
 
     /**
-     * Set All Alarm List
-     * @param AlertList All Alarm List
+     * Set <p>Full alarm list</p>
+     * @param AlertList <p>Full alarm list</p>
      */
     public void setAlertList(AlertInfo [] AlertList) {
         this.AlertList = AlertList;
     }
 
     /**
-     * Get Number of major alarm categories 
-     * @return AlertTypeCount Number of major alarm categories
+     * Get <p>Number of alarm categories</p> 
+     * @return AlertTypeCount <p>Number of alarm categories</p>
      */
     public TagCount [] getAlertTypeCount() {
         return this.AlertTypeCount;
     }
 
     /**
-     * Set Number of major alarm categories
-     * @param AlertTypeCount Number of major alarm categories
+     * Set <p>Number of alarm categories</p>
+     * @param AlertTypeCount <p>Number of alarm categories</p>
      */
     public void setAlertTypeCount(TagCount [] AlertTypeCount) {
         this.AlertTypeCount = AlertTypeCount;
     }
 
     /**
-     * Get Total number of alarms 
-     * @return TotalCount Total number of alarms
+     * Get <p>Total number of alarms</p> 
+     * @return TotalCount <p>Total number of alarms</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Total number of alarms
-     * @param TotalCount Total number of alarms
+     * Set <p>Total number of alarms</p>
+     * @param TotalCount <p>Total number of alarms</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get 0:succeed 1:timeout 
-     * @return ReturnCode 0:succeed 1:timeout
+     * Get <p>0:succeed 1:timeout</p> 
+     * @return ReturnCode <p>0:succeed 1:timeout</p>
      */
     public Long getReturnCode() {
         return this.ReturnCode;
     }
 
     /**
-     * Set 0:succeed 1:timeout
-     * @param ReturnCode 0:succeed 1:timeout
+     * Set <p>0:succeed 1:timeout</p>
+     * @param ReturnCode <p>0:succeed 1:timeout</p>
      */
     public void setReturnCode(Long ReturnCode) {
         this.ReturnCode = ReturnCode;
     }
 
     /**
-     * Get Returned status information. 
-     * @return ReturnMsg Returned status information.
+     * Get <p>Returned status information</p> 
+     * @return ReturnMsg <p>Returned status information</p>
      */
     public String getReturnMsg() {
         return this.ReturnMsg;
     }
 
     /**
-     * Set Returned status information.
-     * @param ReturnMsg Returned status information.
+     * Set <p>Returned status information</p>
+     * @param ReturnMsg <p>Returned status information</p>
      */
     public void setReturnMsg(String ReturnMsg) {
         this.ReturnMsg = ReturnMsg;

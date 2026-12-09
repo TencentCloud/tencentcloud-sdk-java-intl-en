@@ -2860,6 +2860,39 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
     }
 
     /**
+     *Host asset fingerprint - software application list.
+     * @param req DescribeCWPMachineAppsRequest
+     * @return DescribeCWPMachineAppsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineAppsResponse DescribeCWPMachineApps(DescribeCWPMachineAppsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineApps", DescribeCWPMachineAppsResponse.class);
+    }
+
+    /**
+     *Host asset fingerprint - kernel module list.
+     * @param req DescribeCWPMachineCoreModulesRequest
+     * @return DescribeCWPMachineCoreModulesResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineCoreModulesResponse DescribeCWPMachineCoreModules(DescribeCWPMachineCoreModulesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineCoreModules", DescribeCWPMachineCoreModulesResponse.class);
+    }
+
+    /**
+     *Host asset fingerprint - database list.
+     * @param req DescribeCWPMachineDatabasesRequest
+     * @return DescribeCWPMachineDatabasesResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineDatabasesResponse DescribeCWPMachineDatabases(DescribeCWPMachineDatabasesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineDatabases", DescribeCWPMachineDatabasesResponse.class);
+    }
+
+    /**
      *Host details
      * @param req DescribeCWPMachineDetailRequest
      * @return DescribeCWPMachineDetailResponse
@@ -2868,6 +2901,39 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
     public DescribeCWPMachineDetailResponse DescribeCWPMachineDetail(DescribeCWPMachineDetailRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeCWPMachineDetail", DescribeCWPMachineDetailResponse.class);
+    }
+
+    /**
+     *Host asset fingerprint - environment variable list
+     * @param req DescribeCWPMachineEnvsRequest
+     * @return DescribeCWPMachineEnvsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineEnvsResponse DescribeCWPMachineEnvs(DescribeCWPMachineEnvsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineEnvs", DescribeCWPMachineEnvsResponse.class);
+    }
+
+    /**
+     *Host asset fingerprint - start service list
+     * @param req DescribeCWPMachineInitServicesRequest
+     * @return DescribeCWPMachineInitServicesResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineInitServicesResponse DescribeCWPMachineInitServices(DescribeCWPMachineInitServicesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineInitServices", DescribeCWPMachineInitServicesResponse.class);
+    }
+
+    /**
+     *Host asset fingerprint - Jar package list
+     * @param req DescribeCWPMachineJarsRequest
+     * @return DescribeCWPMachineJarsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineJarsResponse DescribeCWPMachineJars(DescribeCWPMachineJarsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineJars", DescribeCWPMachineJarsResponse.class);
     }
 
     /**
@@ -2882,6 +2948,17 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
     }
 
     /**
+     *Host asset fingerprint - Scheduled task list.
+     * @param req DescribeCWPMachinePlanTasksRequest
+     * @return DescribeCWPMachinePlanTasksResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachinePlanTasksResponse DescribeCWPMachinePlanTasks(DescribeCWPMachinePlanTasksRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachinePlanTasks", DescribeCWPMachinePlanTasksResponse.class);
+    }
+
+    /**
      *Host asset fingerprint - port
      * @param req DescribeCWPMachinePortsRequest
      * @return DescribeCWPMachinePortsResponse
@@ -2890,6 +2967,105 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
     public DescribeCWPMachinePortsResponse DescribeCWPMachinePorts(DescribeCWPMachinePortsRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeCWPMachinePorts", DescribeCWPMachinePortsResponse.class);
+    }
+
+    /**
+     *Host asset fingerprint - Process list.
+     * @param req DescribeCWPMachineProcessRequest
+     * @return DescribeCWPMachineProcessResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineProcessResponse DescribeCWPMachineProcess(DescribeCWPMachineProcessRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineProcess", DescribeCWPMachineProcessResponse.class);
+    }
+
+    /**
+     *Host asset fingerprint - system installation package list
+     * @param req DescribeCWPMachineSystemPkgsRequest
+     * @return DescribeCWPMachineSystemPkgsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineSystemPkgsResponse DescribeCWPMachineSystemPkgs(DescribeCWPMachineSystemPkgsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineSystemPkgs", DescribeCWPMachineSystemPkgsResponse.class);
+    }
+
+    /**
+     *Host asset fingerprint - resource monitoring list
+     * @param req DescribeCWPMachineSystemsRequest
+     * @return DescribeCWPMachineSystemsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineSystemsResponse DescribeCWPMachineSystems(DescribeCWPMachineSystemsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineSystems", DescribeCWPMachineSystemsResponse.class);
+    }
+
+    /**
+     *Host list
+     * @param req DescribeCWPMachineUsersRequest
+     * @return DescribeCWPMachineUsersResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineUsersResponse DescribeCWPMachineUsers(DescribeCWPMachineUsersRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineUsers", DescribeCWPMachineUsersResponse.class);
+    }
+
+    /**
+     *This API is used to collect statistics on the number of host protection versions.
+     * @param req DescribeCWPMachineVersionStatisticsRequest
+     * @return DescribeCWPMachineVersionStatisticsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineVersionStatisticsResponse DescribeCWPMachineVersionStatistics(DescribeCWPMachineVersionStatisticsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineVersionStatistics", DescribeCWPMachineVersionStatisticsResponse.class);
+    }
+
+    /**
+     *Host asset fingerprint - Web application list
+     * @param req DescribeCWPMachineWebAppsRequest
+     * @return DescribeCWPMachineWebAppsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineWebAppsResponse DescribeCWPMachineWebApps(DescribeCWPMachineWebAppsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineWebApps", DescribeCWPMachineWebAppsResponse.class);
+    }
+
+    /**
+     *Host asset fingerprint - Web framework list
+     * @param req DescribeCWPMachineWebFramesRequest
+     * @return DescribeCWPMachineWebFramesResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineWebFramesResponse DescribeCWPMachineWebFrames(DescribeCWPMachineWebFramesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineWebFrames", DescribeCWPMachineWebFramesResponse.class);
+    }
+
+    /**
+     *Host asset fingerprint - Web site list
+     * @param req DescribeCWPMachineWebLocationsRequest
+     * @return DescribeCWPMachineWebLocationsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineWebLocationsResponse DescribeCWPMachineWebLocations(DescribeCWPMachineWebLocationsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineWebLocations", DescribeCWPMachineWebLocationsResponse.class);
+    }
+
+    /**
+     *Host asset fingerprint - Web application list
+     * @param req DescribeCWPMachineWebServicesRequest
+     * @return DescribeCWPMachineWebServicesResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPMachineWebServicesResponse DescribeCWPMachineWebServices(DescribeCWPMachineWebServicesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPMachineWebServices", DescribeCWPMachineWebServicesResponse.class);
     }
 
     /**
@@ -2923,6 +3099,17 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
     public DescribeCWPScanIpInfoResponse DescribeCWPScanIpInfo(DescribeCWPScanIpInfoRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeCWPScanIpInfo", DescribeCWPScanIpInfoResponse.class);
+    }
+
+    /**
+     *This API is used to provide an overview of host data.
+     * @param req DescribeCWPSummaryRequest
+     * @return DescribeCWPSummaryResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCWPSummaryResponse DescribeCWPSummary(DescribeCWPSummaryRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCWPSummary", DescribeCWPSummaryResponse.class);
     }
 
     /**
@@ -3748,6 +3935,18 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
     public DescribeDspmAccessTopologyIpsResponse DescribeDspmAccessTopologyIps(DescribeDspmAccessTopologyIpsRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeDspmAccessTopologyIps", DescribeDspmAccessTopologyIpsResponse.class);
+    }
+
+    /**
+     *This API is used to query the overview card data of database access topology (database-level/table-level), including the number of source IPs, access accounts, accessed databases/tables, and access counts in the last 7 days and last 30 days.
+The data is pre-aggregated in the backend, so there is no aggregation overhead on the query side. The output parameter LastCalcTime indicates the last calculation time of the data, which can be used to determine data freshness.
+     * @param req DescribeDspmAccessTopologySummaryRequest
+     * @return DescribeDspmAccessTopologySummaryResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeDspmAccessTopologySummaryResponse DescribeDspmAccessTopologySummary(DescribeDspmAccessTopologySummaryRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeDspmAccessTopologySummary", DescribeDspmAccessTopologySummaryResponse.class);
     }
 
     /**
@@ -6435,6 +6634,17 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
     }
 
     /**
+     *This API is used to query other vulnerabilities that are within the same "asset + component" scope as the current vulnerability to be fixed and support one-click fixing. It is used to guide users to consolidate and deliver fixes before submitting a fix task, reducing duplicate snapshot creation and fix task queuing for the same asset.
+     * @param req DescribeVulFixRecommendListRequest
+     * @return DescribeVulFixRecommendListResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeVulFixRecommendListResponse DescribeVulFixRecommendList(DescribeVulFixRecommendListRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeVulFixRecommendList", DescribeVulFixRecommendListResponse.class);
+    }
+
+    /**
      *This API is used to query details of a specified vulnerability repair task, including remediation status and snapshot status of each host, and supports pagination and filtering.
      * @param req DescribeVulFixTaskDetailRequest
      * @return DescribeVulFixTaskDetailResponse
@@ -7016,6 +7226,17 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     public ModifyCSIPRaspLicenseUnBindsResponse ModifyCSIPRaspLicenseUnBinds(ModifyCSIPRaspLicenseUnBindsRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifyCSIPRaspLicenseUnBinds", ModifyCSIPRaspLicenseUnBindsResponse.class);
+    }
+
+    /**
+     *This API is used to modify the cluster audit log status.
+     * @param req ModifyClusterAuditLogStatusRequest
+     * @return ModifyClusterAuditLogStatusResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyClusterAuditLogStatusResponse ModifyClusterAuditLogStatus(ModifyClusterAuditLogStatusRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyClusterAuditLogStatus", ModifyClusterAuditLogStatusResponse.class);
     }
 
     /**
@@ -7610,6 +7831,17 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     public ModifyImageVulWhitelistResponse ModifyImageVulWhitelist(ModifyImageVulWhitelistRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifyImageVulWhitelist", ModifyImageVulWhitelistResponse.class);
+    }
+
+    /**
+     *This API is used to save a CLS shipping rule.
+     * @param req ModifyLogAnalysisCLSDeliveryDetailRequest
+     * @return ModifyLogAnalysisCLSDeliveryDetailResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetail(ModifyLogAnalysisCLSDeliveryDetailRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyLogAnalysisCLSDeliveryDetail", ModifyLogAnalysisCLSDeliveryDetailResponse.class);
     }
 
     /**

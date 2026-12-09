@@ -87,7 +87,7 @@ public class AssetRiskItem extends AbstractModel {
     private String UpdateTime;
 
     /**
-    * <p>Risk status</p>
+    * <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
     */
     @SerializedName("RiskStatus")
     @Expose
@@ -101,14 +101,14 @@ public class AssetRiskItem extends AbstractModel {
     private String RiskTitle;
 
     /**
-    * <p>Check type</p>
+    * <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
     */
     @SerializedName("CheckType")
     @Expose
     private String CheckType;
 
     /**
-    * <p>Risk level.</p>
+    * <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
     */
     @SerializedName("Severity")
     @Expose
@@ -122,7 +122,7 @@ public class AssetRiskItem extends AbstractModel {
     private String RiskRuleId;
 
     /**
-    * <p>Handling category</p>
+    * <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
     */
     @SerializedName("Classify")
     @Expose
@@ -301,16 +301,16 @@ public class AssetRiskItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Risk status</p> 
-     * @return RiskStatus <p>Risk status</p>
+     * Get <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul> 
+     * @return RiskStatus <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
      */
     public Long getRiskStatus() {
         return this.RiskStatus;
     }
 
     /**
-     * Set <p>Risk status</p>
-     * @param RiskStatus <p>Risk status</p>
+     * Set <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
+     * @param RiskStatus <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
      */
     public void setRiskStatus(Long RiskStatus) {
         this.RiskStatus = RiskStatus;
@@ -333,32 +333,32 @@ public class AssetRiskItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Check type</p> 
-     * @return CheckType <p>Check type</p>
+     * Get <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul> 
+     * @return CheckType <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
      */
     public String getCheckType() {
         return this.CheckType;
     }
 
     /**
-     * Set <p>Check type</p>
-     * @param CheckType <p>Check type</p>
+     * Set <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
+     * @param CheckType <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
      */
     public void setCheckType(String CheckType) {
         this.CheckType = CheckType;
     }
 
     /**
-     * Get <p>Risk level.</p> 
-     * @return Severity <p>Risk level.</p>
+     * Get <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul> 
+     * @return Severity <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      */
     public String getSeverity() {
         return this.Severity;
     }
 
     /**
-     * Set <p>Risk level.</p>
-     * @param Severity <p>Risk level.</p>
+     * Set <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+     * @param Severity <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
      */
     public void setSeverity(String Severity) {
         this.Severity = Severity;
@@ -381,16 +381,16 @@ public class AssetRiskItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Handling category</p> 
-     * @return Classify <p>Handling category</p>
+     * Get <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul> 
+     * @return Classify <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
      */
     public String getClassify() {
         return this.Classify;
     }
 
     /**
-     * Set <p>Handling category</p>
-     * @param Classify <p>Handling category</p>
+     * Set <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
+     * @param Classify <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
      */
     public void setClassify(String Classify) {
         this.Classify = Classify;

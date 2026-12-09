@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribePortDetectListRequest extends AbstractModel {
 
     /**
-    * Boundary analysis ID
+    * <p>Boundary analysis ID.</p>
     */
     @SerializedName("ExposureID")
     @Expose
@@ -38,30 +38,30 @@ public class DescribePortDetectListRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-    * Pagination size.
+    * <p>Page size.</p>
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-    * Offset.
+    * <p>Offset.</p>
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-     * Get Boundary analysis ID 
-     * @return ExposureID Boundary analysis ID
+     * Get <p>Boundary analysis ID.</p> 
+     * @return ExposureID <p>Boundary analysis ID.</p>
      */
     public Long getExposureID() {
         return this.ExposureID;
     }
 
     /**
-     * Set Boundary analysis ID
-     * @param ExposureID Boundary analysis ID
+     * Set <p>Boundary analysis ID.</p>
+     * @param ExposureID <p>Boundary analysis ID.</p>
      */
     public void setExposureID(Long ExposureID) {
         this.ExposureID = ExposureID;
@@ -84,32 +84,32 @@ public class DescribePortDetectListRequest extends AbstractModel {
     }
 
     /**
-     * Get Pagination size. 
-     * @return Limit Pagination size.
+     * Get <p>Page size.</p> 
+     * @return Limit <p>Page size.</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set Pagination size.
-     * @param Limit Pagination size.
+     * Set <p>Page size.</p>
+     * @param Limit <p>Page size.</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
     }
 
     /**
-     * Get Offset. 
-     * @return Offset Offset.
+     * Get <p>Offset.</p> 
+     * @return Offset <p>Offset.</p>
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set Offset.
-     * @param Offset Offset.
+     * Set <p>Offset.</p>
+     * @param Offset <p>Offset.</p>
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;

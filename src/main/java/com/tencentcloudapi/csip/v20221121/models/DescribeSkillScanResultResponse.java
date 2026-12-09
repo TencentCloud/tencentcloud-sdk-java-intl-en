@@ -24,19 +24,14 @@ import java.util.HashMap;
 public class DescribeSkillScanResultResponse extends AbstractModel {
 
     /**
-    * Detection status
-Enumeration value:
-SUCCESS: Detection complete, results returned
-SCANNING: detection in progress
-NOT_FOUND: No detection record
-FAILED: Detection failed
+    * <p>Detection status.<br>Valid values:<br>SUCCESS: Detection completed with results.<br>SCANNING: Detection in progress.<br>NOT_FOUND: No detection record.<br>FAILED: Detection failed.</p>
     */
     @SerializedName("Status")
     @Expose
     private String Status;
 
     /**
-    * Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, it contains only ContentHash and CreatedAt. When Status=FAILED, it contains only ContentHash, FailedAt, and Message. When Status=NOT_FOUND, it contains only ContentHash.
+    * <p>Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, only ContentHash and CreatedAt are included. When Status=FAILED, only ContentHash, FailedAt, and Message are included. When Status=NOT_FOUND, only ContentHash is included.</p>
     */
     @SerializedName("Data")
     @Expose
@@ -50,52 +45,32 @@ FAILED: Detection failed
     private String RequestId;
 
     /**
-     * Get Detection status
-Enumeration value:
-SUCCESS: Detection complete, results returned
-SCANNING: detection in progress
-NOT_FOUND: No detection record
-FAILED: Detection failed 
-     * @return Status Detection status
-Enumeration value:
-SUCCESS: Detection complete, results returned
-SCANNING: detection in progress
-NOT_FOUND: No detection record
-FAILED: Detection failed
+     * Get <p>Detection status.<br>Valid values:<br>SUCCESS: Detection completed with results.<br>SCANNING: Detection in progress.<br>NOT_FOUND: No detection record.<br>FAILED: Detection failed.</p> 
+     * @return Status <p>Detection status.<br>Valid values:<br>SUCCESS: Detection completed with results.<br>SCANNING: Detection in progress.<br>NOT_FOUND: No detection record.<br>FAILED: Detection failed.</p>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Detection status
-Enumeration value:
-SUCCESS: Detection complete, results returned
-SCANNING: detection in progress
-NOT_FOUND: No detection record
-FAILED: Detection failed
-     * @param Status Detection status
-Enumeration value:
-SUCCESS: Detection complete, results returned
-SCANNING: detection in progress
-NOT_FOUND: No detection record
-FAILED: Detection failed
+     * Set <p>Detection status.<br>Valid values:<br>SUCCESS: Detection completed with results.<br>SCANNING: Detection in progress.<br>NOT_FOUND: No detection record.<br>FAILED: Detection failed.</p>
+     * @param Status <p>Detection status.<br>Valid values:<br>SUCCESS: Detection completed with results.<br>SCANNING: Detection in progress.<br>NOT_FOUND: No detection record.<br>FAILED: Detection failed.</p>
      */
     public void setStatus(String Status) {
         this.Status = Status;
     }
 
     /**
-     * Get Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, it contains only ContentHash and CreatedAt. When Status=FAILED, it contains only ContentHash, FailedAt, and Message. When Status=NOT_FOUND, it contains only ContentHash. 
-     * @return Data Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, it contains only ContentHash and CreatedAt. When Status=FAILED, it contains only ContentHash, FailedAt, and Message. When Status=NOT_FOUND, it contains only ContentHash.
+     * Get <p>Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, only ContentHash and CreatedAt are included. When Status=FAILED, only ContentHash, FailedAt, and Message are included. When Status=NOT_FOUND, only ContentHash is included.</p> 
+     * @return Data <p>Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, only ContentHash and CreatedAt are included. When Status=FAILED, only ContentHash, FailedAt, and Message are included. When Status=NOT_FOUND, only ContentHash is included.</p>
      */
     public SkillScanItem getData() {
         return this.Data;
     }
 
     /**
-     * Set Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, it contains only ContentHash and CreatedAt. When Status=FAILED, it contains only ContentHash, FailedAt, and Message. When Status=NOT_FOUND, it contains only ContentHash.
-     * @param Data Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, it contains only ContentHash and CreatedAt. When Status=FAILED, it contains only ContentHash, FailedAt, and Message. When Status=NOT_FOUND, it contains only ContentHash.
+     * Set <p>Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, only ContentHash and CreatedAt are included. When Status=FAILED, only ContentHash, FailedAt, and Message are included. When Status=NOT_FOUND, only ContentHash is included.</p>
+     * @param Data <p>Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, only ContentHash and CreatedAt are included. When Status=FAILED, only ContentHash, FailedAt, and Message are included. When Status=NOT_FOUND, only ContentHash is included.</p>
      */
     public void setData(SkillScanItem Data) {
         this.Data = Data;

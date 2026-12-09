@@ -38,7 +38,7 @@ public class RiskDetailItem extends AbstractModel {
     private String UpdateTime;
 
     /**
-    * <p>Risk status</p>
+    * <p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
     */
     @SerializedName("RiskStatus")
     @Expose
@@ -108,7 +108,7 @@ public class RiskDetailItem extends AbstractModel {
     private String RiskRuleId;
 
     /**
-    * <p>Risk verification status</p>
+    * <p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
     */
     @SerializedName("CheckStatus")
     @Expose
@@ -168,16 +168,16 @@ public class RiskDetailItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Risk status</p> 
-     * @return RiskStatus <p>Risk status</p>
+     * Get <p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul> 
+     * @return RiskStatus <p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
      */
     public Long getRiskStatus() {
         return this.RiskStatus;
     }
 
     /**
-     * Set <p>Risk status</p>
-     * @param RiskStatus <p>Risk status</p>
+     * Set <p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
+     * @param RiskStatus <p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
      */
     public void setRiskStatus(Long RiskStatus) {
         this.RiskStatus = RiskStatus;
@@ -328,16 +328,16 @@ public class RiskDetailItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Risk verification status</p> 
-     * @return CheckStatus <p>Risk verification status</p>
+     * Get <p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul> 
+     * @return CheckStatus <p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
      */
     public String getCheckStatus() {
         return this.CheckStatus;
     }
 
     /**
-     * Set <p>Risk verification status</p>
-     * @param CheckStatus <p>Risk verification status</p>
+     * Set <p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
+     * @param CheckStatus <p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
      */
     public void setCheckStatus(String CheckStatus) {
         this.CheckStatus = CheckStatus;

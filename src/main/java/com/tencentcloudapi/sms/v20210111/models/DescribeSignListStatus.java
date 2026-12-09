@@ -67,6 +67,37 @@ public class DescribeSignListStatus extends AbstractModel {
     private Long CreateTime;
 
     /**
+    * Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+    */
+    @SerializedName("QualificationId")
+    @Expose
+    private Long QualificationId;
+
+    /**
+    * Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+    */
+    @SerializedName("QualificationName")
+    @Expose
+    private String QualificationName;
+
+    /**
+    * Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+    */
+    @SerializedName("QualificationStatusCode")
+    @Expose
+    private Long QualificationStatusCode;
+
+    /**
      * Get Signature ID. 
      * @return SignId Signature ID.
      */
@@ -166,6 +197,94 @@ public class DescribeSignListStatus extends AbstractModel {
         this.CreateTime = CreateTime;
     }
 
+    /**
+     * Get Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0. 
+     * @return QualificationId Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+     */
+    public Long getQualificationId() {
+        return this.QualificationId;
+    }
+
+    /**
+     * Set Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+     * @param QualificationId Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+     */
+    public void setQualificationId(Long QualificationId) {
+        this.QualificationId = QualificationId;
+    }
+
+    /**
+     * Get Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string. 
+     * @return QualificationName Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+     */
+    public String getQualificationName() {
+        return this.QualificationName;
+    }
+
+    /**
+     * Set Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+     * @param QualificationName Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+     */
+    public void setQualificationName(String QualificationName) {
+        this.QualificationName = QualificationName;
+    }
+
+    /**
+     * Get Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0. 
+     * @return QualificationStatusCode Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+     */
+    public Long getQualificationStatusCode() {
+        return this.QualificationStatusCode;
+    }
+
+    /**
+     * Set Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+     * @param QualificationStatusCode Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+     */
+    public void setQualificationStatusCode(Long QualificationStatusCode) {
+        this.QualificationStatusCode = QualificationStatusCode;
+    }
+
     public DescribeSignListStatus() {
     }
 
@@ -192,6 +311,15 @@ public class DescribeSignListStatus extends AbstractModel {
         if (source.CreateTime != null) {
             this.CreateTime = new Long(source.CreateTime);
         }
+        if (source.QualificationId != null) {
+            this.QualificationId = new Long(source.QualificationId);
+        }
+        if (source.QualificationName != null) {
+            this.QualificationName = new String(source.QualificationName);
+        }
+        if (source.QualificationStatusCode != null) {
+            this.QualificationStatusCode = new Long(source.QualificationStatusCode);
+        }
     }
 
 
@@ -205,6 +333,9 @@ public class DescribeSignListStatus extends AbstractModel {
         this.setParamSimple(map, prefix + "ReviewReply", this.ReviewReply);
         this.setParamSimple(map, prefix + "SignName", this.SignName);
         this.setParamSimple(map, prefix + "CreateTime", this.CreateTime);
+        this.setParamSimple(map, prefix + "QualificationId", this.QualificationId);
+        this.setParamSimple(map, prefix + "QualificationName", this.QualificationName);
+        this.setParamSimple(map, prefix + "QualificationStatusCode", this.QualificationStatusCode);
 
     }
 }

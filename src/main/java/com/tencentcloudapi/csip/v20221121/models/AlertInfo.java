@@ -237,6 +237,13 @@ CSIP: Cloud Security Center
     private String LogSearch;
 
     /**
+    * Alarm name in English (temporarily supported for the English version of the China site).
+    */
+    @SerializedName("NameEn")
+    @Expose
+    private String NameEn;
+
+    /**
      * Get Alarm ID 
      * @return ID Alarm ID
      */
@@ -740,6 +747,22 @@ CSIP: Cloud Security Center
         this.LogSearch = LogSearch;
     }
 
+    /**
+     * Get Alarm name in English (temporarily supported for the English version of the China site). 
+     * @return NameEn Alarm name in English (temporarily supported for the English version of the China site).
+     */
+    public String getNameEn() {
+        return this.NameEn;
+    }
+
+    /**
+     * Set Alarm name in English (temporarily supported for the English version of the China site).
+     * @param NameEn Alarm name in English (temporarily supported for the English version of the China site).
+     */
+    public void setNameEn(String NameEn) {
+        this.NameEn = NameEn;
+    }
+
     public AlertInfo() {
     }
 
@@ -835,6 +858,9 @@ CSIP: Cloud Security Center
         if (source.LogSearch != null) {
             this.LogSearch = new String(source.LogSearch);
         }
+        if (source.NameEn != null) {
+            this.NameEn = new String(source.NameEn);
+        }
     }
 
 
@@ -871,6 +897,7 @@ CSIP: Cloud Security Center
         this.setParamSimple(map, prefix + "RiskTreatment", this.RiskTreatment);
         this.setParamSimple(map, prefix + "LogType", this.LogType);
         this.setParamSimple(map, prefix + "LogSearch", this.LogSearch);
+        this.setParamSimple(map, prefix + "NameEn", this.NameEn);
 
     }
 }

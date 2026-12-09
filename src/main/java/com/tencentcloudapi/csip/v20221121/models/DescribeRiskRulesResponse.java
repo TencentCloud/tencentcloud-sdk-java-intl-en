@@ -24,21 +24,21 @@ import java.util.HashMap;
 public class DescribeRiskRulesResponse extends AbstractModel {
 
     /**
-    * Number of risk rules
+    * <p>Number of risk rules.</p>
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * Risk rule list
+    * <p>List of risk rules.</p>
     */
     @SerializedName("RiskRuleList")
     @Expose
     private RiskRuleItem [] RiskRuleList;
 
     /**
-    * Instance type options
+    * <p>Instance type option.</p>
     */
     @SerializedName("InstanceTypeList")
     @Expose
@@ -52,48 +52,48 @@ public class DescribeRiskRulesResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Number of risk rules 
-     * @return TotalCount Number of risk rules
+     * Get <p>Number of risk rules.</p> 
+     * @return TotalCount <p>Number of risk rules.</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Number of risk rules
-     * @param TotalCount Number of risk rules
+     * Set <p>Number of risk rules.</p>
+     * @param TotalCount <p>Number of risk rules.</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get Risk rule list 
-     * @return RiskRuleList Risk rule list
+     * Get <p>List of risk rules.</p> 
+     * @return RiskRuleList <p>List of risk rules.</p>
      */
     public RiskRuleItem [] getRiskRuleList() {
         return this.RiskRuleList;
     }
 
     /**
-     * Set Risk rule list
-     * @param RiskRuleList Risk rule list
+     * Set <p>List of risk rules.</p>
+     * @param RiskRuleList <p>List of risk rules.</p>
      */
     public void setRiskRuleList(RiskRuleItem [] RiskRuleList) {
         this.RiskRuleList = RiskRuleList;
     }
 
     /**
-     * Get Instance type options 
-     * @return InstanceTypeList Instance type options
+     * Get <p>Instance type option.</p> 
+     * @return InstanceTypeList <p>Instance type option.</p>
      */
     public AttributeOptionSet [] getInstanceTypeList() {
         return this.InstanceTypeList;
     }
 
     /**
-     * Set Instance type options
-     * @param InstanceTypeList Instance type options
+     * Set <p>Instance type option.</p>
+     * @param InstanceTypeList <p>Instance type option.</p>
      */
     public void setInstanceTypeList(AttributeOptionSet [] InstanceTypeList) {
         this.InstanceTypeList = InstanceTypeList;

@@ -654,7 +654,7 @@ For customers with large-scale consumption detail (for example, monthly consumpt
     }
 
     /**
-     *This API is used to query vouchers.
+     *This API is used to query voucher information for the past two years.
      * @param req DescribeVoucherInfoRequest
      * @return DescribeVoucherInfoResponse
      * @throws TencentCloudSDKException
@@ -665,7 +665,7 @@ For customers with large-scale consumption detail (for example, monthly consumpt
     }
 
     /**
-     *This API is used to query voucher usage details.
+     *This API is used to query voucher usage records for the past two years.
      * @param req DescribeVoucherUsageDetailsRequest
      * @return DescribeVoucherUsageDetailsResponse
      * @throws TencentCloudSDKException

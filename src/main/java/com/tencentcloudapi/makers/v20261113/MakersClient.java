@@ -39,6 +39,50 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to bind a READY database to a project in the same site. In the next deployment, {Alias}_URL, {Alias}_PUBLISHABLE_KEY, and {Alias}_SECRET_KEY are injected by alias. The default alias is MY_PG.
+     * @param req BindDatabaseRequest
+     * @return BindDatabaseResponse
+     * @throws TencentCloudSDKException
+     */
+    public BindDatabaseResponse BindDatabase(BindDatabaseRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "BindDatabase", BindDatabaseResponse.class);
+    }
+
+    /**
+     *This API is used to ban or unban projects and domains under the specified site of the current account. Status supports Ban or Normal.
+     * @param req BlockProjectRequest
+     * @return BlockProjectResponse
+     * @throws TencentCloudSDKException
+     */
+    public BlockProjectResponse BlockProject(BlockProjectRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "BlockProject", BlockProjectResponse.class);
+    }
+
+    /**
+     *This API is used to cancel a deployment in the Pending or Process state.
+     * @param req CancelDeploymentRequest
+     * @return CancelDeploymentResponse
+     * @throws TencentCloudSDKException
+     */
+    public CancelDeploymentResponse CancelDeployment(CancelDeploymentRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "CancelDeployment", CancelDeploymentResponse.class);
+    }
+
+    /**
+     *This API is used to create a platform-managed PostgreSQL database. It is synchronous, and Status is READY when successful. Use DatabaseRegion for the database region instead of the common Region parameter. You can optionally bind it to a project after it is ready.
+     * @param req CreateDatabaseRequest
+     * @return CreateDatabaseResponse
+     * @throws TencentCloudSDKException
+     */
+    public CreateDatabaseResponse CreateDatabase(CreateDatabaseRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "CreateDatabase", CreateDatabaseResponse.class);
+    }
+
+    /**
      *This API is used to create a deployment. When uploading an artifact, pass Upload for ViaMeta and Provider, and pass the path of the uploaded object for TempBucketPath.
      * @param req CreateDeploymentRequest
      * @return CreateDeploymentResponse
@@ -50,7 +94,7 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
-     *This API is used to create a project. When uploading an artifact, pass Upload for Provider and Custom for Channel.
+     *This API is used to create a project. When uploading artifacts, pass `Upload` for `Provider` and `Custom` for `Channel`.
      * @param req CreateProjectRequest
      * @return CreateProjectResponse
      * @throws TencentCloudSDKException
@@ -58,6 +102,17 @@ public class MakersClient extends AbstractClient{
     public CreateProjectResponse CreateProject(CreateProjectRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "CreateProject", CreateProjectResponse.class);
+    }
+
+    /**
+     *This API is used to issue a sub-API token for a tenant (Type is tenant). A sub-token can only access projects with the same TenantId. A tenant can have only one sub-token. Issuing it again renews the same token with the new Expired value and returns the same token. You can delete it by TenantId using the DeleteTokens API.
+     * @param req CreateTenantTokenRequest
+     * @return CreateTenantTokenResponse
+     * @throws TencentCloudSDKException
+     */
+    public CreateTenantTokenResponse CreateTenantToken(CreateTenantTokenRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "CreateTenantToken", CreateTenantTokenResponse.class);
     }
 
     /**
@@ -69,6 +124,17 @@ public class MakersClient extends AbstractClient{
     public CreateZoneCustomDomainResponse CreateZoneCustomDomain(CreateZoneCustomDomainRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "CreateZoneCustomDomain", CreateZoneCustomDomainResponse.class);
+    }
+
+    /**
+     *This API is used to delete a platform-managed PostgreSQL database. If the database is already in the DELETED state, the API returns success directly. If the database is in the MIGRATING state, the API rejects the request.
+     * @param req DeleteDatabaseRequest
+     * @return DeleteDatabaseResponse
+     * @throws TencentCloudSDKException
+     */
+    public DeleteDatabaseResponse DeleteDatabase(DeleteDatabaseRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DeleteDatabase", DeleteDatabaseResponse.class);
     }
 
     /**
@@ -105,6 +171,17 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to delete an API token by TokenId, or invalidate all sub-tokens under a tenant by TenantId. At least one of TokenIds and TenantId must be passed. If no matching token is found, FailedOperation is returned.
+     * @param req DeleteTokensRequest
+     * @return DeleteTokensResponse
+     * @throws TencentCloudSDKException
+     */
+    public DeleteTokensResponse DeleteTokens(DeleteTokensRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DeleteTokens", DeleteTokensResponse.class);
+    }
+
+    /**
      *Get the COS bucket, region, target path, and temporary key for uploading artifacts.
      * @param req DescribeCosTempTokenRequest
      * @return DescribeCosTempTokenResponse
@@ -113,6 +190,61 @@ public class MakersClient extends AbstractClient{
     public DescribeCosTempTokenResponse DescribeCosTempToken(DescribeCosTempTokenRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeCosTempToken", DescribeCosTempTokenResponse.class);
+    }
+
+    /**
+     *This API is used to list the projects bound to a database in descending order by binding time.
+     * @param req DescribeDatabaseBindingsRequest
+     * @return DescribeDatabaseBindingsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeDatabaseBindingsResponse DescribeDatabaseBindings(DescribeDatabaseBindingsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeDatabaseBindings", DescribeDatabaseBindingsResponse.class);
+    }
+
+    /**
+     *This API is used to query a single platform-managed PostgreSQL. If it does not exist or does not belong to the current account, InvalidParameter is returned.
+     * @param req DescribeDatabaseDetailRequest
+     * @return DescribeDatabaseDetailResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeDatabaseDetailResponse DescribeDatabaseDetail(DescribeDatabaseDetailRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeDatabaseDetail", DescribeDatabaseDetailResponse.class);
+    }
+
+    /**
+     *This API is used to list tables and views under the public schema. The database must be in the READY state.
+     * @param req DescribeDatabaseObjectsRequest
+     * @return DescribeDatabaseObjectsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeDatabaseObjectsResponse DescribeDatabaseObjects(DescribeDatabaseObjectsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeDatabaseObjects", DescribeDatabaseObjectsResponse.class);
+    }
+
+    /**
+     *This API is used to query the account database quota. Used counts the undeleted databases by AppId. Limit is determined by the input parameter Plan, and defaults to plan-free.
+     * @param req DescribeDatabaseQuotaRequest
+     * @return DescribeDatabaseQuotaResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeDatabaseQuotaResponse DescribeDatabaseQuota(DescribeDatabaseQuotaRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeDatabaseQuota", DescribeDatabaseQuotaResponse.class);
+    }
+
+    /**
+     *This API is used to list the undeleted databases under the specified AppId in descending order by creation time. If PageSize is not specified, all databases are returned.
+     * @param req DescribeDatabasesRequest
+     * @return DescribeDatabasesResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeDatabasesResponse DescribeDatabases(DescribeDatabasesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeDatabases", DescribeDatabasesResponse.class);
     }
 
     /**
@@ -149,6 +281,17 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
+     * @param req DescribeProjectDatabasesRequest
+     * @return DescribeProjectDatabasesResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeProjectDatabasesResponse DescribeProjectDatabases(DescribeProjectDatabasesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeProjectDatabases", DescribeProjectDatabasesResponse.class);
+    }
+
+    /**
      *Query project environment variables. If Env is not specified, return all application scopes.
      * @param req DescribeProjectEnvsRequest
      * @return DescribeProjectEnvsResponse
@@ -182,7 +325,29 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
-     *Modify the project name and build configuration. Fields not passed retain their original values.
+     *This API is used to perform PostgreSQL database management operations through the customer's own admin account.
+     * @param req ExecuteDatabaseStatementRequest
+     * @return ExecuteDatabaseStatementResponse
+     * @throws TencentCloudSDKException
+     */
+    public ExecuteDatabaseStatementResponse ExecuteDatabaseStatement(ExecuteDatabaseStatementRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ExecuteDatabaseStatement", ExecuteDatabaseStatementResponse.class);
+    }
+
+    /**
+     *This API is used to modify the alias of an existing binding. If the alias remains unchanged, the operation succeeds directly. If the binding does not exist, ResourceNotFound is returned.
+     * @param req ModifyDatabaseBindingRequest
+     * @return ModifyDatabaseBindingResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyDatabaseBindingResponse ModifyDatabaseBinding(ModifyDatabaseBindingRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyDatabaseBinding", ModifyDatabaseBindingResponse.class);
+    }
+
+    /**
+     *This API is used to modify the project name and build configuration. Fields that are not passed retain their original values.
      * @param req ModifyProjectRequest
      * @return ModifyProjectResponse
      * @throws TencentCloudSDKException
@@ -212,6 +377,50 @@ public class MakersClient extends AbstractClient{
     public ModifyZoneCustomDomainEnvResponse ModifyZoneCustomDomainEnv(ModifyZoneCustomDomainEnvRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifyZoneCustomDomainEnv", ModifyZoneCustomDomainEnvResponse.class);
+    }
+
+    /**
+     *This API is used to deliver the pk_, sk_, and address of the Data API. The database must be READY. Scope only accepts authenticator. The database password is not returned.
+     * @param req RevealDatabaseCredentialRequest
+     * @return RevealDatabaseCredentialResponse
+     * @throws TencentCloudSDKException
+     */
+    public RevealDatabaseCredentialResponse RevealDatabaseCredential(RevealDatabaseCredentialRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "RevealDatabaseCredential", RevealDatabaseCredentialResponse.class);
+    }
+
+    /**
+     *This API is used to switch the production environment to a specified historical deployment. The default domain and the Production custom domain point to it, and it is set as the current production version. You can only switch to a deployment whose Env is Production and Status is Success. Otherwise, ResourceNotFound is returned.
+     * @param req RevertDeploymentRequest
+     * @return RevertDeploymentResponse
+     * @throws TencentCloudSDKException
+     */
+    public RevertDeploymentResponse RevertDeployment(RevertDeploymentRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "RevertDeployment", RevertDeploymentResponse.class);
+    }
+
+    /**
+     *This API is used to update the key information PUBLISHABLE_KEY and SECRET_KEY. The old keys become invalid immediately after the update. The project needs to be redeployed to use the new keys, and access will be interrupted during the process.
+     * @param req RotateDatabaseCredentialRequest
+     * @return RotateDatabaseCredentialResponse
+     * @throws TencentCloudSDKException
+     */
+    public RotateDatabaseCredentialResponse RotateDatabaseCredential(RotateDatabaseCredentialRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "RotateDatabaseCredential", RotateDatabaseCredentialResponse.class);
+    }
+
+    /**
+     *This API is used to delete a binding between a database and a project. It does not delete the database or the project. If the binding does not exist, ResourceNotFound is returned.
+     * @param req UnbindDatabaseRequest
+     * @return UnbindDatabaseResponse
+     * @throws TencentCloudSDKException
+     */
+    public UnbindDatabaseResponse UnbindDatabase(UnbindDatabaseRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "UnbindDatabase", UnbindDatabaseResponse.class);
     }
 
 }

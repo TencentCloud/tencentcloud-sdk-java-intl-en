@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DescribeRiskDetailListResponse extends AbstractModel {
 
     /**
-    * Number of risk details from the asset's perspective
+    * <p>Number of risk details from the asset perspective.</p>
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * Risk Detail List from Asset's Perspective
+    * <p>List of risk details from the asset perspective.</p>
     */
     @SerializedName("AssetRiskDetailList")
     @Expose
@@ -45,32 +45,32 @@ public class DescribeRiskDetailListResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Number of risk details from the asset's perspective 
-     * @return TotalCount Number of risk details from the asset's perspective
+     * Get <p>Number of risk details from the asset perspective.</p> 
+     * @return TotalCount <p>Number of risk details from the asset perspective.</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Number of risk details from the asset's perspective
-     * @param TotalCount Number of risk details from the asset's perspective
+     * Set <p>Number of risk details from the asset perspective.</p>
+     * @param TotalCount <p>Number of risk details from the asset perspective.</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get Risk Detail List from Asset's Perspective 
-     * @return AssetRiskDetailList Risk Detail List from Asset's Perspective
+     * Get <p>List of risk details from the asset perspective.</p> 
+     * @return AssetRiskDetailList <p>List of risk details from the asset perspective.</p>
      */
     public RiskDetailItem [] getAssetRiskDetailList() {
         return this.AssetRiskDetailList;
     }
 
     /**
-     * Set Risk Detail List from Asset's Perspective
-     * @param AssetRiskDetailList Risk Detail List from Asset's Perspective
+     * Set <p>List of risk details from the asset perspective.</p>
+     * @param AssetRiskDetailList <p>List of risk details from the asset perspective.</p>
      */
     public void setAssetRiskDetailList(RiskDetailItem [] AssetRiskDetailList) {
         this.AssetRiskDetailList = AssetRiskDetailList;

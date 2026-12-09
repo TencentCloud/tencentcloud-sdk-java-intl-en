@@ -31,7 +31,7 @@ public class ScanTaskRecordItem extends AbstractModel {
     private String TaskID;
 
     /**
-    * <p>Task status.</p>
+    * <p>Task status.</p><p>Valid values:</p><ul><li>completed: The task is completed.</li><li>failed: The task failed.</li><li>running: The task is running.</li></ul>
     */
     @SerializedName("Status")
     @Expose
@@ -66,7 +66,7 @@ public class ScanTaskRecordItem extends AbstractModel {
     private String EndTime;
 
     /**
-    * <p>Task source</p>
+    * <p>Task source.</p><p>Valid values:</p><ul><li>cspm_cron: Scheduled detection task</li><li>cspm_manual: Manual detection task</li><li>cspm_increment_asset: Incremental asset detection task</li></ul>
     */
     @SerializedName("TaskSource")
     @Expose
@@ -89,16 +89,16 @@ public class ScanTaskRecordItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Task status.</p> 
-     * @return Status <p>Task status.</p>
+     * Get <p>Task status.</p><p>Valid values:</p><ul><li>completed: The task is completed.</li><li>failed: The task failed.</li><li>running: The task is running.</li></ul> 
+     * @return Status <p>Task status.</p><p>Valid values:</p><ul><li>completed: The task is completed.</li><li>failed: The task failed.</li><li>running: The task is running.</li></ul>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>Task status.</p>
-     * @param Status <p>Task status.</p>
+     * Set <p>Task status.</p><p>Valid values:</p><ul><li>completed: The task is completed.</li><li>failed: The task failed.</li><li>running: The task is running.</li></ul>
+     * @param Status <p>Task status.</p><p>Valid values:</p><ul><li>completed: The task is completed.</li><li>failed: The task failed.</li><li>running: The task is running.</li></ul>
      */
     public void setStatus(String Status) {
         this.Status = Status;
@@ -169,16 +169,16 @@ public class ScanTaskRecordItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Task source</p> 
-     * @return TaskSource <p>Task source</p>
+     * Get <p>Task source.</p><p>Valid values:</p><ul><li>cspm_cron: Scheduled detection task</li><li>cspm_manual: Manual detection task</li><li>cspm_increment_asset: Incremental asset detection task</li></ul> 
+     * @return TaskSource <p>Task source.</p><p>Valid values:</p><ul><li>cspm_cron: Scheduled detection task</li><li>cspm_manual: Manual detection task</li><li>cspm_increment_asset: Incremental asset detection task</li></ul>
      */
     public String getTaskSource() {
         return this.TaskSource;
     }
 
     /**
-     * Set <p>Task source</p>
-     * @param TaskSource <p>Task source</p>
+     * Set <p>Task source.</p><p>Valid values:</p><ul><li>cspm_cron: Scheduled detection task</li><li>cspm_manual: Manual detection task</li><li>cspm_increment_asset: Incremental asset detection task</li></ul>
+     * @param TaskSource <p>Task source.</p><p>Valid values:</p><ul><li>cspm_cron: Scheduled detection task</li><li>cspm_manual: Manual detection task</li><li>cspm_increment_asset: Incremental asset detection task</li></ul>
      */
     public void setTaskSource(String TaskSource) {
         this.TaskSource = TaskSource;

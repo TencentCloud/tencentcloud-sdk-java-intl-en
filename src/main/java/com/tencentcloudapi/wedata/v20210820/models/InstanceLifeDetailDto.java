@@ -24,197 +24,177 @@ import java.util.HashMap;
 public class InstanceLifeDetailDto extends AbstractModel {
 
     /**
-    * Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
+    * **Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
     */
     @SerializedName("State")
     @Expose
     private String State;
 
     /**
-    * Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+    * Time when the status started
     */
     @SerializedName("StartTime")
     @Expose
     private String StartTime;
 
     /**
-    * Instance lifecycle phase status.
+    * **Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
     */
     @SerializedName("DetailState")
     @Expose
     private String DetailState;
 
     /**
-    * End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+    * Time when the status ended
     */
     @SerializedName("EndTime")
     @Expose
     private String EndTime;
 
     /**
-     * Get Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return State Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Get **Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success 
+     * @return State **Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
      */
     public String getState() {
         return this.State;
     }
 
     /**
-     * Set Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param State Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Set **Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
+     * @param State **Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
      */
     public void setState(String State) {
         this.State = State;
     }
 
     /**
-     * Get Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained. 
-     * @return StartTime Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+     * Get Time when the status started 
+     * @return StartTime Time when the status started
      */
     public String getStartTime() {
         return this.StartTime;
     }
 
     /**
-     * Set Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param StartTime Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+     * Set Time when the status started
+     * @param StartTime Time when the status started
      */
     public void setStartTime(String StartTime) {
         this.StartTime = StartTime;
     }
 
     /**
-     * Get Instance lifecycle phase status.
+     * Get **Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return DetailState Instance lifecycle phase status.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type. 
+     * @return DetailState **Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
      */
     public String getDetailState() {
         return this.DetailState;
     }
 
     /**
-     * Set Instance lifecycle phase status.
+     * Set **Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param DetailState Instance lifecycle phase status.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
+     * @param DetailState **Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
      */
     public void setDetailState(String DetailState) {
         this.DetailState = DetailState;
     }
 
     /**
-     * Get End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained. 
-     * @return EndTime End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+     * Get Time when the status ended 
+     * @return EndTime Time when the status ended
      */
     public String getEndTime() {
         return this.EndTime;
     }
 
     /**
-     * Set End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param EndTime End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+     * Set Time when the status ended
+     * @param EndTime Time when the status ended
      */
     public void setEndTime(String EndTime) {
         this.EndTime = EndTime;

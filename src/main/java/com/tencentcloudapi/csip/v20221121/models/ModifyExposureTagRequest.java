@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class ModifyExposureTagRequest extends AbstractModel {
 
     /**
-    * Boundary analysis ID set
+    * <p>Set of cloud boundary analysis IDs.</p>
     */
     @SerializedName("ExposureIDs")
     @Expose
     private Long [] ExposureIDs;
 
     /**
-    * Tag.
+    * <p>Tag.</p>
     */
     @SerializedName("Tag")
     @Expose
@@ -45,39 +45,39 @@ public class ModifyExposureTagRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-    * Remarks
+    * <p>Remarks.</p>
     */
     @SerializedName("Comment")
     @Expose
     private String Comment;
 
     /**
-     * Get Boundary analysis ID set 
-     * @return ExposureIDs Boundary analysis ID set
+     * Get <p>Set of cloud boundary analysis IDs.</p> 
+     * @return ExposureIDs <p>Set of cloud boundary analysis IDs.</p>
      */
     public Long [] getExposureIDs() {
         return this.ExposureIDs;
     }
 
     /**
-     * Set Boundary analysis ID set
-     * @param ExposureIDs Boundary analysis ID set
+     * Set <p>Set of cloud boundary analysis IDs.</p>
+     * @param ExposureIDs <p>Set of cloud boundary analysis IDs.</p>
      */
     public void setExposureIDs(Long [] ExposureIDs) {
         this.ExposureIDs = ExposureIDs;
     }
 
     /**
-     * Get Tag. 
-     * @return Tag Tag.
+     * Get <p>Tag.</p> 
+     * @return Tag <p>Tag.</p>
      */
     public String getTag() {
         return this.Tag;
     }
 
     /**
-     * Set Tag.
-     * @param Tag Tag.
+     * Set <p>Tag.</p>
+     * @param Tag <p>Tag.</p>
      */
     public void setTag(String Tag) {
         this.Tag = Tag;
@@ -100,16 +100,16 @@ public class ModifyExposureTagRequest extends AbstractModel {
     }
 
     /**
-     * Get Remarks 
-     * @return Comment Remarks
+     * Get <p>Remarks.</p> 
+     * @return Comment <p>Remarks.</p>
      */
     public String getComment() {
         return this.Comment;
     }
 
     /**
-     * Set Remarks
-     * @param Comment Remarks
+     * Set <p>Remarks.</p>
+     * @param Comment <p>Remarks.</p>
      */
     public void setComment(String Comment) {
         this.Comment = Comment;

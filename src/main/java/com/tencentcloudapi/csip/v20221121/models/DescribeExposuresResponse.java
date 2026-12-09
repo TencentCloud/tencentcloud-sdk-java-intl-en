@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DescribeExposuresResponse extends AbstractModel {
 
     /**
-    * Number of assets in cloud boundary analysis
+    * <p>Number of assets in cloud boundary analysis</p>
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * Cloud boundary analysis asset list
+    * <p>List of assets in cloud boundary analysis</p>
     */
     @SerializedName("ExposeList")
     @Expose
@@ -45,32 +45,32 @@ public class DescribeExposuresResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Number of assets in cloud boundary analysis 
-     * @return TotalCount Number of assets in cloud boundary analysis
+     * Get <p>Number of assets in cloud boundary analysis</p> 
+     * @return TotalCount <p>Number of assets in cloud boundary analysis</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Number of assets in cloud boundary analysis
-     * @param TotalCount Number of assets in cloud boundary analysis
+     * Set <p>Number of assets in cloud boundary analysis</p>
+     * @param TotalCount <p>Number of assets in cloud boundary analysis</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get Cloud boundary analysis asset list 
-     * @return ExposeList Cloud boundary analysis asset list
+     * Get <p>List of assets in cloud boundary analysis</p> 
+     * @return ExposeList <p>List of assets in cloud boundary analysis</p>
      */
     public ExposesItem [] getExposeList() {
         return this.ExposeList;
     }
 
     /**
-     * Set Cloud boundary analysis asset list
-     * @param ExposeList Cloud boundary analysis asset list
+     * Set <p>List of assets in cloud boundary analysis</p>
+     * @param ExposeList <p>List of assets in cloud boundary analysis</p>
      */
     public void setExposeList(ExposesItem [] ExposeList) {
         this.ExposeList = ExposeList;

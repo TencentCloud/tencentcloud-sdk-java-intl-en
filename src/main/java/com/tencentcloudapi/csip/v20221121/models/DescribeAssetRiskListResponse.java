@@ -24,28 +24,28 @@ import java.util.HashMap;
 public class DescribeAssetRiskListResponse extends AbstractModel {
 
     /**
-    * Number of risks from the asset perspective
+    * <p>Number of risks from the asset perspective.</p>
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * Risk list from the asset perspective
+    * <p>List of risks from the asset perspective.</p>
     */
     @SerializedName("AssetRiskList")
     @Expose
     private AssetRiskItem [] AssetRiskList;
 
     /**
-    * Collection of MLPS standard names
+    * <p>Set of MLPS compliance standard names.</p>
     */
     @SerializedName("StandardNameList")
     @Expose
     private StandardItem [] StandardNameList;
 
     /**
-    * Asset type collection
+    * <p>Set of asset types.</p>
     */
     @SerializedName("AssetTypeList")
     @Expose
@@ -59,64 +59,64 @@ public class DescribeAssetRiskListResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Number of risks from the asset perspective 
-     * @return TotalCount Number of risks from the asset perspective
+     * Get <p>Number of risks from the asset perspective.</p> 
+     * @return TotalCount <p>Number of risks from the asset perspective.</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Number of risks from the asset perspective
-     * @param TotalCount Number of risks from the asset perspective
+     * Set <p>Number of risks from the asset perspective.</p>
+     * @param TotalCount <p>Number of risks from the asset perspective.</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get Risk list from the asset perspective 
-     * @return AssetRiskList Risk list from the asset perspective
+     * Get <p>List of risks from the asset perspective.</p> 
+     * @return AssetRiskList <p>List of risks from the asset perspective.</p>
      */
     public AssetRiskItem [] getAssetRiskList() {
         return this.AssetRiskList;
     }
 
     /**
-     * Set Risk list from the asset perspective
-     * @param AssetRiskList Risk list from the asset perspective
+     * Set <p>List of risks from the asset perspective.</p>
+     * @param AssetRiskList <p>List of risks from the asset perspective.</p>
      */
     public void setAssetRiskList(AssetRiskItem [] AssetRiskList) {
         this.AssetRiskList = AssetRiskList;
     }
 
     /**
-     * Get Collection of MLPS standard names 
-     * @return StandardNameList Collection of MLPS standard names
+     * Get <p>Set of MLPS compliance standard names.</p> 
+     * @return StandardNameList <p>Set of MLPS compliance standard names.</p>
      */
     public StandardItem [] getStandardNameList() {
         return this.StandardNameList;
     }
 
     /**
-     * Set Collection of MLPS standard names
-     * @param StandardNameList Collection of MLPS standard names
+     * Set <p>Set of MLPS compliance standard names.</p>
+     * @param StandardNameList <p>Set of MLPS compliance standard names.</p>
      */
     public void setStandardNameList(StandardItem [] StandardNameList) {
         this.StandardNameList = StandardNameList;
     }
 
     /**
-     * Get Asset type collection 
-     * @return AssetTypeList Asset type collection
+     * Get <p>Set of asset types.</p> 
+     * @return AssetTypeList <p>Set of asset types.</p>
      */
     public AttributeOptionSet [] getAssetTypeList() {
         return this.AssetTypeList;
     }
 
     /**
-     * Set Asset type collection
-     * @param AssetTypeList Asset type collection
+     * Set <p>Set of asset types.</p>
+     * @param AssetTypeList <p>Set of asset types.</p>
      */
     public void setAssetTypeList(AttributeOptionSet [] AssetTypeList) {
         this.AssetTypeList = AssetTypeList;

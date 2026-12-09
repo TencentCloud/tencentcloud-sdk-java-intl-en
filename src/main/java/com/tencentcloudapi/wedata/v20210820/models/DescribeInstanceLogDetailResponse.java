@@ -24,8 +24,7 @@ import java.util.HashMap;
 public class DescribeInstanceLogDetailResponse extends AbstractModel {
 
     /**
-    * Log results
-Note: This field may return null, indicating that no valid value can be obtained.
+    * <p>Log result</p>
     */
     @SerializedName("Data")
     @Expose
@@ -39,20 +38,16 @@ Note: This field may return null, indicating that no valid value can be obtained
     private String RequestId;
 
     /**
-     * Get Log results
-Note: This field may return null, indicating that no valid value can be obtained. 
-     * @return Data Log results
-Note: This field may return null, indicating that no valid value can be obtained.
+     * Get <p>Log result</p> 
+     * @return Data <p>Log result</p>
      */
     public InstanceLogInfoOpsDto getData() {
         return this.Data;
     }
 
     /**
-     * Set Log results
-Note: This field may return null, indicating that no valid value can be obtained.
-     * @param Data Log results
-Note: This field may return null, indicating that no valid value can be obtained.
+     * Set <p>Log result</p>
+     * @param Data <p>Log result</p>
      */
     public void setData(InstanceLogInfoOpsDto Data) {
         this.Data = Data;

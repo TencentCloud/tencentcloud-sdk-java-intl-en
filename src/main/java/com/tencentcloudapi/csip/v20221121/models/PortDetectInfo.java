@@ -24,115 +24,115 @@ import java.util.HashMap;
 public class PortDetectInfo extends AbstractModel {
 
     /**
-    * Host address (ip or domain name)
+    * <p>Host address (ip or domain name)</p>
     */
     @SerializedName("Host")
     @Expose
     private String Host;
 
     /**
-    * Port.
+    * <p>Port</p>
     */
     @SerializedName("Port")
     @Expose
     private Long Port;
 
     /**
-    * Protocol
+    * <p>Protocol.</p>
     */
     @SerializedName("Protocol")
     @Expose
     private String Protocol;
 
     /**
-    * Status.
+    * <p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
     */
     @SerializedName("Status")
     @Expose
     private String Status;
 
     /**
-    * Last discovery time
+    * <p>Last discovery time</p>
     */
     @SerializedName("UpdateTime")
     @Expose
     private String UpdateTime;
 
     /**
-     * Get Host address (ip or domain name) 
-     * @return Host Host address (ip or domain name)
+     * Get <p>Host address (ip or domain name)</p> 
+     * @return Host <p>Host address (ip or domain name)</p>
      */
     public String getHost() {
         return this.Host;
     }
 
     /**
-     * Set Host address (ip or domain name)
-     * @param Host Host address (ip or domain name)
+     * Set <p>Host address (ip or domain name)</p>
+     * @param Host <p>Host address (ip or domain name)</p>
      */
     public void setHost(String Host) {
         this.Host = Host;
     }
 
     /**
-     * Get Port. 
-     * @return Port Port.
+     * Get <p>Port</p> 
+     * @return Port <p>Port</p>
      */
     public Long getPort() {
         return this.Port;
     }
 
     /**
-     * Set Port.
-     * @param Port Port.
+     * Set <p>Port</p>
+     * @param Port <p>Port</p>
      */
     public void setPort(Long Port) {
         this.Port = Port;
     }
 
     /**
-     * Get Protocol 
-     * @return Protocol Protocol
+     * Get <p>Protocol.</p> 
+     * @return Protocol <p>Protocol.</p>
      */
     public String getProtocol() {
         return this.Protocol;
     }
 
     /**
-     * Set Protocol
-     * @param Protocol Protocol
+     * Set <p>Protocol.</p>
+     * @param Protocol <p>Protocol.</p>
      */
     public void setProtocol(String Protocol) {
         this.Protocol = Protocol;
     }
 
     /**
-     * Get Status. 
-     * @return Status Status.
+     * Get <p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul> 
+     * @return Status <p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Status.
-     * @param Status Status.
+     * Set <p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
+     * @param Status <p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
      */
     public void setStatus(String Status) {
         this.Status = Status;
     }
 
     /**
-     * Get Last discovery time 
-     * @return UpdateTime Last discovery time
+     * Get <p>Last discovery time</p> 
+     * @return UpdateTime <p>Last discovery time</p>
      */
     public String getUpdateTime() {
         return this.UpdateTime;
     }
 
     /**
-     * Set Last discovery time
-     * @param UpdateTime Last discovery time
+     * Set <p>Last discovery time</p>
+     * @param UpdateTime <p>Last discovery time</p>
      */
     public void setUpdateTime(String UpdateTime) {
         this.UpdateTime = UpdateTime;

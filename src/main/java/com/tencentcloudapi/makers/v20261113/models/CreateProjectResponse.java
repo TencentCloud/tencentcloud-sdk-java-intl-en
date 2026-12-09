@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateProjectResponse extends AbstractModel {
 
     /**
-    * <p>Project ID</p>
+    * <p>Project ID.</p>
     */
     @SerializedName("ProjectId")
     @Expose
@@ -38,16 +38,16 @@ public class CreateProjectResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Project ID</p> 
-     * @return ProjectId <p>Project ID</p>
+     * Get <p>Project ID.</p> 
+     * @return ProjectId <p>Project ID.</p>
      */
     public String getProjectId() {
         return this.ProjectId;
     }
 
     /**
-     * Set <p>Project ID</p>
-     * @param ProjectId <p>Project ID</p>
+     * Set <p>Project ID.</p>
+     * @param ProjectId <p>Project ID.</p>
      */
     public void setProjectId(String ProjectId) {
         this.ProjectId = ProjectId;

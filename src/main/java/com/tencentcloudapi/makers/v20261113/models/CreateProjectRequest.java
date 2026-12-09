@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateProjectRequest extends AbstractModel {
 
     /**
-    * <p>Makers site ID</p>
+    * <p>Makers site ID.</p>
     */
     @SerializedName("ZoneId")
     @Expose
@@ -38,105 +38,105 @@ public class CreateProjectRequest extends AbstractModel {
     private String Name;
 
     /**
-    * <p>Create Source. Template, Custom, CLI, Guest</p>
+    * <p>Creation source. Valid values: Template, Custom, CLI, and Guest.</p>
     */
     @SerializedName("Channel")
     @Expose
     private String Channel;
 
     /**
-    * <p>Code source. Upload, Github, Gitee, Gitlab, Coding</p>
+    * <p>Code source. Valid values: Upload, Github, Gitee, Gitlab, and Coding.</p>
     */
     @SerializedName("Provider")
     @Expose
     private String Provider;
 
     /**
-    * <p>Accessing party identifier.</p>
+    * <p>Access party identifier.</p>
     */
     @SerializedName("Source")
     @Expose
     private String Source;
 
     /**
-    * <p>Acceleration region. mainland, overseas, global</p>
+    * <p>Acceleration region. Valid values: mainland, overseas, and global.</p>
     */
     @SerializedName("Area")
     @Expose
     private String Area;
 
     /**
-    * <p>Node.js version. 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, 24.18.0</p>
+    * <p>Node.js version. Valid values: 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, and 24.18.0.</p>
     */
     @SerializedName("NodeJsVersion")
     @Expose
     private String NodeJsVersion;
 
     /**
-    * <p>Project root directory</p>
+    * <p>Project root directory.</p>
     */
     @SerializedName("RootDir")
     @Expose
     private String RootDir;
 
     /**
-    * <p>Build artifact directory</p>
+    * <p>Build artifact directory.</p>
     */
     @SerializedName("OutputDir")
     @Expose
     private String OutputDir;
 
     /**
-    * <p>Build command</p>
+    * <p>Build command.</p>
     */
     @SerializedName("BuildCmd")
     @Expose
     private String BuildCmd;
 
     /**
-    * <p>Installation command</p>
+    * <p>Install command.</p>
     */
     @SerializedName("InstallCmd")
     @Expose
     private String InstallCmd;
 
     /**
-    * <p>Framework</p>
+    * <p>Framework.</p>
     */
     @SerializedName("Framework")
     @Expose
     private String Framework;
 
     /**
-    * <p>Template ID</p>
+    * <p>Template ID.</p>
     */
     @SerializedName("TemplateId")
     @Expose
     private String TemplateId;
 
     /**
-    * <p>Repository address</p>
+    * <p>Repository URL.</p>
     */
     @SerializedName("RepoUrl")
     @Expose
     private String RepoUrl;
 
     /**
-    * <p>Repository owner</p>
+    * <p>Repository owner.</p>
     */
     @SerializedName("RepoOwner")
     @Expose
     private String RepoOwner;
 
     /**
-    * <p>Repository name</p>
+    * <p>Repository name.</p>
     */
     @SerializedName("RepoName")
     @Expose
     private String RepoName;
 
     /**
-    * <p>Production branch</p>
+    * <p>Production branch.</p>
     */
     @SerializedName("RepoBranch")
     @Expose
@@ -150,30 +150,37 @@ public class CreateProjectRequest extends AbstractModel {
     private EnvVar [] EnvVars;
 
     /**
-    * <p>Coding namespace. Used when the Provider is Coding.</p>
+    * <p>Coding namespace. Used when Provider is Coding.</p>
     */
     @SerializedName("Namespace")
     @Expose
     private String Namespace;
 
     /**
-    * <p>Coding project ID. Used when the Provider is Coding</p>
+    * <p>Coding project ID. Used when Provider is Coding.</p>
     */
     @SerializedName("CodingProjectId")
     @Expose
     private Long CodingProjectId;
 
     /**
-     * Get <p>Makers site ID</p> 
-     * @return ZoneId <p>Makers site ID</p>
+    * <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+    */
+    @SerializedName("BuildMachine")
+    @Expose
+    private String BuildMachine;
+
+    /**
+     * Get <p>Makers site ID.</p> 
+     * @return ZoneId <p>Makers site ID.</p>
      */
     public String getZoneId() {
         return this.ZoneId;
     }
 
     /**
-     * Set <p>Makers site ID</p>
-     * @param ZoneId <p>Makers site ID</p>
+     * Set <p>Makers site ID.</p>
+     * @param ZoneId <p>Makers site ID.</p>
      */
     public void setZoneId(String ZoneId) {
         this.ZoneId = ZoneId;
@@ -196,240 +203,240 @@ public class CreateProjectRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Create Source. Template, Custom, CLI, Guest</p> 
-     * @return Channel <p>Create Source. Template, Custom, CLI, Guest</p>
+     * Get <p>Creation source. Valid values: Template, Custom, CLI, and Guest.</p> 
+     * @return Channel <p>Creation source. Valid values: Template, Custom, CLI, and Guest.</p>
      */
     public String getChannel() {
         return this.Channel;
     }
 
     /**
-     * Set <p>Create Source. Template, Custom, CLI, Guest</p>
-     * @param Channel <p>Create Source. Template, Custom, CLI, Guest</p>
+     * Set <p>Creation source. Valid values: Template, Custom, CLI, and Guest.</p>
+     * @param Channel <p>Creation source. Valid values: Template, Custom, CLI, and Guest.</p>
      */
     public void setChannel(String Channel) {
         this.Channel = Channel;
     }
 
     /**
-     * Get <p>Code source. Upload, Github, Gitee, Gitlab, Coding</p> 
-     * @return Provider <p>Code source. Upload, Github, Gitee, Gitlab, Coding</p>
+     * Get <p>Code source. Valid values: Upload, Github, Gitee, Gitlab, and Coding.</p> 
+     * @return Provider <p>Code source. Valid values: Upload, Github, Gitee, Gitlab, and Coding.</p>
      */
     public String getProvider() {
         return this.Provider;
     }
 
     /**
-     * Set <p>Code source. Upload, Github, Gitee, Gitlab, Coding</p>
-     * @param Provider <p>Code source. Upload, Github, Gitee, Gitlab, Coding</p>
+     * Set <p>Code source. Valid values: Upload, Github, Gitee, Gitlab, and Coding.</p>
+     * @param Provider <p>Code source. Valid values: Upload, Github, Gitee, Gitlab, and Coding.</p>
      */
     public void setProvider(String Provider) {
         this.Provider = Provider;
     }
 
     /**
-     * Get <p>Accessing party identifier.</p> 
-     * @return Source <p>Accessing party identifier.</p>
+     * Get <p>Access party identifier.</p> 
+     * @return Source <p>Access party identifier.</p>
      */
     public String getSource() {
         return this.Source;
     }
 
     /**
-     * Set <p>Accessing party identifier.</p>
-     * @param Source <p>Accessing party identifier.</p>
+     * Set <p>Access party identifier.</p>
+     * @param Source <p>Access party identifier.</p>
      */
     public void setSource(String Source) {
         this.Source = Source;
     }
 
     /**
-     * Get <p>Acceleration region. mainland, overseas, global</p> 
-     * @return Area <p>Acceleration region. mainland, overseas, global</p>
+     * Get <p>Acceleration region. Valid values: mainland, overseas, and global.</p> 
+     * @return Area <p>Acceleration region. Valid values: mainland, overseas, and global.</p>
      */
     public String getArea() {
         return this.Area;
     }
 
     /**
-     * Set <p>Acceleration region. mainland, overseas, global</p>
-     * @param Area <p>Acceleration region. mainland, overseas, global</p>
+     * Set <p>Acceleration region. Valid values: mainland, overseas, and global.</p>
+     * @param Area <p>Acceleration region. Valid values: mainland, overseas, and global.</p>
      */
     public void setArea(String Area) {
         this.Area = Area;
     }
 
     /**
-     * Get <p>Node.js version. 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, 24.18.0</p> 
-     * @return NodeJsVersion <p>Node.js version. 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, 24.18.0</p>
+     * Get <p>Node.js version. Valid values: 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, and 24.18.0.</p> 
+     * @return NodeJsVersion <p>Node.js version. Valid values: 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, and 24.18.0.</p>
      */
     public String getNodeJsVersion() {
         return this.NodeJsVersion;
     }
 
     /**
-     * Set <p>Node.js version. 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, 24.18.0</p>
-     * @param NodeJsVersion <p>Node.js version. 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, 24.18.0</p>
+     * Set <p>Node.js version. Valid values: 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, and 24.18.0.</p>
+     * @param NodeJsVersion <p>Node.js version. Valid values: 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, and 24.18.0.</p>
      */
     public void setNodeJsVersion(String NodeJsVersion) {
         this.NodeJsVersion = NodeJsVersion;
     }
 
     /**
-     * Get <p>Project root directory</p> 
-     * @return RootDir <p>Project root directory</p>
+     * Get <p>Project root directory.</p> 
+     * @return RootDir <p>Project root directory.</p>
      */
     public String getRootDir() {
         return this.RootDir;
     }
 
     /**
-     * Set <p>Project root directory</p>
-     * @param RootDir <p>Project root directory</p>
+     * Set <p>Project root directory.</p>
+     * @param RootDir <p>Project root directory.</p>
      */
     public void setRootDir(String RootDir) {
         this.RootDir = RootDir;
     }
 
     /**
-     * Get <p>Build artifact directory</p> 
-     * @return OutputDir <p>Build artifact directory</p>
+     * Get <p>Build artifact directory.</p> 
+     * @return OutputDir <p>Build artifact directory.</p>
      */
     public String getOutputDir() {
         return this.OutputDir;
     }
 
     /**
-     * Set <p>Build artifact directory</p>
-     * @param OutputDir <p>Build artifact directory</p>
+     * Set <p>Build artifact directory.</p>
+     * @param OutputDir <p>Build artifact directory.</p>
      */
     public void setOutputDir(String OutputDir) {
         this.OutputDir = OutputDir;
     }
 
     /**
-     * Get <p>Build command</p> 
-     * @return BuildCmd <p>Build command</p>
+     * Get <p>Build command.</p> 
+     * @return BuildCmd <p>Build command.</p>
      */
     public String getBuildCmd() {
         return this.BuildCmd;
     }
 
     /**
-     * Set <p>Build command</p>
-     * @param BuildCmd <p>Build command</p>
+     * Set <p>Build command.</p>
+     * @param BuildCmd <p>Build command.</p>
      */
     public void setBuildCmd(String BuildCmd) {
         this.BuildCmd = BuildCmd;
     }
 
     /**
-     * Get <p>Installation command</p> 
-     * @return InstallCmd <p>Installation command</p>
+     * Get <p>Install command.</p> 
+     * @return InstallCmd <p>Install command.</p>
      */
     public String getInstallCmd() {
         return this.InstallCmd;
     }
 
     /**
-     * Set <p>Installation command</p>
-     * @param InstallCmd <p>Installation command</p>
+     * Set <p>Install command.</p>
+     * @param InstallCmd <p>Install command.</p>
      */
     public void setInstallCmd(String InstallCmd) {
         this.InstallCmd = InstallCmd;
     }
 
     /**
-     * Get <p>Framework</p> 
-     * @return Framework <p>Framework</p>
+     * Get <p>Framework.</p> 
+     * @return Framework <p>Framework.</p>
      */
     public String getFramework() {
         return this.Framework;
     }
 
     /**
-     * Set <p>Framework</p>
-     * @param Framework <p>Framework</p>
+     * Set <p>Framework.</p>
+     * @param Framework <p>Framework.</p>
      */
     public void setFramework(String Framework) {
         this.Framework = Framework;
     }
 
     /**
-     * Get <p>Template ID</p> 
-     * @return TemplateId <p>Template ID</p>
+     * Get <p>Template ID.</p> 
+     * @return TemplateId <p>Template ID.</p>
      */
     public String getTemplateId() {
         return this.TemplateId;
     }
 
     /**
-     * Set <p>Template ID</p>
-     * @param TemplateId <p>Template ID</p>
+     * Set <p>Template ID.</p>
+     * @param TemplateId <p>Template ID.</p>
      */
     public void setTemplateId(String TemplateId) {
         this.TemplateId = TemplateId;
     }
 
     /**
-     * Get <p>Repository address</p> 
-     * @return RepoUrl <p>Repository address</p>
+     * Get <p>Repository URL.</p> 
+     * @return RepoUrl <p>Repository URL.</p>
      */
     public String getRepoUrl() {
         return this.RepoUrl;
     }
 
     /**
-     * Set <p>Repository address</p>
-     * @param RepoUrl <p>Repository address</p>
+     * Set <p>Repository URL.</p>
+     * @param RepoUrl <p>Repository URL.</p>
      */
     public void setRepoUrl(String RepoUrl) {
         this.RepoUrl = RepoUrl;
     }
 
     /**
-     * Get <p>Repository owner</p> 
-     * @return RepoOwner <p>Repository owner</p>
+     * Get <p>Repository owner.</p> 
+     * @return RepoOwner <p>Repository owner.</p>
      */
     public String getRepoOwner() {
         return this.RepoOwner;
     }
 
     /**
-     * Set <p>Repository owner</p>
-     * @param RepoOwner <p>Repository owner</p>
+     * Set <p>Repository owner.</p>
+     * @param RepoOwner <p>Repository owner.</p>
      */
     public void setRepoOwner(String RepoOwner) {
         this.RepoOwner = RepoOwner;
     }
 
     /**
-     * Get <p>Repository name</p> 
-     * @return RepoName <p>Repository name</p>
+     * Get <p>Repository name.</p> 
+     * @return RepoName <p>Repository name.</p>
      */
     public String getRepoName() {
         return this.RepoName;
     }
 
     /**
-     * Set <p>Repository name</p>
-     * @param RepoName <p>Repository name</p>
+     * Set <p>Repository name.</p>
+     * @param RepoName <p>Repository name.</p>
      */
     public void setRepoName(String RepoName) {
         this.RepoName = RepoName;
     }
 
     /**
-     * Get <p>Production branch</p> 
-     * @return RepoBranch <p>Production branch</p>
+     * Get <p>Production branch.</p> 
+     * @return RepoBranch <p>Production branch.</p>
      */
     public String getRepoBranch() {
         return this.RepoBranch;
     }
 
     /**
-     * Set <p>Production branch</p>
-     * @param RepoBranch <p>Production branch</p>
+     * Set <p>Production branch.</p>
+     * @param RepoBranch <p>Production branch.</p>
      */
     public void setRepoBranch(String RepoBranch) {
         this.RepoBranch = RepoBranch;
@@ -452,35 +459,51 @@ public class CreateProjectRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Coding namespace. Used when the Provider is Coding.</p> 
-     * @return Namespace <p>Coding namespace. Used when the Provider is Coding.</p>
+     * Get <p>Coding namespace. Used when Provider is Coding.</p> 
+     * @return Namespace <p>Coding namespace. Used when Provider is Coding.</p>
      */
     public String getNamespace() {
         return this.Namespace;
     }
 
     /**
-     * Set <p>Coding namespace. Used when the Provider is Coding.</p>
-     * @param Namespace <p>Coding namespace. Used when the Provider is Coding.</p>
+     * Set <p>Coding namespace. Used when Provider is Coding.</p>
+     * @param Namespace <p>Coding namespace. Used when Provider is Coding.</p>
      */
     public void setNamespace(String Namespace) {
         this.Namespace = Namespace;
     }
 
     /**
-     * Get <p>Coding project ID. Used when the Provider is Coding</p> 
-     * @return CodingProjectId <p>Coding project ID. Used when the Provider is Coding</p>
+     * Get <p>Coding project ID. Used when Provider is Coding.</p> 
+     * @return CodingProjectId <p>Coding project ID. Used when Provider is Coding.</p>
      */
     public Long getCodingProjectId() {
         return this.CodingProjectId;
     }
 
     /**
-     * Set <p>Coding project ID. Used when the Provider is Coding</p>
-     * @param CodingProjectId <p>Coding project ID. Used when the Provider is Coding</p>
+     * Set <p>Coding project ID. Used when Provider is Coding.</p>
+     * @param CodingProjectId <p>Coding project ID. Used when Provider is Coding.</p>
      */
     public void setCodingProjectId(Long CodingProjectId) {
         this.CodingProjectId = CodingProjectId;
+    }
+
+    /**
+     * Get <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul> 
+     * @return BuildMachine <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+     */
+    public String getBuildMachine() {
+        return this.BuildMachine;
+    }
+
+    /**
+     * Set <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+     * @param BuildMachine <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+     */
+    public void setBuildMachine(String BuildMachine) {
+        this.BuildMachine = BuildMachine;
     }
 
     public CreateProjectRequest() {
@@ -554,6 +577,9 @@ public class CreateProjectRequest extends AbstractModel {
         if (source.CodingProjectId != null) {
             this.CodingProjectId = new Long(source.CodingProjectId);
         }
+        if (source.BuildMachine != null) {
+            this.BuildMachine = new String(source.BuildMachine);
+        }
     }
 
 
@@ -581,6 +607,7 @@ public class CreateProjectRequest extends AbstractModel {
         this.setParamArrayObj(map, prefix + "EnvVars.", this.EnvVars);
         this.setParamSimple(map, prefix + "Namespace", this.Namespace);
         this.setParamSimple(map, prefix + "CodingProjectId", this.CodingProjectId);
+        this.setParamSimple(map, prefix + "BuildMachine", this.BuildMachine);
 
     }
 }

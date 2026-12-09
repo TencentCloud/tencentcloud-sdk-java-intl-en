@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class ModifyExposureTagResponse extends AbstractModel {
 
     /**
-    * Information returned by tag update operation
+    * <p>Return information of the tag update operation.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
     */
     @SerializedName("Message")
     @Expose
@@ -38,16 +38,16 @@ public class ModifyExposureTagResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Information returned by tag update operation 
-     * @return Message Information returned by tag update operation
+     * Get <p>Return information of the tag update operation.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul> 
+     * @return Message <p>Return information of the tag update operation.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
      */
     public String getMessage() {
         return this.Message;
     }
 
     /**
-     * Set Information returned by tag update operation
-     * @param Message Information returned by tag update operation
+     * Set <p>Return information of the tag update operation.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
+     * @param Message <p>Return information of the tag update operation.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
      */
     public void setMessage(String Message) {
         this.Message = Message;

@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DescribePortDetectListResponse extends AbstractModel {
 
     /**
-    * Number of port detections
+    * <p>Number of port probes.</p>
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * Port detection list
+    * <p>Port probe list.</p>
     */
     @SerializedName("PortDetectList")
     @Expose
@@ -45,32 +45,32 @@ public class DescribePortDetectListResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Number of port detections 
-     * @return TotalCount Number of port detections
+     * Get <p>Number of port probes.</p> 
+     * @return TotalCount <p>Number of port probes.</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Number of port detections
-     * @param TotalCount Number of port detections
+     * Set <p>Number of port probes.</p>
+     * @param TotalCount <p>Number of port probes.</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get Port detection list 
-     * @return PortDetectList Port detection list
+     * Get <p>Port probe list.</p> 
+     * @return PortDetectList <p>Port probe list.</p>
      */
     public PortDetectInfo [] getPortDetectList() {
         return this.PortDetectList;
     }
 
     /**
-     * Set Port detection list
-     * @param PortDetectList Port detection list
+     * Set <p>Port probe list.</p>
+     * @param PortDetectList <p>Port probe list.</p>
      */
     public void setPortDetectList(PortDetectInfo [] PortDetectList) {
         this.PortDetectList = PortDetectList;

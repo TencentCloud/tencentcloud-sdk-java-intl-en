@@ -24,94 +24,69 @@ import java.util.HashMap;
 public class DescribeSkillScanResultRequest extends AbstractModel {
 
     /**
-    * SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
+    * <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
     */
     @SerializedName("ContentHash")
     @Expose
     private String ContentHash;
 
     /**
-    * Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
+    * <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
     */
     @SerializedName("EngineVersion")
     @Expose
     private Long EngineVersion;
 
     /**
-    * Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
+    * <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
     */
     @SerializedName("ReportURLExpireHours")
     @Expose
     private Long ReportURLExpireHours;
 
     /**
-     * Get SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex> 
-     * @return ContentHash SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
+     * Get <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p> 
+     * @return ContentHash <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
      */
     public String getContentHash() {
         return this.ContentHash;
     }
 
     /**
-     * Set SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
-     * @param ContentHash SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
+     * Set <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
+     * @param ContentHash <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
      */
     public void setContentHash(String ContentHash) {
         this.ContentHash = ContentHash;
     }
 
     /**
-     * Get Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API. 
-     * @return EngineVersion Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
+     * Get <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p> 
+     * @return EngineVersion <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
      */
     public Long getEngineVersion() {
         return this.EngineVersion;
     }
 
     /**
-     * Set Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
-     * @param EngineVersion Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
+     * Set <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
+     * @param EngineVersion <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
      */
     public void setEngineVersion(Long EngineVersion) {
         this.EngineVersion = EngineVersion;
     }
 
     /**
-     * Get Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL. 
-     * @return ReportURLExpireHours Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
+     * Get <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p> 
+     * @return ReportURLExpireHours <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
      */
     public Long getReportURLExpireHours() {
         return this.ReportURLExpireHours;
     }
 
     /**
-     * Set Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
-     * @param ReportURLExpireHours Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
+     * Set <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
+     * @param ReportURLExpireHours <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
      */
     public void setReportURLExpireHours(Long ReportURLExpireHours) {
         this.ReportURLExpireHours = ReportURLExpireHours;

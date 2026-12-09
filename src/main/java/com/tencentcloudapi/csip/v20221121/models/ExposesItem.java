@@ -66,14 +66,14 @@ public class ExposesItem extends AbstractModel {
     private String Port;
 
     /**
-    * <p>Open</p>
+    * <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
     */
     @SerializedName("Status")
     @Expose
     private String Status;
 
     /**
-    * <p>Risk type</p>
+    * <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
     */
     @SerializedName("RiskType")
     @Expose
@@ -192,7 +192,7 @@ public class ExposesItem extends AbstractModel {
     private String DisplayRiskType;
 
     /**
-    * <p>Scan task status</p>
+    * <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
     */
     @SerializedName("ScanTaskStatus")
     @Expose
@@ -248,7 +248,7 @@ public class ExposesItem extends AbstractModel {
     private String PortDetectResult;
 
     /**
-    * <p>Tag.</p>
+    * <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
     */
     @SerializedName("Tag")
     @Expose
@@ -386,32 +386,32 @@ public class ExposesItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Open</p> 
-     * @return Status <p>Open</p>
+     * Get <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul> 
+     * @return Status <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>Open</p>
-     * @param Status <p>Open</p>
+     * Set <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
+     * @param Status <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
      */
     public void setStatus(String Status) {
         this.Status = Status;
     }
 
     /**
-     * Get <p>Risk type</p> 
-     * @return RiskType <p>Risk type</p>
+     * Get <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul> 
+     * @return RiskType <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
      */
     public String getRiskType() {
         return this.RiskType;
     }
 
     /**
-     * Set <p>Risk type</p>
-     * @param RiskType <p>Risk type</p>
+     * Set <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
+     * @param RiskType <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
      */
     public void setRiskType(String RiskType) {
         this.RiskType = RiskType;
@@ -674,16 +674,16 @@ public class ExposesItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Scan task status</p> 
-     * @return ScanTaskStatus <p>Scan task status</p>
+     * Get <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul> 
+     * @return ScanTaskStatus <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
      */
     public String getScanTaskStatus() {
         return this.ScanTaskStatus;
     }
 
     /**
-     * Set <p>Scan task status</p>
-     * @param ScanTaskStatus <p>Scan task status</p>
+     * Set <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
+     * @param ScanTaskStatus <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
      */
     public void setScanTaskStatus(String ScanTaskStatus) {
         this.ScanTaskStatus = ScanTaskStatus;
@@ -802,16 +802,16 @@ public class ExposesItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Tag.</p> 
-     * @return Tag <p>Tag.</p>
+     * Get <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul> 
+     * @return Tag <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
      */
     public String getTag() {
         return this.Tag;
     }
 
     /**
-     * Set <p>Tag.</p>
-     * @param Tag <p>Tag.</p>
+     * Set <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
+     * @param Tag <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
      */
     public void setTag(String Tag) {
         this.Tag = Tag;

@@ -31,35 +31,35 @@ public class DescribeAssetRiskListRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-    * Filtered Content
+    * <p>Filter content.</p>
     */
     @SerializedName("Filters")
     @Expose
     private Filters [] Filters;
 
     /**
-    * Pagination size.
+    * <p>Page size.</p>
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-    * Offset.
+    * <p>Offset.</p>
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * Sorting type
+    * <p>Sorting type.</p>
     */
     @SerializedName("Order")
     @Expose
     private String Order;
 
     /**
-    * Sorting field.
+    * <p>Sorting field.</p>
     */
     @SerializedName("By")
     @Expose
@@ -82,80 +82,80 @@ public class DescribeAssetRiskListRequest extends AbstractModel {
     }
 
     /**
-     * Get Filtered Content 
-     * @return Filters Filtered Content
+     * Get <p>Filter content.</p> 
+     * @return Filters <p>Filter content.</p>
      */
     public Filters [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set Filtered Content
-     * @param Filters Filtered Content
+     * Set <p>Filter content.</p>
+     * @param Filters <p>Filter content.</p>
      */
     public void setFilters(Filters [] Filters) {
         this.Filters = Filters;
     }
 
     /**
-     * Get Pagination size. 
-     * @return Limit Pagination size.
+     * Get <p>Page size.</p> 
+     * @return Limit <p>Page size.</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set Pagination size.
-     * @param Limit Pagination size.
+     * Set <p>Page size.</p>
+     * @param Limit <p>Page size.</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
     }
 
     /**
-     * Get Offset. 
-     * @return Offset Offset.
+     * Get <p>Offset.</p> 
+     * @return Offset <p>Offset.</p>
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set Offset.
-     * @param Offset Offset.
+     * Set <p>Offset.</p>
+     * @param Offset <p>Offset.</p>
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get Sorting type 
-     * @return Order Sorting type
+     * Get <p>Sorting type.</p> 
+     * @return Order <p>Sorting type.</p>
      */
     public String getOrder() {
         return this.Order;
     }
 
     /**
-     * Set Sorting type
-     * @param Order Sorting type
+     * Set <p>Sorting type.</p>
+     * @param Order <p>Sorting type.</p>
      */
     public void setOrder(String Order) {
         this.Order = Order;
     }
 
     /**
-     * Get Sorting field. 
-     * @return By Sorting field.
+     * Get <p>Sorting field.</p> 
+     * @return By <p>Sorting field.</p>
      */
     public String getBy() {
         return this.By;
     }
 
     /**
-     * Set Sorting field.
-     * @param By Sorting field.
+     * Set <p>Sorting field.</p>
+     * @param By <p>Sorting field.</p>
      */
     public void setBy(String By) {
         this.By = By;

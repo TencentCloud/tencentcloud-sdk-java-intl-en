@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class ModifyRiskScanCronConfigResponse extends AbstractModel {
 
     /**
-    * <p>Operation return</p>
+    * <p>Operation return.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
     */
     @SerializedName("Message")
     @Expose
@@ -38,16 +38,16 @@ public class ModifyRiskScanCronConfigResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Operation return</p> 
-     * @return Message <p>Operation return</p>
+     * Get <p>Operation return.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul> 
+     * @return Message <p>Operation return.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
      */
     public String getMessage() {
         return this.Message;
     }
 
     /**
-     * Set <p>Operation return</p>
-     * @param Message <p>Operation return</p>
+     * Set <p>Operation return.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
+     * @param Message <p>Operation return.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
      */
     public void setMessage(String Message) {
         this.Message = Message;

@@ -31,14 +31,14 @@ public class DescribeExposeRisksRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-    * Boundary asset ID
+    * <p>Boundary asset ID.</p>
     */
     @SerializedName("ExposureID")
     @Expose
     private Long ExposureID;
 
     /**
-    * Filter criteria.
+    * <p>Filter conditions.</p>
     */
     @SerializedName("Filters")
     @Expose
@@ -61,32 +61,32 @@ public class DescribeExposeRisksRequest extends AbstractModel {
     }
 
     /**
-     * Get Boundary asset ID 
-     * @return ExposureID Boundary asset ID
+     * Get <p>Boundary asset ID.</p> 
+     * @return ExposureID <p>Boundary asset ID.</p>
      */
     public Long getExposureID() {
         return this.ExposureID;
     }
 
     /**
-     * Set Boundary asset ID
-     * @param ExposureID Boundary asset ID
+     * Set <p>Boundary asset ID.</p>
+     * @param ExposureID <p>Boundary asset ID.</p>
      */
     public void setExposureID(Long ExposureID) {
         this.ExposureID = ExposureID;
     }
 
     /**
-     * Get Filter criteria. 
-     * @return Filters Filter criteria.
+     * Get <p>Filter conditions.</p> 
+     * @return Filters <p>Filter conditions.</p>
      */
     public Filters [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set Filter criteria.
-     * @param Filters Filter criteria.
+     * Set <p>Filter conditions.</p>
+     * @param Filters <p>Filter conditions.</p>
      */
     public void setFilters(Filters [] Filters) {
         this.Filters = Filters;
