@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class AddWorkspaceGroupsResponse extends AbstractModel {
 
     /**
-    * Addition results
+    * <p>Addition result</p>
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class AddWorkspaceGroupsResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Addition results 
-     * @return Data Addition results
+     * Get <p>Addition result</p> 
+     * @return Data <p>Addition result</p>
      */
     public PlatformStatusRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set Addition results
-     * @param Data Addition results
+     * Set <p>Addition result</p>
+     * @param Data <p>Addition result</p>
      */
     public void setData(PlatformStatusRsp Data) {
         this.Data = Data;

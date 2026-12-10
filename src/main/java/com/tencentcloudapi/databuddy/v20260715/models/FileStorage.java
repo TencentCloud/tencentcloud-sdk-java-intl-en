@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class FileStorage extends AbstractModel {
 
     /**
-    * Storage type
+    * Storage type.
     */
     @SerializedName("StorageType")
     @Expose
     private Long StorageType;
 
     /**
-    * Storage path
+    * Storage path.
     */
     @SerializedName("StoragePath")
     @Expose
     private String StoragePath;
 
     /**
-    * File content
+    * File content.
     */
     @SerializedName("Content")
     @Expose
     private String Content;
 
     /**
-     * Get Storage type 
-     * @return StorageType Storage type
+     * Get Storage type. 
+     * @return StorageType Storage type.
      */
     public Long getStorageType() {
         return this.StorageType;
     }
 
     /**
-     * Set Storage type
-     * @param StorageType Storage type
+     * Set Storage type.
+     * @param StorageType Storage type.
      */
     public void setStorageType(Long StorageType) {
         this.StorageType = StorageType;
     }
 
     /**
-     * Get Storage path 
-     * @return StoragePath Storage path
+     * Get Storage path. 
+     * @return StoragePath Storage path.
      */
     public String getStoragePath() {
         return this.StoragePath;
     }
 
     /**
-     * Set Storage path
-     * @param StoragePath Storage path
+     * Set Storage path.
+     * @param StoragePath Storage path.
      */
     public void setStoragePath(String StoragePath) {
         this.StoragePath = StoragePath;
     }
 
     /**
-     * Get File content 
-     * @return Content File content
+     * Get File content. 
+     * @return Content File content.
      */
     public String getContent() {
         return this.Content;
     }
 
     /**
-     * Set File content
-     * @param Content File content
+     * Set File content.
+     * @param Content File content.
      */
     public void setContent(String Content) {
         this.Content = Content;

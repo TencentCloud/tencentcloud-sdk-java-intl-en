@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class DeleteFileResult extends AbstractModel {
 
     /**
-    * <p>Deleted file ID.</p>
+    * <p>ID of the deleted file</p>
     */
     @SerializedName("FileId")
     @Expose
     private String FileId;
 
     /**
-    * <p>Whether deletion is successful</p>
+    * <p>Whether the deletion is successful</p>
     */
     @SerializedName("Status")
     @Expose
     private Boolean Status;
 
     /**
-     * Get <p>Deleted file ID.</p> 
-     * @return FileId <p>Deleted file ID.</p>
+     * Get <p>ID of the deleted file</p> 
+     * @return FileId <p>ID of the deleted file</p>
      */
     public String getFileId() {
         return this.FileId;
     }
 
     /**
-     * Set <p>Deleted file ID.</p>
-     * @param FileId <p>Deleted file ID.</p>
+     * Set <p>ID of the deleted file</p>
+     * @param FileId <p>ID of the deleted file</p>
      */
     public void setFileId(String FileId) {
         this.FileId = FileId;
     }
 
     /**
-     * Get <p>Whether deletion is successful</p> 
-     * @return Status <p>Whether deletion is successful</p>
+     * Get <p>Whether the deletion is successful</p> 
+     * @return Status <p>Whether the deletion is successful</p>
      */
     public Boolean getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>Whether deletion is successful</p>
-     * @param Status <p>Whether deletion is successful</p>
+     * Set <p>Whether the deletion is successful</p>
+     * @param Status <p>Whether the deletion is successful</p>
      */
     public void setStatus(Boolean Status) {
         this.Status = Status;

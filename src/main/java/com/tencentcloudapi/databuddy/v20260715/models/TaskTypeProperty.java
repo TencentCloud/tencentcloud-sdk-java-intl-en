@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class TaskTypeProperty extends AbstractModel {
 
     /**
-    * <p>Attribute key name. When used as an input parameter in TaskType, if it is not passed or is empty, this attribute item is silently ignored by the server (no error reported), equivalent to the attribute being unconfigured. For the list of valid PropertyKey, see the description in TaskType.</p>
+    * <p>Attribute key. When used as an input parameter in TaskType, if this parameter is not passed or is empty, the attribute item is silently ignored by the server (no error is reported), which is equivalent to the attribute not being configured. For a list of valid PropertyKey values, see the description in TaskType.</p>
     */
     @SerializedName("PropertyKey")
     @Expose
@@ -38,16 +38,16 @@ public class TaskTypeProperty extends AbstractModel {
     private String PropertyValue;
 
     /**
-     * Get <p>Attribute key name. When used as an input parameter in TaskType, if it is not passed or is empty, this attribute item is silently ignored by the server (no error reported), equivalent to the attribute being unconfigured. For the list of valid PropertyKey, see the description in TaskType.</p> 
-     * @return PropertyKey <p>Attribute key name. When used as an input parameter in TaskType, if it is not passed or is empty, this attribute item is silently ignored by the server (no error reported), equivalent to the attribute being unconfigured. For the list of valid PropertyKey, see the description in TaskType.</p>
+     * Get <p>Attribute key. When used as an input parameter in TaskType, if this parameter is not passed or is empty, the attribute item is silently ignored by the server (no error is reported), which is equivalent to the attribute not being configured. For a list of valid PropertyKey values, see the description in TaskType.</p> 
+     * @return PropertyKey <p>Attribute key. When used as an input parameter in TaskType, if this parameter is not passed or is empty, the attribute item is silently ignored by the server (no error is reported), which is equivalent to the attribute not being configured. For a list of valid PropertyKey values, see the description in TaskType.</p>
      */
     public String getPropertyKey() {
         return this.PropertyKey;
     }
 
     /**
-     * Set <p>Attribute key name. When used as an input parameter in TaskType, if it is not passed or is empty, this attribute item is silently ignored by the server (no error reported), equivalent to the attribute being unconfigured. For the list of valid PropertyKey, see the description in TaskType.</p>
-     * @param PropertyKey <p>Attribute key name. When used as an input parameter in TaskType, if it is not passed or is empty, this attribute item is silently ignored by the server (no error reported), equivalent to the attribute being unconfigured. For the list of valid PropertyKey, see the description in TaskType.</p>
+     * Set <p>Attribute key. When used as an input parameter in TaskType, if this parameter is not passed or is empty, the attribute item is silently ignored by the server (no error is reported), which is equivalent to the attribute not being configured. For a list of valid PropertyKey values, see the description in TaskType.</p>
+     * @param PropertyKey <p>Attribute key. When used as an input parameter in TaskType, if this parameter is not passed or is empty, the attribute item is silently ignored by the server (no error is reported), which is equivalent to the attribute not being configured. For a list of valid PropertyKey values, see the description in TaskType.</p>
      */
     public void setPropertyKey(String PropertyKey) {
         this.PropertyKey = PropertyKey;

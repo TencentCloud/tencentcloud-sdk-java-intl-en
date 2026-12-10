@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class WorkflowAdvanceConfig extends AbstractModel {
 
     /**
-    * Queue mode. ON (default) and OFF.
+    * Queueing mode. ON (default) or OFF.
     */
     @SerializedName("QueuingMode")
     @Expose
@@ -34,23 +34,23 @@ public class WorkflowAdvanceConfig extends AbstractModel {
     * 	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
     */
     @SerializedName("MaxConcurrentNum")
     @Expose
     private Long MaxConcurrentNum;
 
     /**
-     * Get Queue mode. ON (default) and OFF. 
-     * @return QueuingMode Queue mode. ON (default) and OFF.
+     * Get Queueing mode. ON (default) or OFF. 
+     * @return QueuingMode Queueing mode. ON (default) or OFF.
      */
     public String getQueuingMode() {
         return this.QueuingMode;
     }
 
     /**
-     * Set Queue mode. ON (default) and OFF.
-     * @param QueuingMode Queue mode. ON (default) and OFF.
+     * Set Queueing mode. ON (default) or OFF.
+     * @param QueuingMode Queueing mode. ON (default) or OFF.
      */
     public void setQueuingMode(String QueuingMode) {
         this.QueuingMode = QueuingMode;
@@ -60,11 +60,11 @@ When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only in
      * Get 	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1. 
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1. 
      * @return MaxConcurrentNum 	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
      */
     public Long getMaxConcurrentNum() {
         return this.MaxConcurrentNum;
@@ -74,11 +74,11 @@ When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only in
      * Set 	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
      * @param MaxConcurrentNum 	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
      */
     public void setMaxConcurrentNum(Long MaxConcurrentNum) {
         this.MaxConcurrentNum = MaxConcurrentNum;

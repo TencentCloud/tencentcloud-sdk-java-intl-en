@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class UpdateConsoleUsersRequest extends AbstractModel {
 
     /**
-    * <p>User UIN list, up to 100 at a time</p>
+    * <p>List of user UINs. A maximum of 100 UINs can be specified at a time.</p>
     */
     @SerializedName("UserUins")
     @Expose
     private String [] UserUins;
 
     /**
-    * <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API</p>
+    * <p>List of role IDs</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API.</p>
     */
     @SerializedName("RoleIds")
     @Expose
     private String [] RoleIds;
 
     /**
-     * Get <p>User UIN list, up to 100 at a time</p> 
-     * @return UserUins <p>User UIN list, up to 100 at a time</p>
+     * Get <p>List of user UINs. A maximum of 100 UINs can be specified at a time.</p> 
+     * @return UserUins <p>List of user UINs. A maximum of 100 UINs can be specified at a time.</p>
      */
     public String [] getUserUins() {
         return this.UserUins;
     }
 
     /**
-     * Set <p>User UIN list, up to 100 at a time</p>
-     * @param UserUins <p>User UIN list, up to 100 at a time</p>
+     * Set <p>List of user UINs. A maximum of 100 UINs can be specified at a time.</p>
+     * @param UserUins <p>List of user UINs. A maximum of 100 UINs can be specified at a time.</p>
      */
     public void setUserUins(String [] UserUins) {
         this.UserUins = UserUins;
     }
 
     /**
-     * Get <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API</p> 
-     * @return RoleIds <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API</p>
+     * Get <p>List of role IDs</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API.</p> 
+     * @return RoleIds <p>List of role IDs</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API.</p>
      */
     public String [] getRoleIds() {
         return this.RoleIds;
     }
 
     /**
-     * Set <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API</p>
-     * @param RoleIds <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API</p>
+     * Set <p>List of role IDs</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API.</p>
+     * @param RoleIds <p>List of role IDs</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>Can be obtained through the ListConsoleRoles API.</p>
      */
     public void setRoleIds(String [] RoleIds) {
         this.RoleIds = RoleIds;

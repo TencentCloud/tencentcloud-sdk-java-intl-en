@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class StopComputeResponse extends AbstractModel {
 
     /**
-    * Terminate the computational resource and return the result.
+    * Result of stopping the compute resource
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class StopComputeResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Terminate the computational resource and return the result. 
-     * @return Data Terminate the computational resource and return the result.
+     * Get Result of stopping the compute resource 
+     * @return Data Result of stopping the compute resource
      */
     public StopComputeRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set Terminate the computational resource and return the result.
-     * @param Data Terminate the computational resource and return the result.
+     * Set Result of stopping the compute resource
+     * @param Data Result of stopping the compute resource
      */
     public void setData(StopComputeRsp Data) {
         this.Data = Data;

@@ -24,184 +24,184 @@ import java.util.HashMap;
 public class ListWorkspacesRequest extends AbstractModel {
 
     /**
-    * <p>Workspace ID exact match</p>
+    * <p>Exact match by workspace ID.</p>
     */
     @SerializedName("WorkspaceId")
     @Expose
     private String WorkspaceId;
 
     /**
-    * <p>Fuzzy matching by workspace name</p>
+    * <p>Fuzzy match by workspace name.</p>
     */
     @SerializedName("WorkspaceKeyword")
     @Expose
     private String WorkspaceKeyword;
 
     /**
-    * <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
+    * <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
     */
     @SerializedName("StatusList")
     @Expose
     private Long [] StatusList;
 
     /**
-    * <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
+    * <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
     */
     @SerializedName("OrderBys")
     @Expose
     private OrderBy [] OrderBys;
 
     /**
-    * <p>Page number. Value range: starts from 1. Default value: 1.</p>
+    * <p>Page number, starting from 1. Default value: 1.</p>
     */
     @SerializedName("PageNumber")
     @Expose
     private Long PageNumber;
 
     /**
-    * <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
+    * <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
     */
     @SerializedName("PageSize")
     @Expose
     private Long PageSize;
 
     /**
-    * <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
+    * <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
     */
     @SerializedName("WorkspaceRegion")
     @Expose
     private String [] WorkspaceRegion;
 
     /**
-    * <p>Creator UIN filter (multi-option)</p>
+    * <p>Filter by creator UIN (multiple selection).</p>
     */
     @SerializedName("Creator")
     @Expose
     private String [] Creator;
 
     /**
-     * Get <p>Workspace ID exact match</p> 
-     * @return WorkspaceId <p>Workspace ID exact match</p>
+     * Get <p>Exact match by workspace ID.</p> 
+     * @return WorkspaceId <p>Exact match by workspace ID.</p>
      */
     public String getWorkspaceId() {
         return this.WorkspaceId;
     }
 
     /**
-     * Set <p>Workspace ID exact match</p>
-     * @param WorkspaceId <p>Workspace ID exact match</p>
+     * Set <p>Exact match by workspace ID.</p>
+     * @param WorkspaceId <p>Exact match by workspace ID.</p>
      */
     public void setWorkspaceId(String WorkspaceId) {
         this.WorkspaceId = WorkspaceId;
     }
 
     /**
-     * Get <p>Fuzzy matching by workspace name</p> 
-     * @return WorkspaceKeyword <p>Fuzzy matching by workspace name</p>
+     * Get <p>Fuzzy match by workspace name.</p> 
+     * @return WorkspaceKeyword <p>Fuzzy match by workspace name.</p>
      */
     public String getWorkspaceKeyword() {
         return this.WorkspaceKeyword;
     }
 
     /**
-     * Set <p>Fuzzy matching by workspace name</p>
-     * @param WorkspaceKeyword <p>Fuzzy matching by workspace name</p>
+     * Set <p>Fuzzy match by workspace name.</p>
+     * @param WorkspaceKeyword <p>Fuzzy match by workspace name.</p>
      */
     public void setWorkspaceKeyword(String WorkspaceKeyword) {
         this.WorkspaceKeyword = WorkspaceKeyword;
     }
 
     /**
-     * Get <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p> 
-     * @return StatusList <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
+     * Get <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p> 
+     * @return StatusList <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
      */
     public Long [] getStatusList() {
         return this.StatusList;
     }
 
     /**
-     * Set <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
-     * @param StatusList <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
+     * Set <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
+     * @param StatusList <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
      */
     public void setStatusList(Long [] StatusList) {
         this.StatusList = StatusList;
     }
 
     /**
-     * Get <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p> 
-     * @return OrderBys <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
+     * Get <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p> 
+     * @return OrderBys <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
      */
     public OrderBy [] getOrderBys() {
         return this.OrderBys;
     }
 
     /**
-     * Set <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
-     * @param OrderBys <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
+     * Set <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
+     * @param OrderBys <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
      */
     public void setOrderBys(OrderBy [] OrderBys) {
         this.OrderBys = OrderBys;
     }
 
     /**
-     * Get <p>Page number. Value range: starts from 1. Default value: 1.</p> 
-     * @return PageNumber <p>Page number. Value range: starts from 1. Default value: 1.</p>
+     * Get <p>Page number, starting from 1. Default value: 1.</p> 
+     * @return PageNumber <p>Page number, starting from 1. Default value: 1.</p>
      */
     public Long getPageNumber() {
         return this.PageNumber;
     }
 
     /**
-     * Set <p>Page number. Value range: starts from 1. Default value: 1.</p>
-     * @param PageNumber <p>Page number. Value range: starts from 1. Default value: 1.</p>
+     * Set <p>Page number, starting from 1. Default value: 1.</p>
+     * @param PageNumber <p>Page number, starting from 1. Default value: 1.</p>
      */
     public void setPageNumber(Long PageNumber) {
         this.PageNumber = PageNumber;
     }
 
     /**
-     * Get <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p> 
-     * @return PageSize <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
+     * Get <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p> 
+     * @return PageSize <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
      */
     public Long getPageSize() {
         return this.PageSize;
     }
 
     /**
-     * Set <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
-     * @param PageSize <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
+     * Set <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
+     * @param PageSize <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
      */
     public void setPageSize(Long PageSize) {
         this.PageSize = PageSize;
     }
 
     /**
-     * Get <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p> 
-     * @return WorkspaceRegion <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
+     * Get <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p> 
+     * @return WorkspaceRegion <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
      */
     public String [] getWorkspaceRegion() {
         return this.WorkspaceRegion;
     }
 
     /**
-     * Set <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
-     * @param WorkspaceRegion <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
+     * Set <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
+     * @param WorkspaceRegion <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
      */
     public void setWorkspaceRegion(String [] WorkspaceRegion) {
         this.WorkspaceRegion = WorkspaceRegion;
     }
 
     /**
-     * Get <p>Creator UIN filter (multi-option)</p> 
-     * @return Creator <p>Creator UIN filter (multi-option)</p>
+     * Get <p>Filter by creator UIN (multiple selection).</p> 
+     * @return Creator <p>Filter by creator UIN (multiple selection).</p>
      */
     public String [] getCreator() {
         return this.Creator;
     }
 
     /**
-     * Set <p>Creator UIN filter (multi-option)</p>
-     * @param Creator <p>Creator UIN filter (multi-option)</p>
+     * Set <p>Filter by creator UIN (multiple selection).</p>
+     * @param Creator <p>Filter by creator UIN (multiple selection).</p>
      */
     public void setCreator(String [] Creator) {
         this.Creator = Creator;

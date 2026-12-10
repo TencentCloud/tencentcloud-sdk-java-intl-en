@@ -38,28 +38,28 @@ public class CreateSchemaRequest extends AbstractModel {
     private String Name;
 
     /**
-    * Unique id of the workspace where the call is made
+    * Unique id of the workspace where the call is made.
     */
     @SerializedName("WorkspaceId")
     @Expose
     private String WorkspaceId;
 
     /**
-    * Description
+    * Description.
     */
     @SerializedName("Comment")
     @Expose
     private String Comment;
 
     /**
-    * Data source connection ID. This parameter is optional (an additional field in the fusion edition). The analytical edition catalog does not support creating schemas. If a non-empty value is imported, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
+    * Data source connection ID. Optional (new field in the integrated edition). The analytics edition catalog does not support schema creation. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
     */
     @SerializedName("ConnectionId")
     @Expose
     private String ConnectionId;
 
     /**
-    * Data catalog source. Selectable (additional fields added in Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+    * Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analytics edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
     */
     @SerializedName("CatalogSource")
     @Expose
@@ -98,64 +98,64 @@ public class CreateSchemaRequest extends AbstractModel {
     }
 
     /**
-     * Get Unique id of the workspace where the call is made 
-     * @return WorkspaceId Unique id of the workspace where the call is made
+     * Get Unique id of the workspace where the call is made. 
+     * @return WorkspaceId Unique id of the workspace where the call is made.
      */
     public String getWorkspaceId() {
         return this.WorkspaceId;
     }
 
     /**
-     * Set Unique id of the workspace where the call is made
-     * @param WorkspaceId Unique id of the workspace where the call is made
+     * Set Unique id of the workspace where the call is made.
+     * @param WorkspaceId Unique id of the workspace where the call is made.
      */
     public void setWorkspaceId(String WorkspaceId) {
         this.WorkspaceId = WorkspaceId;
     }
 
     /**
-     * Get Description 
-     * @return Comment Description
+     * Get Description. 
+     * @return Comment Description.
      */
     public String getComment() {
         return this.Comment;
     }
 
     /**
-     * Set Description
-     * @param Comment Description
+     * Set Description.
+     * @param Comment Description.
      */
     public void setComment(String Comment) {
         this.Comment = Comment;
     }
 
     /**
-     * Get Data source connection ID. This parameter is optional (an additional field in the fusion edition). The analytical edition catalog does not support creating schemas. If a non-empty value is imported, the server returns the ANA_CATALOG_NOT_SUPPORTED error. 
-     * @return ConnectionId Data source connection ID. This parameter is optional (an additional field in the fusion edition). The analytical edition catalog does not support creating schemas. If a non-empty value is imported, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
+     * Get Data source connection ID. Optional (new field in the integrated edition). The analytics edition catalog does not support schema creation. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error. 
+     * @return ConnectionId Data source connection ID. Optional (new field in the integrated edition). The analytics edition catalog does not support schema creation. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
      */
     public String getConnectionId() {
         return this.ConnectionId;
     }
 
     /**
-     * Set Data source connection ID. This parameter is optional (an additional field in the fusion edition). The analytical edition catalog does not support creating schemas. If a non-empty value is imported, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
-     * @param ConnectionId Data source connection ID. This parameter is optional (an additional field in the fusion edition). The analytical edition catalog does not support creating schemas. If a non-empty value is imported, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
+     * Set Data source connection ID. Optional (new field in the integrated edition). The analytics edition catalog does not support schema creation. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
+     * @param ConnectionId Data source connection ID. Optional (new field in the integrated edition). The analytics edition catalog does not support schema creation. If a non-empty value is passed in, the server returns the ANA_CATALOG_NOT_SUPPORTED error.
      */
     public void setConnectionId(String ConnectionId) {
         this.ConnectionId = ConnectionId;
     }
 
     /**
-     * Get Data catalog source. Selectable (additional fields added in Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty. 
-     * @return CatalogSource Data catalog source. Selectable (additional fields added in Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+     * Get Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analytics edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored. 
+     * @return CatalogSource Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analytics edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
      */
     public String getCatalogSource() {
         return this.CatalogSource;
     }
 
     /**
-     * Set Data catalog source. Selectable (additional fields added in Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
-     * @param CatalogSource Data catalog source. Selectable (additional fields added in Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+     * Set Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analytics edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
+     * @param CatalogSource Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analytics edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
      */
     public void setCatalogSource(String CatalogSource) {
         this.CatalogSource = CatalogSource;

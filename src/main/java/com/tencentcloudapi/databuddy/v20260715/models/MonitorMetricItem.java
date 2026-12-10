@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class MonitorMetricItem extends AbstractModel {
 
     /**
-    * Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
+    * Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
     */
     @SerializedName("MetricType")
     @Expose
     private String MetricType;
 
     /**
-    * Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
+    * Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
     */
     @SerializedName("WarningThreshold")
     @Expose
     private String WarningThreshold;
 
     /**
-    * Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+    * Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
     */
     @SerializedName("TimeoutThreshold")
     @Expose
     private String TimeoutThreshold;
 
     /**
-     * Get Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time) 
-     * @return MetricType Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
+     * Get Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time) 
+     * @return MetricType Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
      */
     public String getMetricType() {
         return this.MetricType;
     }
 
     /**
-     * Set Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
-     * @param MetricType Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
+     * Set Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
+     * @param MetricType Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
      */
     public void setMetricType(String MetricType) {
         this.MetricType = MetricType;
     }
 
     /**
-     * Get Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day. 
-     * @return WarningThreshold Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
+     * Get Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day. 
+     * @return WarningThreshold Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
      */
     public String getWarningThreshold() {
         return this.WarningThreshold;
     }
 
     /**
-     * Set Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
-     * @param WarningThreshold Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
+     * Set Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+     * @param WarningThreshold Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
      */
     public void setWarningThreshold(String WarningThreshold) {
         this.WarningThreshold = WarningThreshold;
     }
 
     /**
-     * Get Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day. 
-     * @return TimeoutThreshold Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+     * Get Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day. 
+     * @return TimeoutThreshold Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
      */
     public String getTimeoutThreshold() {
         return this.TimeoutThreshold;
     }
 
     /**
-     * Set Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
-     * @param TimeoutThreshold Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+     * Set Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+     * @param TimeoutThreshold Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
      */
     public void setTimeoutThreshold(String TimeoutThreshold) {
         this.TimeoutThreshold = TimeoutThreshold;

@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class WorkflowTriggerAdvancedConfiguration extends AbstractModel {
 
     /**
-    * <p>Retry mode for all tasks under the workflow. Valid only when TriggerMode is CONTINUE_RUN.</p><p>Enumeration values:</p><ul><li>onFailure: automatic retry on failure</li><li>never: do not retry</li></ul>
+    * <p>&lt;p&gt;Retry mode for all tasks in the workflow. It is valid only when TriggerMode is CONTINUE_RUN.</p><p>Valid values:</p><ul><li>onFailure: automatically retries on failure</li><li>never: never retries</li></ul>
     */
     @SerializedName("TaskRetryMode")
     @Expose
     private String TaskRetryMode;
 
     /**
-     * Get <p>Retry mode for all tasks under the workflow. Valid only when TriggerMode is CONTINUE_RUN.</p><p>Enumeration values:</p><ul><li>onFailure: automatic retry on failure</li><li>never: do not retry</li></ul> 
-     * @return TaskRetryMode <p>Retry mode for all tasks under the workflow. Valid only when TriggerMode is CONTINUE_RUN.</p><p>Enumeration values:</p><ul><li>onFailure: automatic retry on failure</li><li>never: do not retry</li></ul>
+     * Get <p>&lt;p&gt;Retry mode for all tasks in the workflow. It is valid only when TriggerMode is CONTINUE_RUN.</p><p>Valid values:</p><ul><li>onFailure: automatically retries on failure</li><li>never: never retries</li></ul> 
+     * @return TaskRetryMode <p>&lt;p&gt;Retry mode for all tasks in the workflow. It is valid only when TriggerMode is CONTINUE_RUN.</p><p>Valid values:</p><ul><li>onFailure: automatically retries on failure</li><li>never: never retries</li></ul>
      */
     public String getTaskRetryMode() {
         return this.TaskRetryMode;
     }
 
     /**
-     * Set <p>Retry mode for all tasks under the workflow. Valid only when TriggerMode is CONTINUE_RUN.</p><p>Enumeration values:</p><ul><li>onFailure: automatic retry on failure</li><li>never: do not retry</li></ul>
-     * @param TaskRetryMode <p>Retry mode for all tasks under the workflow. Valid only when TriggerMode is CONTINUE_RUN.</p><p>Enumeration values:</p><ul><li>onFailure: automatic retry on failure</li><li>never: do not retry</li></ul>
+     * Set <p>&lt;p&gt;Retry mode for all tasks in the workflow. It is valid only when TriggerMode is CONTINUE_RUN.</p><p>Valid values:</p><ul><li>onFailure: automatically retries on failure</li><li>never: never retries</li></ul>
+     * @param TaskRetryMode <p>&lt;p&gt;Retry mode for all tasks in the workflow. It is valid only when TriggerMode is CONTINUE_RUN.</p><p>Valid values:</p><ul><li>onFailure: automatically retries on failure</li><li>never: never retries</li></ul>
      */
     public void setTaskRetryMode(String TaskRetryMode) {
         this.TaskRetryMode = TaskRetryMode;

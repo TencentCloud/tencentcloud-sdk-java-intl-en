@@ -24,92 +24,92 @@ import java.util.HashMap;
 public class TagValueInfo extends AbstractModel {
 
     /**
-    * Tag value ID
+    * <p>Tag value ID. Required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags). It can be obtained from the TagValues[].TagValueId output parameter of the ListTags API, or after creating tag values through CreateTagValues. It is not required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is returned in query API outputs. If the ID does not exist or has been deleted, the API reports an error: TagValueNotExist.</p>
     */
     @SerializedName("TagValueId")
     @Expose
     private String TagValueId;
 
     /**
-    * Tag value content. Fill in when querying. Do not pass in when writing.
+    * <p>Tag value content. Required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is not required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags) and is ignored by the server. It is returned in query API outputs.</p>
     */
     @SerializedName("TagValue")
     @Expose
     private String TagValue;
 
     /**
-    * Tag source. See web_enum_standard.proto -> TagSource: 0=not specified 1=directly bound to user 2=inherited from user group 3=both. Populated during queries. Do not pass when writing.
+    * <p>Tag source. Valid values: 0=unspecified, 1=directly bound to user, 2=inherited from user group, 3=both. This parameter is returned only in query API outputs. It is not required in any write APIs and is ignored by the server.</p>
     */
     @SerializedName("Source")
     @Expose
     private Long Source;
 
     /**
-    * List of user group names from the inheritance source. Empty when Source=1. Populated during queries. Do not pass when writing.
+    * <p>List of user group names from which the tag is inherited (empty when Source=1, indicating the tag is directly bound to the user). This parameter is returned only in query API outputs. It is not required in any write APIs and is ignored by the server.</p>
     */
     @SerializedName("GroupNames")
     @Expose
     private String [] GroupNames;
 
     /**
-     * Get Tag value ID 
-     * @return TagValueId Tag value ID
+     * Get <p>Tag value ID. Required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags). It can be obtained from the TagValues[].TagValueId output parameter of the ListTags API, or after creating tag values through CreateTagValues. It is not required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is returned in query API outputs. If the ID does not exist or has been deleted, the API reports an error: TagValueNotExist.</p> 
+     * @return TagValueId <p>Tag value ID. Required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags). It can be obtained from the TagValues[].TagValueId output parameter of the ListTags API, or after creating tag values through CreateTagValues. It is not required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is returned in query API outputs. If the ID does not exist or has been deleted, the API reports an error: TagValueNotExist.</p>
      */
     public String getTagValueId() {
         return this.TagValueId;
     }
 
     /**
-     * Set Tag value ID
-     * @param TagValueId Tag value ID
+     * Set <p>Tag value ID. Required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags). It can be obtained from the TagValues[].TagValueId output parameter of the ListTags API, or after creating tag values through CreateTagValues. It is not required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is returned in query API outputs. If the ID does not exist or has been deleted, the API reports an error: TagValueNotExist.</p>
+     * @param TagValueId <p>Tag value ID. Required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags). It can be obtained from the TagValues[].TagValueId output parameter of the ListTags API, or after creating tag values through CreateTagValues. It is not required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is returned in query API outputs. If the ID does not exist or has been deleted, the API reports an error: TagValueNotExist.</p>
      */
     public void setTagValueId(String TagValueId) {
         this.TagValueId = TagValueId;
     }
 
     /**
-     * Get Tag value content. Fill in when querying. Do not pass in when writing. 
-     * @return TagValue Tag value content. Fill in when querying. Do not pass in when writing.
+     * Get <p>Tag value content. Required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is not required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags) and is ignored by the server. It is returned in query API outputs.</p> 
+     * @return TagValue <p>Tag value content. Required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is not required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags) and is ignored by the server. It is returned in query API outputs.</p>
      */
     public String getTagValue() {
         return this.TagValue;
     }
 
     /**
-     * Set Tag value content. Fill in when querying. Do not pass in when writing.
-     * @param TagValue Tag value content. Fill in when querying. Do not pass in when writing.
+     * Set <p>Tag value content. Required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is not required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags) and is ignored by the server. It is returned in query API outputs.</p>
+     * @param TagValue <p>Tag value content. Required in name-mode APIs (AttachWorkspaceUserTags / DetachWorkspaceUserTags). It is not required in ID-mode write APIs (UpdateWorkspaceUsersTags / UpdateWorkspaceGroupsTags) and is ignored by the server. It is returned in query API outputs.</p>
      */
     public void setTagValue(String TagValue) {
         this.TagValue = TagValue;
     }
 
     /**
-     * Get Tag source. See web_enum_standard.proto -> TagSource: 0=not specified 1=directly bound to user 2=inherited from user group 3=both. Populated during queries. Do not pass when writing. 
-     * @return Source Tag source. See web_enum_standard.proto -> TagSource: 0=not specified 1=directly bound to user 2=inherited from user group 3=both. Populated during queries. Do not pass when writing.
+     * Get <p>Tag source. Valid values: 0=unspecified, 1=directly bound to user, 2=inherited from user group, 3=both. This parameter is returned only in query API outputs. It is not required in any write APIs and is ignored by the server.</p> 
+     * @return Source <p>Tag source. Valid values: 0=unspecified, 1=directly bound to user, 2=inherited from user group, 3=both. This parameter is returned only in query API outputs. It is not required in any write APIs and is ignored by the server.</p>
      */
     public Long getSource() {
         return this.Source;
     }
 
     /**
-     * Set Tag source. See web_enum_standard.proto -> TagSource: 0=not specified 1=directly bound to user 2=inherited from user group 3=both. Populated during queries. Do not pass when writing.
-     * @param Source Tag source. See web_enum_standard.proto -> TagSource: 0=not specified 1=directly bound to user 2=inherited from user group 3=both. Populated during queries. Do not pass when writing.
+     * Set <p>Tag source. Valid values: 0=unspecified, 1=directly bound to user, 2=inherited from user group, 3=both. This parameter is returned only in query API outputs. It is not required in any write APIs and is ignored by the server.</p>
+     * @param Source <p>Tag source. Valid values: 0=unspecified, 1=directly bound to user, 2=inherited from user group, 3=both. This parameter is returned only in query API outputs. It is not required in any write APIs and is ignored by the server.</p>
      */
     public void setSource(Long Source) {
         this.Source = Source;
     }
 
     /**
-     * Get List of user group names from the inheritance source. Empty when Source=1. Populated during queries. Do not pass when writing. 
-     * @return GroupNames List of user group names from the inheritance source. Empty when Source=1. Populated during queries. Do not pass when writing.
+     * Get <p>List of user group names from which the tag is inherited (empty when Source=1, indicating the tag is directly bound to the user). This parameter is returned only in query API outputs. It is not required in any write APIs and is ignored by the server.</p> 
+     * @return GroupNames <p>List of user group names from which the tag is inherited (empty when Source=1, indicating the tag is directly bound to the user). This parameter is returned only in query API outputs. It is not required in any write APIs and is ignored by the server.</p>
      */
     public String [] getGroupNames() {
         return this.GroupNames;
     }
 
     /**
-     * Set List of user group names from the inheritance source. Empty when Source=1. Populated during queries. Do not pass when writing.
-     * @param GroupNames List of user group names from the inheritance source. Empty when Source=1. Populated during queries. Do not pass when writing.
+     * Set <p>List of user group names from which the tag is inherited (empty when Source=1, indicating the tag is directly bound to the user). This parameter is returned only in query API outputs. It is not required in any write APIs and is ignored by the server.</p>
+     * @param GroupNames <p>List of user group names from which the tag is inherited (empty when Source=1, indicating the tag is directly bound to the user). This parameter is returned only in query API outputs. It is not required in any write APIs and is ignored by the server.</p>
      */
     public void setGroupNames(String [] GroupNames) {
         this.GroupNames = GroupNames;

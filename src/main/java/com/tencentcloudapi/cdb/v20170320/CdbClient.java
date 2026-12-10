@@ -1434,6 +1434,17 @@ Note that when modifying account permissions, you need to pass in the full permi
     }
 
     /**
+     *This API is used to set a MySQL cloud database instance to read-only.
+     * @param req ModifyDBInstanceReadOnlyStatusRequest
+     * @return ModifyDBInstanceReadOnlyStatusResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyDBInstanceReadOnlyStatusResponse ModifyDBInstanceReadOnlyStatus(ModifyDBInstanceReadOnlyStatusRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyDBInstanceReadOnlyStatus", ModifyDBInstanceReadOnlyStatusResponse.class);
+    }
+
+    /**
      *This API (ModifyDBInstanceSecurityGroups) is used to modify the security groups bound to a TencentDB instance.
      * @param req ModifyDBInstanceSecurityGroupsRequest
      * @return ModifyDBInstanceSecurityGroupsResponse

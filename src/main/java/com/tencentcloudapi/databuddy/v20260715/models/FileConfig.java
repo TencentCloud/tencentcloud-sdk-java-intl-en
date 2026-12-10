@@ -24,253 +24,253 @@ import java.util.HashMap;
 public class FileConfig extends AbstractModel {
 
     /**
-    * <p>Advanced running parameter, used for variable replacement, map-json String,String</p>
+    * <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
     */
     @SerializedName("Params")
     @Expose
     private String Params;
 
     /**
-    * <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
+    * <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
     */
     @SerializedName("ResourceId")
     @Expose
     private String ResourceId;
 
     /**
-    * <p>Default catalog</p>
+    * <p>Default catalog.</p>
     */
     @SerializedName("DefaultCatalog")
     @Expose
     private String DefaultCatalog;
 
     /**
-    * <p>Default schema</p>
+    * <p>Default schema.</p>
     */
     @SerializedName("DefaultSchema")
     @Expose
     private String DefaultSchema;
 
     /**
-    * <p>Advanced configuration, JSON string</p>
+    * <p>Advanced configuration, in the format of a JSON string.</p>
     */
     @SerializedName("AdvanceConfig")
     @Expose
     private String AdvanceConfig;
 
     /**
-    * <p>Extended parameter, JSON string</p>
+    * <p>Extended parameters, in the format of a JSON string.</p>
     */
     @SerializedName("ExtraParams")
     @Expose
     private String ExtraParams;
 
     /**
-    * <p>Notebook interactive control definition, JSON string</p>
+    * <p>Notebook interactive widget definition, in the format of a JSON string.</p>
     */
     @SerializedName("Widgets")
     @Expose
     private String Widgets;
 
     /**
-    * <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
+    * <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
     */
     @SerializedName("OutputConf")
     @Expose
     private FileOutputConf [] OutputConf;
 
     /**
-    * <p>SQL script grammar tag</p>
+    * <p>SQL script syntax marker.</p>
     */
     @SerializedName("SqlSyntax")
     @Expose
     private String SqlSyntax;
 
     /**
-    * <p>Platform cluster id</p>
+    * <p>Platform cluster id.</p>
     */
     @SerializedName("ClusterId")
     @Expose
     private String ClusterId;
 
     /**
-    * <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
+    * <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
     */
     @SerializedName("DefaultCatalogSource")
     @Expose
     private String DefaultCatalogSource;
 
     /**
-     * Get <p>Advanced running parameter, used for variable replacement, map-json String,String</p> 
-     * @return Params <p>Advanced running parameter, used for variable replacement, map-json String,String</p>
+     * Get <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p> 
+     * @return Params <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
      */
     public String getParams() {
         return this.Params;
     }
 
     /**
-     * Set <p>Advanced running parameter, used for variable replacement, map-json String,String</p>
-     * @param Params <p>Advanced running parameter, used for variable replacement, map-json String,String</p>
+     * Set <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
+     * @param Params <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
      */
     public void setParams(String Params) {
         this.Params = Params;
     }
 
     /**
-     * Get <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p> 
-     * @return ResourceId <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
+     * Get <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p> 
+     * @return ResourceId <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
      */
     public String getResourceId() {
         return this.ResourceId;
     }
 
     /**
-     * Set <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
-     * @param ResourceId <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
+     * Set <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
+     * @param ResourceId <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
      */
     public void setResourceId(String ResourceId) {
         this.ResourceId = ResourceId;
     }
 
     /**
-     * Get <p>Default catalog</p> 
-     * @return DefaultCatalog <p>Default catalog</p>
+     * Get <p>Default catalog.</p> 
+     * @return DefaultCatalog <p>Default catalog.</p>
      */
     public String getDefaultCatalog() {
         return this.DefaultCatalog;
     }
 
     /**
-     * Set <p>Default catalog</p>
-     * @param DefaultCatalog <p>Default catalog</p>
+     * Set <p>Default catalog.</p>
+     * @param DefaultCatalog <p>Default catalog.</p>
      */
     public void setDefaultCatalog(String DefaultCatalog) {
         this.DefaultCatalog = DefaultCatalog;
     }
 
     /**
-     * Get <p>Default schema</p> 
-     * @return DefaultSchema <p>Default schema</p>
+     * Get <p>Default schema.</p> 
+     * @return DefaultSchema <p>Default schema.</p>
      */
     public String getDefaultSchema() {
         return this.DefaultSchema;
     }
 
     /**
-     * Set <p>Default schema</p>
-     * @param DefaultSchema <p>Default schema</p>
+     * Set <p>Default schema.</p>
+     * @param DefaultSchema <p>Default schema.</p>
      */
     public void setDefaultSchema(String DefaultSchema) {
         this.DefaultSchema = DefaultSchema;
     }
 
     /**
-     * Get <p>Advanced configuration, JSON string</p> 
-     * @return AdvanceConfig <p>Advanced configuration, JSON string</p>
+     * Get <p>Advanced configuration, in the format of a JSON string.</p> 
+     * @return AdvanceConfig <p>Advanced configuration, in the format of a JSON string.</p>
      */
     public String getAdvanceConfig() {
         return this.AdvanceConfig;
     }
 
     /**
-     * Set <p>Advanced configuration, JSON string</p>
-     * @param AdvanceConfig <p>Advanced configuration, JSON string</p>
+     * Set <p>Advanced configuration, in the format of a JSON string.</p>
+     * @param AdvanceConfig <p>Advanced configuration, in the format of a JSON string.</p>
      */
     public void setAdvanceConfig(String AdvanceConfig) {
         this.AdvanceConfig = AdvanceConfig;
     }
 
     /**
-     * Get <p>Extended parameter, JSON string</p> 
-     * @return ExtraParams <p>Extended parameter, JSON string</p>
+     * Get <p>Extended parameters, in the format of a JSON string.</p> 
+     * @return ExtraParams <p>Extended parameters, in the format of a JSON string.</p>
      */
     public String getExtraParams() {
         return this.ExtraParams;
     }
 
     /**
-     * Set <p>Extended parameter, JSON string</p>
-     * @param ExtraParams <p>Extended parameter, JSON string</p>
+     * Set <p>Extended parameters, in the format of a JSON string.</p>
+     * @param ExtraParams <p>Extended parameters, in the format of a JSON string.</p>
      */
     public void setExtraParams(String ExtraParams) {
         this.ExtraParams = ExtraParams;
     }
 
     /**
-     * Get <p>Notebook interactive control definition, JSON string</p> 
-     * @return Widgets <p>Notebook interactive control definition, JSON string</p>
+     * Get <p>Notebook interactive widget definition, in the format of a JSON string.</p> 
+     * @return Widgets <p>Notebook interactive widget definition, in the format of a JSON string.</p>
      */
     public String getWidgets() {
         return this.Widgets;
     }
 
     /**
-     * Set <p>Notebook interactive control definition, JSON string</p>
-     * @param Widgets <p>Notebook interactive control definition, JSON string</p>
+     * Set <p>Notebook interactive widget definition, in the format of a JSON string.</p>
+     * @param Widgets <p>Notebook interactive widget definition, in the format of a JSON string.</p>
      */
     public void setWidgets(String Widgets) {
         this.Widgets = Widgets;
     }
 
     /**
-     * Get <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p> 
-     * @return OutputConf <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
+     * Get <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p> 
+     * @return OutputConf <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
      */
     public FileOutputConf [] getOutputConf() {
         return this.OutputConf;
     }
 
     /**
-     * Set <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
-     * @param OutputConf <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
+     * Set <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
+     * @param OutputConf <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
      */
     public void setOutputConf(FileOutputConf [] OutputConf) {
         this.OutputConf = OutputConf;
     }
 
     /**
-     * Get <p>SQL script grammar tag</p> 
-     * @return SqlSyntax <p>SQL script grammar tag</p>
+     * Get <p>SQL script syntax marker.</p> 
+     * @return SqlSyntax <p>SQL script syntax marker.</p>
      */
     public String getSqlSyntax() {
         return this.SqlSyntax;
     }
 
     /**
-     * Set <p>SQL script grammar tag</p>
-     * @param SqlSyntax <p>SQL script grammar tag</p>
+     * Set <p>SQL script syntax marker.</p>
+     * @param SqlSyntax <p>SQL script syntax marker.</p>
      */
     public void setSqlSyntax(String SqlSyntax) {
         this.SqlSyntax = SqlSyntax;
     }
 
     /**
-     * Get <p>Platform cluster id</p> 
-     * @return ClusterId <p>Platform cluster id</p>
+     * Get <p>Platform cluster id.</p> 
+     * @return ClusterId <p>Platform cluster id.</p>
      */
     public String getClusterId() {
         return this.ClusterId;
     }
 
     /**
-     * Set <p>Platform cluster id</p>
-     * @param ClusterId <p>Platform cluster id</p>
+     * Set <p>Platform cluster id.</p>
+     * @param ClusterId <p>Platform cluster id.</p>
      */
     public void setClusterId(String ClusterId) {
         this.ClusterId = ClusterId;
     }
 
     /**
-     * Get <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p> 
-     * @return DefaultCatalogSource <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
+     * Get <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p> 
+     * @return DefaultCatalogSource <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
      */
     public String getDefaultCatalogSource() {
         return this.DefaultCatalogSource;
     }
 
     /**
-     * Set <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
-     * @param DefaultCatalogSource <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
+     * Set <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
+     * @param DefaultCatalogSource <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
      */
     public void setDefaultCatalogSource(String DefaultCatalogSource) {
         this.DefaultCatalogSource = DefaultCatalogSource;

@@ -31,28 +31,28 @@ public class KillWorkflowRunRequest extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
+    * <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
     */
     @SerializedName("WorkflowId")
     @Expose
     private String WorkflowId;
 
     /**
-    * <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
+    * <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
     */
     @SerializedName("WorkflowRunIds")
     @Expose
     private String [] WorkflowRunIds;
 
     /**
-    * <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
+    * <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
     */
     @SerializedName("KillAllRuns")
     @Expose
     private Boolean KillAllRuns;
 
     /**
-    * <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
+    * <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
     */
     @SerializedName("OnlyKillPendingRuns")
     @Expose
@@ -75,64 +75,64 @@ public class KillWorkflowRunRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Workflow ID. You can obtain it through ListWorkflows. Required</p> 
-     * @return WorkflowId <p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
+     * Get <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p> 
+     * @return WorkflowId <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
      */
     public String getWorkflowId() {
         return this.WorkflowId;
     }
 
     /**
-     * Set <p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
-     * @param WorkflowId <p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
+     * Set <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
+     * @param WorkflowId <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
      */
     public void setWorkflowId(String WorkflowId) {
         this.WorkflowId = WorkflowId;
     }
 
     /**
-     * Get <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p> 
-     * @return WorkflowRunIds <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
+     * Get <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p> 
+     * @return WorkflowRunIds <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
      */
     public String [] getWorkflowRunIds() {
         return this.WorkflowRunIds;
     }
 
     /**
-     * Set <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
-     * @param WorkflowRunIds <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
+     * Set <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
+     * @param WorkflowRunIds <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
      */
     public void setWorkflowRunIds(String [] WorkflowRunIds) {
         this.WorkflowRunIds = WorkflowRunIds;
     }
 
     /**
-     * Get <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p> 
-     * @return KillAllRuns <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
+     * Get <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p> 
+     * @return KillAllRuns <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
      */
     public Boolean getKillAllRuns() {
         return this.KillAllRuns;
     }
 
     /**
-     * Set <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
-     * @param KillAllRuns <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
+     * Set <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
+     * @param KillAllRuns <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
      */
     public void setKillAllRuns(Boolean KillAllRuns) {
         this.KillAllRuns = KillAllRuns;
     }
 
     /**
-     * Get <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p> 
-     * @return OnlyKillPendingRuns <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
+     * Get <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p> 
+     * @return OnlyKillPendingRuns <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
      */
     public Boolean getOnlyKillPendingRuns() {
         return this.OnlyKillPendingRuns;
     }
 
     /**
-     * Set <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
-     * @param OnlyKillPendingRuns <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
+     * Set <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
+     * @param OnlyKillPendingRuns <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
      */
     public void setOnlyKillPendingRuns(Boolean OnlyKillPendingRuns) {
         this.OnlyKillPendingRuns = OnlyKillPendingRuns;

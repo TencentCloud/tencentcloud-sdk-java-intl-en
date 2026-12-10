@@ -24,115 +24,115 @@ import java.util.HashMap;
 public class AlarmGroup extends AbstractModel {
 
     /**
-    * <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
+    * <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
     */
     @SerializedName("ChannelId")
     @Expose
     private String ChannelId;
 
     /**
-    * <p>Notification channel name, which can be a user group name or email address</p>
+    * <p>Notification channel name, which can be a user group name or an email address.</p>
     */
     @SerializedName("ChannelName")
     @Expose
     private String ChannelName;
 
     /**
-    * <p>Whether to enable the email channel. Default value: false</p>
+    * <p>Whether to enable the email channel. Default value: false.</p>
     */
     @SerializedName("IsEmailChannel")
     @Expose
     private Boolean IsEmailChannel;
 
     /**
-    * <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
+    * <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
     */
     @SerializedName("AlarmConditions")
     @Expose
     private String [] AlarmConditions;
 
     /**
-    * <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
+    * <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
     */
     @SerializedName("ChannelType")
     @Expose
     private Long ChannelType;
 
     /**
-     * Get <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p> 
-     * @return ChannelId <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
+     * Get <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p> 
+     * @return ChannelId <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
      */
     public String getChannelId() {
         return this.ChannelId;
     }
 
     /**
-     * Set <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
-     * @param ChannelId <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
+     * Set <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
+     * @param ChannelId <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
      */
     public void setChannelId(String ChannelId) {
         this.ChannelId = ChannelId;
     }
 
     /**
-     * Get <p>Notification channel name, which can be a user group name or email address</p> 
-     * @return ChannelName <p>Notification channel name, which can be a user group name or email address</p>
+     * Get <p>Notification channel name, which can be a user group name or an email address.</p> 
+     * @return ChannelName <p>Notification channel name, which can be a user group name or an email address.</p>
      */
     public String getChannelName() {
         return this.ChannelName;
     }
 
     /**
-     * Set <p>Notification channel name, which can be a user group name or email address</p>
-     * @param ChannelName <p>Notification channel name, which can be a user group name or email address</p>
+     * Set <p>Notification channel name, which can be a user group name or an email address.</p>
+     * @param ChannelName <p>Notification channel name, which can be a user group name or an email address.</p>
      */
     public void setChannelName(String ChannelName) {
         this.ChannelName = ChannelName;
     }
 
     /**
-     * Get <p>Whether to enable the email channel. Default value: false</p> 
-     * @return IsEmailChannel <p>Whether to enable the email channel. Default value: false</p>
+     * Get <p>Whether to enable the email channel. Default value: false.</p> 
+     * @return IsEmailChannel <p>Whether to enable the email channel. Default value: false.</p>
      */
     public Boolean getIsEmailChannel() {
         return this.IsEmailChannel;
     }
 
     /**
-     * Set <p>Whether to enable the email channel. Default value: false</p>
-     * @param IsEmailChannel <p>Whether to enable the email channel. Default value: false</p>
+     * Set <p>Whether to enable the email channel. Default value: false.</p>
+     * @param IsEmailChannel <p>Whether to enable the email channel. Default value: false.</p>
      */
     public void setIsEmailChannel(Boolean IsEmailChannel) {
         this.IsEmailChannel = IsEmailChannel;
     }
 
     /**
-     * Get <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p> 
-     * @return AlarmConditions <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
+     * Get <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p> 
+     * @return AlarmConditions <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
      */
     public String [] getAlarmConditions() {
         return this.AlarmConditions;
     }
 
     /**
-     * Set <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
-     * @param AlarmConditions <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
+     * Set <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
+     * @param AlarmConditions <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
      */
     public void setAlarmConditions(String [] AlarmConditions) {
         this.AlarmConditions = AlarmConditions;
     }
 
     /**
-     * Get <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p> 
-     * @return ChannelType <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
+     * Get <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p> 
+     * @return ChannelType <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
      */
     public Long getChannelType() {
         return this.ChannelType;
     }
 
     /**
-     * Set <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
-     * @param ChannelType <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
+     * Set <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
+     * @param ChannelType <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
      */
     public void setChannelType(Long ChannelType) {
         this.ChannelType = ChannelType;

@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class ListWorkflowRunsResponse extends AbstractModel {
 
     /**
-    * <p>Workflow run list response content</p>
+    * <p>Response content of the workflow run list.</p>
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class ListWorkflowRunsResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Workflow run list response content</p> 
-     * @return Data <p>Workflow run list response content</p>
+     * Get <p>Response content of the workflow run list.</p> 
+     * @return Data <p>Response content of the workflow run list.</p>
      */
     public ListWorkflowRunsRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set <p>Workflow run list response content</p>
-     * @param Data <p>Workflow run list response content</p>
+     * Set <p>Response content of the workflow run list.</p>
+     * @param Data <p>Response content of the workflow run list.</p>
      */
     public void setData(ListWorkflowRunsRsp Data) {
         this.Data = Data;

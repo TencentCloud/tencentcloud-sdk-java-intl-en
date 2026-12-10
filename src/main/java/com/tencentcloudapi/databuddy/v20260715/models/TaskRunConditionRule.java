@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class TaskRunConditionRule extends AbstractModel {
 
     /**
-    * <p>Upstream task ID</p>
+    * <p>Upstream task ID.</p>
     */
     @SerializedName("UpstreamTaskId")
     @Expose
     private String UpstreamTaskId;
 
     /**
-    * <p>Upstream task name</p>
+    * <p>Upstream task name.</p>
     */
     @SerializedName("UpstreamTaskName")
     @Expose
     private String UpstreamTaskName;
 
     /**
-    * <p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
+    * <p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
     */
     @SerializedName("AllowedStates")
     @Expose
     private String [] AllowedStates;
 
     /**
-     * Get <p>Upstream task ID</p> 
-     * @return UpstreamTaskId <p>Upstream task ID</p>
+     * Get <p>Upstream task ID.</p> 
+     * @return UpstreamTaskId <p>Upstream task ID.</p>
      */
     public String getUpstreamTaskId() {
         return this.UpstreamTaskId;
     }
 
     /**
-     * Set <p>Upstream task ID</p>
-     * @param UpstreamTaskId <p>Upstream task ID</p>
+     * Set <p>Upstream task ID.</p>
+     * @param UpstreamTaskId <p>Upstream task ID.</p>
      */
     public void setUpstreamTaskId(String UpstreamTaskId) {
         this.UpstreamTaskId = UpstreamTaskId;
     }
 
     /**
-     * Get <p>Upstream task name</p> 
-     * @return UpstreamTaskName <p>Upstream task name</p>
+     * Get <p>Upstream task name.</p> 
+     * @return UpstreamTaskName <p>Upstream task name.</p>
      */
     public String getUpstreamTaskName() {
         return this.UpstreamTaskName;
     }
 
     /**
-     * Set <p>Upstream task name</p>
-     * @param UpstreamTaskName <p>Upstream task name</p>
+     * Set <p>Upstream task name.</p>
+     * @param UpstreamTaskName <p>Upstream task name.</p>
      */
     public void setUpstreamTaskName(String UpstreamTaskName) {
         this.UpstreamTaskName = UpstreamTaskName;
     }
 
     /**
-     * Get <p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p> 
-     * @return AllowedStates <p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
+     * Get <p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p> 
+     * @return AllowedStates <p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
      */
     public String [] getAllowedStates() {
         return this.AllowedStates;
     }
 
     /**
-     * Set <p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
-     * @param AllowedStates <p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
+     * Set <p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
+     * @param AllowedStates <p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
      */
     public void setAllowedStates(String [] AllowedStates) {
         this.AllowedStates = AllowedStates;

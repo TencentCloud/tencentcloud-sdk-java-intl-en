@@ -31,14 +31,14 @@ public class DeleteFileRequest extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
+    * <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
     */
     @SerializedName("FileId")
     @Expose
     private String FileId;
 
     /**
-    * <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+    * <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
     */
     @SerializedName("FileType")
     @Expose
@@ -61,32 +61,32 @@ public class DeleteFileRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p> 
-     * @return FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
+     * Get <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p> 
+     * @return FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
      */
     public String getFileId() {
         return this.FileId;
     }
 
     /**
-     * Set <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
-     * @param FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
+     * Set <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
+     * @param FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
      */
     public void setFileId(String FileId) {
         this.FileId = FileId;
     }
 
     /**
-     * Get <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p> 
-     * @return FileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * Get <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p> 
+     * @return FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
      */
     public String getFileType() {
         return this.FileType;
     }
 
     /**
-     * Set <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-     * @param FileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * Set <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+     * @param FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
      */
     public void setFileType(String FileType) {
         this.FileType = FileType;

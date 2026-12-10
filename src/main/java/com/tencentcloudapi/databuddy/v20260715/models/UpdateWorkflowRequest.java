@@ -31,21 +31,21 @@ public class UpdateWorkflowRequest extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
+    * <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
     */
     @SerializedName("WorkflowId")
     @Expose
     private String WorkflowId;
 
     /**
-    * <p>List of field names to be cleared, used to reset the specified fields to empty</p>
+    * <p>List of field names to clear, used to reset the specified fields to empty.</p>
     */
     @SerializedName("FieldToRemoveList")
     @Expose
     private String [] FieldToRemoveList;
 
     /**
-    * <p>After the update, only import the parts of the workflow configuration that need to be changed</p>
+    * <p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
     */
     @SerializedName("NewSetting")
     @Expose
@@ -68,48 +68,48 @@ public class UpdateWorkflowRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p> 
-     * @return WorkflowId <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
+     * Get <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p> 
+     * @return WorkflowId <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
      */
     public String getWorkflowId() {
         return this.WorkflowId;
     }
 
     /**
-     * Set <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
-     * @param WorkflowId <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
+     * Set <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
+     * @param WorkflowId <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
      */
     public void setWorkflowId(String WorkflowId) {
         this.WorkflowId = WorkflowId;
     }
 
     /**
-     * Get <p>List of field names to be cleared, used to reset the specified fields to empty</p> 
-     * @return FieldToRemoveList <p>List of field names to be cleared, used to reset the specified fields to empty</p>
+     * Get <p>List of field names to clear, used to reset the specified fields to empty.</p> 
+     * @return FieldToRemoveList <p>List of field names to clear, used to reset the specified fields to empty.</p>
      */
     public String [] getFieldToRemoveList() {
         return this.FieldToRemoveList;
     }
 
     /**
-     * Set <p>List of field names to be cleared, used to reset the specified fields to empty</p>
-     * @param FieldToRemoveList <p>List of field names to be cleared, used to reset the specified fields to empty</p>
+     * Set <p>List of field names to clear, used to reset the specified fields to empty.</p>
+     * @param FieldToRemoveList <p>List of field names to clear, used to reset the specified fields to empty.</p>
      */
     public void setFieldToRemoveList(String [] FieldToRemoveList) {
         this.FieldToRemoveList = FieldToRemoveList;
     }
 
     /**
-     * Get <p>After the update, only import the parts of the workflow configuration that need to be changed</p> 
-     * @return NewSetting <p>After the update, only import the parts of the workflow configuration that need to be changed</p>
+     * Get <p>Updated workflow configuration. Only the parts that need to be changed are required.</p> 
+     * @return NewSetting <p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
      */
     public Workflow getNewSetting() {
         return this.NewSetting;
     }
 
     /**
-     * Set <p>After the update, only import the parts of the workflow configuration that need to be changed</p>
-     * @param NewSetting <p>After the update, only import the parts of the workflow configuration that need to be changed</p>
+     * Set <p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
+     * @param NewSetting <p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
      */
     public void setNewSetting(Workflow NewSetting) {
         this.NewSetting = NewSetting;

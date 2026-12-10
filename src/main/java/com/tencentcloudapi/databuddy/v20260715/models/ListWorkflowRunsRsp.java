@@ -31,7 +31,7 @@ public class ListWorkflowRunsRsp extends AbstractModel {
     private Long PageNumber;
 
     /**
-    * Page Size
+    * Page size
     */
     @SerializedName("PageSize")
     @Expose
@@ -52,23 +52,23 @@ public class ListWorkflowRunsRsp extends AbstractModel {
     private Long TotalPageNumber;
 
     /**
-    * Workflow run list
+    * Workflow run list.
     */
     @SerializedName("Items")
     @Expose
     private WorkflowRun [] Items;
 
     /**
-    * Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+    * Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
     */
     @SerializedName("BizStateEnumInfos")
     @Expose
     private ScheduleBizEnumBrief [] BizStateEnumInfos;
 
     /**
-    * Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+    * Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
     */
     @SerializedName("BizErrorCodeEnumInfos")
     @Expose
@@ -91,16 +91,16 @@ Statistical caliber is the full data under current filter conditions, unaffected
     }
 
     /**
-     * Get Page Size 
-     * @return PageSize Page Size
+     * Get Page size 
+     * @return PageSize Page size
      */
     public Long getPageSize() {
         return this.PageSize;
     }
 
     /**
-     * Set Page Size
-     * @param PageSize Page Size
+     * Set Page size
+     * @param PageSize Page size
      */
     public void setPageSize(Long PageSize) {
         this.PageSize = PageSize;
@@ -139,56 +139,56 @@ Statistical caliber is the full data under current filter conditions, unaffected
     }
 
     /**
-     * Get Workflow run list 
-     * @return Items Workflow run list
+     * Get Workflow run list. 
+     * @return Items Workflow run list.
      */
     public WorkflowRun [] getItems() {
         return this.Items;
     }
 
     /**
-     * Set Workflow run list
-     * @param Items Workflow run list
+     * Set Workflow run list.
+     * @param Items Workflow run list.
      */
     public void setItems(WorkflowRun [] Items) {
         this.Items = Items;
     }
 
     /**
-     * Get Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize. 
-     * @return BizStateEnumInfos Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+     * Get Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize. 
+     * @return BizStateEnumInfos Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
      */
     public ScheduleBizEnumBrief [] getBizStateEnumInfos() {
         return this.BizStateEnumInfos;
     }
 
     /**
-     * Set Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
-     * @param BizStateEnumInfos Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+     * Set Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
+     * @param BizStateEnumInfos Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
      */
     public void setBizStateEnumInfos(ScheduleBizEnumBrief [] BizStateEnumInfos) {
         this.BizStateEnumInfos = BizStateEnumInfos;
     }
 
     /**
-     * Get Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize. 
-     * @return BizErrorCodeEnumInfos Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+     * Get Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize. 
+     * @return BizErrorCodeEnumInfos Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
      */
     public ScheduleBizEnumBrief [] getBizErrorCodeEnumInfos() {
         return this.BizErrorCodeEnumInfos;
     }
 
     /**
-     * Set Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
-     * @param BizErrorCodeEnumInfos Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+     * Set Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
+     * @param BizErrorCodeEnumInfos Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
      */
     public void setBizErrorCodeEnumInfos(ScheduleBizEnumBrief [] BizErrorCodeEnumInfos) {
         this.BizErrorCodeEnumInfos = BizErrorCodeEnumInfos;

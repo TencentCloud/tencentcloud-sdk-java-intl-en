@@ -52,6 +52,20 @@ public class MetaOwner extends AbstractModel {
     private String OwnerName;
 
     /**
+    * Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+    */
+    @SerializedName("CatalogSource")
+    @Expose
+    private String CatalogSource;
+
+    /**
+    * Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
+    */
+    @SerializedName("ConnectionId")
+    @Expose
+    private String ConnectionId;
+
+    /**
      * Get Metadata name (full name): catalog.schema.table 
      * @return FullName Metadata name (full name): catalog.schema.table
      */
@@ -115,6 +129,38 @@ public class MetaOwner extends AbstractModel {
         this.OwnerName = OwnerName;
     }
 
+    /**
+     * Get Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE). 
+     * @return CatalogSource Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+     */
+    public String getCatalogSource() {
+        return this.CatalogSource;
+    }
+
+    /**
+     * Set Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+     * @param CatalogSource Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+     */
+    public void setCatalogSource(String CatalogSource) {
+        this.CatalogSource = CatalogSource;
+    }
+
+    /**
+     * Get Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources. 
+     * @return ConnectionId Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
+     */
+    public String getConnectionId() {
+        return this.ConnectionId;
+    }
+
+    /**
+     * Set Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
+     * @param ConnectionId Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
+     */
+    public void setConnectionId(String ConnectionId) {
+        this.ConnectionId = ConnectionId;
+    }
+
     public MetaOwner() {
     }
 
@@ -135,6 +181,12 @@ public class MetaOwner extends AbstractModel {
         if (source.OwnerName != null) {
             this.OwnerName = new String(source.OwnerName);
         }
+        if (source.CatalogSource != null) {
+            this.CatalogSource = new String(source.CatalogSource);
+        }
+        if (source.ConnectionId != null) {
+            this.ConnectionId = new String(source.ConnectionId);
+        }
     }
 
 
@@ -146,6 +198,8 @@ public class MetaOwner extends AbstractModel {
         this.setParamSimple(map, prefix + "OwnerType", this.OwnerType);
         this.setParamSimple(map, prefix + "Owner", this.Owner);
         this.setParamSimple(map, prefix + "OwnerName", this.OwnerName);
+        this.setParamSimple(map, prefix + "CatalogSource", this.CatalogSource);
+        this.setParamSimple(map, prefix + "ConnectionId", this.ConnectionId);
 
     }
 }

@@ -52,14 +52,14 @@ public class WorkspaceInfo extends AbstractModel {
     private String WorkspaceRegion;
 
     /**
-    * Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
+    * Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
     */
     @SerializedName("Status")
     @Expose
     private Long Status;
 
     /**
-    * Failure reason (valid when Status=2, indicating creation failure)
+    * Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
     */
     @SerializedName("ErrorReason")
     @Expose
@@ -73,21 +73,21 @@ public class WorkspaceInfo extends AbstractModel {
     private StandardUserInfo Creator;
 
     /**
-    * Creation time. Millisecond timestamp
+    * Creation time, a timestamp in milliseconds
     */
     @SerializedName("CreateTime")
     @Expose
     private String CreateTime;
 
     /**
-    * Last update time. Timestamp in milliseconds
+    * Update time, a timestamp in milliseconds
     */
     @SerializedName("UpdateTime")
     @Expose
     private String UpdateTime;
 
     /**
-    * Whether the current user has access permission for the workspace
+    * Indicates whether the current user has access to the workspace.
     */
     @SerializedName("HasAccess")
     @Expose
@@ -158,32 +158,32 @@ public class WorkspaceInfo extends AbstractModel {
     }
 
     /**
-     * Get Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted. 
-     * @return Status Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
+     * Get Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted 
+     * @return Status Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
      */
     public Long getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
-     * @param Status Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
+     * Set Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
+     * @param Status Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
      */
     public void setStatus(Long Status) {
         this.Status = Status;
     }
 
     /**
-     * Get Failure reason (valid when Status=2, indicating creation failure) 
-     * @return ErrorReason Failure reason (valid when Status=2, indicating creation failure)
+     * Get Failure reason (This parameter has a value only when Status=2, indicating a creation failure.) 
+     * @return ErrorReason Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
      */
     public String getErrorReason() {
         return this.ErrorReason;
     }
 
     /**
-     * Set Failure reason (valid when Status=2, indicating creation failure)
-     * @param ErrorReason Failure reason (valid when Status=2, indicating creation failure)
+     * Set Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
+     * @param ErrorReason Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
      */
     public void setErrorReason(String ErrorReason) {
         this.ErrorReason = ErrorReason;
@@ -206,48 +206,48 @@ public class WorkspaceInfo extends AbstractModel {
     }
 
     /**
-     * Get Creation time. Millisecond timestamp 
-     * @return CreateTime Creation time. Millisecond timestamp
+     * Get Creation time, a timestamp in milliseconds 
+     * @return CreateTime Creation time, a timestamp in milliseconds
      */
     public String getCreateTime() {
         return this.CreateTime;
     }
 
     /**
-     * Set Creation time. Millisecond timestamp
-     * @param CreateTime Creation time. Millisecond timestamp
+     * Set Creation time, a timestamp in milliseconds
+     * @param CreateTime Creation time, a timestamp in milliseconds
      */
     public void setCreateTime(String CreateTime) {
         this.CreateTime = CreateTime;
     }
 
     /**
-     * Get Last update time. Timestamp in milliseconds 
-     * @return UpdateTime Last update time. Timestamp in milliseconds
+     * Get Update time, a timestamp in milliseconds 
+     * @return UpdateTime Update time, a timestamp in milliseconds
      */
     public String getUpdateTime() {
         return this.UpdateTime;
     }
 
     /**
-     * Set Last update time. Timestamp in milliseconds
-     * @param UpdateTime Last update time. Timestamp in milliseconds
+     * Set Update time, a timestamp in milliseconds
+     * @param UpdateTime Update time, a timestamp in milliseconds
      */
     public void setUpdateTime(String UpdateTime) {
         this.UpdateTime = UpdateTime;
     }
 
     /**
-     * Get Whether the current user has access permission for the workspace 
-     * @return HasAccess Whether the current user has access permission for the workspace
+     * Get Indicates whether the current user has access to the workspace. 
+     * @return HasAccess Indicates whether the current user has access to the workspace.
      */
     public Boolean getHasAccess() {
         return this.HasAccess;
     }
 
     /**
-     * Set Whether the current user has access permission for the workspace
-     * @param HasAccess Whether the current user has access permission for the workspace
+     * Set Indicates whether the current user has access to the workspace.
+     * @param HasAccess Indicates whether the current user has access to the workspace.
      */
     public void setHasAccess(Boolean HasAccess) {
         this.HasAccess = HasAccess;

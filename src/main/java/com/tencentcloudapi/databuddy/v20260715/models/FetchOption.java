@@ -80,6 +80,13 @@ public class FetchOption extends AbstractModel {
     private Boolean FetchDimensions;
 
     /**
+    * <p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
+    */
+    @SerializedName("FetchTableFilesInfo")
+    @Expose
+    private Boolean FetchTableFilesInfo;
+
+    /**
      * Get <p>Whether to return the permission list in response. Default false.</p> 
      * @return FetchPermissions <p>Whether to return the permission list in response. Default false.</p>
      */
@@ -207,6 +214,22 @@ public class FetchOption extends AbstractModel {
         this.FetchDimensions = FetchDimensions;
     }
 
+    /**
+     * Get <p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul> 
+     * @return FetchTableFilesInfo <p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
+     */
+    public Boolean getFetchTableFilesInfo() {
+        return this.FetchTableFilesInfo;
+    }
+
+    /**
+     * Set <p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
+     * @param FetchTableFilesInfo <p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
+     */
+    public void setFetchTableFilesInfo(Boolean FetchTableFilesInfo) {
+        this.FetchTableFilesInfo = FetchTableFilesInfo;
+    }
+
     public FetchOption() {
     }
 
@@ -242,6 +265,9 @@ public class FetchOption extends AbstractModel {
         if (source.FetchDimensions != null) {
             this.FetchDimensions = new Boolean(source.FetchDimensions);
         }
+        if (source.FetchTableFilesInfo != null) {
+            this.FetchTableFilesInfo = new Boolean(source.FetchTableFilesInfo);
+        }
     }
 
 
@@ -257,6 +283,7 @@ public class FetchOption extends AbstractModel {
         this.setParamSimple(map, prefix + "FetchMask", this.FetchMask);
         this.setParamSimple(map, prefix + "FetchTags", this.FetchTags);
         this.setParamSimple(map, prefix + "FetchDimensions", this.FetchDimensions);
+        this.setParamSimple(map, prefix + "FetchTableFilesInfo", this.FetchTableFilesInfo);
 
     }
 }

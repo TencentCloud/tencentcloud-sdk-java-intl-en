@@ -24,13 +24,6 @@ import java.util.HashMap;
 public class StartComputeRequest extends AbstractModel {
 
     /**
-    * Computational resource ID
-    */
-    @SerializedName("ResourceId")
-    @Expose
-    private String ResourceId;
-
-    /**
     * Workspace ID
     */
     @SerializedName("WorkspaceId")
@@ -38,20 +31,11 @@ public class StartComputeRequest extends AbstractModel {
     private String WorkspaceId;
 
     /**
-     * Get Computational resource ID 
-     * @return ResourceId Computational resource ID
-     */
-    public String getResourceId() {
-        return this.ResourceId;
-    }
-
-    /**
-     * Set Computational resource ID
-     * @param ResourceId Computational resource ID
-     */
-    public void setResourceId(String ResourceId) {
-        this.ResourceId = ResourceId;
-    }
+    * Compute resource ID, which can be obtained through the ListComputes API (returned field Items[].BasicInfo.ResourceId). Replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed in. If both are passed in, they must be consistent.
+    */
+    @SerializedName("ComputeResourceId")
+    @Expose
+    private String ComputeResourceId;
 
     /**
      * Get Workspace ID 
@@ -69,6 +53,22 @@ public class StartComputeRequest extends AbstractModel {
         this.WorkspaceId = WorkspaceId;
     }
 
+    /**
+     * Get Compute resource ID, which can be obtained through the ListComputes API (returned field Items[].BasicInfo.ResourceId). Replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed in. If both are passed in, they must be consistent. 
+     * @return ComputeResourceId Compute resource ID, which can be obtained through the ListComputes API (returned field Items[].BasicInfo.ResourceId). Replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed in. If both are passed in, they must be consistent.
+     */
+    public String getComputeResourceId() {
+        return this.ComputeResourceId;
+    }
+
+    /**
+     * Set Compute resource ID, which can be obtained through the ListComputes API (returned field Items[].BasicInfo.ResourceId). Replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed in. If both are passed in, they must be consistent.
+     * @param ComputeResourceId Compute resource ID, which can be obtained through the ListComputes API (returned field Items[].BasicInfo.ResourceId). Replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed in. If both are passed in, they must be consistent.
+     */
+    public void setComputeResourceId(String ComputeResourceId) {
+        this.ComputeResourceId = ComputeResourceId;
+    }
+
     public StartComputeRequest() {
     }
 
@@ -77,11 +77,11 @@ public class StartComputeRequest extends AbstractModel {
      *       and any explicit key, i.e Foo, set via .setFoo("value") will be a deep copy.
      */
     public StartComputeRequest(StartComputeRequest source) {
-        if (source.ResourceId != null) {
-            this.ResourceId = new String(source.ResourceId);
-        }
         if (source.WorkspaceId != null) {
             this.WorkspaceId = new String(source.WorkspaceId);
+        }
+        if (source.ComputeResourceId != null) {
+            this.ComputeResourceId = new String(source.ComputeResourceId);
         }
     }
 
@@ -90,8 +90,8 @@ public class StartComputeRequest extends AbstractModel {
      * Internal implementation, normal users should not use it.
      */
     public void toMap(HashMap<String, String> map, String prefix) {
-        this.setParamSimple(map, prefix + "ResourceId", this.ResourceId);
         this.setParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
+        this.setParamSimple(map, prefix + "ComputeResourceId", this.ComputeResourceId);
 
     }
 }

@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DeleteCatalogResponse extends AbstractModel {
 
     /**
-    * Operation result
+    * Operation result.
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class DeleteCatalogResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Operation result 
-     * @return Data Operation result
+     * Get Operation result. 
+     * @return Data Operation result.
      */
     public DeleteCatalogRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set Operation result
-     * @param Data Operation result
+     * Set Operation result.
+     * @param Data Operation result.
      */
     public void setData(DeleteCatalogRsp Data) {
         this.Data = Data;

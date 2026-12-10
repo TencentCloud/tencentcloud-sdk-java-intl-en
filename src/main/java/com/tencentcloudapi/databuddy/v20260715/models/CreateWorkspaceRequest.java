@@ -31,14 +31,14 @@ public class CreateWorkspaceRequest extends AbstractModel {
     private String WorkspaceName;
 
     /**
-    * <p>Workspace region (for example, ap-guangzhou), max_len=64</p>
+    * <p>Workspace region (for example, ap-guangzhou). max_len=64</p>
     */
     @SerializedName("WorkspaceRegion")
     @Expose
     private String WorkspaceRegion;
 
     /**
-    * <p>Workspace description, max_len=300</p>
+    * <p>Workspace description. max_len=300</p>
     */
     @SerializedName("Description")
     @Expose
@@ -61,32 +61,32 @@ public class CreateWorkspaceRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Workspace region (for example, ap-guangzhou), max_len=64</p> 
-     * @return WorkspaceRegion <p>Workspace region (for example, ap-guangzhou), max_len=64</p>
+     * Get <p>Workspace region (for example, ap-guangzhou). max_len=64</p> 
+     * @return WorkspaceRegion <p>Workspace region (for example, ap-guangzhou). max_len=64</p>
      */
     public String getWorkspaceRegion() {
         return this.WorkspaceRegion;
     }
 
     /**
-     * Set <p>Workspace region (for example, ap-guangzhou), max_len=64</p>
-     * @param WorkspaceRegion <p>Workspace region (for example, ap-guangzhou), max_len=64</p>
+     * Set <p>Workspace region (for example, ap-guangzhou). max_len=64</p>
+     * @param WorkspaceRegion <p>Workspace region (for example, ap-guangzhou). max_len=64</p>
      */
     public void setWorkspaceRegion(String WorkspaceRegion) {
         this.WorkspaceRegion = WorkspaceRegion;
     }
 
     /**
-     * Get <p>Workspace description, max_len=300</p> 
-     * @return Description <p>Workspace description, max_len=300</p>
+     * Get <p>Workspace description. max_len=300</p> 
+     * @return Description <p>Workspace description. max_len=300</p>
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set <p>Workspace description, max_len=300</p>
-     * @param Description <p>Workspace description, max_len=300</p>
+     * Set <p>Workspace description. max_len=300</p>
+     * @param Description <p>Workspace description. max_len=300</p>
      */
     public void setDescription(String Description) {
         this.Description = Description;

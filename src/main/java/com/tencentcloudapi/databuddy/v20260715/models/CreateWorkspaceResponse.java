@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateWorkspaceResponse extends AbstractModel {
 
     /**
-    * <p>ID of the successfully created workspace</p>
+    * <p>ID of the successfully created workspace.</p>
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class CreateWorkspaceResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>ID of the successfully created workspace</p> 
-     * @return Data <p>ID of the successfully created workspace</p>
+     * Get <p>ID of the successfully created workspace.</p> 
+     * @return Data <p>ID of the successfully created workspace.</p>
      */
     public CreateWorkspaceRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set <p>ID of the successfully created workspace</p>
-     * @param Data <p>ID of the successfully created workspace</p>
+     * Set <p>ID of the successfully created workspace.</p>
+     * @param Data <p>ID of the successfully created workspace.</p>
      */
     public void setData(CreateWorkspaceRsp Data) {
         this.Data = Data;

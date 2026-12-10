@@ -31,7 +31,7 @@ public class UpdateWorkspaceRequest extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>Workspace name. max_len=128</p>
+    * <p>Workspace name, max_len=128</p>
     */
     @SerializedName("WorkspaceName")
     @Expose
@@ -61,16 +61,16 @@ public class UpdateWorkspaceRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Workspace name. max_len=128</p> 
-     * @return WorkspaceName <p>Workspace name. max_len=128</p>
+     * Get <p>Workspace name, max_len=128</p> 
+     * @return WorkspaceName <p>Workspace name, max_len=128</p>
      */
     public String getWorkspaceName() {
         return this.WorkspaceName;
     }
 
     /**
-     * Set <p>Workspace name. max_len=128</p>
-     * @param WorkspaceName <p>Workspace name. max_len=128</p>
+     * Set <p>Workspace name, max_len=128</p>
+     * @param WorkspaceName <p>Workspace name, max_len=128</p>
      */
     public void setWorkspaceName(String WorkspaceName) {
         this.WorkspaceName = WorkspaceName;

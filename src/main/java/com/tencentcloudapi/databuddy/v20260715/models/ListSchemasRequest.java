@@ -31,7 +31,14 @@ public class ListSchemasRequest extends AbstractModel {
     private String CatalogName;
 
     /**
-    * <p>Maximum number of result entries</p>
+    * <p>Unique id of the workspace where the call is made</p>
+    */
+    @SerializedName("WorkspaceId")
+    @Expose
+    private String WorkspaceId;
+
+    /**
+    * <p>Maximum number of results</p>
     */
     @SerializedName("MaxResults")
     @Expose
@@ -45,28 +52,21 @@ public class ListSchemasRequest extends AbstractModel {
     private String PageToken;
 
     /**
-    * <p>Unique id of the workspace where the call is made</p>
-    */
-    @SerializedName("WorkspaceId")
-    @Expose
-    private String WorkspaceId;
-
-    /**
-    * <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+    * <p>Data access option. Optional. Controls whether to return permission information and filter by permission</p>
     */
     @SerializedName("FetchOption")
     @Expose
     private FetchOption FetchOption;
 
     /**
-    * Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
+    * Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty/default, the professional edition TcLake path is used.
     */
     @SerializedName("ConnectionId")
     @Expose
     private String ConnectionId;
 
     /**
-    * Data catalog source. Optional (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Route priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+    * Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
     */
     @SerializedName("CatalogSource")
     @Expose
@@ -89,16 +89,32 @@ public class ListSchemasRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Maximum number of result entries</p> 
-     * @return MaxResults <p>Maximum number of result entries</p>
+     * Get <p>Unique id of the workspace where the call is made</p> 
+     * @return WorkspaceId <p>Unique id of the workspace where the call is made</p>
+     */
+    public String getWorkspaceId() {
+        return this.WorkspaceId;
+    }
+
+    /**
+     * Set <p>Unique id of the workspace where the call is made</p>
+     * @param WorkspaceId <p>Unique id of the workspace where the call is made</p>
+     */
+    public void setWorkspaceId(String WorkspaceId) {
+        this.WorkspaceId = WorkspaceId;
+    }
+
+    /**
+     * Get <p>Maximum number of results</p> 
+     * @return MaxResults <p>Maximum number of results</p>
      */
     public Long getMaxResults() {
         return this.MaxResults;
     }
 
     /**
-     * Set <p>Maximum number of result entries</p>
-     * @param MaxResults <p>Maximum number of result entries</p>
+     * Set <p>Maximum number of results</p>
+     * @param MaxResults <p>Maximum number of results</p>
      */
     public void setMaxResults(Long MaxResults) {
         this.MaxResults = MaxResults;
@@ -121,64 +137,48 @@ public class ListSchemasRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Unique id of the workspace where the call is made</p> 
-     * @return WorkspaceId <p>Unique id of the workspace where the call is made</p>
-     */
-    public String getWorkspaceId() {
-        return this.WorkspaceId;
-    }
-
-    /**
-     * Set <p>Unique id of the workspace where the call is made</p>
-     * @param WorkspaceId <p>Unique id of the workspace where the call is made</p>
-     */
-    public void setWorkspaceId(String WorkspaceId) {
-        this.WorkspaceId = WorkspaceId;
-    }
-
-    /**
-     * Get <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p> 
-     * @return FetchOption <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+     * Get <p>Data access option. Optional. Controls whether to return permission information and filter by permission</p> 
+     * @return FetchOption <p>Data access option. Optional. Controls whether to return permission information and filter by permission</p>
      */
     public FetchOption getFetchOption() {
         return this.FetchOption;
     }
 
     /**
-     * Set <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
-     * @param FetchOption <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+     * Set <p>Data access option. Optional. Controls whether to return permission information and filter by permission</p>
+     * @param FetchOption <p>Data access option. Optional. Controls whether to return permission information and filter by permission</p>
      */
     public void setFetchOption(FetchOption FetchOption) {
         this.FetchOption = FetchOption;
     }
 
     /**
-     * Get Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used. 
-     * @return ConnectionId Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
+     * Get Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty/default, the professional edition TcLake path is used. 
+     * @return ConnectionId Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty/default, the professional edition TcLake path is used.
      */
     public String getConnectionId() {
         return this.ConnectionId;
     }
 
     /**
-     * Set Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
-     * @param ConnectionId Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
+     * Set Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty/default, the professional edition TcLake path is used.
+     * @param ConnectionId Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty/default, the professional edition TcLake path is used.
      */
     public void setConnectionId(String ConnectionId) {
         this.ConnectionId = ConnectionId;
     }
 
     /**
-     * Get Data catalog source. Optional (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Route priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty. 
-     * @return CatalogSource Data catalog source. Optional (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Route priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+     * Get Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored. 
+     * @return CatalogSource Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
      */
     public String getCatalogSource() {
         return this.CatalogSource;
     }
 
     /**
-     * Set Data catalog source. Optional (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Route priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
-     * @param CatalogSource Data catalog source. Optional (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Route priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+     * Set Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
+     * @param CatalogSource Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.
      */
     public void setCatalogSource(String CatalogSource) {
         this.CatalogSource = CatalogSource;
@@ -195,14 +195,14 @@ public class ListSchemasRequest extends AbstractModel {
         if (source.CatalogName != null) {
             this.CatalogName = new String(source.CatalogName);
         }
+        if (source.WorkspaceId != null) {
+            this.WorkspaceId = new String(source.WorkspaceId);
+        }
         if (source.MaxResults != null) {
             this.MaxResults = new Long(source.MaxResults);
         }
         if (source.PageToken != null) {
             this.PageToken = new String(source.PageToken);
-        }
-        if (source.WorkspaceId != null) {
-            this.WorkspaceId = new String(source.WorkspaceId);
         }
         if (source.FetchOption != null) {
             this.FetchOption = new FetchOption(source.FetchOption);
@@ -221,9 +221,9 @@ public class ListSchemasRequest extends AbstractModel {
      */
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "CatalogName", this.CatalogName);
+        this.setParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
         this.setParamSimple(map, prefix + "MaxResults", this.MaxResults);
         this.setParamSimple(map, prefix + "PageToken", this.PageToken);
-        this.setParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
         this.setParamObj(map, prefix + "FetchOption.", this.FetchOption);
         this.setParamSimple(map, prefix + "ConnectionId", this.ConnectionId);
         this.setParamSimple(map, prefix + "CatalogSource", this.CatalogSource);

@@ -182,6 +182,50 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to query site-level Agent invocations, model invocations, error rate, average latency, Token consumption KPI overview, time series charts, and paginated details by project.
+     * @param req DescribeAgentMetricsByZoneRequest
+     * @return DescribeAgentMetricsByZoneResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeAgentMetricsByZoneResponse DescribeAgentMetricsByZone(DescribeAgentMetricsByZoneRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeAgentMetricsByZone", DescribeAgentMetricsByZoneResponse.class);
+    }
+
+    /**
+     *This API is used to query the read/write request count, upstream/downstream traffic time series, and storage capacity snapshot curves of Blobs under a site or a specified project.
+     * @param req DescribeBlobStatsRequest
+     * @return DescribeBlobStatsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeBlobStatsResponse DescribeBlobStats(DescribeBlobStatsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeBlobStats", DescribeBlobStatsResponse.class);
+    }
+
+    /**
+     *This API is used to query the invocation count, execution duration, memory usage, resource usage, status code distribution, error rate, and Top path time series data of cloud functions or agents.
+     * @param req DescribeCloudFunctionMetricsRequest
+     * @return DescribeCloudFunctionMetricsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCloudFunctionMetricsResponse DescribeCloudFunctionMetrics(DescribeCloudFunctionMetricsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCloudFunctionMetrics", DescribeCloudFunctionMetricsResponse.class);
+    }
+
+    /**
+     *This API is used to query the total number of cloud function or Agent requests for each project under a site within a specified time range, and return up to 1,000 projects in descending order by request count.
+     * @param req DescribeCloudFunctionProjectRequestCountRequest
+     * @return DescribeCloudFunctionProjectRequestCountResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCloudFunctionProjectRequestCountResponse DescribeCloudFunctionProjectRequestCount(DescribeCloudFunctionProjectRequestCountRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCloudFunctionProjectRequestCount", DescribeCloudFunctionProjectRequestCountResponse.class);
+    }
+
+    /**
      *Get the COS bucket, region, target path, and temporary key for uploading artifacts.
      * @param req DescribeCosTempTokenRequest
      * @return DescribeCosTempTokenResponse
@@ -314,6 +358,39 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to query the execution count, CPU time, wall-clock time, and quantile time series data of edge functions under a site or project.
+     * @param req DescribeTimingFunctionAnalysisDataRequest
+     * @return DescribeTimingFunctionAnalysisDataResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeTimingFunctionAnalysisDataResponse DescribeTimingFunctionAnalysisData(DescribeTimingFunctionAnalysisDataRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeTimingFunctionAnalysisData", DescribeTimingFunctionAnalysisDataResponse.class);
+    }
+
+    /**
+     *This API is used to query the three time series curves of total requests, successful executions, and abnormal executions of edge functions under a site or project.
+     * @param req DescribeTimingFunctionRequestCountDataRequest
+     * @return DescribeTimingFunctionRequestCountDataResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeTimingFunctionRequestCountDataResponse DescribeTimingFunctionRequestCountData(DescribeTimingFunctionRequestCountDataRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeTimingFunctionRequestCountData", DescribeTimingFunctionRequestCountDataResponse.class);
+    }
+
+    /**
+     *This API is used to query the time series curves of L7 status code request counts for the five categories 1XX, 2XX, 3XX, 4XX, and 5XX under a site or a specified project.
+     * @param req DescribeTimingL7StatusCategoryDataRequest
+     * @return DescribeTimingL7StatusCategoryDataResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeTimingL7StatusCategoryDataResponse DescribeTimingL7StatusCategoryData(DescribeTimingL7StatusCategoryDataRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeTimingL7StatusCategoryData", DescribeTimingL7StatusCategoryDataResponse.class);
+    }
+
+    /**
      *Queries the custom and preset domain names of a project under a site.
      * @param req DescribeZoneCustomDomainsRequest
      * @return DescribeZoneCustomDomainsResponse
@@ -322,6 +399,17 @@ public class MakersClient extends AbstractClient{
     public DescribeZoneCustomDomainsResponse DescribeZoneCustomDomains(DescribeZoneCustomDomainsRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeZoneCustomDomains", DescribeZoneCustomDomainsResponse.class);
+    }
+
+    /**
+     *This API is used to query site-level L7 access time series data (traffic, number of requests, and bandwidth) for Makers. Usage of wildcard domains and non-wildcard domains is automatically merged in the backend.
+     * @param req DescribeZoneL7AnalysisDataRequest
+     * @return DescribeZoneL7AnalysisDataResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeZoneL7AnalysisDataResponse DescribeZoneL7AnalysisData(DescribeZoneL7AnalysisDataRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeZoneL7AnalysisData", DescribeZoneL7AnalysisDataResponse.class);
     }
 
     /**

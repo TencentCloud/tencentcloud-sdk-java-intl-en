@@ -31,7 +31,7 @@ public class ListSchemasRsp extends AbstractModel {
     private Schema [] Items;
 
     /**
-    * Next page pagination token
+    * Pagination token for the next page
     */
     @SerializedName("NextPageToken")
     @Expose
@@ -54,16 +54,16 @@ public class ListSchemasRsp extends AbstractModel {
     }
 
     /**
-     * Get Next page pagination token 
-     * @return NextPageToken Next page pagination token
+     * Get Pagination token for the next page 
+     * @return NextPageToken Pagination token for the next page
      */
     public String getNextPageToken() {
         return this.NextPageToken;
     }
 
     /**
-     * Set Next page pagination token
-     * @param NextPageToken Next page pagination token
+     * Set Pagination token for the next page
+     * @param NextPageToken Pagination token for the next page
      */
     public void setNextPageToken(String NextPageToken) {
         this.NextPageToken = NextPageToken;

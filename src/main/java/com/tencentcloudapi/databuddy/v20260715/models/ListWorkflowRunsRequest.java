@@ -31,84 +31,84 @@ public class ListWorkflowRunsRequest extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+    * <p>Page number, starting from 1. Optional. Default value: 1.</p>
     */
     @SerializedName("PageNumber")
     @Expose
     private Long PageNumber;
 
     /**
-    * <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+    * <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
     */
     @SerializedName("PageSize")
     @Expose
     private Long PageSize;
 
     /**
-    * <p>Workflow ID, exact match. Optional, single value</p>
+    * <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
     */
     @SerializedName("WorkflowId")
     @Expose
     private String WorkflowId;
 
     /**
-    * <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+    * <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
     */
     @SerializedName("WorkflowNameKeyword")
     @Expose
     private String WorkflowNameKeyword;
 
     /**
-    * <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+    * <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
     */
     @SerializedName("CreateStartTime")
     @Expose
     private String CreateStartTime;
 
     /**
-    * <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+    * <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
     */
     @SerializedName("CreateEndTime")
     @Expose
     private String CreateEndTime;
 
     /**
-    * <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+    * <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
     */
     @SerializedName("RunStates")
     @Expose
     private String [] RunStates;
 
     /**
-    * <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+    * <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
     */
     @SerializedName("ErrorCodeStrings")
     @Expose
     private String [] ErrorCodeStrings;
 
     /**
-    * <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+    * <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
     */
     @SerializedName("RunUserUins")
     @Expose
     private String [] RunUserUins;
 
     /**
-    * <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+    * <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
     */
     @SerializedName("LabelKeyIds")
     @Expose
     private String [] LabelKeyIds;
 
     /**
-    * <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
+    * <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
     */
     @SerializedName("LabelValueIds")
     @Expose
     private String [] LabelValueIds;
 
     /**
-    * <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
+    * <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
     */
     @SerializedName("OrderBys")
     @Expose
@@ -131,192 +131,192 @@ public class ListWorkflowRunsRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p> 
-     * @return PageNumber <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+     * Get <p>Page number, starting from 1. Optional. Default value: 1.</p> 
+     * @return PageNumber <p>Page number, starting from 1. Optional. Default value: 1.</p>
      */
     public Long getPageNumber() {
         return this.PageNumber;
     }
 
     /**
-     * Set <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
-     * @param PageNumber <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+     * Set <p>Page number, starting from 1. Optional. Default value: 1.</p>
+     * @param PageNumber <p>Page number, starting from 1. Optional. Default value: 1.</p>
      */
     public void setPageNumber(Long PageNumber) {
         this.PageNumber = PageNumber;
     }
 
     /**
-     * Get <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p> 
-     * @return PageSize <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+     * Get <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p> 
+     * @return PageSize <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
      */
     public Long getPageSize() {
         return this.PageSize;
     }
 
     /**
-     * Set <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
-     * @param PageSize <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+     * Set <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
+     * @param PageSize <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
      */
     public void setPageSize(Long PageSize) {
         this.PageSize = PageSize;
     }
 
     /**
-     * Get <p>Workflow ID, exact match. Optional, single value</p> 
-     * @return WorkflowId <p>Workflow ID, exact match. Optional, single value</p>
+     * Get <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p> 
+     * @return WorkflowId <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
      */
     public String getWorkflowId() {
         return this.WorkflowId;
     }
 
     /**
-     * Set <p>Workflow ID, exact match. Optional, single value</p>
-     * @param WorkflowId <p>Workflow ID, exact match. Optional, single value</p>
+     * Set <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
+     * @param WorkflowId <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
      */
     public void setWorkflowId(String WorkflowId) {
         this.WorkflowId = WorkflowId;
     }
 
     /**
-     * Get <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p> 
-     * @return WorkflowNameKeyword <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+     * Get <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p> 
+     * @return WorkflowNameKeyword <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
      */
     public String getWorkflowNameKeyword() {
         return this.WorkflowNameKeyword;
     }
 
     /**
-     * Set <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
-     * @param WorkflowNameKeyword <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+     * Set <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
+     * @param WorkflowNameKeyword <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
      */
     public void setWorkflowNameKeyword(String WorkflowNameKeyword) {
         this.WorkflowNameKeyword = WorkflowNameKeyword;
     }
 
     /**
-     * Get <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p> 
-     * @return CreateStartTime <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+     * Get <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p> 
+     * @return CreateStartTime <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
      */
     public String getCreateStartTime() {
         return this.CreateStartTime;
     }
 
     /**
-     * Set <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
-     * @param CreateStartTime <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+     * Set <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
+     * @param CreateStartTime <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
      */
     public void setCreateStartTime(String CreateStartTime) {
         this.CreateStartTime = CreateStartTime;
     }
 
     /**
-     * Get <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p> 
-     * @return CreateEndTime <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+     * Get <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p> 
+     * @return CreateEndTime <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
      */
     public String getCreateEndTime() {
         return this.CreateEndTime;
     }
 
     /**
-     * Set <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
-     * @param CreateEndTime <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+     * Set <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
+     * @param CreateEndTime <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
      */
     public void setCreateEndTime(String CreateEndTime) {
         this.CreateEndTime = CreateEndTime;
     }
 
     /**
-     * Get <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p> 
-     * @return RunStates <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+     * Get <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p> 
+     * @return RunStates <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
      */
     public String [] getRunStates() {
         return this.RunStates;
     }
 
     /**
-     * Set <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
-     * @param RunStates <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+     * Set <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
+     * @param RunStates <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
      */
     public void setRunStates(String [] RunStates) {
         this.RunStates = RunStates;
     }
 
     /**
-     * Get <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p> 
-     * @return ErrorCodeStrings <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+     * Get <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p> 
+     * @return ErrorCodeStrings <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
      */
     public String [] getErrorCodeStrings() {
         return this.ErrorCodeStrings;
     }
 
     /**
-     * Set <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-     * @param ErrorCodeStrings <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+     * Set <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
+     * @param ErrorCodeStrings <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
      */
     public void setErrorCodeStrings(String [] ErrorCodeStrings) {
         this.ErrorCodeStrings = ErrorCodeStrings;
     }
 
     /**
-     * Get <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p> 
-     * @return RunUserUins <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+     * Get <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p> 
+     * @return RunUserUins <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
      */
     public String [] getRunUserUins() {
         return this.RunUserUins;
     }
 
     /**
-     * Set <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-     * @param RunUserUins <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+     * Set <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
+     * @param RunUserUins <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
      */
     public void setRunUserUins(String [] RunUserUins) {
         this.RunUserUins = RunUserUins;
     }
 
     /**
-     * Get <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p> 
-     * @return LabelKeyIds <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+     * Get <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p> 
+     * @return LabelKeyIds <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
      */
     public String [] getLabelKeyIds() {
         return this.LabelKeyIds;
     }
 
     /**
-     * Set <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
-     * @param LabelKeyIds <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+     * Set <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
+     * @param LabelKeyIds <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
      */
     public void setLabelKeyIds(String [] LabelKeyIds) {
         this.LabelKeyIds = LabelKeyIds;
     }
 
     /**
-     * Get <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p> 
-     * @return LabelValueIds <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
+     * Get <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p> 
+     * @return LabelValueIds <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
      */
     public String [] getLabelValueIds() {
         return this.LabelValueIds;
     }
 
     /**
-     * Set <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
-     * @param LabelValueIds <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
+     * Set <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
+     * @param LabelValueIds <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
      */
     public void setLabelValueIds(String [] LabelValueIds) {
         this.LabelValueIds = LabelValueIds;
     }
 
     /**
-     * Get <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p> 
-     * @return OrderBys <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
+     * Get <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p> 
+     * @return OrderBys <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
      */
     public OrderBy [] getOrderBys() {
         return this.OrderBys;
     }
 
     /**
-     * Set <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
-     * @param OrderBys <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
+     * Set <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
+     * @param OrderBys <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
      */
     public void setOrderBys(OrderBy [] OrderBys) {
         this.OrderBys = OrderBys;

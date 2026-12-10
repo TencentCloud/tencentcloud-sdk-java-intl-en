@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class StartComputeResponse extends AbstractModel {
 
     /**
-    * Start up the computational resource and return the result.
+    * Result of starting compute resources.
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class StartComputeResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Start up the computational resource and return the result. 
-     * @return Data Start up the computational resource and return the result.
+     * Get Result of starting compute resources. 
+     * @return Data Result of starting compute resources.
      */
     public StartComputeRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set Start up the computational resource and return the result.
-     * @param Data Start up the computational resource and return the result.
+     * Set Result of starting compute resources.
+     * @param Data Result of starting compute resources.
      */
     public void setData(StartComputeRsp Data) {
         this.Data = Data;

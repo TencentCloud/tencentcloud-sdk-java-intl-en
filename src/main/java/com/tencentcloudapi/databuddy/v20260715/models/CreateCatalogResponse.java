@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateCatalogResponse extends AbstractModel {
 
     /**
-    * Response for creating a catalog
+    * Response to catalog creation.
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class CreateCatalogResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Response for creating a catalog 
-     * @return Data Response for creating a catalog
+     * Get Response to catalog creation. 
+     * @return Data Response to catalog creation.
      */
     public CreateCatalogRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set Response for creating a catalog
-     * @param Data Response for creating a catalog
+     * Set Response to catalog creation.
+     * @param Data Response to catalog creation.
      */
     public void setData(CreateCatalogRsp Data) {
         this.Data = Data;

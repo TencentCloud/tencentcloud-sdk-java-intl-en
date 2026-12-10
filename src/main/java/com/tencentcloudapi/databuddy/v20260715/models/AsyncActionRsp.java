@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class AsyncActionRsp extends AbstractModel {
 
     /**
-    * Result list of multiple action items
+    * List of results for multiple operation items.
     */
     @SerializedName("ActionResults")
     @Expose
     private RunActionBrief [] ActionResults;
 
     /**
-     * Get Result list of multiple action items 
-     * @return ActionResults Result list of multiple action items
+     * Get List of results for multiple operation items. 
+     * @return ActionResults List of results for multiple operation items.
      */
     public RunActionBrief [] getActionResults() {
         return this.ActionResults;
     }
 
     /**
-     * Set Result list of multiple action items
-     * @param ActionResults Result list of multiple action items
+     * Set List of results for multiple operation items.
+     * @param ActionResults List of results for multiple operation items.
      */
     public void setActionResults(RunActionBrief [] ActionResults) {
         this.ActionResults = ActionResults;

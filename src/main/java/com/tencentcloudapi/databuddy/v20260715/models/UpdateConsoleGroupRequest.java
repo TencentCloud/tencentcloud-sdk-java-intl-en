@@ -24,21 +24,21 @@ import java.util.HashMap;
 public class UpdateConsoleGroupRequest extends AbstractModel {
 
     /**
-    * <p>User group ID, which can be obtained through the ListConsoleGroups API</p>
+    * <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
     */
     @SerializedName("GroupId")
     @Expose
     private String GroupId;
 
     /**
-    * <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
+    * <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
     */
     @SerializedName("OperType")
     @Expose
     private Long OperType;
 
     /**
-    * <p>User group name</p>
+    * <p>User group name.</p>
     */
     @SerializedName("GroupName")
     @Expose
@@ -59,55 +59,55 @@ public class UpdateConsoleGroupRequest extends AbstractModel {
     private String Description;
 
     /**
-    * <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
+    * <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
     */
     @SerializedName("UserUins")
     @Expose
     private String [] UserUins;
 
     /**
-     * Get <p>User group ID, which can be obtained through the ListConsoleGroups API</p> 
-     * @return GroupId <p>User group ID, which can be obtained through the ListConsoleGroups API</p>
+     * Get <p>User group ID, which can be obtained through the ListConsoleGroups API.</p> 
+     * @return GroupId <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
      */
     public String getGroupId() {
         return this.GroupId;
     }
 
     /**
-     * Set <p>User group ID, which can be obtained through the ListConsoleGroups API</p>
-     * @param GroupId <p>User group ID, which can be obtained through the ListConsoleGroups API</p>
+     * Set <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
+     * @param GroupId <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
      */
     public void setGroupId(String GroupId) {
         this.GroupId = GroupId;
     }
 
     /**
-     * Get <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p> 
-     * @return OperType <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
+     * Get <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p> 
+     * @return OperType <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
      */
     public Long getOperType() {
         return this.OperType;
     }
 
     /**
-     * Set <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
-     * @param OperType <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
+     * Set <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
+     * @param OperType <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
      */
     public void setOperType(Long OperType) {
         this.OperType = OperType;
     }
 
     /**
-     * Get <p>User group name</p> 
-     * @return GroupName <p>User group name</p>
+     * Get <p>User group name.</p> 
+     * @return GroupName <p>User group name.</p>
      */
     public String getGroupName() {
         return this.GroupName;
     }
 
     /**
-     * Set <p>User group name</p>
-     * @param GroupName <p>User group name</p>
+     * Set <p>User group name.</p>
+     * @param GroupName <p>User group name.</p>
      */
     public void setGroupName(String GroupName) {
         this.GroupName = GroupName;
@@ -146,16 +146,16 @@ public class UpdateConsoleGroupRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p> 
-     * @return UserUins <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
+     * Get <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p> 
+     * @return UserUins <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
      */
     public String [] getUserUins() {
         return this.UserUins;
     }
 
     /**
-     * Set <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
-     * @param UserUins <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
+     * Set <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
+     * @param UserUins <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
      */
     public void setUserUins(String [] UserUins) {
         this.UserUins = UserUins;

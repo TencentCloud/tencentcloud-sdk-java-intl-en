@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DeleteConsoleGroupsResponse extends AbstractModel {
 
     /**
-    * <p>Returned results</p>
+    * <p>Returned result</p>
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class DeleteConsoleGroupsResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Returned results</p> 
-     * @return Data <p>Returned results</p>
+     * Get <p>Returned result</p> 
+     * @return Data <p>Returned result</p>
      */
     public DeleteConsoleGroupsRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set <p>Returned results</p>
-     * @param Data <p>Returned results</p>
+     * Set <p>Returned result</p>
+     * @param Data <p>Returned result</p>
      */
     public void setData(DeleteConsoleGroupsRsp Data) {
         this.Data = Data;

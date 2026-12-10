@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class GetCatalogRequest extends AbstractModel {
 
     /**
-    * <p>Data catalog name.</p>
+    * <p>Catalog name.</p>
     */
     @SerializedName("CatalogName")
     @Expose
@@ -38,44 +38,44 @@ public class GetCatalogRequest extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>Data directory id</p>
+    * <p>Catalog id.</p>
     */
     @SerializedName("CatalogId")
     @Expose
     private String CatalogId;
 
     /**
-    * <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+    * <p>Data retrieval options. Optional. Controls whether to return permission information and filter by permission.</p>
     */
     @SerializedName("FetchOption")
     @Expose
     private FetchOption FetchOption;
 
     /**
-    * <p>Data source connection ID, selectable (additional field in fusion edition). Non-empty → use the analytical path; empty/default → use the professional edition TcLake path</p>
+    * <p>Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty or default, the professional edition TcLake path is used.</p>
     */
     @SerializedName("ConnectionId")
     @Expose
     private String ConnectionId;
 
     /**
-    * <p>Data Catalog source, selectable (additional field for Setats fusion). Value: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / Setats (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deem as CONNECTION) > default METALAKE; ConnectionId will be ignored when CatalogSource is non-empty.</p>
+    * <p>Catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake), CONNECTION (analysis edition Linked Catalog), and SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource &gt; non-empty ConnectionId (treated as CONNECTION) &gt; default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.</p>
     */
     @SerializedName("CatalogSource")
     @Expose
     private String CatalogSource;
 
     /**
-     * Get <p>Data catalog name.</p> 
-     * @return CatalogName <p>Data catalog name.</p>
+     * Get <p>Catalog name.</p> 
+     * @return CatalogName <p>Catalog name.</p>
      */
     public String getCatalogName() {
         return this.CatalogName;
     }
 
     /**
-     * Set <p>Data catalog name.</p>
-     * @param CatalogName <p>Data catalog name.</p>
+     * Set <p>Catalog name.</p>
+     * @param CatalogName <p>Catalog name.</p>
      */
     public void setCatalogName(String CatalogName) {
         this.CatalogName = CatalogName;
@@ -98,64 +98,64 @@ public class GetCatalogRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Data directory id</p> 
-     * @return CatalogId <p>Data directory id</p>
+     * Get <p>Catalog id.</p> 
+     * @return CatalogId <p>Catalog id.</p>
      */
     public String getCatalogId() {
         return this.CatalogId;
     }
 
     /**
-     * Set <p>Data directory id</p>
-     * @param CatalogId <p>Data directory id</p>
+     * Set <p>Catalog id.</p>
+     * @param CatalogId <p>Catalog id.</p>
      */
     public void setCatalogId(String CatalogId) {
         this.CatalogId = CatalogId;
     }
 
     /**
-     * Get <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p> 
-     * @return FetchOption <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+     * Get <p>Data retrieval options. Optional. Controls whether to return permission information and filter by permission.</p> 
+     * @return FetchOption <p>Data retrieval options. Optional. Controls whether to return permission information and filter by permission.</p>
      */
     public FetchOption getFetchOption() {
         return this.FetchOption;
     }
 
     /**
-     * Set <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
-     * @param FetchOption <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+     * Set <p>Data retrieval options. Optional. Controls whether to return permission information and filter by permission.</p>
+     * @param FetchOption <p>Data retrieval options. Optional. Controls whether to return permission information and filter by permission.</p>
      */
     public void setFetchOption(FetchOption FetchOption) {
         this.FetchOption = FetchOption;
     }
 
     /**
-     * Get <p>Data source connection ID, selectable (additional field in fusion edition). Non-empty → use the analytical path; empty/default → use the professional edition TcLake path</p> 
-     * @return ConnectionId <p>Data source connection ID, selectable (additional field in fusion edition). Non-empty → use the analytical path; empty/default → use the professional edition TcLake path</p>
+     * Get <p>Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty or default, the professional edition TcLake path is used.</p> 
+     * @return ConnectionId <p>Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty or default, the professional edition TcLake path is used.</p>
      */
     public String getConnectionId() {
         return this.ConnectionId;
     }
 
     /**
-     * Set <p>Data source connection ID, selectable (additional field in fusion edition). Non-empty → use the analytical path; empty/default → use the professional edition TcLake path</p>
-     * @param ConnectionId <p>Data source connection ID, selectable (additional field in fusion edition). Non-empty → use the analytical path; empty/default → use the professional edition TcLake path</p>
+     * Set <p>Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty or default, the professional edition TcLake path is used.</p>
+     * @param ConnectionId <p>Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty or default, the professional edition TcLake path is used.</p>
      */
     public void setConnectionId(String ConnectionId) {
         this.ConnectionId = ConnectionId;
     }
 
     /**
-     * Get <p>Data Catalog source, selectable (additional field for Setats fusion). Value: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / Setats (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deem as CONNECTION) > default METALAKE; ConnectionId will be ignored when CatalogSource is non-empty.</p> 
-     * @return CatalogSource <p>Data Catalog source, selectable (additional field for Setats fusion). Value: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / Setats (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deem as CONNECTION) > default METALAKE; ConnectionId will be ignored when CatalogSource is non-empty.</p>
+     * Get <p>Catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake), CONNECTION (analysis edition Linked Catalog), and SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource &gt; non-empty ConnectionId (treated as CONNECTION) &gt; default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.</p> 
+     * @return CatalogSource <p>Catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake), CONNECTION (analysis edition Linked Catalog), and SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource &gt; non-empty ConnectionId (treated as CONNECTION) &gt; default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.</p>
      */
     public String getCatalogSource() {
         return this.CatalogSource;
     }
 
     /**
-     * Set <p>Data Catalog source, selectable (additional field for Setats fusion). Value: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / Setats (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deem as CONNECTION) > default METALAKE; ConnectionId will be ignored when CatalogSource is non-empty.</p>
-     * @param CatalogSource <p>Data Catalog source, selectable (additional field for Setats fusion). Value: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / Setats (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deem as CONNECTION) > default METALAKE; ConnectionId will be ignored when CatalogSource is non-empty.</p>
+     * Set <p>Catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake), CONNECTION (analysis edition Linked Catalog), and SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource &gt; non-empty ConnectionId (treated as CONNECTION) &gt; default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.</p>
+     * @param CatalogSource <p>Catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake), CONNECTION (analysis edition Linked Catalog), and SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource &gt; non-empty ConnectionId (treated as CONNECTION) &gt; default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.</p>
      */
     public void setCatalogSource(String CatalogSource) {
         this.CatalogSource = CatalogSource;

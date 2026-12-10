@@ -31,46 +31,53 @@ public class CreateCatalogRequest extends AbstractModel {
     private String Name;
 
     /**
-    * catalog type. Available values: TABLE, MODEL, VOLUME
+    * catalog type. Valid values: TABLE, MODEL, and VOLUME.
     */
     @SerializedName("Type")
     @Expose
     private String Type;
 
     /**
-    * Workspace unique id
+    * Unique workspace id.
     */
     @SerializedName("WorkspaceId")
     @Expose
     private String WorkspaceId;
 
     /**
-    * Description
+    * Description.
     */
     @SerializedName("Comment")
     @Expose
     private String Comment;
 
     /**
-    * ID of the connection
+    * connection ID.
     */
     @SerializedName("ConnectionId")
     @Expose
     private String ConnectionId;
 
     /**
-    * Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
+    * Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
     */
     @SerializedName("CatalogSource")
     @Expose
     private String CatalogSource;
 
     /**
-    * Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
+    * Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
     */
     @SerializedName("ConnectionCatalogName")
     @Expose
     private String ConnectionCatalogName;
+
+    /**
+    * Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
+    */
+    @SerializedName("AutoCollectConfig")
+    @Expose
+    private CatalogAutoCollectConfig AutoCollectConfig;
 
     /**
      * Get catalog name 
@@ -89,99 +96,115 @@ public class CreateCatalogRequest extends AbstractModel {
     }
 
     /**
-     * Get catalog type. Available values: TABLE, MODEL, VOLUME 
-     * @return Type catalog type. Available values: TABLE, MODEL, VOLUME
+     * Get catalog type. Valid values: TABLE, MODEL, and VOLUME. 
+     * @return Type catalog type. Valid values: TABLE, MODEL, and VOLUME.
      */
     public String getType() {
         return this.Type;
     }
 
     /**
-     * Set catalog type. Available values: TABLE, MODEL, VOLUME
-     * @param Type catalog type. Available values: TABLE, MODEL, VOLUME
+     * Set catalog type. Valid values: TABLE, MODEL, and VOLUME.
+     * @param Type catalog type. Valid values: TABLE, MODEL, and VOLUME.
      */
     public void setType(String Type) {
         this.Type = Type;
     }
 
     /**
-     * Get Workspace unique id 
-     * @return WorkspaceId Workspace unique id
+     * Get Unique workspace id. 
+     * @return WorkspaceId Unique workspace id.
      */
     public String getWorkspaceId() {
         return this.WorkspaceId;
     }
 
     /**
-     * Set Workspace unique id
-     * @param WorkspaceId Workspace unique id
+     * Set Unique workspace id.
+     * @param WorkspaceId Unique workspace id.
      */
     public void setWorkspaceId(String WorkspaceId) {
         this.WorkspaceId = WorkspaceId;
     }
 
     /**
-     * Get Description 
-     * @return Comment Description
+     * Get Description. 
+     * @return Comment Description.
      */
     public String getComment() {
         return this.Comment;
     }
 
     /**
-     * Set Description
-     * @param Comment Description
+     * Set Description.
+     * @param Comment Description.
      */
     public void setComment(String Comment) {
         this.Comment = Comment;
     }
 
     /**
-     * Get ID of the connection 
-     * @return ConnectionId ID of the connection
+     * Get connection ID. 
+     * @return ConnectionId connection ID.
      */
     public String getConnectionId() {
         return this.ConnectionId;
     }
 
     /**
-     * Set ID of the connection
-     * @param ConnectionId ID of the connection
+     * Set connection ID.
+     * @param ConnectionId connection ID.
      */
     public void setConnectionId(String ConnectionId) {
         this.ConnectionId = ConnectionId;
     }
 
     /**
-     * Get Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default. 
-     * @return CatalogSource Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
+     * Get Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default. 
+     * @return CatalogSource Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
      */
     public String getCatalogSource() {
         return this.CatalogSource;
     }
 
     /**
-     * Set Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
-     * @param CatalogSource Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
+     * Set Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
+     * @param CatalogSource Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
      */
     public void setCatalogSource(String CatalogSource) {
         this.CatalogSource = CatalogSource;
     }
 
     /**
-     * Get Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL. 
-     * @return ConnectionCatalogName Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
+     * Get Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty. 
+     * @return ConnectionCatalogName Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
      */
     public String getConnectionCatalogName() {
         return this.ConnectionCatalogName;
     }
 
     /**
-     * Set Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
-     * @param ConnectionCatalogName Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
+     * Set Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
+     * @param ConnectionCatalogName Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
      */
     public void setConnectionCatalogName(String ConnectionCatalogName) {
         this.ConnectionCatalogName = ConnectionCatalogName;
+    }
+
+    /**
+     * Get Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId. 
+     * @return AutoCollectConfig Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
+     */
+    public CatalogAutoCollectConfig getAutoCollectConfig() {
+        return this.AutoCollectConfig;
+    }
+
+    /**
+     * Set Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
+     * @param AutoCollectConfig Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
+     */
+    public void setAutoCollectConfig(CatalogAutoCollectConfig AutoCollectConfig) {
+        this.AutoCollectConfig = AutoCollectConfig;
     }
 
     public CreateCatalogRequest() {
@@ -213,6 +236,9 @@ public class CreateCatalogRequest extends AbstractModel {
         if (source.ConnectionCatalogName != null) {
             this.ConnectionCatalogName = new String(source.ConnectionCatalogName);
         }
+        if (source.AutoCollectConfig != null) {
+            this.AutoCollectConfig = new CatalogAutoCollectConfig(source.AutoCollectConfig);
+        }
     }
 
 
@@ -227,6 +253,7 @@ public class CreateCatalogRequest extends AbstractModel {
         this.setParamSimple(map, prefix + "ConnectionId", this.ConnectionId);
         this.setParamSimple(map, prefix + "CatalogSource", this.CatalogSource);
         this.setParamSimple(map, prefix + "ConnectionCatalogName", this.ConnectionCatalogName);
+        this.setParamObj(map, prefix + "AutoCollectConfig.", this.AutoCollectConfig);
 
     }
 }

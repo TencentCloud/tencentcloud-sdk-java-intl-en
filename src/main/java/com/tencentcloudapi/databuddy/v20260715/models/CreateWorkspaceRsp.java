@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class CreateWorkspaceRsp extends AbstractModel {
 
     /**
-    * Workspace ID after successful creation
+    * ID of the created workspace.
     */
     @SerializedName("WorkspaceId")
     @Expose
     private String WorkspaceId;
 
     /**
-     * Get Workspace ID after successful creation 
-     * @return WorkspaceId Workspace ID after successful creation
+     * Get ID of the created workspace. 
+     * @return WorkspaceId ID of the created workspace.
      */
     public String getWorkspaceId() {
         return this.WorkspaceId;
     }
 
     /**
-     * Set Workspace ID after successful creation
-     * @param WorkspaceId Workspace ID after successful creation
+     * Set ID of the created workspace.
+     * @param WorkspaceId ID of the created workspace.
      */
     public void setWorkspaceId(String WorkspaceId) {
         this.WorkspaceId = WorkspaceId;

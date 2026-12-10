@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CommonFailItem extends AbstractModel {
 
     /**
-    * <p>uin or groupId</p>
+    * <p>uin or group ID.</p>
     */
     @SerializedName("Item")
     @Expose
@@ -38,16 +38,16 @@ public class CommonFailItem extends AbstractModel {
     private String FailReason;
 
     /**
-     * Get <p>uin or groupId</p> 
-     * @return Item <p>uin or groupId</p>
+     * Get <p>uin or group ID.</p> 
+     * @return Item <p>uin or group ID.</p>
      */
     public String getItem() {
         return this.Item;
     }
 
     /**
-     * Set <p>uin or groupId</p>
-     * @param Item <p>uin or groupId</p>
+     * Set <p>uin or group ID.</p>
+     * @param Item <p>uin or group ID.</p>
      */
     public void setItem(String Item) {
         this.Item = Item;

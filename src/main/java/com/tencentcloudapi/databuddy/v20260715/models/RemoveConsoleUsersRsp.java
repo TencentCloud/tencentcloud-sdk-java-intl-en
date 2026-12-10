@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class RemoveConsoleUsersRsp extends AbstractModel {
 
     /**
-    * <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
+    * <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
     */
     @SerializedName("Status")
     @Expose
     private Boolean Status;
 
     /**
-    * <p>List of successfully deleted User UINs</p>
+    * <p>List of UINs of users that are successfully deleted.</p>
     */
     @SerializedName("SuccessUins")
     @Expose
@@ -45,32 +45,32 @@ public class RemoveConsoleUsersRsp extends AbstractModel {
     private CommonFailItem [] FailItems;
 
     /**
-     * Get <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p> 
-     * @return Status <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
+     * Get <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p> 
+     * @return Status <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
      */
     public Boolean getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
-     * @param Status <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
+     * Set <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
+     * @param Status <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
      */
     public void setStatus(Boolean Status) {
         this.Status = Status;
     }
 
     /**
-     * Get <p>List of successfully deleted User UINs</p> 
-     * @return SuccessUins <p>List of successfully deleted User UINs</p>
+     * Get <p>List of UINs of users that are successfully deleted.</p> 
+     * @return SuccessUins <p>List of UINs of users that are successfully deleted.</p>
      */
     public String [] getSuccessUins() {
         return this.SuccessUins;
     }
 
     /**
-     * Set <p>List of successfully deleted User UINs</p>
-     * @param SuccessUins <p>List of successfully deleted User UINs</p>
+     * Set <p>List of UINs of users that are successfully deleted.</p>
+     * @param SuccessUins <p>List of UINs of users that are successfully deleted.</p>
      */
     public void setSuccessUins(String [] SuccessUins) {
         this.SuccessUins = SuccessUins;

@@ -9,7 +9,7 @@ public enum CdbErrorCode {
      /* The sub-account has no permissions. */
      AUTHFAILURE_SUBACCOUNTDENIED("AuthFailure.SubAccountDenied"),
      
-     /* Backend or process error. */
+     /* Backend error or process error. */
      CDBERROR("CdbError"),
      
      /* Backup error. */
@@ -60,7 +60,7 @@ public enum CdbErrorCode {
      /* An error occurred while obtaining permissions. */
      FAILEDOPERATION_GETPRIVILEGEERROR("FailedOperation.GetPrivilegeError"),
      
-     /* Query failed. */
+     /* Failed to query. */
      FAILEDOPERATION_INSTANCEQUERYERROR("FailedOperation.InstanceQueryError"),
      
      /* An error occurred due to instance task conflict. */
@@ -171,22 +171,22 @@ public enum CdbErrorCode {
      /* Internal system error. */
      INTERNALERROR_CDBCGWERROR("InternalError.CdbCgwError"),
      
-     /* System error. */
+     /* System error */
      INTERNALERROR_CDBERROR("InternalError.CdbError"),
      
      /* Failed to obtain file information. */
      INTERNALERROR_COSERROR("InternalError.CosError"),
      
-     /* Database exception */
+     /* Database error. */
      INTERNALERROR_DBERROR("InternalError.DBError"),
      
      /* Database operation failed. */
      INTERNALERROR_DBOPERATIONERROR("InternalError.DBOperationError"),
      
-     /* The database instance does not exist. */
+     /* Database instance does not exist. */
      INTERNALERROR_DBRECORDNOTEXISTERROR("InternalError.DBRecordNotExistError"),
      
-     /* Internal database error. */
+     /* Database internal error. */
      INTERNALERROR_DATABASEACCESSERROR("InternalError.DatabaseAccessError"),
      
      /* Internal system error. */
@@ -204,10 +204,10 @@ public enum CdbErrorCode {
      /* Failed to execute SQL statement */
      INTERNALERROR_EXECUTESQLERROR("InternalError.ExecuteSQLError"),
      
-     /* File transfer exception */
+     /* File transfer exception. */
      INTERNALERROR_FTPERROR("InternalError.FtpError"),
      
-     /* Exceptional HTTP request */
+     /* Http request exception. */
      INTERNALERROR_HTTPERROR("InternalError.HttpError"),
      
      /* Request failed. */
@@ -222,7 +222,7 @@ public enum CdbErrorCode {
      /* Internal service error. Please contact customer service. */
      INTERNALERROR_INTERNALASSERTERROR("InternalError.InternalAssertError"),
      
-     /* An exception occurred while executing the request. */
+     /* Request execution exception. */
      INTERNALERROR_INTERNALHTTPSERVERERROR("InternalError.InternalHttpServerError"),
      
      /* Internal service exception. Try again later. */
@@ -246,7 +246,7 @@ public enum CdbErrorCode {
      /* An error occurred in TencentDB for MySQL High-Availability Edition database service. */
      INTERNALERROR_OSSERROR("InternalError.OssError"),
      
-     /* Parameter error */
+     /* Parameter error. */
      INTERNALERROR_PARAMERROR("InternalError.ParamError"),
      
      /* Regular expression compilation error. */
@@ -288,31 +288,31 @@ public enum CdbErrorCode {
      /* Operation failed */
      INTERNALERROR_TRANSACTIONBEGINERROR("InternalError.TransactionBeginError"),
      
-     /* Unknown error */
+     /* Unknown error. */
      INTERNALERROR_UNDEFINEDERROR("InternalError.UndefinedError"),
      
-     /* Unknown error */
+     /* Unknown error. */
      INTERNALERROR_UNKNOWNERROR("InternalError.UnknownError"),
      
-     /* VPC or subnet error. */
+     /* Private network or subnet error. */
      INTERNALERROR_VPCERROR("InternalError.VpcError"),
      
      /* Parameter error. */
      INVALIDPARAMETER("InvalidParameter"),
      
-     /* This API was not found. */
+     /* The API operation is not found. */
      INVALIDPARAMETER_CONTROLLERNOTFOUNDERROR("InvalidParameter.ControllerNotFoundError"),
      
      /* There are resources in the placement group. */
      INVALIDPARAMETER_DEPLOYGROUPNOTEMPTY("InvalidParameter.DeployGroupNotEmpty"),
      
-     /* Parameter exception. */
+     /* Invalid parameter. */
      INVALIDPARAMETER_EXCEPTIONPARAM("InvalidParameter.ExceptionParam"),
      
      /* The instance is not found. */
      INVALIDPARAMETER_INSTANCENAMENOTFOUND("InvalidParameter.InstanceNameNotFound"),
      
-     /* The instance does not exist. */
+     /* Instance does not exist. */
      INVALIDPARAMETER_INSTANCENOTFOUND("InvalidParameter.InstanceNotFound"),
      
      /* The async task does not exist. */
@@ -321,7 +321,7 @@ public enum CdbErrorCode {
      /* Invalid name. */
      INVALIDPARAMETER_INVALIDNAME("InvalidParameter.InvalidName"),
      
-     /* Invalid parameter value */
+     /* Invalid parameter value. */
      INVALIDPARAMETER_INVALIDPARAMETERERROR("InvalidParameter.InvalidParameterError"),
      
      /* Failed to deserialize JSON. */
@@ -363,7 +363,7 @@ public enum CdbErrorCode {
      /* Data conversion failed. */
      INVALIDPARAMETERVALUE_DATACONVERTERROR("InvalidParameterValue.DataConvertError"),
      
-     /* Invalid parameter value */
+     /* Invalid parameter value. */
      INVALIDPARAMETERVALUE_INVALIDPARAMETERVALUEERROR("InvalidParameterValue.InvalidParameterValueError"),
      
      /* Incorrect format of the account username. */
@@ -432,10 +432,10 @@ public enum CdbErrorCode {
      /* The audit rule does not exist. */
      OPERATIONDENIED_AUDITRULENOTEXISTERROR("OperationDenied.AuditRuleNotExistError"),
      
-     /* Exceptional audit status. */
+     /* The audit status is abnormal. */
      OPERATIONDENIED_AUDITSTATUSERROR("OperationDenied.AuditStatusError"),
      
-     /* The audit tasks conflict. */
+     /* Audit task conflict. */
      OPERATIONDENIED_AUDITTASKCONFLICTERROR("OperationDenied.AuditTaskConflictError"),
      
      /* The operation is not allowed as the RO group contains an invalid read-only instance. */
@@ -465,7 +465,7 @@ public enum CdbErrorCode {
      /* Instance locks are in conflict. Please try again later. */
      OPERATIONDENIED_INSTANCELOCKERCONFLICT("OperationDenied.InstanceLockerConflict"),
      
-     /* Exceptional instance status */
+     /* The instance status is abnormal. */
      OPERATIONDENIED_INSTANCESTATUSERROR("OperationDenied.InstanceStatusError"),
      
      /* Delayed replication is not allowed because the instance is executing another task. */
@@ -486,10 +486,10 @@ public enum CdbErrorCode {
      /* The host information of the local root account cannot be modified. */
      OPERATIONDENIED_NOTSUPPORTMODIFYLOCALROOTHOSTERROR("OperationDenied.NotSupportModifyLocalRootHostError"),
      
-     /* Operation denied */
+     /* Operation denied. */
      OPERATIONDENIED_OPERATIONDENIEDERROR("OperationDenied.OperationDeniedError"),
      
-     /* There are other orders being submitted. Please try again later. */
+     /* Currently there are other orders in the order placement process. Please try again later. */
      OPERATIONDENIED_OTHERODERINPROCESS("OperationDenied.OtherOderInProcess"),
      
      /* Resource quota exceeded. */
@@ -528,13 +528,13 @@ public enum CdbErrorCode {
      /* Creating a proxy address is not supported. */
      OPERATIONDENIED_UNSUPPORTCREATEADDRESSERROR("OperationDenied.UnsupportCreateAddressError"),
      
-     /* The audit feature cannot be enabled. */
+     /* Enabling audit is not supported. */
      OPERATIONDENIED_UNSUPPORTOPENAUDITERROR("OperationDenied.UnsupportOpenAuditError"),
      
-     /* This account is not authorized to access the requested resource. */
+     /* The user has no permission for this policy. */
      OPERATIONDENIED_USERHASNOSTRATEGY("OperationDenied.UserHasNoStrategy"),
      
-     /* Incorrect password or verification failed. */
+     /* Incorrect password or validation failed. */
      OPERATIONDENIED_WRONGPASSWORD("OperationDenied.WrongPassword"),
      
      /* The backend task status is invalid. */

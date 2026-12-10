@@ -24,26 +24,49 @@ import java.util.HashMap;
 public class CreateCatalogRsp extends AbstractModel {
 
     /**
-    * id of the data directory created
+    * id of the newly created data directory.
     */
     @SerializedName("CatalogId")
     @Expose
     private String CatalogId;
 
     /**
-     * Get id of the data directory created 
-     * @return CatalogId id of the data directory created
+    * Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
+    */
+    @SerializedName("MetaCollectTaskConfigured")
+    @Expose
+    private Boolean MetaCollectTaskConfigured;
+
+    /**
+     * Get id of the newly created data directory. 
+     * @return CatalogId id of the newly created data directory.
      */
     public String getCatalogId() {
         return this.CatalogId;
     }
 
     /**
-     * Set id of the data directory created
-     * @param CatalogId id of the data directory created
+     * Set id of the newly created data directory.
+     * @param CatalogId id of the newly created data directory.
      */
     public void setCatalogId(String CatalogId) {
         this.CatalogId = CatalogId;
+    }
+
+    /**
+     * Get Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field. 
+     * @return MetaCollectTaskConfigured Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
+     */
+    public Boolean getMetaCollectTaskConfigured() {
+        return this.MetaCollectTaskConfigured;
+    }
+
+    /**
+     * Set Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
+     * @param MetaCollectTaskConfigured Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
+     */
+    public void setMetaCollectTaskConfigured(Boolean MetaCollectTaskConfigured) {
+        this.MetaCollectTaskConfigured = MetaCollectTaskConfigured;
     }
 
     public CreateCatalogRsp() {
@@ -57,6 +80,9 @@ public class CreateCatalogRsp extends AbstractModel {
         if (source.CatalogId != null) {
             this.CatalogId = new String(source.CatalogId);
         }
+        if (source.MetaCollectTaskConfigured != null) {
+            this.MetaCollectTaskConfigured = new Boolean(source.MetaCollectTaskConfigured);
+        }
     }
 
 
@@ -65,6 +91,7 @@ public class CreateCatalogRsp extends AbstractModel {
      */
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "CatalogId", this.CatalogId);
+        this.setParamSimple(map, prefix + "MetaCollectTaskConfigured", this.MetaCollectTaskConfigured);
 
     }
 }

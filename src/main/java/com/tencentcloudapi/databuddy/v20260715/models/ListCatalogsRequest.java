@@ -24,164 +24,187 @@ import java.util.HashMap;
 public class ListCatalogsRequest extends AbstractModel {
 
     /**
-    * <p>Workspace unique id</p>
+    * <p>Unique workspace id.</p>
     */
     @SerializedName("WorkspaceId")
     @Expose
     private String WorkspaceId;
 
     /**
-    * <p>Maximum number of result entries</p>
+    * <p>Maximum number of results.</p>
     */
     @SerializedName("MaxResults")
     @Expose
     private Long MaxResults;
 
     /**
-    * <p>Pagination token</p>
+    * <p>Pagination token.</p>
     */
     @SerializedName("PageToken")
     @Expose
     private String PageToken;
 
     /**
-    * <p>catalog type. Valid values: TABLE, MODEL, VOLUME</p>
+    * <p>catalog type. Valid values: TABLE, MODEL, and VOLUME.</p>
     */
     @SerializedName("Types")
     @Expose
     private String [] Types;
 
     /**
-    * <p>Whether to return only those in the current workspace that are authorized. If false, it additionally returns the catalogs that the current user has permission to manage.</p>
+    * <p>Indicates whether to return only the catalogs that the current workspace has permission to access. If false, catalogs that the current user has permission to manage are also returned.</p>
     */
     @SerializedName("CurrentWorkspaceOnly")
     @Expose
     private Boolean CurrentWorkspaceOnly;
 
     /**
-    * <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+    * <p>Data retrieval option. Optional. Controls whether to return permission information and filter by permission.</p>
     */
     @SerializedName("FetchOption")
     @Expose
     private FetchOption FetchOption;
 
     /**
-    * Data catalog source filter criteria (additional field in Fusion Edition). For values, see CatalogSourceEnum. Empty array or not passed: only tclake is queried. ["METALAKE"]: only tclake is queried. ["CONNECTION"]: only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: merged and returned.
+    * Data catalog source filter (new field in the integrated edition). For valid values, see CatalogSourceEnum. Empty array or not specified: Only tclake is queried. ["METALAKE"]: Only tclake is queried. ["CONNECTION"]: Only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: Results are merged and returned.
     */
     @SerializedName("CatalogSources")
     @Expose
     private String [] CatalogSources;
 
     /**
-     * Get <p>Workspace unique id</p> 
-     * @return WorkspaceId <p>Workspace unique id</p>
+    * Data source connection ID. Optional. If specified, only catalogs/databases under this data source are returned. If not specified, no filtering is performed and all data is returned.
+    */
+    @SerializedName("ConnectionId")
+    @Expose
+    private String ConnectionId;
+
+    /**
+     * Get <p>Unique workspace id.</p> 
+     * @return WorkspaceId <p>Unique workspace id.</p>
      */
     public String getWorkspaceId() {
         return this.WorkspaceId;
     }
 
     /**
-     * Set <p>Workspace unique id</p>
-     * @param WorkspaceId <p>Workspace unique id</p>
+     * Set <p>Unique workspace id.</p>
+     * @param WorkspaceId <p>Unique workspace id.</p>
      */
     public void setWorkspaceId(String WorkspaceId) {
         this.WorkspaceId = WorkspaceId;
     }
 
     /**
-     * Get <p>Maximum number of result entries</p> 
-     * @return MaxResults <p>Maximum number of result entries</p>
+     * Get <p>Maximum number of results.</p> 
+     * @return MaxResults <p>Maximum number of results.</p>
      */
     public Long getMaxResults() {
         return this.MaxResults;
     }
 
     /**
-     * Set <p>Maximum number of result entries</p>
-     * @param MaxResults <p>Maximum number of result entries</p>
+     * Set <p>Maximum number of results.</p>
+     * @param MaxResults <p>Maximum number of results.</p>
      */
     public void setMaxResults(Long MaxResults) {
         this.MaxResults = MaxResults;
     }
 
     /**
-     * Get <p>Pagination token</p> 
-     * @return PageToken <p>Pagination token</p>
+     * Get <p>Pagination token.</p> 
+     * @return PageToken <p>Pagination token.</p>
      */
     public String getPageToken() {
         return this.PageToken;
     }
 
     /**
-     * Set <p>Pagination token</p>
-     * @param PageToken <p>Pagination token</p>
+     * Set <p>Pagination token.</p>
+     * @param PageToken <p>Pagination token.</p>
      */
     public void setPageToken(String PageToken) {
         this.PageToken = PageToken;
     }
 
     /**
-     * Get <p>catalog type. Valid values: TABLE, MODEL, VOLUME</p> 
-     * @return Types <p>catalog type. Valid values: TABLE, MODEL, VOLUME</p>
+     * Get <p>catalog type. Valid values: TABLE, MODEL, and VOLUME.</p> 
+     * @return Types <p>catalog type. Valid values: TABLE, MODEL, and VOLUME.</p>
      */
     public String [] getTypes() {
         return this.Types;
     }
 
     /**
-     * Set <p>catalog type. Valid values: TABLE, MODEL, VOLUME</p>
-     * @param Types <p>catalog type. Valid values: TABLE, MODEL, VOLUME</p>
+     * Set <p>catalog type. Valid values: TABLE, MODEL, and VOLUME.</p>
+     * @param Types <p>catalog type. Valid values: TABLE, MODEL, and VOLUME.</p>
      */
     public void setTypes(String [] Types) {
         this.Types = Types;
     }
 
     /**
-     * Get <p>Whether to return only those in the current workspace that are authorized. If false, it additionally returns the catalogs that the current user has permission to manage.</p> 
-     * @return CurrentWorkspaceOnly <p>Whether to return only those in the current workspace that are authorized. If false, it additionally returns the catalogs that the current user has permission to manage.</p>
+     * Get <p>Indicates whether to return only the catalogs that the current workspace has permission to access. If false, catalogs that the current user has permission to manage are also returned.</p> 
+     * @return CurrentWorkspaceOnly <p>Indicates whether to return only the catalogs that the current workspace has permission to access. If false, catalogs that the current user has permission to manage are also returned.</p>
      */
     public Boolean getCurrentWorkspaceOnly() {
         return this.CurrentWorkspaceOnly;
     }
 
     /**
-     * Set <p>Whether to return only those in the current workspace that are authorized. If false, it additionally returns the catalogs that the current user has permission to manage.</p>
-     * @param CurrentWorkspaceOnly <p>Whether to return only those in the current workspace that are authorized. If false, it additionally returns the catalogs that the current user has permission to manage.</p>
+     * Set <p>Indicates whether to return only the catalogs that the current workspace has permission to access. If false, catalogs that the current user has permission to manage are also returned.</p>
+     * @param CurrentWorkspaceOnly <p>Indicates whether to return only the catalogs that the current workspace has permission to access. If false, catalogs that the current user has permission to manage are also returned.</p>
      */
     public void setCurrentWorkspaceOnly(Boolean CurrentWorkspaceOnly) {
         this.CurrentWorkspaceOnly = CurrentWorkspaceOnly;
     }
 
     /**
-     * Get <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p> 
-     * @return FetchOption <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+     * Get <p>Data retrieval option. Optional. Controls whether to return permission information and filter by permission.</p> 
+     * @return FetchOption <p>Data retrieval option. Optional. Controls whether to return permission information and filter by permission.</p>
      */
     public FetchOption getFetchOption() {
         return this.FetchOption;
     }
 
     /**
-     * Set <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
-     * @param FetchOption <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+     * Set <p>Data retrieval option. Optional. Controls whether to return permission information and filter by permission.</p>
+     * @param FetchOption <p>Data retrieval option. Optional. Controls whether to return permission information and filter by permission.</p>
      */
     public void setFetchOption(FetchOption FetchOption) {
         this.FetchOption = FetchOption;
     }
 
     /**
-     * Get Data catalog source filter criteria (additional field in Fusion Edition). For values, see CatalogSourceEnum. Empty array or not passed: only tclake is queried. ["METALAKE"]: only tclake is queried. ["CONNECTION"]: only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: merged and returned. 
-     * @return CatalogSources Data catalog source filter criteria (additional field in Fusion Edition). For values, see CatalogSourceEnum. Empty array or not passed: only tclake is queried. ["METALAKE"]: only tclake is queried. ["CONNECTION"]: only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: merged and returned.
+     * Get Data catalog source filter (new field in the integrated edition). For valid values, see CatalogSourceEnum. Empty array or not specified: Only tclake is queried. ["METALAKE"]: Only tclake is queried. ["CONNECTION"]: Only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: Results are merged and returned. 
+     * @return CatalogSources Data catalog source filter (new field in the integrated edition). For valid values, see CatalogSourceEnum. Empty array or not specified: Only tclake is queried. ["METALAKE"]: Only tclake is queried. ["CONNECTION"]: Only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: Results are merged and returned.
      */
     public String [] getCatalogSources() {
         return this.CatalogSources;
     }
 
     /**
-     * Set Data catalog source filter criteria (additional field in Fusion Edition). For values, see CatalogSourceEnum. Empty array or not passed: only tclake is queried. ["METALAKE"]: only tclake is queried. ["CONNECTION"]: only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: merged and returned.
-     * @param CatalogSources Data catalog source filter criteria (additional field in Fusion Edition). For values, see CatalogSourceEnum. Empty array or not passed: only tclake is queried. ["METALAKE"]: only tclake is queried. ["CONNECTION"]: only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: merged and returned.
+     * Set Data catalog source filter (new field in the integrated edition). For valid values, see CatalogSourceEnum. Empty array or not specified: Only tclake is queried. ["METALAKE"]: Only tclake is queried. ["CONNECTION"]: Only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: Results are merged and returned.
+     * @param CatalogSources Data catalog source filter (new field in the integrated edition). For valid values, see CatalogSourceEnum. Empty array or not specified: Only tclake is queried. ["METALAKE"]: Only tclake is queried. ["CONNECTION"]: Only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: Results are merged and returned.
      */
     public void setCatalogSources(String [] CatalogSources) {
         this.CatalogSources = CatalogSources;
+    }
+
+    /**
+     * Get Data source connection ID. Optional. If specified, only catalogs/databases under this data source are returned. If not specified, no filtering is performed and all data is returned. 
+     * @return ConnectionId Data source connection ID. Optional. If specified, only catalogs/databases under this data source are returned. If not specified, no filtering is performed and all data is returned.
+     */
+    public String getConnectionId() {
+        return this.ConnectionId;
+    }
+
+    /**
+     * Set Data source connection ID. Optional. If specified, only catalogs/databases under this data source are returned. If not specified, no filtering is performed and all data is returned.
+     * @param ConnectionId Data source connection ID. Optional. If specified, only catalogs/databases under this data source are returned. If not specified, no filtering is performed and all data is returned.
+     */
+    public void setConnectionId(String ConnectionId) {
+        this.ConnectionId = ConnectionId;
     }
 
     public ListCatalogsRequest() {
@@ -219,6 +242,9 @@ public class ListCatalogsRequest extends AbstractModel {
                 this.CatalogSources[i] = new String(source.CatalogSources[i]);
             }
         }
+        if (source.ConnectionId != null) {
+            this.ConnectionId = new String(source.ConnectionId);
+        }
     }
 
 
@@ -233,6 +259,7 @@ public class ListCatalogsRequest extends AbstractModel {
         this.setParamSimple(map, prefix + "CurrentWorkspaceOnly", this.CurrentWorkspaceOnly);
         this.setParamObj(map, prefix + "FetchOption.", this.FetchOption);
         this.setParamArraySimple(map, prefix + "CatalogSources.", this.CatalogSources);
+        this.setParamSimple(map, prefix + "ConnectionId", this.ConnectionId);
 
     }
 }

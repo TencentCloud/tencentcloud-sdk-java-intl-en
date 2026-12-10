@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class RemoveConsoleUsersRequest extends AbstractModel {
 
     /**
-    * <p>Required. List of user UINs to be removed, up to 10 at a time</p>
+    * <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
     */
     @SerializedName("UserUins")
     @Expose
     private String [] UserUins;
 
     /**
-     * Get <p>Required. List of user UINs to be removed, up to 10 at a time</p> 
-     * @return UserUins <p>Required. List of user UINs to be removed, up to 10 at a time</p>
+     * Get <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p> 
+     * @return UserUins <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
      */
     public String [] getUserUins() {
         return this.UserUins;
     }
 
     /**
-     * Set <p>Required. List of user UINs to be removed, up to 10 at a time</p>
-     * @param UserUins <p>Required. List of user UINs to be removed, up to 10 at a time</p>
+     * Set <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
+     * @param UserUins <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
      */
     public void setUserUins(String [] UserUins) {
         this.UserUins = UserUins;

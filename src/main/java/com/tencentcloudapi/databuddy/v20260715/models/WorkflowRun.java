@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class WorkflowRun extends AbstractModel {
 
     /**
-    * <p>Root account ID</p>
+    * <p>Main account ID</p>
     */
     @SerializedName("AppId")
     @Expose
@@ -45,7 +45,7 @@ public class WorkflowRun extends AbstractModel {
     private String WorkflowId;
 
     /**
-    * <p>Workflow running ID</p>
+    * <p>Workflow run ID</p>
     */
     @SerializedName("WorkflowRunId")
     @Expose
@@ -59,126 +59,126 @@ public class WorkflowRun extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
+    * <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
     */
     @SerializedName("TriggerType")
     @Expose
     private String TriggerType;
 
     /**
-    * <p>Start time in milliseconds.</p>
+    * <p>Run start time, in milliseconds timestamp.</p>
     */
     @SerializedName("RunStartTime")
     @Expose
     private String RunStartTime;
 
     /**
-    * <p>Start time of the pending state, unit: timestamp in milliseconds</p>
+    * <p>Start time of the pending state, in milliseconds timestamp.</p>
     */
     @SerializedName("PendingStartTime")
     @Expose
     private String PendingStartTime;
 
     /**
-    * <p>queue status start time, unit: timestamp in milliseconds</p>
+    * <p>Start time of the queue state, in milliseconds timestamp.</p>
     */
     @SerializedName("QueueStartTime")
     @Expose
     private String QueueStartTime;
 
     /**
-    * <p>Running end time, unit: timestamp in milliseconds</p>
+    * <p>Run end time, in milliseconds timestamp.</p>
     */
     @SerializedName("RunEndTime")
     @Expose
     private String RunEndTime;
 
     /**
-    * <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
+    * <p>Time when the run enters the final state, in milliseconds timestamp.</p>
     */
     @SerializedName("EndTime")
     @Expose
     private String EndTime;
 
     /**
-    * <p>Running time, unit: seconds</p>
+    * <p>Run duration, in seconds.</p>
     */
     @SerializedName("RunCostTime")
     @Expose
     private String RunCostTime;
 
     /**
-    * <p>Concurrency queue time, in seconds</p>
+    * <p>Time spent in concurrent queue, in seconds.</p>
     */
     @SerializedName("QueueCostTime")
     @Expose
     private String QueueCostTime;
 
     /**
-    * <p>Time spent waiting for resources, in seconds</p>
+    * <p>Time spent waiting for resources, in seconds.</p>
     */
     @SerializedName("PendingCostTime")
     @Expose
     private String PendingCostTime;
 
     /**
-    * <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+    * <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
     */
     @SerializedName("RunState")
     @Expose
     private String RunState;
 
     /**
-    * <p>Computational resource (resource group ID set of the task)</p>
+    * <p>Compute resources (set of resource group IDs for the task).</p>
     */
     @SerializedName("ResourceGroupIds")
     @Expose
     private String [] ResourceGroupIds;
 
     /**
-    * <p>Running user UIN</p>
+    * <p>UIN of the user who runs the task.</p>
     */
     @SerializedName("RunUserUin")
     @Expose
     private String RunUserUin;
 
     /**
-    * <p>Username for operation</p>
+    * <p>Name of the user who runs the task.</p>
     */
     @SerializedName("RunUserName")
     @Expose
     private String RunUserName;
 
     /**
-    * <p>Error code</p>
+    * <p>Error code.</p>
     */
     @SerializedName("ErrorCodeString")
     @Expose
     private String ErrorCodeString;
 
     /**
-    * <p>Running parameter</p>
+    * <p>Run parameters.</p>
     */
     @SerializedName("WorkflowParams")
     @Expose
     private String WorkflowParams;
 
     /**
-    * <p>Workflow version ID</p>
+    * <p>Workflow version ID.</p>
     */
     @SerializedName("WorkflowVersionId")
     @Expose
     private String WorkflowVersionId;
 
     /**
-    * <p>Whether rerunning is supported for the current workflow</p>
+    * <p>Indicates whether the current workflow supports rerun.</p>
     */
     @SerializedName("SupportRerun")
     @Expose
     private Boolean SupportRerun;
 
     /**
-    * <p>Workflow run creation time. Unit: millisecond timestamp</p>
+    * <p>Creation time of the workflow run, in milliseconds timestamp.</p>
     */
     @SerializedName("CreateTime")
     @Expose
@@ -192,14 +192,14 @@ public class WorkflowRun extends AbstractModel {
     private Long RerunTimes;
 
     /**
-    * <p>Task scope in operation, Task ID list</p>
+    * <p>Task scope of the run, which is a list of task IDs.</p>
     */
     @SerializedName("SelectedTaskIds")
     @Expose
     private String [] SelectedTaskIds;
 
     /**
-    * <p>Resource group information list.</p>
+    * <p>List of resource group information.</p>
     */
     @SerializedName("ResourceGroupInfoList")
     @Expose
@@ -213,58 +213,65 @@ public class WorkflowRun extends AbstractModel {
     private LabelBrief [] LabelList;
 
     /**
-    * <p>Parent workflow running ID [unique to nested workflow triggers]</p>
+    * <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
     */
     @SerializedName("ParentWorkflowRunId")
     @Expose
     private String ParentWorkflowRunId;
 
     /**
-    * <p>Parent workflow task running ID [unique to nested workflow triggers]</p>
+    * <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
     */
     @SerializedName("ParentWorkflowTaskRunId")
     @Expose
     private String ParentWorkflowTaskRunId;
 
     /**
-    * <p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
+    * <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
     */
     @SerializedName("ParentWorkflowTaskRunName")
     @Expose
     private String ParentWorkflowTaskRunName;
 
     /**
-    * <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+    * <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
     */
     @SerializedName("Permission")
     @Expose
     private String Permission;
 
     /**
-    * <p>Parameters filled in by the user during advanced execution of the workflow</p>
+    * <p>Parameters entered by the user during advanced workflow runtime.</p>
     */
     @SerializedName("AdvancedParameters")
     @Expose
     private AdvancedParameter [] AdvancedParameters;
 
     /**
-    * <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
+    * <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
     */
     @SerializedName("ScheduledTime")
     @Expose
     private String ScheduledTime;
 
     /**
-     * Get <p>Root account ID</p> 
-     * @return AppId <p>Root account ID</p>
+    * <p>Configuration of the file arrival method for workflow scheduling.</p>
+    */
+    @SerializedName("FileArrivalConfig")
+    @Expose
+    private FileArrivalConfig FileArrivalConfig;
+
+    /**
+     * Get <p>Main account ID</p> 
+     * @return AppId <p>Main account ID</p>
      */
     public String getAppId() {
         return this.AppId;
     }
 
     /**
-     * Set <p>Root account ID</p>
-     * @param AppId <p>Root account ID</p>
+     * Set <p>Main account ID</p>
+     * @param AppId <p>Main account ID</p>
      */
     public void setAppId(String AppId) {
         this.AppId = AppId;
@@ -303,16 +310,16 @@ public class WorkflowRun extends AbstractModel {
     }
 
     /**
-     * Get <p>Workflow running ID</p> 
-     * @return WorkflowRunId <p>Workflow running ID</p>
+     * Get <p>Workflow run ID</p> 
+     * @return WorkflowRunId <p>Workflow run ID</p>
      */
     public String getWorkflowRunId() {
         return this.WorkflowRunId;
     }
 
     /**
-     * Set <p>Workflow running ID</p>
-     * @param WorkflowRunId <p>Workflow running ID</p>
+     * Set <p>Workflow run ID</p>
+     * @param WorkflowRunId <p>Workflow run ID</p>
      */
     public void setWorkflowRunId(String WorkflowRunId) {
         this.WorkflowRunId = WorkflowRunId;
@@ -335,288 +342,288 @@ public class WorkflowRun extends AbstractModel {
     }
 
     /**
-     * Get <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p> 
-     * @return TriggerType <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
+     * Get <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p> 
+     * @return TriggerType <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
      */
     public String getTriggerType() {
         return this.TriggerType;
     }
 
     /**
-     * Set <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
-     * @param TriggerType <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
+     * Set <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
+     * @param TriggerType <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
      */
     public void setTriggerType(String TriggerType) {
         this.TriggerType = TriggerType;
     }
 
     /**
-     * Get <p>Start time in milliseconds.</p> 
-     * @return RunStartTime <p>Start time in milliseconds.</p>
+     * Get <p>Run start time, in milliseconds timestamp.</p> 
+     * @return RunStartTime <p>Run start time, in milliseconds timestamp.</p>
      */
     public String getRunStartTime() {
         return this.RunStartTime;
     }
 
     /**
-     * Set <p>Start time in milliseconds.</p>
-     * @param RunStartTime <p>Start time in milliseconds.</p>
+     * Set <p>Run start time, in milliseconds timestamp.</p>
+     * @param RunStartTime <p>Run start time, in milliseconds timestamp.</p>
      */
     public void setRunStartTime(String RunStartTime) {
         this.RunStartTime = RunStartTime;
     }
 
     /**
-     * Get <p>Start time of the pending state, unit: timestamp in milliseconds</p> 
-     * @return PendingStartTime <p>Start time of the pending state, unit: timestamp in milliseconds</p>
+     * Get <p>Start time of the pending state, in milliseconds timestamp.</p> 
+     * @return PendingStartTime <p>Start time of the pending state, in milliseconds timestamp.</p>
      */
     public String getPendingStartTime() {
         return this.PendingStartTime;
     }
 
     /**
-     * Set <p>Start time of the pending state, unit: timestamp in milliseconds</p>
-     * @param PendingStartTime <p>Start time of the pending state, unit: timestamp in milliseconds</p>
+     * Set <p>Start time of the pending state, in milliseconds timestamp.</p>
+     * @param PendingStartTime <p>Start time of the pending state, in milliseconds timestamp.</p>
      */
     public void setPendingStartTime(String PendingStartTime) {
         this.PendingStartTime = PendingStartTime;
     }
 
     /**
-     * Get <p>queue status start time, unit: timestamp in milliseconds</p> 
-     * @return QueueStartTime <p>queue status start time, unit: timestamp in milliseconds</p>
+     * Get <p>Start time of the queue state, in milliseconds timestamp.</p> 
+     * @return QueueStartTime <p>Start time of the queue state, in milliseconds timestamp.</p>
      */
     public String getQueueStartTime() {
         return this.QueueStartTime;
     }
 
     /**
-     * Set <p>queue status start time, unit: timestamp in milliseconds</p>
-     * @param QueueStartTime <p>queue status start time, unit: timestamp in milliseconds</p>
+     * Set <p>Start time of the queue state, in milliseconds timestamp.</p>
+     * @param QueueStartTime <p>Start time of the queue state, in milliseconds timestamp.</p>
      */
     public void setQueueStartTime(String QueueStartTime) {
         this.QueueStartTime = QueueStartTime;
     }
 
     /**
-     * Get <p>Running end time, unit: timestamp in milliseconds</p> 
-     * @return RunEndTime <p>Running end time, unit: timestamp in milliseconds</p>
+     * Get <p>Run end time, in milliseconds timestamp.</p> 
+     * @return RunEndTime <p>Run end time, in milliseconds timestamp.</p>
      */
     public String getRunEndTime() {
         return this.RunEndTime;
     }
 
     /**
-     * Set <p>Running end time, unit: timestamp in milliseconds</p>
-     * @param RunEndTime <p>Running end time, unit: timestamp in milliseconds</p>
+     * Set <p>Run end time, in milliseconds timestamp.</p>
+     * @param RunEndTime <p>Run end time, in milliseconds timestamp.</p>
      */
     public void setRunEndTime(String RunEndTime) {
         this.RunEndTime = RunEndTime;
     }
 
     /**
-     * Get <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p> 
-     * @return EndTime <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
+     * Get <p>Time when the run enters the final state, in milliseconds timestamp.</p> 
+     * @return EndTime <p>Time when the run enters the final state, in milliseconds timestamp.</p>
      */
     public String getEndTime() {
         return this.EndTime;
     }
 
     /**
-     * Set <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
-     * @param EndTime <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
+     * Set <p>Time when the run enters the final state, in milliseconds timestamp.</p>
+     * @param EndTime <p>Time when the run enters the final state, in milliseconds timestamp.</p>
      */
     public void setEndTime(String EndTime) {
         this.EndTime = EndTime;
     }
 
     /**
-     * Get <p>Running time, unit: seconds</p> 
-     * @return RunCostTime <p>Running time, unit: seconds</p>
+     * Get <p>Run duration, in seconds.</p> 
+     * @return RunCostTime <p>Run duration, in seconds.</p>
      */
     public String getRunCostTime() {
         return this.RunCostTime;
     }
 
     /**
-     * Set <p>Running time, unit: seconds</p>
-     * @param RunCostTime <p>Running time, unit: seconds</p>
+     * Set <p>Run duration, in seconds.</p>
+     * @param RunCostTime <p>Run duration, in seconds.</p>
      */
     public void setRunCostTime(String RunCostTime) {
         this.RunCostTime = RunCostTime;
     }
 
     /**
-     * Get <p>Concurrency queue time, in seconds</p> 
-     * @return QueueCostTime <p>Concurrency queue time, in seconds</p>
+     * Get <p>Time spent in concurrent queue, in seconds.</p> 
+     * @return QueueCostTime <p>Time spent in concurrent queue, in seconds.</p>
      */
     public String getQueueCostTime() {
         return this.QueueCostTime;
     }
 
     /**
-     * Set <p>Concurrency queue time, in seconds</p>
-     * @param QueueCostTime <p>Concurrency queue time, in seconds</p>
+     * Set <p>Time spent in concurrent queue, in seconds.</p>
+     * @param QueueCostTime <p>Time spent in concurrent queue, in seconds.</p>
      */
     public void setQueueCostTime(String QueueCostTime) {
         this.QueueCostTime = QueueCostTime;
     }
 
     /**
-     * Get <p>Time spent waiting for resources, in seconds</p> 
-     * @return PendingCostTime <p>Time spent waiting for resources, in seconds</p>
+     * Get <p>Time spent waiting for resources, in seconds.</p> 
+     * @return PendingCostTime <p>Time spent waiting for resources, in seconds.</p>
      */
     public String getPendingCostTime() {
         return this.PendingCostTime;
     }
 
     /**
-     * Set <p>Time spent waiting for resources, in seconds</p>
-     * @param PendingCostTime <p>Time spent waiting for resources, in seconds</p>
+     * Set <p>Time spent waiting for resources, in seconds.</p>
+     * @param PendingCostTime <p>Time spent waiting for resources, in seconds.</p>
      */
     public void setPendingCostTime(String PendingCostTime) {
         this.PendingCostTime = PendingCostTime;
     }
 
     /**
-     * Get <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p> 
-     * @return RunState <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+     * Get <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p> 
+     * @return RunState <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
      */
     public String getRunState() {
         return this.RunState;
     }
 
     /**
-     * Set <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
-     * @param RunState <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+     * Set <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
+     * @param RunState <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
      */
     public void setRunState(String RunState) {
         this.RunState = RunState;
     }
 
     /**
-     * Get <p>Computational resource (resource group ID set of the task)</p> 
-     * @return ResourceGroupIds <p>Computational resource (resource group ID set of the task)</p>
+     * Get <p>Compute resources (set of resource group IDs for the task).</p> 
+     * @return ResourceGroupIds <p>Compute resources (set of resource group IDs for the task).</p>
      */
     public String [] getResourceGroupIds() {
         return this.ResourceGroupIds;
     }
 
     /**
-     * Set <p>Computational resource (resource group ID set of the task)</p>
-     * @param ResourceGroupIds <p>Computational resource (resource group ID set of the task)</p>
+     * Set <p>Compute resources (set of resource group IDs for the task).</p>
+     * @param ResourceGroupIds <p>Compute resources (set of resource group IDs for the task).</p>
      */
     public void setResourceGroupIds(String [] ResourceGroupIds) {
         this.ResourceGroupIds = ResourceGroupIds;
     }
 
     /**
-     * Get <p>Running user UIN</p> 
-     * @return RunUserUin <p>Running user UIN</p>
+     * Get <p>UIN of the user who runs the task.</p> 
+     * @return RunUserUin <p>UIN of the user who runs the task.</p>
      */
     public String getRunUserUin() {
         return this.RunUserUin;
     }
 
     /**
-     * Set <p>Running user UIN</p>
-     * @param RunUserUin <p>Running user UIN</p>
+     * Set <p>UIN of the user who runs the task.</p>
+     * @param RunUserUin <p>UIN of the user who runs the task.</p>
      */
     public void setRunUserUin(String RunUserUin) {
         this.RunUserUin = RunUserUin;
     }
 
     /**
-     * Get <p>Username for operation</p> 
-     * @return RunUserName <p>Username for operation</p>
+     * Get <p>Name of the user who runs the task.</p> 
+     * @return RunUserName <p>Name of the user who runs the task.</p>
      */
     public String getRunUserName() {
         return this.RunUserName;
     }
 
     /**
-     * Set <p>Username for operation</p>
-     * @param RunUserName <p>Username for operation</p>
+     * Set <p>Name of the user who runs the task.</p>
+     * @param RunUserName <p>Name of the user who runs the task.</p>
      */
     public void setRunUserName(String RunUserName) {
         this.RunUserName = RunUserName;
     }
 
     /**
-     * Get <p>Error code</p> 
-     * @return ErrorCodeString <p>Error code</p>
+     * Get <p>Error code.</p> 
+     * @return ErrorCodeString <p>Error code.</p>
      */
     public String getErrorCodeString() {
         return this.ErrorCodeString;
     }
 
     /**
-     * Set <p>Error code</p>
-     * @param ErrorCodeString <p>Error code</p>
+     * Set <p>Error code.</p>
+     * @param ErrorCodeString <p>Error code.</p>
      */
     public void setErrorCodeString(String ErrorCodeString) {
         this.ErrorCodeString = ErrorCodeString;
     }
 
     /**
-     * Get <p>Running parameter</p> 
-     * @return WorkflowParams <p>Running parameter</p>
+     * Get <p>Run parameters.</p> 
+     * @return WorkflowParams <p>Run parameters.</p>
      */
     public String getWorkflowParams() {
         return this.WorkflowParams;
     }
 
     /**
-     * Set <p>Running parameter</p>
-     * @param WorkflowParams <p>Running parameter</p>
+     * Set <p>Run parameters.</p>
+     * @param WorkflowParams <p>Run parameters.</p>
      */
     public void setWorkflowParams(String WorkflowParams) {
         this.WorkflowParams = WorkflowParams;
     }
 
     /**
-     * Get <p>Workflow version ID</p> 
-     * @return WorkflowVersionId <p>Workflow version ID</p>
+     * Get <p>Workflow version ID.</p> 
+     * @return WorkflowVersionId <p>Workflow version ID.</p>
      */
     public String getWorkflowVersionId() {
         return this.WorkflowVersionId;
     }
 
     /**
-     * Set <p>Workflow version ID</p>
-     * @param WorkflowVersionId <p>Workflow version ID</p>
+     * Set <p>Workflow version ID.</p>
+     * @param WorkflowVersionId <p>Workflow version ID.</p>
      */
     public void setWorkflowVersionId(String WorkflowVersionId) {
         this.WorkflowVersionId = WorkflowVersionId;
     }
 
     /**
-     * Get <p>Whether rerunning is supported for the current workflow</p> 
-     * @return SupportRerun <p>Whether rerunning is supported for the current workflow</p>
+     * Get <p>Indicates whether the current workflow supports rerun.</p> 
+     * @return SupportRerun <p>Indicates whether the current workflow supports rerun.</p>
      */
     public Boolean getSupportRerun() {
         return this.SupportRerun;
     }
 
     /**
-     * Set <p>Whether rerunning is supported for the current workflow</p>
-     * @param SupportRerun <p>Whether rerunning is supported for the current workflow</p>
+     * Set <p>Indicates whether the current workflow supports rerun.</p>
+     * @param SupportRerun <p>Indicates whether the current workflow supports rerun.</p>
      */
     public void setSupportRerun(Boolean SupportRerun) {
         this.SupportRerun = SupportRerun;
     }
 
     /**
-     * Get <p>Workflow run creation time. Unit: millisecond timestamp</p> 
-     * @return CreateTime <p>Workflow run creation time. Unit: millisecond timestamp</p>
+     * Get <p>Creation time of the workflow run, in milliseconds timestamp.</p> 
+     * @return CreateTime <p>Creation time of the workflow run, in milliseconds timestamp.</p>
      */
     public String getCreateTime() {
         return this.CreateTime;
     }
 
     /**
-     * Set <p>Workflow run creation time. Unit: millisecond timestamp</p>
-     * @param CreateTime <p>Workflow run creation time. Unit: millisecond timestamp</p>
+     * Set <p>Creation time of the workflow run, in milliseconds timestamp.</p>
+     * @param CreateTime <p>Creation time of the workflow run, in milliseconds timestamp.</p>
      */
     public void setCreateTime(String CreateTime) {
         this.CreateTime = CreateTime;
@@ -639,32 +646,32 @@ public class WorkflowRun extends AbstractModel {
     }
 
     /**
-     * Get <p>Task scope in operation, Task ID list</p> 
-     * @return SelectedTaskIds <p>Task scope in operation, Task ID list</p>
+     * Get <p>Task scope of the run, which is a list of task IDs.</p> 
+     * @return SelectedTaskIds <p>Task scope of the run, which is a list of task IDs.</p>
      */
     public String [] getSelectedTaskIds() {
         return this.SelectedTaskIds;
     }
 
     /**
-     * Set <p>Task scope in operation, Task ID list</p>
-     * @param SelectedTaskIds <p>Task scope in operation, Task ID list</p>
+     * Set <p>Task scope of the run, which is a list of task IDs.</p>
+     * @param SelectedTaskIds <p>Task scope of the run, which is a list of task IDs.</p>
      */
     public void setSelectedTaskIds(String [] SelectedTaskIds) {
         this.SelectedTaskIds = SelectedTaskIds;
     }
 
     /**
-     * Get <p>Resource group information list.</p> 
-     * @return ResourceGroupInfoList <p>Resource group information list.</p>
+     * Get <p>List of resource group information.</p> 
+     * @return ResourceGroupInfoList <p>List of resource group information.</p>
      */
     public ResourceGroupInfo [] getResourceGroupInfoList() {
         return this.ResourceGroupInfoList;
     }
 
     /**
-     * Set <p>Resource group information list.</p>
-     * @param ResourceGroupInfoList <p>Resource group information list.</p>
+     * Set <p>List of resource group information.</p>
+     * @param ResourceGroupInfoList <p>List of resource group information.</p>
      */
     public void setResourceGroupInfoList(ResourceGroupInfo [] ResourceGroupInfoList) {
         this.ResourceGroupInfoList = ResourceGroupInfoList;
@@ -687,99 +694,115 @@ public class WorkflowRun extends AbstractModel {
     }
 
     /**
-     * Get <p>Parent workflow running ID [unique to nested workflow triggers]</p> 
-     * @return ParentWorkflowRunId <p>Parent workflow running ID [unique to nested workflow triggers]</p>
+     * Get <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p> 
+     * @return ParentWorkflowRunId <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
      */
     public String getParentWorkflowRunId() {
         return this.ParentWorkflowRunId;
     }
 
     /**
-     * Set <p>Parent workflow running ID [unique to nested workflow triggers]</p>
-     * @param ParentWorkflowRunId <p>Parent workflow running ID [unique to nested workflow triggers]</p>
+     * Set <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
+     * @param ParentWorkflowRunId <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
      */
     public void setParentWorkflowRunId(String ParentWorkflowRunId) {
         this.ParentWorkflowRunId = ParentWorkflowRunId;
     }
 
     /**
-     * Get <p>Parent workflow task running ID [unique to nested workflow triggers]</p> 
-     * @return ParentWorkflowTaskRunId <p>Parent workflow task running ID [unique to nested workflow triggers]</p>
+     * Get <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p> 
+     * @return ParentWorkflowTaskRunId <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
      */
     public String getParentWorkflowTaskRunId() {
         return this.ParentWorkflowTaskRunId;
     }
 
     /**
-     * Set <p>Parent workflow task running ID [unique to nested workflow triggers]</p>
-     * @param ParentWorkflowTaskRunId <p>Parent workflow task running ID [unique to nested workflow triggers]</p>
+     * Set <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
+     * @param ParentWorkflowTaskRunId <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
      */
     public void setParentWorkflowTaskRunId(String ParentWorkflowTaskRunId) {
         this.ParentWorkflowTaskRunId = ParentWorkflowTaskRunId;
     }
 
     /**
-     * Get <p>Parent workflow task run name [exclusive to nested workflow triggers]</p> 
-     * @return ParentWorkflowTaskRunName <p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
+     * Get <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p> 
+     * @return ParentWorkflowTaskRunName <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
      */
     public String getParentWorkflowTaskRunName() {
         return this.ParentWorkflowTaskRunName;
     }
 
     /**
-     * Set <p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
-     * @param ParentWorkflowTaskRunName <p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
+     * Set <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
+     * @param ParentWorkflowTaskRunName <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
      */
     public void setParentWorkflowTaskRunName(String ParentWorkflowTaskRunName) {
         this.ParentWorkflowTaskRunName = ParentWorkflowTaskRunName;
     }
 
     /**
-     * Get <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p> 
-     * @return Permission <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+     * Get <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p> 
+     * @return Permission <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
      */
     public String getPermission() {
         return this.Permission;
     }
 
     /**
-     * Set <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
-     * @param Permission <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+     * Set <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
+     * @param Permission <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
      */
     public void setPermission(String Permission) {
         this.Permission = Permission;
     }
 
     /**
-     * Get <p>Parameters filled in by the user during advanced execution of the workflow</p> 
-     * @return AdvancedParameters <p>Parameters filled in by the user during advanced execution of the workflow</p>
+     * Get <p>Parameters entered by the user during advanced workflow runtime.</p> 
+     * @return AdvancedParameters <p>Parameters entered by the user during advanced workflow runtime.</p>
      */
     public AdvancedParameter [] getAdvancedParameters() {
         return this.AdvancedParameters;
     }
 
     /**
-     * Set <p>Parameters filled in by the user during advanced execution of the workflow</p>
-     * @param AdvancedParameters <p>Parameters filled in by the user during advanced execution of the workflow</p>
+     * Set <p>Parameters entered by the user during advanced workflow runtime.</p>
+     * @param AdvancedParameters <p>Parameters entered by the user during advanced workflow runtime.</p>
      */
     public void setAdvancedParameters(AdvancedParameter [] AdvancedParameters) {
         this.AdvancedParameters = AdvancedParameters;
     }
 
     /**
-     * Get <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p> 
-     * @return ScheduledTime <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
+     * Get <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p> 
+     * @return ScheduledTime <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
      */
     public String getScheduledTime() {
         return this.ScheduledTime;
     }
 
     /**
-     * Set <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
-     * @param ScheduledTime <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
+     * Set <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
+     * @param ScheduledTime <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
      */
     public void setScheduledTime(String ScheduledTime) {
         this.ScheduledTime = ScheduledTime;
+    }
+
+    /**
+     * Get <p>Configuration of the file arrival method for workflow scheduling.</p> 
+     * @return FileArrivalConfig <p>Configuration of the file arrival method for workflow scheduling.</p>
+     */
+    public FileArrivalConfig getFileArrivalConfig() {
+        return this.FileArrivalConfig;
+    }
+
+    /**
+     * Set <p>Configuration of the file arrival method for workflow scheduling.</p>
+     * @param FileArrivalConfig <p>Configuration of the file arrival method for workflow scheduling.</p>
+     */
+    public void setFileArrivalConfig(FileArrivalConfig FileArrivalConfig) {
+        this.FileArrivalConfig = FileArrivalConfig;
     }
 
     public WorkflowRun() {
@@ -904,6 +927,9 @@ public class WorkflowRun extends AbstractModel {
         if (source.ScheduledTime != null) {
             this.ScheduledTime = new String(source.ScheduledTime);
         }
+        if (source.FileArrivalConfig != null) {
+            this.FileArrivalConfig = new FileArrivalConfig(source.FileArrivalConfig);
+        }
     }
 
 
@@ -944,6 +970,7 @@ public class WorkflowRun extends AbstractModel {
         this.setParamSimple(map, prefix + "Permission", this.Permission);
         this.setParamArrayObj(map, prefix + "AdvancedParameters.", this.AdvancedParameters);
         this.setParamSimple(map, prefix + "ScheduledTime", this.ScheduledTime);
+        this.setParamObj(map, prefix + "FileArrivalConfig.", this.FileArrivalConfig);
 
     }
 }

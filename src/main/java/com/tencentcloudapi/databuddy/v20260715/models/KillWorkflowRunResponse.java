@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class KillWorkflowRunResponse extends AbstractModel {
 
     /**
-    * <p>Response content for terminating the workflow operation</p>
+    * <p>Response content of terminating a workflow run.</p>
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class KillWorkflowRunResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Response content for terminating the workflow operation</p> 
-     * @return Data <p>Response content for terminating the workflow operation</p>
+     * Get <p>Response content of terminating a workflow run.</p> 
+     * @return Data <p>Response content of terminating a workflow run.</p>
      */
     public AsyncActionRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set <p>Response content for terminating the workflow operation</p>
-     * @param Data <p>Response content for terminating the workflow operation</p>
+     * Set <p>Response content of terminating a workflow run.</p>
+     * @param Data <p>Response content of terminating a workflow run.</p>
      */
     public void setData(AsyncActionRsp Data) {
         this.Data = Data;

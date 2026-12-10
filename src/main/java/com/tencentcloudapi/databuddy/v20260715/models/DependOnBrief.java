@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DependOnBrief extends AbstractModel {
 
     /**
-    * Task ID, which can be obtained through the ListWorkflowTasks API.
+    * Task ID, which can be obtained through ListWorkflowTasks.
     */
     @SerializedName("TaskId")
     @Expose
@@ -38,16 +38,16 @@ public class DependOnBrief extends AbstractModel {
     private String TaskName;
 
     /**
-     * Get Task ID, which can be obtained through the ListWorkflowTasks API. 
-     * @return TaskId Task ID, which can be obtained through the ListWorkflowTasks API.
+     * Get Task ID, which can be obtained through ListWorkflowTasks. 
+     * @return TaskId Task ID, which can be obtained through ListWorkflowTasks.
      */
     public String getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set Task ID, which can be obtained through the ListWorkflowTasks API.
-     * @param TaskId Task ID, which can be obtained through the ListWorkflowTasks API.
+     * Set Task ID, which can be obtained through ListWorkflowTasks.
+     * @param TaskId Task ID, which can be obtained through ListWorkflowTasks.
      */
     public void setTaskId(String TaskId) {
         this.TaskId = TaskId;

@@ -24,120 +24,120 @@ import java.util.HashMap;
 public class TaskRetryStrategy extends AbstractModel {
 
     /**
-    * Maximum retry count. Default value: 3.
+    * Maximum number of retries. Default value: 3.
     */
     @SerializedName("MaxRetryTimes")
     @Expose
     private Long MaxRetryTimes;
 
     /**
-    * Waiting time between retries. Default value: 5
+    * Waiting time between retries. Default value: 5.
     */
     @SerializedName("RetryBetweenWaitTime")
     @Expose
     private Long RetryBetweenWaitTime;
 
     /**
-    * Time unit to wait between retries
-ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
+    * Unit of the waiting time between retries
+Milliseconds: MILLISECOND. Seconds: SECOND. Minutes (default): MINUTE. Hours: HOUR.
     */
     @SerializedName("RetryBetweenWaitTimeUnit")
     @Expose
     private String RetryBetweenWaitTimeUnit;
 
     /**
-    * Retry switch when task running fails. true by default.
+    * Retry switch when a task fails. Default value: true.
     */
     @SerializedName("TaskRunFailureRetrySwitch")
     @Expose
     private Boolean TaskRunFailureRetrySwitch;
 
     /**
-    * Retry switch for task timeout, false by default
+    * Retry switch when a task times out. Default value: false.
     */
     @SerializedName("TaskRunTimeoutRetrySwitch")
     @Expose
     private Boolean TaskRunTimeoutRetrySwitch;
 
     /**
-     * Get Maximum retry count. Default value: 3. 
-     * @return MaxRetryTimes Maximum retry count. Default value: 3.
+     * Get Maximum number of retries. Default value: 3. 
+     * @return MaxRetryTimes Maximum number of retries. Default value: 3.
      */
     public Long getMaxRetryTimes() {
         return this.MaxRetryTimes;
     }
 
     /**
-     * Set Maximum retry count. Default value: 3.
-     * @param MaxRetryTimes Maximum retry count. Default value: 3.
+     * Set Maximum number of retries. Default value: 3.
+     * @param MaxRetryTimes Maximum number of retries. Default value: 3.
      */
     public void setMaxRetryTimes(Long MaxRetryTimes) {
         this.MaxRetryTimes = MaxRetryTimes;
     }
 
     /**
-     * Get Waiting time between retries. Default value: 5 
-     * @return RetryBetweenWaitTime Waiting time between retries. Default value: 5
+     * Get Waiting time between retries. Default value: 5. 
+     * @return RetryBetweenWaitTime Waiting time between retries. Default value: 5.
      */
     public Long getRetryBetweenWaitTime() {
         return this.RetryBetweenWaitTime;
     }
 
     /**
-     * Set Waiting time between retries. Default value: 5
-     * @param RetryBetweenWaitTime Waiting time between retries. Default value: 5
+     * Set Waiting time between retries. Default value: 5.
+     * @param RetryBetweenWaitTime Waiting time between retries. Default value: 5.
      */
     public void setRetryBetweenWaitTime(Long RetryBetweenWaitTime) {
         this.RetryBetweenWaitTime = RetryBetweenWaitTime;
     }
 
     /**
-     * Get Time unit to wait between retries
-ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR 
-     * @return RetryBetweenWaitTimeUnit Time unit to wait between retries
-ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
+     * Get Unit of the waiting time between retries
+Milliseconds: MILLISECOND. Seconds: SECOND. Minutes (default): MINUTE. Hours: HOUR. 
+     * @return RetryBetweenWaitTimeUnit Unit of the waiting time between retries
+Milliseconds: MILLISECOND. Seconds: SECOND. Minutes (default): MINUTE. Hours: HOUR.
      */
     public String getRetryBetweenWaitTimeUnit() {
         return this.RetryBetweenWaitTimeUnit;
     }
 
     /**
-     * Set Time unit to wait between retries
-ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
-     * @param RetryBetweenWaitTimeUnit Time unit to wait between retries
-ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
+     * Set Unit of the waiting time between retries
+Milliseconds: MILLISECOND. Seconds: SECOND. Minutes (default): MINUTE. Hours: HOUR.
+     * @param RetryBetweenWaitTimeUnit Unit of the waiting time between retries
+Milliseconds: MILLISECOND. Seconds: SECOND. Minutes (default): MINUTE. Hours: HOUR.
      */
     public void setRetryBetweenWaitTimeUnit(String RetryBetweenWaitTimeUnit) {
         this.RetryBetweenWaitTimeUnit = RetryBetweenWaitTimeUnit;
     }
 
     /**
-     * Get Retry switch when task running fails. true by default. 
-     * @return TaskRunFailureRetrySwitch Retry switch when task running fails. true by default.
+     * Get Retry switch when a task fails. Default value: true. 
+     * @return TaskRunFailureRetrySwitch Retry switch when a task fails. Default value: true.
      */
     public Boolean getTaskRunFailureRetrySwitch() {
         return this.TaskRunFailureRetrySwitch;
     }
 
     /**
-     * Set Retry switch when task running fails. true by default.
-     * @param TaskRunFailureRetrySwitch Retry switch when task running fails. true by default.
+     * Set Retry switch when a task fails. Default value: true.
+     * @param TaskRunFailureRetrySwitch Retry switch when a task fails. Default value: true.
      */
     public void setTaskRunFailureRetrySwitch(Boolean TaskRunFailureRetrySwitch) {
         this.TaskRunFailureRetrySwitch = TaskRunFailureRetrySwitch;
     }
 
     /**
-     * Get Retry switch for task timeout, false by default 
-     * @return TaskRunTimeoutRetrySwitch Retry switch for task timeout, false by default
+     * Get Retry switch when a task times out. Default value: false. 
+     * @return TaskRunTimeoutRetrySwitch Retry switch when a task times out. Default value: false.
      */
     public Boolean getTaskRunTimeoutRetrySwitch() {
         return this.TaskRunTimeoutRetrySwitch;
     }
 
     /**
-     * Set Retry switch for task timeout, false by default
-     * @param TaskRunTimeoutRetrySwitch Retry switch for task timeout, false by default
+     * Set Retry switch when a task times out. Default value: false.
+     * @param TaskRunTimeoutRetrySwitch Retry switch when a task times out. Default value: false.
      */
     public void setTaskRunTimeoutRetrySwitch(Boolean TaskRunTimeoutRetrySwitch) {
         this.TaskRunTimeoutRetrySwitch = TaskRunTimeoutRetrySwitch;

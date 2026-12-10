@@ -24,92 +24,92 @@ import java.util.HashMap;
 public class WorkflowRunBrief extends AbstractModel {
 
     /**
-    * Workflow running ID
+    * Workflow run ID.
     */
     @SerializedName("WorkflowRunId")
     @Expose
     private String WorkflowRunId;
 
     /**
-    * Start time in milliseconds.
+    * Run start time, in milliseconds timestamp.
     */
     @SerializedName("RunStartTime")
     @Expose
     private String RunStartTime;
 
     /**
-    * <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+    * <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
     */
     @SerializedName("RunState")
     @Expose
     private String RunState;
 
     /**
-    * Runtime error code
+    * Run error code.
     */
     @SerializedName("ErrorCodeString")
     @Expose
     private String ErrorCodeString;
 
     /**
-     * Get Workflow running ID 
-     * @return WorkflowRunId Workflow running ID
+     * Get Workflow run ID. 
+     * @return WorkflowRunId Workflow run ID.
      */
     public String getWorkflowRunId() {
         return this.WorkflowRunId;
     }
 
     /**
-     * Set Workflow running ID
-     * @param WorkflowRunId Workflow running ID
+     * Set Workflow run ID.
+     * @param WorkflowRunId Workflow run ID.
      */
     public void setWorkflowRunId(String WorkflowRunId) {
         this.WorkflowRunId = WorkflowRunId;
     }
 
     /**
-     * Get Start time in milliseconds. 
-     * @return RunStartTime Start time in milliseconds.
+     * Get Run start time, in milliseconds timestamp. 
+     * @return RunStartTime Run start time, in milliseconds timestamp.
      */
     public String getRunStartTime() {
         return this.RunStartTime;
     }
 
     /**
-     * Set Start time in milliseconds.
-     * @param RunStartTime Start time in milliseconds.
+     * Set Run start time, in milliseconds timestamp.
+     * @param RunStartTime Run start time, in milliseconds timestamp.
      */
     public void setRunStartTime(String RunStartTime) {
         this.RunStartTime = RunStartTime;
     }
 
     /**
-     * Get <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p> 
-     * @return RunState <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+     * Get <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p> 
+     * @return RunState <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
      */
     public String getRunState() {
         return this.RunState;
     }
 
     /**
-     * Set <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
-     * @param RunState <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+     * Set <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
+     * @param RunState <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
      */
     public void setRunState(String RunState) {
         this.RunState = RunState;
     }
 
     /**
-     * Get Runtime error code 
-     * @return ErrorCodeString Runtime error code
+     * Get Run error code. 
+     * @return ErrorCodeString Run error code.
      */
     public String getErrorCodeString() {
         return this.ErrorCodeString;
     }
 
     /**
-     * Set Runtime error code
-     * @param ErrorCodeString Runtime error code
+     * Set Run error code.
+     * @param ErrorCodeString Run error code.
      */
     public void setErrorCodeString(String ErrorCodeString) {
         this.ErrorCodeString = ErrorCodeString;

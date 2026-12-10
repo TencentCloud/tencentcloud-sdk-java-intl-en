@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class AdvancedDependencyConfig extends AbstractModel {
 
     /**
-    * Logical operation symbols OR / AND
+    * Logical operator OR/AND
     */
     @SerializedName("Operator")
     @Expose
     private String Operator;
 
     /**
-    * List of conditional rules for task running
+    * List of task execution condition rules
     */
     @SerializedName("Conditions")
     @Expose
     private TaskRunConditionRule [] Conditions;
 
     /**
-     * Get Logical operation symbols OR / AND 
-     * @return Operator Logical operation symbols OR / AND
+     * Get Logical operator OR/AND 
+     * @return Operator Logical operator OR/AND
      */
     public String getOperator() {
         return this.Operator;
     }
 
     /**
-     * Set Logical operation symbols OR / AND
-     * @param Operator Logical operation symbols OR / AND
+     * Set Logical operator OR/AND
+     * @param Operator Logical operator OR/AND
      */
     public void setOperator(String Operator) {
         this.Operator = Operator;
     }
 
     /**
-     * Get List of conditional rules for task running 
-     * @return Conditions List of conditional rules for task running
+     * Get List of task execution condition rules 
+     * @return Conditions List of task execution condition rules
      */
     public TaskRunConditionRule [] getConditions() {
         return this.Conditions;
     }
 
     /**
-     * Set List of conditional rules for task running
-     * @param Conditions List of conditional rules for task running
+     * Set List of task execution condition rules
+     * @param Conditions List of task execution condition rules
      */
     public void setConditions(TaskRunConditionRule [] Conditions) {
         this.Conditions = Conditions;

@@ -31,28 +31,28 @@ public class CreateFileRequest extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
+    * <p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
     */
     @SerializedName("FileName")
     @Expose
     private String FileName;
 
     /**
-    * <p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
+    * <p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
     */
     @SerializedName("ParentFolderPath")
     @Expose
     private String ParentFolderPath;
 
     /**
-    * <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+    * <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
     */
     @SerializedName("FileType")
     @Expose
     private String FileType;
 
     /**
-    * <p>File operation configuration.</p>
+    * <p>File running configuration</p>
     */
     @SerializedName("FileConfig")
     @Expose
@@ -66,21 +66,21 @@ public class CreateFileRequest extends AbstractModel {
     private String BundleId;
 
     /**
-    * <p>Bound BundleInfo, JSON string</p>
+    * <p>Bound BundleInfo, a JSON string</p>
     */
     @SerializedName("BundleInfo")
     @Expose
     private String BundleInfo;
 
     /**
-    * <p>Initial file content. If not passed, default content will be generated based on FileType.</p>
+    * <p>Initial file content. If not specified, default content is generated based on FileType</p>
     */
     @SerializedName("Storage")
     @Expose
     private FileStorage Storage;
 
     /**
-    * Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
+    * Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
     */
     @SerializedName("ExtractArchive")
     @Expose
@@ -103,64 +103,64 @@ public class CreateFileRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p> 
-     * @return FileName <p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
+     * Get <p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p> 
+     * @return FileName <p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
      */
     public String getFileName() {
         return this.FileName;
     }
 
     /**
-     * Set <p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
-     * @param FileName <p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
+     * Set <p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
+     * @param FileName <p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
      */
     public void setFileName(String FileName) {
         this.FileName = FileName;
     }
 
     /**
-     * Get <p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p> 
-     * @return ParentFolderPath <p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
+     * Get <p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p> 
+     * @return ParentFolderPath <p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
      */
     public String getParentFolderPath() {
         return this.ParentFolderPath;
     }
 
     /**
-     * Set <p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
-     * @param ParentFolderPath <p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
+     * Set <p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
+     * @param ParentFolderPath <p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
      */
     public void setParentFolderPath(String ParentFolderPath) {
         this.ParentFolderPath = ParentFolderPath;
     }
 
     /**
-     * Get <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p> 
-     * @return FileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * Get <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p> 
+     * @return FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
      */
     public String getFileType() {
         return this.FileType;
     }
 
     /**
-     * Set <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-     * @param FileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * Set <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+     * @param FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
      */
     public void setFileType(String FileType) {
         this.FileType = FileType;
     }
 
     /**
-     * Get <p>File operation configuration.</p> 
-     * @return FileConfig <p>File operation configuration.</p>
+     * Get <p>File running configuration</p> 
+     * @return FileConfig <p>File running configuration</p>
      */
     public FileConfig getFileConfig() {
         return this.FileConfig;
     }
 
     /**
-     * Set <p>File operation configuration.</p>
-     * @param FileConfig <p>File operation configuration.</p>
+     * Set <p>File running configuration</p>
+     * @param FileConfig <p>File running configuration</p>
      */
     public void setFileConfig(FileConfig FileConfig) {
         this.FileConfig = FileConfig;
@@ -183,48 +183,48 @@ public class CreateFileRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Bound BundleInfo, JSON string</p> 
-     * @return BundleInfo <p>Bound BundleInfo, JSON string</p>
+     * Get <p>Bound BundleInfo, a JSON string</p> 
+     * @return BundleInfo <p>Bound BundleInfo, a JSON string</p>
      */
     public String getBundleInfo() {
         return this.BundleInfo;
     }
 
     /**
-     * Set <p>Bound BundleInfo, JSON string</p>
-     * @param BundleInfo <p>Bound BundleInfo, JSON string</p>
+     * Set <p>Bound BundleInfo, a JSON string</p>
+     * @param BundleInfo <p>Bound BundleInfo, a JSON string</p>
      */
     public void setBundleInfo(String BundleInfo) {
         this.BundleInfo = BundleInfo;
     }
 
     /**
-     * Get <p>Initial file content. If not passed, default content will be generated based on FileType.</p> 
-     * @return Storage <p>Initial file content. If not passed, default content will be generated based on FileType.</p>
+     * Get <p>Initial file content. If not specified, default content is generated based on FileType</p> 
+     * @return Storage <p>Initial file content. If not specified, default content is generated based on FileType</p>
      */
     public FileStorage getStorage() {
         return this.Storage;
     }
 
     /**
-     * Set <p>Initial file content. If not passed, default content will be generated based on FileType.</p>
-     * @param Storage <p>Initial file content. If not passed, default content will be generated based on FileType.</p>
+     * Set <p>Initial file content. If not specified, default content is generated based on FileType</p>
+     * @param Storage <p>Initial file content. If not specified, default content is generated based on FileType</p>
      */
     public void setStorage(FileStorage Storage) {
         this.Storage = Storage;
     }
 
     /**
-     * Get Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement. 
-     * @return ExtractArchive Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
+     * Get Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol. 
+     * @return ExtractArchive Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
      */
     public Boolean getExtractArchive() {
         return this.ExtractArchive;
     }
 
     /**
-     * Set Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
-     * @param ExtractArchive Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
+     * Set Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
+     * @param ExtractArchive Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
      */
     public void setExtractArchive(Boolean ExtractArchive) {
         this.ExtractArchive = ExtractArchive;

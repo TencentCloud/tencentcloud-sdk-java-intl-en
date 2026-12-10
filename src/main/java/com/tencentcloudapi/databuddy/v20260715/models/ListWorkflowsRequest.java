@@ -31,70 +31,70 @@ public class ListWorkflowsRequest extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+    * <p>Page number, starting from 1. Optional. Default value: 1</p>
     */
     @SerializedName("PageNumber")
     @Expose
     private Long PageNumber;
 
     /**
-    * <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+    * <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
     */
     @SerializedName("PageSize")
     @Expose
     private Long PageSize;
 
     /**
-    * <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+    * <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
     */
     @SerializedName("WorkflowNameKeyword")
     @Expose
     private String WorkflowNameKeyword;
 
     /**
-    * <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+    * <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
     */
     @SerializedName("WorkflowNames")
     @Expose
     private String [] WorkflowNames;
 
     /**
-    * <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
+    * <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
     */
     @SerializedName("WorkflowIds")
     @Expose
     private String [] WorkflowIds;
 
     /**
-    * <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+    * <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
     */
     @SerializedName("RunUserUins")
     @Expose
     private String [] RunUserUins;
 
     /**
-    * <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
+    * <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
     */
     @SerializedName("LabelKeyIds")
     @Expose
     private String [] LabelKeyIds;
 
     /**
-    * <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+    * <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
     */
     @SerializedName("LabelValueIds")
     @Expose
     private String [] LabelValueIds;
 
     /**
-    * <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
+    * <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
     */
     @SerializedName("QuickSelectionType")
     @Expose
     private String QuickSelectionType;
 
     /**
-    * <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
+    * <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
     */
     @SerializedName("OrderBys")
     @Expose
@@ -117,160 +117,160 @@ public class ListWorkflowsRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p> 
-     * @return PageNumber <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+     * Get <p>Page number, starting from 1. Optional. Default value: 1</p> 
+     * @return PageNumber <p>Page number, starting from 1. Optional. Default value: 1</p>
      */
     public Long getPageNumber() {
         return this.PageNumber;
     }
 
     /**
-     * Set <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
-     * @param PageNumber <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+     * Set <p>Page number, starting from 1. Optional. Default value: 1</p>
+     * @param PageNumber <p>Page number, starting from 1. Optional. Default value: 1</p>
      */
     public void setPageNumber(Long PageNumber) {
         this.PageNumber = PageNumber;
     }
 
     /**
-     * Get <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p> 
-     * @return PageSize <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+     * Get <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p> 
+     * @return PageSize <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
      */
     public Long getPageSize() {
         return this.PageSize;
     }
 
     /**
-     * Set <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
-     * @param PageSize <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+     * Set <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
+     * @param PageSize <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
      */
     public void setPageSize(Long PageSize) {
         this.PageSize = PageSize;
     }
 
     /**
-     * Get <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p> 
-     * @return WorkflowNameKeyword <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+     * Get <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p> 
+     * @return WorkflowNameKeyword <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
      */
     public String getWorkflowNameKeyword() {
         return this.WorkflowNameKeyword;
     }
 
     /**
-     * Set <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
-     * @param WorkflowNameKeyword <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+     * Set <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
+     * @param WorkflowNameKeyword <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
      */
     public void setWorkflowNameKeyword(String WorkflowNameKeyword) {
         this.WorkflowNameKeyword = WorkflowNameKeyword;
     }
 
     /**
-     * Get <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p> 
-     * @return WorkflowNames <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+     * Get <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p> 
+     * @return WorkflowNames <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
      */
     public String [] getWorkflowNames() {
         return this.WorkflowNames;
     }
 
     /**
-     * Set <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-     * @param WorkflowNames <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+     * Set <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+     * @param WorkflowNames <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
      */
     public void setWorkflowNames(String [] WorkflowNames) {
         this.WorkflowNames = WorkflowNames;
     }
 
     /**
-     * Get <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p> 
-     * @return WorkflowIds <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
+     * Get <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p> 
+     * @return WorkflowIds <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
      */
     public String [] getWorkflowIds() {
         return this.WorkflowIds;
     }
 
     /**
-     * Set <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
-     * @param WorkflowIds <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
+     * Set <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
+     * @param WorkflowIds <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
      */
     public void setWorkflowIds(String [] WorkflowIds) {
         this.WorkflowIds = WorkflowIds;
     }
 
     /**
-     * Get <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p> 
-     * @return RunUserUins <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+     * Get <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p> 
+     * @return RunUserUins <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
      */
     public String [] getRunUserUins() {
         return this.RunUserUins;
     }
 
     /**
-     * Set <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-     * @param RunUserUins <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+     * Set <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+     * @param RunUserUins <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
      */
     public void setRunUserUins(String [] RunUserUins) {
         this.RunUserUins = RunUserUins;
     }
 
     /**
-     * Get <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p> 
-     * @return LabelKeyIds <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
+     * Get <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p> 
+     * @return LabelKeyIds <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
      */
     public String [] getLabelKeyIds() {
         return this.LabelKeyIds;
     }
 
     /**
-     * Set <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
-     * @param LabelKeyIds <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
+     * Set <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+     * @param LabelKeyIds <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
      */
     public void setLabelKeyIds(String [] LabelKeyIds) {
         this.LabelKeyIds = LabelKeyIds;
     }
 
     /**
-     * Get <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p> 
-     * @return LabelValueIds <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+     * Get <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p> 
+     * @return LabelValueIds <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
      */
     public String [] getLabelValueIds() {
         return this.LabelValueIds;
     }
 
     /**
-     * Set <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
-     * @param LabelValueIds <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+     * Set <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+     * @param LabelValueIds <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
      */
     public void setLabelValueIds(String [] LabelValueIds) {
         this.LabelValueIds = LabelValueIds;
     }
 
     /**
-     * Get <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p> 
-     * @return QuickSelectionType <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
+     * Get <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p> 
+     * @return QuickSelectionType <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
      */
     public String getQuickSelectionType() {
         return this.QuickSelectionType;
     }
 
     /**
-     * Set <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
-     * @param QuickSelectionType <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
+     * Set <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
+     * @param QuickSelectionType <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
      */
     public void setQuickSelectionType(String QuickSelectionType) {
         this.QuickSelectionType = QuickSelectionType;
     }
 
     /**
-     * Get <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p> 
-     * @return OrderBys <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
+     * Get <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p> 
+     * @return OrderBys <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
      */
     public OrderBy [] getOrderBys() {
         return this.OrderBys;
     }
 
     /**
-     * Set <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
-     * @param OrderBys <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
+     * Set <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
+     * @param OrderBys <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
      */
     public void setOrderBys(OrderBy [] OrderBys) {
         this.OrderBys = OrderBys;

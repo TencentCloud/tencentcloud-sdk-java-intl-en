@@ -38,14 +38,14 @@ public class LabelBrief extends AbstractModel {
     private String LabelValue;
 
     /**
-    * Tag name ID, obtainable through tag-related APIs
+    * Tag name ID, which can be obtained through tag-related APIs.
     */
     @SerializedName("LabelKeyId")
     @Expose
     private String LabelKeyId;
 
     /**
-    * Tag value ID, which can be obtained through tag relevant APIs.
+    * Tag value ID, which can be obtained through tag-related APIs.
     */
     @SerializedName("LabelValueId")
     @Expose
@@ -84,32 +84,32 @@ public class LabelBrief extends AbstractModel {
     }
 
     /**
-     * Get Tag name ID, obtainable through tag-related APIs 
-     * @return LabelKeyId Tag name ID, obtainable through tag-related APIs
+     * Get Tag name ID, which can be obtained through tag-related APIs. 
+     * @return LabelKeyId Tag name ID, which can be obtained through tag-related APIs.
      */
     public String getLabelKeyId() {
         return this.LabelKeyId;
     }
 
     /**
-     * Set Tag name ID, obtainable through tag-related APIs
-     * @param LabelKeyId Tag name ID, obtainable through tag-related APIs
+     * Set Tag name ID, which can be obtained through tag-related APIs.
+     * @param LabelKeyId Tag name ID, which can be obtained through tag-related APIs.
      */
     public void setLabelKeyId(String LabelKeyId) {
         this.LabelKeyId = LabelKeyId;
     }
 
     /**
-     * Get Tag value ID, which can be obtained through tag relevant APIs. 
-     * @return LabelValueId Tag value ID, which can be obtained through tag relevant APIs.
+     * Get Tag value ID, which can be obtained through tag-related APIs. 
+     * @return LabelValueId Tag value ID, which can be obtained through tag-related APIs.
      */
     public String getLabelValueId() {
         return this.LabelValueId;
     }
 
     /**
-     * Set Tag value ID, which can be obtained through tag relevant APIs.
-     * @param LabelValueId Tag value ID, which can be obtained through tag relevant APIs.
+     * Set Tag value ID, which can be obtained through tag-related APIs.
+     * @param LabelValueId Tag value ID, which can be obtained through tag-related APIs.
      */
     public void setLabelValueId(String LabelValueId) {
         this.LabelValueId = LabelValueId;

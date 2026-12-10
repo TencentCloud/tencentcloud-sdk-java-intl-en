@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class UpdateWorkflowResponse extends AbstractModel {
 
     /**
-    * <p>Update workflow response content</p>
+    * <p>Response content of updating a workflow</p>
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class UpdateWorkflowResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Update workflow response content</p> 
-     * @return Data <p>Update workflow response content</p>
+     * Get <p>Response content of updating a workflow</p> 
+     * @return Data <p>Response content of updating a workflow</p>
      */
     public UpdateWorkflowRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set <p>Update workflow response content</p>
-     * @param Data <p>Update workflow response content</p>
+     * Set <p>Response content of updating a workflow</p>
+     * @param Data <p>Response content of updating a workflow</p>
      */
     public void setData(UpdateWorkflowRsp Data) {
         this.Data = Data;

@@ -24,52 +24,52 @@ import java.util.HashMap;
 public class TaskType extends AbstractModel {
 
     /**
-    * <p>Task type: SQL: for executing SQL queries and data processing operations; DATA_INTEGRATION: for offline data access operations; NOTEBOOK: used to run Notebook scripts; RUN_WORKFLOW: for executing nested workflows; PYTHON: used to run Python scripts; RAY_JOB: used to run Ray jobs; DATA_QUALITY: for data quality monitoring; IF_ELSE: for conditional branch judgment; FOR_EACH: for loop traversal execution;</p>
+    * <p>Task type: SQL: Used to execute SQL queries and data processing operations; DATA_INTEGRATION: Used for offline data integration operations; NOTEBOOK: Used to run Notebook scripts; RUN_WORKFLOW: Used to execute nested workflows; PYTHON: Used to run Python scripts; RAY_JOB: Used to run Ray jobs; DATA_QUALITY: Used for data quality monitoring; IF_ELSE: Used for conditional branch judgment; FOR_EACH: Used for loop traversal execution;</p>
     */
     @SerializedName("TaskTypeName")
     @Expose
     private String TaskTypeName;
 
     /**
-    * <p>Notebook type extended information</p>
+    * <p>Notebook type extension information</p>
     */
     @SerializedName("Notebook")
     @Expose
     private TaskTypeNotebookExt Notebook;
 
     /**
-    * <p>List of task extended attributes. For details, see the description of TaskType.TaskPropertyList.</p>
+    * <p>List of task extension attributes. For details, see the description of TaskType.TaskPropertyList.</p>
     */
     @SerializedName("TaskTypePropertyList")
     @Expose
     private TaskTypeProperty [] TaskTypePropertyList;
 
     /**
-    * <p>Runtime attribute list. For specific values, fill in reference to the TaskType.RuntimePropertyList description</p>
+    * <p>List of runtime attributes. For details, see the description of TaskType.RuntimePropertyList.</p>
     */
     @SerializedName("RuntimePropertyList")
     @Expose
     private TaskTypeProperty [] RuntimePropertyList;
 
     /**
-     * Get <p>Task type: SQL: for executing SQL queries and data processing operations; DATA_INTEGRATION: for offline data access operations; NOTEBOOK: used to run Notebook scripts; RUN_WORKFLOW: for executing nested workflows; PYTHON: used to run Python scripts; RAY_JOB: used to run Ray jobs; DATA_QUALITY: for data quality monitoring; IF_ELSE: for conditional branch judgment; FOR_EACH: for loop traversal execution;</p> 
-     * @return TaskTypeName <p>Task type: SQL: for executing SQL queries and data processing operations; DATA_INTEGRATION: for offline data access operations; NOTEBOOK: used to run Notebook scripts; RUN_WORKFLOW: for executing nested workflows; PYTHON: used to run Python scripts; RAY_JOB: used to run Ray jobs; DATA_QUALITY: for data quality monitoring; IF_ELSE: for conditional branch judgment; FOR_EACH: for loop traversal execution;</p>
+     * Get <p>Task type: SQL: Used to execute SQL queries and data processing operations; DATA_INTEGRATION: Used for offline data integration operations; NOTEBOOK: Used to run Notebook scripts; RUN_WORKFLOW: Used to execute nested workflows; PYTHON: Used to run Python scripts; RAY_JOB: Used to run Ray jobs; DATA_QUALITY: Used for data quality monitoring; IF_ELSE: Used for conditional branch judgment; FOR_EACH: Used for loop traversal execution;</p> 
+     * @return TaskTypeName <p>Task type: SQL: Used to execute SQL queries and data processing operations; DATA_INTEGRATION: Used for offline data integration operations; NOTEBOOK: Used to run Notebook scripts; RUN_WORKFLOW: Used to execute nested workflows; PYTHON: Used to run Python scripts; RAY_JOB: Used to run Ray jobs; DATA_QUALITY: Used for data quality monitoring; IF_ELSE: Used for conditional branch judgment; FOR_EACH: Used for loop traversal execution;</p>
      */
     public String getTaskTypeName() {
         return this.TaskTypeName;
     }
 
     /**
-     * Set <p>Task type: SQL: for executing SQL queries and data processing operations; DATA_INTEGRATION: for offline data access operations; NOTEBOOK: used to run Notebook scripts; RUN_WORKFLOW: for executing nested workflows; PYTHON: used to run Python scripts; RAY_JOB: used to run Ray jobs; DATA_QUALITY: for data quality monitoring; IF_ELSE: for conditional branch judgment; FOR_EACH: for loop traversal execution;</p>
-     * @param TaskTypeName <p>Task type: SQL: for executing SQL queries and data processing operations; DATA_INTEGRATION: for offline data access operations; NOTEBOOK: used to run Notebook scripts; RUN_WORKFLOW: for executing nested workflows; PYTHON: used to run Python scripts; RAY_JOB: used to run Ray jobs; DATA_QUALITY: for data quality monitoring; IF_ELSE: for conditional branch judgment; FOR_EACH: for loop traversal execution;</p>
+     * Set <p>Task type: SQL: Used to execute SQL queries and data processing operations; DATA_INTEGRATION: Used for offline data integration operations; NOTEBOOK: Used to run Notebook scripts; RUN_WORKFLOW: Used to execute nested workflows; PYTHON: Used to run Python scripts; RAY_JOB: Used to run Ray jobs; DATA_QUALITY: Used for data quality monitoring; IF_ELSE: Used for conditional branch judgment; FOR_EACH: Used for loop traversal execution;</p>
+     * @param TaskTypeName <p>Task type: SQL: Used to execute SQL queries and data processing operations; DATA_INTEGRATION: Used for offline data integration operations; NOTEBOOK: Used to run Notebook scripts; RUN_WORKFLOW: Used to execute nested workflows; PYTHON: Used to run Python scripts; RAY_JOB: Used to run Ray jobs; DATA_QUALITY: Used for data quality monitoring; IF_ELSE: Used for conditional branch judgment; FOR_EACH: Used for loop traversal execution;</p>
      */
     public void setTaskTypeName(String TaskTypeName) {
         this.TaskTypeName = TaskTypeName;
     }
 
     /**
-     * Get <p>Notebook type extended information</p> 
-     * @return Notebook <p>Notebook type extended information</p>
+     * Get <p>Notebook type extension information</p> 
+     * @return Notebook <p>Notebook type extension information</p>
      * @deprecated
      */
     @Deprecated
@@ -78,8 +78,8 @@ public class TaskType extends AbstractModel {
     }
 
     /**
-     * Set <p>Notebook type extended information</p>
-     * @param Notebook <p>Notebook type extended information</p>
+     * Set <p>Notebook type extension information</p>
+     * @param Notebook <p>Notebook type extension information</p>
      * @deprecated
      */
     @Deprecated
@@ -88,32 +88,32 @@ public class TaskType extends AbstractModel {
     }
 
     /**
-     * Get <p>List of task extended attributes. For details, see the description of TaskType.TaskPropertyList.</p> 
-     * @return TaskTypePropertyList <p>List of task extended attributes. For details, see the description of TaskType.TaskPropertyList.</p>
+     * Get <p>List of task extension attributes. For details, see the description of TaskType.TaskPropertyList.</p> 
+     * @return TaskTypePropertyList <p>List of task extension attributes. For details, see the description of TaskType.TaskPropertyList.</p>
      */
     public TaskTypeProperty [] getTaskTypePropertyList() {
         return this.TaskTypePropertyList;
     }
 
     /**
-     * Set <p>List of task extended attributes. For details, see the description of TaskType.TaskPropertyList.</p>
-     * @param TaskTypePropertyList <p>List of task extended attributes. For details, see the description of TaskType.TaskPropertyList.</p>
+     * Set <p>List of task extension attributes. For details, see the description of TaskType.TaskPropertyList.</p>
+     * @param TaskTypePropertyList <p>List of task extension attributes. For details, see the description of TaskType.TaskPropertyList.</p>
      */
     public void setTaskTypePropertyList(TaskTypeProperty [] TaskTypePropertyList) {
         this.TaskTypePropertyList = TaskTypePropertyList;
     }
 
     /**
-     * Get <p>Runtime attribute list. For specific values, fill in reference to the TaskType.RuntimePropertyList description</p> 
-     * @return RuntimePropertyList <p>Runtime attribute list. For specific values, fill in reference to the TaskType.RuntimePropertyList description</p>
+     * Get <p>List of runtime attributes. For details, see the description of TaskType.RuntimePropertyList.</p> 
+     * @return RuntimePropertyList <p>List of runtime attributes. For details, see the description of TaskType.RuntimePropertyList.</p>
      */
     public TaskTypeProperty [] getRuntimePropertyList() {
         return this.RuntimePropertyList;
     }
 
     /**
-     * Set <p>Runtime attribute list. For specific values, fill in reference to the TaskType.RuntimePropertyList description</p>
-     * @param RuntimePropertyList <p>Runtime attribute list. For specific values, fill in reference to the TaskType.RuntimePropertyList description</p>
+     * Set <p>List of runtime attributes. For details, see the description of TaskType.RuntimePropertyList.</p>
+     * @param RuntimePropertyList <p>List of runtime attributes. For details, see the description of TaskType.RuntimePropertyList.</p>
      */
     public void setRuntimePropertyList(TaskTypeProperty [] RuntimePropertyList) {
         this.RuntimePropertyList = RuntimePropertyList;

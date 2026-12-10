@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class RunActionBrief extends AbstractModel {
 
     /**
-    * Workflow ID
+    * Workflow ID.
     */
     @SerializedName("WorkflowId")
     @Expose
@@ -38,44 +38,44 @@ public class RunActionBrief extends AbstractModel {
     private String WorkflowName;
 
     /**
-    * Operation action ID, used to trace the specific executed action.
+    * Operation action ID, used to track the specific execution action.
     */
     @SerializedName("RunActionId")
     @Expose
     private String RunActionId;
 
     /**
-    * Failure error message. When the operation fails, a specific error description is returned.
+    * Error message returned when the operation fails.
     */
     @SerializedName("ErrorMessage")
     @Expose
     private String ErrorMessage;
 
     /**
-    * Operation status. `true` indicates success, and `false` indicates failure.
+    * Operation status. true indicates success, and false indicates failure.
     */
     @SerializedName("OpStatus")
     @Expose
     private Boolean OpStatus;
 
     /**
-    * Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
+    * Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
     */
     @SerializedName("WorkflowRunId")
     @Expose
     private String WorkflowRunId;
 
     /**
-     * Get Workflow ID 
-     * @return WorkflowId Workflow ID
+     * Get Workflow ID. 
+     * @return WorkflowId Workflow ID.
      */
     public String getWorkflowId() {
         return this.WorkflowId;
     }
 
     /**
-     * Set Workflow ID
-     * @param WorkflowId Workflow ID
+     * Set Workflow ID.
+     * @param WorkflowId Workflow ID.
      */
     public void setWorkflowId(String WorkflowId) {
         this.WorkflowId = WorkflowId;
@@ -98,64 +98,64 @@ public class RunActionBrief extends AbstractModel {
     }
 
     /**
-     * Get Operation action ID, used to trace the specific executed action. 
-     * @return RunActionId Operation action ID, used to trace the specific executed action.
+     * Get Operation action ID, used to track the specific execution action. 
+     * @return RunActionId Operation action ID, used to track the specific execution action.
      */
     public String getRunActionId() {
         return this.RunActionId;
     }
 
     /**
-     * Set Operation action ID, used to trace the specific executed action.
-     * @param RunActionId Operation action ID, used to trace the specific executed action.
+     * Set Operation action ID, used to track the specific execution action.
+     * @param RunActionId Operation action ID, used to track the specific execution action.
      */
     public void setRunActionId(String RunActionId) {
         this.RunActionId = RunActionId;
     }
 
     /**
-     * Get Failure error message. When the operation fails, a specific error description is returned. 
-     * @return ErrorMessage Failure error message. When the operation fails, a specific error description is returned.
+     * Get Error message returned when the operation fails. 
+     * @return ErrorMessage Error message returned when the operation fails.
      */
     public String getErrorMessage() {
         return this.ErrorMessage;
     }
 
     /**
-     * Set Failure error message. When the operation fails, a specific error description is returned.
-     * @param ErrorMessage Failure error message. When the operation fails, a specific error description is returned.
+     * Set Error message returned when the operation fails.
+     * @param ErrorMessage Error message returned when the operation fails.
      */
     public void setErrorMessage(String ErrorMessage) {
         this.ErrorMessage = ErrorMessage;
     }
 
     /**
-     * Get Operation status. `true` indicates success, and `false` indicates failure. 
-     * @return OpStatus Operation status. `true` indicates success, and `false` indicates failure.
+     * Get Operation status. true indicates success, and false indicates failure. 
+     * @return OpStatus Operation status. true indicates success, and false indicates failure.
      */
     public Boolean getOpStatus() {
         return this.OpStatus;
     }
 
     /**
-     * Set Operation status. `true` indicates success, and `false` indicates failure.
-     * @param OpStatus Operation status. `true` indicates success, and `false` indicates failure.
+     * Set Operation status. true indicates success, and false indicates failure.
+     * @param OpStatus Operation status. true indicates success, and false indicates failure.
      */
     public void setOpStatus(Boolean OpStatus) {
         this.OpStatus = OpStatus;
     }
 
     /**
-     * Get Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario. 
-     * @return WorkflowRunId Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
+     * Get Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty. 
+     * @return WorkflowRunId Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
      */
     public String getWorkflowRunId() {
         return this.WorkflowRunId;
     }
 
     /**
-     * Set Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
-     * @param WorkflowRunId Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
+     * Set Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
+     * @param WorkflowRunId Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
      */
     public void setWorkflowRunId(String WorkflowRunId) {
         this.WorkflowRunId = WorkflowRunId;

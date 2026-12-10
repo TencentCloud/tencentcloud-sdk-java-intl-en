@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class CreateConsoleGroupRequest extends AbstractModel {
 
     /**
-    * <p>User group name</p>
+    * <p>User group name.</p>
     */
     @SerializedName("GroupName")
     @Expose
     private String GroupName;
 
     /**
-    * <p>User group alias</p>
+    * <p>User group alias.</p>
     */
     @SerializedName("GroupNickname")
     @Expose
@@ -45,32 +45,32 @@ public class CreateConsoleGroupRequest extends AbstractModel {
     private String Description;
 
     /**
-     * Get <p>User group name</p> 
-     * @return GroupName <p>User group name</p>
+     * Get <p>User group name.</p> 
+     * @return GroupName <p>User group name.</p>
      */
     public String getGroupName() {
         return this.GroupName;
     }
 
     /**
-     * Set <p>User group name</p>
-     * @param GroupName <p>User group name</p>
+     * Set <p>User group name.</p>
+     * @param GroupName <p>User group name.</p>
      */
     public void setGroupName(String GroupName) {
         this.GroupName = GroupName;
     }
 
     /**
-     * Get <p>User group alias</p> 
-     * @return GroupNickname <p>User group alias</p>
+     * Get <p>User group alias.</p> 
+     * @return GroupNickname <p>User group alias.</p>
      */
     public String getGroupNickname() {
         return this.GroupNickname;
     }
 
     /**
-     * Set <p>User group alias</p>
-     * @param GroupNickname <p>User group alias</p>
+     * Set <p>User group alias.</p>
+     * @param GroupNickname <p>User group alias.</p>
      */
     public void setGroupNickname(String GroupNickname) {
         this.GroupNickname = GroupNickname;

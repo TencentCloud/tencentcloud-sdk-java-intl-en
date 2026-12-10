@@ -38,105 +38,105 @@ public class Catalog extends AbstractModel {
     private String Name;
 
     /**
-    * <p>Data catalog type</p>
+    * <p>Data catalog type.</p>
     */
     @SerializedName("Type")
     @Expose
     private String Type;
 
     /**
-    * <p>Data catalog description</p>
+    * <p>Data catalog description.</p>
     */
     @SerializedName("Comment")
     @Expose
     private String Comment;
 
     /**
-    * <p>Status info: being registered 0, trial 1, connected successfully 2, connection failure 3, deleting 4, deleted 5</p>
+    * <p>Status information: Registering: 0, pending test: 1, connected: 2, connection failed: 3, deleting: 4, deleted: 5.</p>
     */
     @SerializedName("Status")
     @Expose
     private String Status;
 
     /**
-    * <p>Data catalog properties</p>
+    * <p>Data catalog attributes.</p>
     */
     @SerializedName("Properties")
     @Expose
     private KVPair [] Properties;
 
     /**
-    * <p>Operator</p>
+    * <p>Operator.</p>
     */
     @SerializedName("Operator")
     @Expose
     private String Operator;
 
     /**
-    * <p>Responsible person information.</p>
+    * <p>Owner information.</p>
     */
     @SerializedName("MetaOwner")
     @Expose
     private MetaOwner MetaOwner;
 
     /**
-    * <p>Audit information</p>
+    * <p>Audit information.</p>
     */
     @SerializedName("Audit")
     @Expose
     private Audit Audit;
 
     /**
-    * <p>Globally unique ID of the asset</p>
+    * <p>Globally unique asset ID.</p>
     */
     @SerializedName("AssetGuid")
     @Expose
     private String AssetGuid;
 
     /**
-    * <p>Current workspace permission level. The value corresponds to PermissionLevel: 0 - no permission, 1 - read-only, 2 - read-write</p>
+    * <p>Current workspace permission level. The value corresponds to PermissionLevel: 0: no permission, 1: read-only, 2: read/write.</p>
     */
     @SerializedName("CurrentWorkspacePermissionLevel")
     @Expose
     private Long CurrentWorkspacePermissionLevel;
 
     /**
-    * <p>tccatalog.identifier in tccatalog properties</p>
+    * <p>tccatalog.identifier in tccatalog attributes.</p>
     */
     @SerializedName("Identifier")
     @Expose
     private String Identifier;
 
     /**
-    * <p>Permission information of the current user for this entity.</p>
+    * <p>Permission information of the current user on this entity.</p>
     */
     @SerializedName("PermissionDetail")
     @Expose
     private PermissionDetail PermissionDetail;
 
     /**
-    * <p>Whether it is an external data Catalog (a Catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, DLC). true: external Catalog, false: built-in Catalog (TABLE/MODEL/VOLUME)</p>
+    * <p>Indicates whether it is an external data catalog (a catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, or DLC). true: external catalog; false: built-in catalog (TABLE/MODEL/VOLUME).</p>
     */
     @SerializedName("IsExternal")
     @Expose
     private Boolean IsExternal;
 
     /**
-    * <p>Tag information list. Note: It is returned only when FetchTags=true in the request. By default, it is not returned.</p>
+    * <p>List of tag information. Note: This is returned only when FetchTags=true in the request. By default, it is not returned.</p>
     */
     @SerializedName("Tags")
     @Expose
     private CommonTagInfo [] Tags;
 
     /**
-    * <p>Data catalog source</p>
+    * <p>Data catalog source.</p>
     */
     @SerializedName("CatalogSource")
     @Expose
     private String CatalogSource;
 
     /**
-    * <p>The data catalog name or database name on the connection side (only available for three-segment data sources in the analytics edition; empty string for two-segment data sources). For MySQL-kernel three-segment data sources such as Doris/StarRocks/TChouse-D: external catalog name; for PG-kernel three-segment data sources such as PostgreSQL/Tencent PG/GaussDB/Hologres: databaseName; for two-segment data sources such as MySQL: empty string. Note: This field is only valid for the analytics edition (CatalogSource=CONNECTION) and is not filled for the pro edition (METALAKE).</p>
+    * <p>Catalog name or database name on the connection side (only available for three-part data sources in the analysis edition; empty string for two-part data sources). For MySQL-kernel three-part data sources such as Doris, StarRocks, and TChouse-D: external catalog name. For PG-kernel three-part data sources such as PostgreSQL, Tencent PG, GaussDB, and Hologres: databaseName. For two-part data sources such as MySQL: empty string. Note: This field is valid only in the analysis edition (CatalogSource=CONNECTION) and is not populated in the professional edition (METALAKE).</p>
     */
     @SerializedName("ConnectionCatalogName")
     @Expose
@@ -175,240 +175,240 @@ public class Catalog extends AbstractModel {
     }
 
     /**
-     * Get <p>Data catalog type</p> 
-     * @return Type <p>Data catalog type</p>
+     * Get <p>Data catalog type.</p> 
+     * @return Type <p>Data catalog type.</p>
      */
     public String getType() {
         return this.Type;
     }
 
     /**
-     * Set <p>Data catalog type</p>
-     * @param Type <p>Data catalog type</p>
+     * Set <p>Data catalog type.</p>
+     * @param Type <p>Data catalog type.</p>
      */
     public void setType(String Type) {
         this.Type = Type;
     }
 
     /**
-     * Get <p>Data catalog description</p> 
-     * @return Comment <p>Data catalog description</p>
+     * Get <p>Data catalog description.</p> 
+     * @return Comment <p>Data catalog description.</p>
      */
     public String getComment() {
         return this.Comment;
     }
 
     /**
-     * Set <p>Data catalog description</p>
-     * @param Comment <p>Data catalog description</p>
+     * Set <p>Data catalog description.</p>
+     * @param Comment <p>Data catalog description.</p>
      */
     public void setComment(String Comment) {
         this.Comment = Comment;
     }
 
     /**
-     * Get <p>Status info: being registered 0, trial 1, connected successfully 2, connection failure 3, deleting 4, deleted 5</p> 
-     * @return Status <p>Status info: being registered 0, trial 1, connected successfully 2, connection failure 3, deleting 4, deleted 5</p>
+     * Get <p>Status information: Registering: 0, pending test: 1, connected: 2, connection failed: 3, deleting: 4, deleted: 5.</p> 
+     * @return Status <p>Status information: Registering: 0, pending test: 1, connected: 2, connection failed: 3, deleting: 4, deleted: 5.</p>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>Status info: being registered 0, trial 1, connected successfully 2, connection failure 3, deleting 4, deleted 5</p>
-     * @param Status <p>Status info: being registered 0, trial 1, connected successfully 2, connection failure 3, deleting 4, deleted 5</p>
+     * Set <p>Status information: Registering: 0, pending test: 1, connected: 2, connection failed: 3, deleting: 4, deleted: 5.</p>
+     * @param Status <p>Status information: Registering: 0, pending test: 1, connected: 2, connection failed: 3, deleting: 4, deleted: 5.</p>
      */
     public void setStatus(String Status) {
         this.Status = Status;
     }
 
     /**
-     * Get <p>Data catalog properties</p> 
-     * @return Properties <p>Data catalog properties</p>
+     * Get <p>Data catalog attributes.</p> 
+     * @return Properties <p>Data catalog attributes.</p>
      */
     public KVPair [] getProperties() {
         return this.Properties;
     }
 
     /**
-     * Set <p>Data catalog properties</p>
-     * @param Properties <p>Data catalog properties</p>
+     * Set <p>Data catalog attributes.</p>
+     * @param Properties <p>Data catalog attributes.</p>
      */
     public void setProperties(KVPair [] Properties) {
         this.Properties = Properties;
     }
 
     /**
-     * Get <p>Operator</p> 
-     * @return Operator <p>Operator</p>
+     * Get <p>Operator.</p> 
+     * @return Operator <p>Operator.</p>
      */
     public String getOperator() {
         return this.Operator;
     }
 
     /**
-     * Set <p>Operator</p>
-     * @param Operator <p>Operator</p>
+     * Set <p>Operator.</p>
+     * @param Operator <p>Operator.</p>
      */
     public void setOperator(String Operator) {
         this.Operator = Operator;
     }
 
     /**
-     * Get <p>Responsible person information.</p> 
-     * @return MetaOwner <p>Responsible person information.</p>
+     * Get <p>Owner information.</p> 
+     * @return MetaOwner <p>Owner information.</p>
      */
     public MetaOwner getMetaOwner() {
         return this.MetaOwner;
     }
 
     /**
-     * Set <p>Responsible person information.</p>
-     * @param MetaOwner <p>Responsible person information.</p>
+     * Set <p>Owner information.</p>
+     * @param MetaOwner <p>Owner information.</p>
      */
     public void setMetaOwner(MetaOwner MetaOwner) {
         this.MetaOwner = MetaOwner;
     }
 
     /**
-     * Get <p>Audit information</p> 
-     * @return Audit <p>Audit information</p>
+     * Get <p>Audit information.</p> 
+     * @return Audit <p>Audit information.</p>
      */
     public Audit getAudit() {
         return this.Audit;
     }
 
     /**
-     * Set <p>Audit information</p>
-     * @param Audit <p>Audit information</p>
+     * Set <p>Audit information.</p>
+     * @param Audit <p>Audit information.</p>
      */
     public void setAudit(Audit Audit) {
         this.Audit = Audit;
     }
 
     /**
-     * Get <p>Globally unique ID of the asset</p> 
-     * @return AssetGuid <p>Globally unique ID of the asset</p>
+     * Get <p>Globally unique asset ID.</p> 
+     * @return AssetGuid <p>Globally unique asset ID.</p>
      */
     public String getAssetGuid() {
         return this.AssetGuid;
     }
 
     /**
-     * Set <p>Globally unique ID of the asset</p>
-     * @param AssetGuid <p>Globally unique ID of the asset</p>
+     * Set <p>Globally unique asset ID.</p>
+     * @param AssetGuid <p>Globally unique asset ID.</p>
      */
     public void setAssetGuid(String AssetGuid) {
         this.AssetGuid = AssetGuid;
     }
 
     /**
-     * Get <p>Current workspace permission level. The value corresponds to PermissionLevel: 0 - no permission, 1 - read-only, 2 - read-write</p> 
-     * @return CurrentWorkspacePermissionLevel <p>Current workspace permission level. The value corresponds to PermissionLevel: 0 - no permission, 1 - read-only, 2 - read-write</p>
+     * Get <p>Current workspace permission level. The value corresponds to PermissionLevel: 0: no permission, 1: read-only, 2: read/write.</p> 
+     * @return CurrentWorkspacePermissionLevel <p>Current workspace permission level. The value corresponds to PermissionLevel: 0: no permission, 1: read-only, 2: read/write.</p>
      */
     public Long getCurrentWorkspacePermissionLevel() {
         return this.CurrentWorkspacePermissionLevel;
     }
 
     /**
-     * Set <p>Current workspace permission level. The value corresponds to PermissionLevel: 0 - no permission, 1 - read-only, 2 - read-write</p>
-     * @param CurrentWorkspacePermissionLevel <p>Current workspace permission level. The value corresponds to PermissionLevel: 0 - no permission, 1 - read-only, 2 - read-write</p>
+     * Set <p>Current workspace permission level. The value corresponds to PermissionLevel: 0: no permission, 1: read-only, 2: read/write.</p>
+     * @param CurrentWorkspacePermissionLevel <p>Current workspace permission level. The value corresponds to PermissionLevel: 0: no permission, 1: read-only, 2: read/write.</p>
      */
     public void setCurrentWorkspacePermissionLevel(Long CurrentWorkspacePermissionLevel) {
         this.CurrentWorkspacePermissionLevel = CurrentWorkspacePermissionLevel;
     }
 
     /**
-     * Get <p>tccatalog.identifier in tccatalog properties</p> 
-     * @return Identifier <p>tccatalog.identifier in tccatalog properties</p>
+     * Get <p>tccatalog.identifier in tccatalog attributes.</p> 
+     * @return Identifier <p>tccatalog.identifier in tccatalog attributes.</p>
      */
     public String getIdentifier() {
         return this.Identifier;
     }
 
     /**
-     * Set <p>tccatalog.identifier in tccatalog properties</p>
-     * @param Identifier <p>tccatalog.identifier in tccatalog properties</p>
+     * Set <p>tccatalog.identifier in tccatalog attributes.</p>
+     * @param Identifier <p>tccatalog.identifier in tccatalog attributes.</p>
      */
     public void setIdentifier(String Identifier) {
         this.Identifier = Identifier;
     }
 
     /**
-     * Get <p>Permission information of the current user for this entity.</p> 
-     * @return PermissionDetail <p>Permission information of the current user for this entity.</p>
+     * Get <p>Permission information of the current user on this entity.</p> 
+     * @return PermissionDetail <p>Permission information of the current user on this entity.</p>
      */
     public PermissionDetail getPermissionDetail() {
         return this.PermissionDetail;
     }
 
     /**
-     * Set <p>Permission information of the current user for this entity.</p>
-     * @param PermissionDetail <p>Permission information of the current user for this entity.</p>
+     * Set <p>Permission information of the current user on this entity.</p>
+     * @param PermissionDetail <p>Permission information of the current user on this entity.</p>
      */
     public void setPermissionDetail(PermissionDetail PermissionDetail) {
         this.PermissionDetail = PermissionDetail;
     }
 
     /**
-     * Get <p>Whether it is an external data Catalog (a Catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, DLC). true: external Catalog, false: built-in Catalog (TABLE/MODEL/VOLUME)</p> 
-     * @return IsExternal <p>Whether it is an external data Catalog (a Catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, DLC). true: external Catalog, false: built-in Catalog (TABLE/MODEL/VOLUME)</p>
+     * Get <p>Indicates whether it is an external data catalog (a catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, or DLC). true: external catalog; false: built-in catalog (TABLE/MODEL/VOLUME).</p> 
+     * @return IsExternal <p>Indicates whether it is an external data catalog (a catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, or DLC). true: external catalog; false: built-in catalog (TABLE/MODEL/VOLUME).</p>
      */
     public Boolean getIsExternal() {
         return this.IsExternal;
     }
 
     /**
-     * Set <p>Whether it is an external data Catalog (a Catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, DLC). true: external Catalog, false: built-in Catalog (TABLE/MODEL/VOLUME)</p>
-     * @param IsExternal <p>Whether it is an external data Catalog (a Catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, DLC). true: external Catalog, false: built-in Catalog (TABLE/MODEL/VOLUME)</p>
+     * Set <p>Indicates whether it is an external data catalog (a catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, or DLC). true: external catalog; false: built-in catalog (TABLE/MODEL/VOLUME).</p>
+     * @param IsExternal <p>Indicates whether it is an external data catalog (a catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, or DLC). true: external catalog; false: built-in catalog (TABLE/MODEL/VOLUME).</p>
      */
     public void setIsExternal(Boolean IsExternal) {
         this.IsExternal = IsExternal;
     }
 
     /**
-     * Get <p>Tag information list. Note: It is returned only when FetchTags=true in the request. By default, it is not returned.</p> 
-     * @return Tags <p>Tag information list. Note: It is returned only when FetchTags=true in the request. By default, it is not returned.</p>
+     * Get <p>List of tag information. Note: This is returned only when FetchTags=true in the request. By default, it is not returned.</p> 
+     * @return Tags <p>List of tag information. Note: This is returned only when FetchTags=true in the request. By default, it is not returned.</p>
      */
     public CommonTagInfo [] getTags() {
         return this.Tags;
     }
 
     /**
-     * Set <p>Tag information list. Note: It is returned only when FetchTags=true in the request. By default, it is not returned.</p>
-     * @param Tags <p>Tag information list. Note: It is returned only when FetchTags=true in the request. By default, it is not returned.</p>
+     * Set <p>List of tag information. Note: This is returned only when FetchTags=true in the request. By default, it is not returned.</p>
+     * @param Tags <p>List of tag information. Note: This is returned only when FetchTags=true in the request. By default, it is not returned.</p>
      */
     public void setTags(CommonTagInfo [] Tags) {
         this.Tags = Tags;
     }
 
     /**
-     * Get <p>Data catalog source</p> 
-     * @return CatalogSource <p>Data catalog source</p>
+     * Get <p>Data catalog source.</p> 
+     * @return CatalogSource <p>Data catalog source.</p>
      */
     public String getCatalogSource() {
         return this.CatalogSource;
     }
 
     /**
-     * Set <p>Data catalog source</p>
-     * @param CatalogSource <p>Data catalog source</p>
+     * Set <p>Data catalog source.</p>
+     * @param CatalogSource <p>Data catalog source.</p>
      */
     public void setCatalogSource(String CatalogSource) {
         this.CatalogSource = CatalogSource;
     }
 
     /**
-     * Get <p>The data catalog name or database name on the connection side (only available for three-segment data sources in the analytics edition; empty string for two-segment data sources). For MySQL-kernel three-segment data sources such as Doris/StarRocks/TChouse-D: external catalog name; for PG-kernel three-segment data sources such as PostgreSQL/Tencent PG/GaussDB/Hologres: databaseName; for two-segment data sources such as MySQL: empty string. Note: This field is only valid for the analytics edition (CatalogSource=CONNECTION) and is not filled for the pro edition (METALAKE).</p> 
-     * @return ConnectionCatalogName <p>The data catalog name or database name on the connection side (only available for three-segment data sources in the analytics edition; empty string for two-segment data sources). For MySQL-kernel three-segment data sources such as Doris/StarRocks/TChouse-D: external catalog name; for PG-kernel three-segment data sources such as PostgreSQL/Tencent PG/GaussDB/Hologres: databaseName; for two-segment data sources such as MySQL: empty string. Note: This field is only valid for the analytics edition (CatalogSource=CONNECTION) and is not filled for the pro edition (METALAKE).</p>
+     * Get <p>Catalog name or database name on the connection side (only available for three-part data sources in the analysis edition; empty string for two-part data sources). For MySQL-kernel three-part data sources such as Doris, StarRocks, and TChouse-D: external catalog name. For PG-kernel three-part data sources such as PostgreSQL, Tencent PG, GaussDB, and Hologres: databaseName. For two-part data sources such as MySQL: empty string. Note: This field is valid only in the analysis edition (CatalogSource=CONNECTION) and is not populated in the professional edition (METALAKE).</p> 
+     * @return ConnectionCatalogName <p>Catalog name or database name on the connection side (only available for three-part data sources in the analysis edition; empty string for two-part data sources). For MySQL-kernel three-part data sources such as Doris, StarRocks, and TChouse-D: external catalog name. For PG-kernel three-part data sources such as PostgreSQL, Tencent PG, GaussDB, and Hologres: databaseName. For two-part data sources such as MySQL: empty string. Note: This field is valid only in the analysis edition (CatalogSource=CONNECTION) and is not populated in the professional edition (METALAKE).</p>
      */
     public String getConnectionCatalogName() {
         return this.ConnectionCatalogName;
     }
 
     /**
-     * Set <p>The data catalog name or database name on the connection side (only available for three-segment data sources in the analytics edition; empty string for two-segment data sources). For MySQL-kernel three-segment data sources such as Doris/StarRocks/TChouse-D: external catalog name; for PG-kernel three-segment data sources such as PostgreSQL/Tencent PG/GaussDB/Hologres: databaseName; for two-segment data sources such as MySQL: empty string. Note: This field is only valid for the analytics edition (CatalogSource=CONNECTION) and is not filled for the pro edition (METALAKE).</p>
-     * @param ConnectionCatalogName <p>The data catalog name or database name on the connection side (only available for three-segment data sources in the analytics edition; empty string for two-segment data sources). For MySQL-kernel three-segment data sources such as Doris/StarRocks/TChouse-D: external catalog name; for PG-kernel three-segment data sources such as PostgreSQL/Tencent PG/GaussDB/Hologres: databaseName; for two-segment data sources such as MySQL: empty string. Note: This field is only valid for the analytics edition (CatalogSource=CONNECTION) and is not filled for the pro edition (METALAKE).</p>
+     * Set <p>Catalog name or database name on the connection side (only available for three-part data sources in the analysis edition; empty string for two-part data sources). For MySQL-kernel three-part data sources such as Doris, StarRocks, and TChouse-D: external catalog name. For PG-kernel three-part data sources such as PostgreSQL, Tencent PG, GaussDB, and Hologres: databaseName. For two-part data sources such as MySQL: empty string. Note: This field is valid only in the analysis edition (CatalogSource=CONNECTION) and is not populated in the professional edition (METALAKE).</p>
+     * @param ConnectionCatalogName <p>Catalog name or database name on the connection side (only available for three-part data sources in the analysis edition; empty string for two-part data sources). For MySQL-kernel three-part data sources such as Doris, StarRocks, and TChouse-D: external catalog name. For PG-kernel three-part data sources such as PostgreSQL, Tencent PG, GaussDB, and Hologres: databaseName. For two-part data sources such as MySQL: empty string. Note: This field is valid only in the analysis edition (CatalogSource=CONNECTION) and is not populated in the professional edition (METALAKE).</p>
      */
     public void setConnectionCatalogName(String ConnectionCatalogName) {
         this.ConnectionCatalogName = ConnectionCatalogName;

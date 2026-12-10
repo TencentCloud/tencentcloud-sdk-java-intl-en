@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class GetFileResponse extends AbstractModel {
 
     /**
-    * <p>Returned results</p>
+    * <p>Result</p>
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class GetFileResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Returned results</p> 
-     * @return Data <p>Returned results</p>
+     * Get <p>Result</p> 
+     * @return Data <p>Result</p>
      */
     public FileInfo getData() {
         return this.Data;
     }
 
     /**
-     * Set <p>Returned results</p>
-     * @param Data <p>Returned results</p>
+     * Set <p>Result</p>
+     * @param Data <p>Result</p>
      */
     public void setData(FileInfo Data) {
         this.Data = Data;

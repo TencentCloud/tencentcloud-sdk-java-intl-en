@@ -31,7 +31,7 @@ public class WorkflowTaskNodeBrief extends AbstractModel {
     private String WorkflowId;
 
     /**
-    * <p>Task ID.</p>
+    * <p>Task ID</p>
     */
     @SerializedName("TaskId")
     @Expose
@@ -45,14 +45,14 @@ public class WorkflowTaskNodeBrief extends AbstractModel {
     private String TaskName;
 
     /**
-    * <p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
+    * <p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
     */
     @SerializedName("TaskTypeName")
     @Expose
     private String TaskTypeName;
 
     /**
-    * <p>Task dependency list.</p>
+    * <p>List of task dependencies.</p>
     */
     @SerializedName("DependOnList")
     @Expose
@@ -73,42 +73,42 @@ public class WorkflowTaskNodeBrief extends AbstractModel {
     private String ResourceGroupName;
 
     /**
-    * <p>Task X coordinate</p>
+    * <p>X coordinate of the task.</p>
     */
     @SerializedName("LeftCoordinate")
     @Expose
     private Float LeftCoordinate;
 
     /**
-    * <p>Task Y-axis coordinate</p>
+    * <p>Y coordinate of the task.</p>
     */
     @SerializedName("TopCoordinate")
     @Expose
     private Float TopCoordinate;
 
     /**
-    * <p>Task retry policy</p>
+    * <p>Task retry policy.</p>
     */
     @SerializedName("TaskRetryStrategy")
     @Expose
     private TaskRetryStrategy TaskRetryStrategy;
 
     /**
-    * <p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
+    * <p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
     */
     @SerializedName("DependOnRunCondition")
     @Expose
     private String DependOnRunCondition;
 
     /**
-    * <p>Advanced dependency configuration</p>
+    * <p>Advanced dependency configuration.</p>
     */
     @SerializedName("AdvancedDependencyConfig")
     @Expose
     private AdvancedDependencyConfig AdvancedDependencyConfig;
 
     /**
-    * <p>Built-in workflow task node</p>
+    * <p>Embedded workflow task node.</p>
     */
     @SerializedName("InnerTask")
     @Expose
@@ -131,16 +131,16 @@ public class WorkflowTaskNodeBrief extends AbstractModel {
     }
 
     /**
-     * Get <p>Task ID.</p> 
-     * @return TaskId <p>Task ID.</p>
+     * Get <p>Task ID</p> 
+     * @return TaskId <p>Task ID</p>
      */
     public String getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set <p>Task ID.</p>
-     * @param TaskId <p>Task ID.</p>
+     * Set <p>Task ID</p>
+     * @param TaskId <p>Task ID</p>
      */
     public void setTaskId(String TaskId) {
         this.TaskId = TaskId;
@@ -163,32 +163,32 @@ public class WorkflowTaskNodeBrief extends AbstractModel {
     }
 
     /**
-     * Get <p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p> 
-     * @return TaskTypeName <p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
+     * Get <p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p> 
+     * @return TaskTypeName <p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
      */
     public String getTaskTypeName() {
         return this.TaskTypeName;
     }
 
     /**
-     * Set <p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
-     * @param TaskTypeName <p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
+     * Set <p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
+     * @param TaskTypeName <p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
      */
     public void setTaskTypeName(String TaskTypeName) {
         this.TaskTypeName = TaskTypeName;
     }
 
     /**
-     * Get <p>Task dependency list.</p> 
-     * @return DependOnList <p>Task dependency list.</p>
+     * Get <p>List of task dependencies.</p> 
+     * @return DependOnList <p>List of task dependencies.</p>
      */
     public DependOnBrief [] getDependOnList() {
         return this.DependOnList;
     }
 
     /**
-     * Set <p>Task dependency list.</p>
-     * @param DependOnList <p>Task dependency list.</p>
+     * Set <p>List of task dependencies.</p>
+     * @param DependOnList <p>List of task dependencies.</p>
      */
     public void setDependOnList(DependOnBrief [] DependOnList) {
         this.DependOnList = DependOnList;
@@ -227,96 +227,96 @@ public class WorkflowTaskNodeBrief extends AbstractModel {
     }
 
     /**
-     * Get <p>Task X coordinate</p> 
-     * @return LeftCoordinate <p>Task X coordinate</p>
+     * Get <p>X coordinate of the task.</p> 
+     * @return LeftCoordinate <p>X coordinate of the task.</p>
      */
     public Float getLeftCoordinate() {
         return this.LeftCoordinate;
     }
 
     /**
-     * Set <p>Task X coordinate</p>
-     * @param LeftCoordinate <p>Task X coordinate</p>
+     * Set <p>X coordinate of the task.</p>
+     * @param LeftCoordinate <p>X coordinate of the task.</p>
      */
     public void setLeftCoordinate(Float LeftCoordinate) {
         this.LeftCoordinate = LeftCoordinate;
     }
 
     /**
-     * Get <p>Task Y-axis coordinate</p> 
-     * @return TopCoordinate <p>Task Y-axis coordinate</p>
+     * Get <p>Y coordinate of the task.</p> 
+     * @return TopCoordinate <p>Y coordinate of the task.</p>
      */
     public Float getTopCoordinate() {
         return this.TopCoordinate;
     }
 
     /**
-     * Set <p>Task Y-axis coordinate</p>
-     * @param TopCoordinate <p>Task Y-axis coordinate</p>
+     * Set <p>Y coordinate of the task.</p>
+     * @param TopCoordinate <p>Y coordinate of the task.</p>
      */
     public void setTopCoordinate(Float TopCoordinate) {
         this.TopCoordinate = TopCoordinate;
     }
 
     /**
-     * Get <p>Task retry policy</p> 
-     * @return TaskRetryStrategy <p>Task retry policy</p>
+     * Get <p>Task retry policy.</p> 
+     * @return TaskRetryStrategy <p>Task retry policy.</p>
      */
     public TaskRetryStrategy getTaskRetryStrategy() {
         return this.TaskRetryStrategy;
     }
 
     /**
-     * Set <p>Task retry policy</p>
-     * @param TaskRetryStrategy <p>Task retry policy</p>
+     * Set <p>Task retry policy.</p>
+     * @param TaskRetryStrategy <p>Task retry policy.</p>
      */
     public void setTaskRetryStrategy(TaskRetryStrategy TaskRetryStrategy) {
         this.TaskRetryStrategy = TaskRetryStrategy;
     }
 
     /**
-     * Get <p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p> 
-     * @return DependOnRunCondition <p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
+     * Get <p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p> 
+     * @return DependOnRunCondition <p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
      */
     public String getDependOnRunCondition() {
         return this.DependOnRunCondition;
     }
 
     /**
-     * Set <p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
-     * @param DependOnRunCondition <p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
+     * Set <p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
+     * @param DependOnRunCondition <p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
      */
     public void setDependOnRunCondition(String DependOnRunCondition) {
         this.DependOnRunCondition = DependOnRunCondition;
     }
 
     /**
-     * Get <p>Advanced dependency configuration</p> 
-     * @return AdvancedDependencyConfig <p>Advanced dependency configuration</p>
+     * Get <p>Advanced dependency configuration.</p> 
+     * @return AdvancedDependencyConfig <p>Advanced dependency configuration.</p>
      */
     public AdvancedDependencyConfig getAdvancedDependencyConfig() {
         return this.AdvancedDependencyConfig;
     }
 
     /**
-     * Set <p>Advanced dependency configuration</p>
-     * @param AdvancedDependencyConfig <p>Advanced dependency configuration</p>
+     * Set <p>Advanced dependency configuration.</p>
+     * @param AdvancedDependencyConfig <p>Advanced dependency configuration.</p>
      */
     public void setAdvancedDependencyConfig(AdvancedDependencyConfig AdvancedDependencyConfig) {
         this.AdvancedDependencyConfig = AdvancedDependencyConfig;
     }
 
     /**
-     * Get <p>Built-in workflow task node</p> 
-     * @return InnerTask <p>Built-in workflow task node</p>
+     * Get <p>Embedded workflow task node.</p> 
+     * @return InnerTask <p>Embedded workflow task node.</p>
      */
     public WorkflowTaskNodeBrief getInnerTask() {
         return this.InnerTask;
     }
 
     /**
-     * Set <p>Built-in workflow task node</p>
-     * @param InnerTask <p>Built-in workflow task node</p>
+     * Set <p>Embedded workflow task node.</p>
+     * @param InnerTask <p>Embedded workflow task node.</p>
      */
     public void setInnerTask(WorkflowTaskNodeBrief InnerTask) {
         this.InnerTask = InnerTask;

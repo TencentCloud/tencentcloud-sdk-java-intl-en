@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class AddWorkspaceGroupsRequest extends AbstractModel {
 
     /**
-    * User group ID, which can be obtained through the ListWorkspaceGroups API.
+    * <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
     */
     @SerializedName("GroupIds")
     @Expose
     private String [] GroupIds;
 
     /**
-    * Workspace ID
+    * <p>Workspace ID</p>
     */
     @SerializedName("WorkspaceId")
     @Expose
     private String WorkspaceId;
 
     /**
-    * Role ID, which can be obtained through the ListWorkspaceRoles API.
+    * <p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
     */
     @SerializedName("RoleIds")
     @Expose
     private String [] RoleIds;
 
     /**
-     * Get User group ID, which can be obtained through the ListWorkspaceGroups API. 
-     * @return GroupIds User group ID, which can be obtained through the ListWorkspaceGroups API.
+     * Get <p>User group ID, which can be obtained through the ListConsoleGroups API.</p> 
+     * @return GroupIds <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
      */
     public String [] getGroupIds() {
         return this.GroupIds;
     }
 
     /**
-     * Set User group ID, which can be obtained through the ListWorkspaceGroups API.
-     * @param GroupIds User group ID, which can be obtained through the ListWorkspaceGroups API.
+     * Set <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
+     * @param GroupIds <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
      */
     public void setGroupIds(String [] GroupIds) {
         this.GroupIds = GroupIds;
     }
 
     /**
-     * Get Workspace ID 
-     * @return WorkspaceId Workspace ID
+     * Get <p>Workspace ID</p> 
+     * @return WorkspaceId <p>Workspace ID</p>
      */
     public String getWorkspaceId() {
         return this.WorkspaceId;
     }
 
     /**
-     * Set Workspace ID
-     * @param WorkspaceId Workspace ID
+     * Set <p>Workspace ID</p>
+     * @param WorkspaceId <p>Workspace ID</p>
      */
     public void setWorkspaceId(String WorkspaceId) {
         this.WorkspaceId = WorkspaceId;
     }
 
     /**
-     * Get Role ID, which can be obtained through the ListWorkspaceRoles API. 
-     * @return RoleIds Role ID, which can be obtained through the ListWorkspaceRoles API.
+     * Get <p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p> 
+     * @return RoleIds <p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
      */
     public String [] getRoleIds() {
         return this.RoleIds;
     }
 
     /**
-     * Set Role ID, which can be obtained through the ListWorkspaceRoles API.
-     * @param RoleIds Role ID, which can be obtained through the ListWorkspaceRoles API.
+     * Set <p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
+     * @param RoleIds <p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
      */
     public void setRoleIds(String [] RoleIds) {
         this.RoleIds = RoleIds;

@@ -31,21 +31,21 @@ public class GetFileRequest extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
+    * <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
     */
     @SerializedName("FileId")
     @Expose
     private String FileId;
 
     /**
-    * <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+    * <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
     */
     @SerializedName("FileType")
     @Expose
     private String FileType;
 
     /**
-    * <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
+    * <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
     */
     @SerializedName("IncludeContent")
     @Expose
@@ -59,7 +59,7 @@ public class GetFileRequest extends AbstractModel {
     private String VersionId;
 
     /**
-    * <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
+    * <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
     */
     @SerializedName("FilePath")
     @Expose
@@ -82,48 +82,48 @@ public class GetFileRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p> 
-     * @return FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
+     * Get <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p> 
+     * @return FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
      */
     public String getFileId() {
         return this.FileId;
     }
 
     /**
-     * Set <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
-     * @param FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
+     * Set <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
+     * @param FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
      */
     public void setFileId(String FileId) {
         this.FileId = FileId;
     }
 
     /**
-     * Get <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p> 
-     * @return FileType <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * Get <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p> 
+     * @return FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
      */
     public String getFileType() {
         return this.FileType;
     }
 
     /**
-     * Set <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-     * @param FileType <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * Set <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
+     * @param FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
      */
     public void setFileType(String FileType) {
         this.FileType = FileType;
     }
 
     /**
-     * Get <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p> 
-     * @return IncludeContent <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
+     * Get <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p> 
+     * @return IncludeContent <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
      */
     public Boolean getIncludeContent() {
         return this.IncludeContent;
     }
 
     /**
-     * Set <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
-     * @param IncludeContent <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
+     * Set <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
+     * @param IncludeContent <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
      */
     public void setIncludeContent(Boolean IncludeContent) {
         this.IncludeContent = IncludeContent;
@@ -146,16 +146,16 @@ public class GetFileRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p> 
-     * @return FilePath <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
+     * Get <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p> 
+     * @return FilePath <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
      */
     public String getFilePath() {
         return this.FilePath;
     }
 
     /**
-     * Set <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
-     * @param FilePath <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
+     * Set <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
+     * @param FilePath <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
      */
     public void setFilePath(String FilePath) {
         this.FilePath = FilePath;

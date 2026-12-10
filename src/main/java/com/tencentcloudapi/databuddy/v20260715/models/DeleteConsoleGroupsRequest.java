@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class DeleteConsoleGroupsRequest extends AbstractModel {
 
     /**
-    * List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
+    * List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
     */
     @SerializedName("GroupIds")
     @Expose
     private String [] GroupIds;
 
     /**
-     * Get List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API. 
-     * @return GroupIds List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
+     * Get List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API. 
+     * @return GroupIds List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
      */
     public String [] getGroupIds() {
         return this.GroupIds;
     }
 
     /**
-     * Set List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
-     * @param GroupIds List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
+     * Set List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
+     * @param GroupIds List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
      */
     public void setGroupIds(String [] GroupIds) {
         this.GroupIds = GroupIds;

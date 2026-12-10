@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class GetCatalogRsp extends AbstractModel {
 
     /**
-    * catalog description
+    * catalog details
     */
     @SerializedName("Catalog")
     @Expose
     private Catalog Catalog;
 
     /**
-     * Get catalog description 
-     * @return Catalog catalog description
+     * Get catalog details 
+     * @return Catalog catalog details
      */
     public Catalog getCatalog() {
         return this.Catalog;
     }
 
     /**
-     * Set catalog description
-     * @param Catalog catalog description
+     * Set catalog details
+     * @param Catalog catalog details
      */
     public void setCatalog(Catalog Catalog) {
         this.Catalog = Catalog;

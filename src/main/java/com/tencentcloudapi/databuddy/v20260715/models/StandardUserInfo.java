@@ -38,14 +38,14 @@ public class StandardUserInfo extends AbstractModel {
     private String UserName;
 
     /**
-    * Nickname
+    * Nickname.
     */
     @SerializedName("Nickname")
     @Expose
     private String Nickname;
 
     /**
-    * 0: general user; 1: Entra ID user.
+    * 0: Regular user; 1: Entra ID user.
     */
     @SerializedName("UserTag")
     @Expose
@@ -84,32 +84,32 @@ public class StandardUserInfo extends AbstractModel {
     }
 
     /**
-     * Get Nickname 
-     * @return Nickname Nickname
+     * Get Nickname. 
+     * @return Nickname Nickname.
      */
     public String getNickname() {
         return this.Nickname;
     }
 
     /**
-     * Set Nickname
-     * @param Nickname Nickname
+     * Set Nickname.
+     * @param Nickname Nickname.
      */
     public void setNickname(String Nickname) {
         this.Nickname = Nickname;
     }
 
     /**
-     * Get 0: general user; 1: Entra ID user. 
-     * @return UserTag 0: general user; 1: Entra ID user.
+     * Get 0: Regular user; 1: Entra ID user. 
+     * @return UserTag 0: Regular user; 1: Entra ID user.
      */
     public String getUserTag() {
         return this.UserTag;
     }
 
     /**
-     * Set 0: general user; 1: Entra ID user.
-     * @param UserTag 0: general user; 1: Entra ID user.
+     * Set 0: Regular user; 1: Entra ID user.
+     * @param UserTag 0: Regular user; 1: Entra ID user.
      */
     public void setUserTag(String UserTag) {
         this.UserTag = UserTag;

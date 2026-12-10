@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class ScheduleBizEnumBrief extends AbstractModel {
 
     /**
-    * Enumerate tag keys
+    * Enumeration tag key
     */
     @SerializedName("LabelKey")
     @Expose
     private String LabelKey;
 
     /**
-    * Enumerate tag values.
+    * Enumeration tag value
     */
     @SerializedName("LabelValue")
     @Expose
     private String LabelValue;
 
     /**
-    * Statistical quantity of enumeration items
+    * Number of enumeration item statistics
     */
     @SerializedName("Count")
     @Expose
     private Long Count;
 
     /**
-     * Get Enumerate tag keys 
-     * @return LabelKey Enumerate tag keys
+     * Get Enumeration tag key 
+     * @return LabelKey Enumeration tag key
      */
     public String getLabelKey() {
         return this.LabelKey;
     }
 
     /**
-     * Set Enumerate tag keys
-     * @param LabelKey Enumerate tag keys
+     * Set Enumeration tag key
+     * @param LabelKey Enumeration tag key
      */
     public void setLabelKey(String LabelKey) {
         this.LabelKey = LabelKey;
     }
 
     /**
-     * Get Enumerate tag values. 
-     * @return LabelValue Enumerate tag values.
+     * Get Enumeration tag value 
+     * @return LabelValue Enumeration tag value
      */
     public String getLabelValue() {
         return this.LabelValue;
     }
 
     /**
-     * Set Enumerate tag values.
-     * @param LabelValue Enumerate tag values.
+     * Set Enumeration tag value
+     * @param LabelValue Enumeration tag value
      */
     public void setLabelValue(String LabelValue) {
         this.LabelValue = LabelValue;
     }
 
     /**
-     * Get Statistical quantity of enumeration items 
-     * @return Count Statistical quantity of enumeration items
+     * Get Number of enumeration item statistics 
+     * @return Count Number of enumeration item statistics
      */
     public Long getCount() {
         return this.Count;
     }
 
     /**
-     * Set Statistical quantity of enumeration items
-     * @param Count Statistical quantity of enumeration items
+     * Set Number of enumeration item statistics
+     * @param Count Number of enumeration item statistics
      */
     public void setCount(Long Count) {
         this.Count = Count;

@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class FileInfo extends AbstractModel {
 
     /**
-    * <p>Root account AppId</p>
+    * <p>Main account AppId</p>
     */
     @SerializedName("AppId")
     @Expose
@@ -45,28 +45,28 @@ public class FileInfo extends AbstractModel {
     private String FileId;
 
     /**
-    * <p>File name, including suffix</p>
+    * <p>File name, including the extension</p>
     */
     @SerializedName("FileName")
     @Expose
     private String FileName;
 
     /**
-    * <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+    * <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
     */
     @SerializedName("FileType")
     @Expose
     private String FileType;
 
     /**
-    * <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
+    * <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
     */
     @SerializedName("Path")
     @Expose
     private String Path;
 
     /**
-    * <p>File operation configuration.</p>
+    * <p>File running configuration</p>
     */
     @SerializedName("FileConfig")
     @Expose
@@ -80,7 +80,7 @@ public class FileInfo extends AbstractModel {
     private String BundleId;
 
     /**
-    * <p>Bound BundleInfo, JSON string</p>
+    * <p>Bound BundleInfo, a JSON string</p>
     */
     @SerializedName("BundleInfo")
     @Expose
@@ -94,56 +94,56 @@ public class FileInfo extends AbstractModel {
     private String Status;
 
     /**
-    * <p>File owner userName</p>
+    * <p>Username of the file owner</p>
     */
     @SerializedName("OwnerUserName")
     @Expose
     private String OwnerUserName;
 
     /**
-    * <p>Creator sub-account Uin.</p>
+    * <p>Creator sub-account Uin</p>
     */
     @SerializedName("CreateUserUin")
     @Expose
     private String CreateUserUin;
 
     /**
-    * <p>Last updated by sub-account Uin</p>
+    * <p>Uin of the sub-account that last updated the file</p>
     */
     @SerializedName("UpdateUserUin")
     @Expose
     private String UpdateUserUin;
 
     /**
-    * <p>Creation time, millisecond-level timestamp</p>
+    * <p>Creation time, a millisecond timestamp</p>
     */
     @SerializedName("CreateTime")
     @Expose
     private String CreateTime;
 
     /**
-    * <p>Latest update time, millisecond-level timestamp</p>
+    * <p>Last update time, a millisecond timestamp</p>
     */
     @SerializedName("UpdateTime")
     @Expose
     private String UpdateTime;
 
     /**
-    * <p>File storage information. Content is returned only when the request IncludeContent=true</p>
+    * <p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
     */
     @SerializedName("Storage")
     @Expose
     private FileStorage Storage;
 
     /**
-    * <p>Permission point list of the current caller for the file</p>
+    * <p>List of permission points that the current caller has on the file</p>
     */
     @SerializedName("Permissions")
     @Expose
     private String Permissions;
 
     /**
-    * <p>Whether it is released</p>
+    * <p>Whether it is published</p>
     */
     @SerializedName("ReleaseStatus")
     @Expose
@@ -157,30 +157,30 @@ public class FileInfo extends AbstractModel {
     private Long ResourceMode;
 
     /**
-    * <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
+    * <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
     */
     @SerializedName("AsyncOperation")
     @Expose
     private AsyncOperation AsyncOperation;
 
     /**
-    * <p>Script version ID.</p>
+    * <p>Script version ID</p>
     */
     @SerializedName("VersionId")
     @Expose
     private String VersionId;
 
     /**
-     * Get <p>Root account AppId</p> 
-     * @return AppId <p>Root account AppId</p>
+     * Get <p>Main account AppId</p> 
+     * @return AppId <p>Main account AppId</p>
      */
     public String getAppId() {
         return this.AppId;
     }
 
     /**
-     * Set <p>Root account AppId</p>
-     * @param AppId <p>Root account AppId</p>
+     * Set <p>Main account AppId</p>
+     * @param AppId <p>Main account AppId</p>
      */
     public void setAppId(String AppId) {
         this.AppId = AppId;
@@ -219,64 +219,64 @@ public class FileInfo extends AbstractModel {
     }
 
     /**
-     * Get <p>File name, including suffix</p> 
-     * @return FileName <p>File name, including suffix</p>
+     * Get <p>File name, including the extension</p> 
+     * @return FileName <p>File name, including the extension</p>
      */
     public String getFileName() {
         return this.FileName;
     }
 
     /**
-     * Set <p>File name, including suffix</p>
-     * @param FileName <p>File name, including suffix</p>
+     * Set <p>File name, including the extension</p>
+     * @param FileName <p>File name, including the extension</p>
      */
     public void setFileName(String FileName) {
         this.FileName = FileName;
     }
 
     /**
-     * Get <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p> 
-     * @return FileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * Get <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p> 
+     * @return FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
      */
     public String getFileType() {
         return this.FileType;
     }
 
     /**
-     * Set <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-     * @param FileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+     * Set <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+     * @param FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
      */
     public void setFileType(String FileType) {
         this.FileType = FileType;
     }
 
     /**
-     * Get <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p> 
-     * @return Path <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
+     * Get <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p> 
+     * @return Path <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
      */
     public String getPath() {
         return this.Path;
     }
 
     /**
-     * Set <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
-     * @param Path <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
+     * Set <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
+     * @param Path <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
      */
     public void setPath(String Path) {
         this.Path = Path;
     }
 
     /**
-     * Get <p>File operation configuration.</p> 
-     * @return FileConfig <p>File operation configuration.</p>
+     * Get <p>File running configuration</p> 
+     * @return FileConfig <p>File running configuration</p>
      */
     public FileConfig getFileConfig() {
         return this.FileConfig;
     }
 
     /**
-     * Set <p>File operation configuration.</p>
-     * @param FileConfig <p>File operation configuration.</p>
+     * Set <p>File running configuration</p>
+     * @param FileConfig <p>File running configuration</p>
      */
     public void setFileConfig(FileConfig FileConfig) {
         this.FileConfig = FileConfig;
@@ -299,16 +299,16 @@ public class FileInfo extends AbstractModel {
     }
 
     /**
-     * Get <p>Bound BundleInfo, JSON string</p> 
-     * @return BundleInfo <p>Bound BundleInfo, JSON string</p>
+     * Get <p>Bound BundleInfo, a JSON string</p> 
+     * @return BundleInfo <p>Bound BundleInfo, a JSON string</p>
      */
     public String getBundleInfo() {
         return this.BundleInfo;
     }
 
     /**
-     * Set <p>Bound BundleInfo, JSON string</p>
-     * @param BundleInfo <p>Bound BundleInfo, JSON string</p>
+     * Set <p>Bound BundleInfo, a JSON string</p>
+     * @param BundleInfo <p>Bound BundleInfo, a JSON string</p>
      */
     public void setBundleInfo(String BundleInfo) {
         this.BundleInfo = BundleInfo;
@@ -331,128 +331,128 @@ public class FileInfo extends AbstractModel {
     }
 
     /**
-     * Get <p>File owner userName</p> 
-     * @return OwnerUserName <p>File owner userName</p>
+     * Get <p>Username of the file owner</p> 
+     * @return OwnerUserName <p>Username of the file owner</p>
      */
     public String getOwnerUserName() {
         return this.OwnerUserName;
     }
 
     /**
-     * Set <p>File owner userName</p>
-     * @param OwnerUserName <p>File owner userName</p>
+     * Set <p>Username of the file owner</p>
+     * @param OwnerUserName <p>Username of the file owner</p>
      */
     public void setOwnerUserName(String OwnerUserName) {
         this.OwnerUserName = OwnerUserName;
     }
 
     /**
-     * Get <p>Creator sub-account Uin.</p> 
-     * @return CreateUserUin <p>Creator sub-account Uin.</p>
+     * Get <p>Creator sub-account Uin</p> 
+     * @return CreateUserUin <p>Creator sub-account Uin</p>
      */
     public String getCreateUserUin() {
         return this.CreateUserUin;
     }
 
     /**
-     * Set <p>Creator sub-account Uin.</p>
-     * @param CreateUserUin <p>Creator sub-account Uin.</p>
+     * Set <p>Creator sub-account Uin</p>
+     * @param CreateUserUin <p>Creator sub-account Uin</p>
      */
     public void setCreateUserUin(String CreateUserUin) {
         this.CreateUserUin = CreateUserUin;
     }
 
     /**
-     * Get <p>Last updated by sub-account Uin</p> 
-     * @return UpdateUserUin <p>Last updated by sub-account Uin</p>
+     * Get <p>Uin of the sub-account that last updated the file</p> 
+     * @return UpdateUserUin <p>Uin of the sub-account that last updated the file</p>
      */
     public String getUpdateUserUin() {
         return this.UpdateUserUin;
     }
 
     /**
-     * Set <p>Last updated by sub-account Uin</p>
-     * @param UpdateUserUin <p>Last updated by sub-account Uin</p>
+     * Set <p>Uin of the sub-account that last updated the file</p>
+     * @param UpdateUserUin <p>Uin of the sub-account that last updated the file</p>
      */
     public void setUpdateUserUin(String UpdateUserUin) {
         this.UpdateUserUin = UpdateUserUin;
     }
 
     /**
-     * Get <p>Creation time, millisecond-level timestamp</p> 
-     * @return CreateTime <p>Creation time, millisecond-level timestamp</p>
+     * Get <p>Creation time, a millisecond timestamp</p> 
+     * @return CreateTime <p>Creation time, a millisecond timestamp</p>
      */
     public String getCreateTime() {
         return this.CreateTime;
     }
 
     /**
-     * Set <p>Creation time, millisecond-level timestamp</p>
-     * @param CreateTime <p>Creation time, millisecond-level timestamp</p>
+     * Set <p>Creation time, a millisecond timestamp</p>
+     * @param CreateTime <p>Creation time, a millisecond timestamp</p>
      */
     public void setCreateTime(String CreateTime) {
         this.CreateTime = CreateTime;
     }
 
     /**
-     * Get <p>Latest update time, millisecond-level timestamp</p> 
-     * @return UpdateTime <p>Latest update time, millisecond-level timestamp</p>
+     * Get <p>Last update time, a millisecond timestamp</p> 
+     * @return UpdateTime <p>Last update time, a millisecond timestamp</p>
      */
     public String getUpdateTime() {
         return this.UpdateTime;
     }
 
     /**
-     * Set <p>Latest update time, millisecond-level timestamp</p>
-     * @param UpdateTime <p>Latest update time, millisecond-level timestamp</p>
+     * Set <p>Last update time, a millisecond timestamp</p>
+     * @param UpdateTime <p>Last update time, a millisecond timestamp</p>
      */
     public void setUpdateTime(String UpdateTime) {
         this.UpdateTime = UpdateTime;
     }
 
     /**
-     * Get <p>File storage information. Content is returned only when the request IncludeContent=true</p> 
-     * @return Storage <p>File storage information. Content is returned only when the request IncludeContent=true</p>
+     * Get <p>File storage information. Returned only when IncludeContent=true is set in the request.</p> 
+     * @return Storage <p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
      */
     public FileStorage getStorage() {
         return this.Storage;
     }
 
     /**
-     * Set <p>File storage information. Content is returned only when the request IncludeContent=true</p>
-     * @param Storage <p>File storage information. Content is returned only when the request IncludeContent=true</p>
+     * Set <p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
+     * @param Storage <p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
      */
     public void setStorage(FileStorage Storage) {
         this.Storage = Storage;
     }
 
     /**
-     * Get <p>Permission point list of the current caller for the file</p> 
-     * @return Permissions <p>Permission point list of the current caller for the file</p>
+     * Get <p>List of permission points that the current caller has on the file</p> 
+     * @return Permissions <p>List of permission points that the current caller has on the file</p>
      */
     public String getPermissions() {
         return this.Permissions;
     }
 
     /**
-     * Set <p>Permission point list of the current caller for the file</p>
-     * @param Permissions <p>Permission point list of the current caller for the file</p>
+     * Set <p>List of permission points that the current caller has on the file</p>
+     * @param Permissions <p>List of permission points that the current caller has on the file</p>
      */
     public void setPermissions(String Permissions) {
         this.Permissions = Permissions;
     }
 
     /**
-     * Get <p>Whether it is released</p> 
-     * @return ReleaseStatus <p>Whether it is released</p>
+     * Get <p>Whether it is published</p> 
+     * @return ReleaseStatus <p>Whether it is published</p>
      */
     public Boolean getReleaseStatus() {
         return this.ReleaseStatus;
     }
 
     /**
-     * Set <p>Whether it is released</p>
-     * @param ReleaseStatus <p>Whether it is released</p>
+     * Set <p>Whether it is published</p>
+     * @param ReleaseStatus <p>Whether it is published</p>
      */
     public void setReleaseStatus(Boolean ReleaseStatus) {
         this.ReleaseStatus = ReleaseStatus;
@@ -475,32 +475,32 @@ public class FileInfo extends AbstractModel {
     }
 
     /**
-     * Get <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p> 
-     * @return AsyncOperation <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
+     * Get <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p> 
+     * @return AsyncOperation <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
      */
     public AsyncOperation getAsyncOperation() {
         return this.AsyncOperation;
     }
 
     /**
-     * Set <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
-     * @param AsyncOperation <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
+     * Set <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
+     * @param AsyncOperation <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
      */
     public void setAsyncOperation(AsyncOperation AsyncOperation) {
         this.AsyncOperation = AsyncOperation;
     }
 
     /**
-     * Get <p>Script version ID.</p> 
-     * @return VersionId <p>Script version ID.</p>
+     * Get <p>Script version ID</p> 
+     * @return VersionId <p>Script version ID</p>
      */
     public String getVersionId() {
         return this.VersionId;
     }
 
     /**
-     * Set <p>Script version ID.</p>
-     * @param VersionId <p>Script version ID.</p>
+     * Set <p>Script version ID</p>
+     * @param VersionId <p>Script version ID</p>
      */
     public void setVersionId(String VersionId) {
         this.VersionId = VersionId;

@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class WorkflowBrief extends AbstractModel {
 
     /**
-    * <p>Workflow name</p>
+    * <p>Workflow name.</p>
     */
     @SerializedName("WorkflowName")
     @Expose
     private String WorkflowName;
 
     /**
-    * <p>Workflow ID</p>
+    * <p>Workflow ID.</p>
     */
     @SerializedName("WorkflowId")
     @Expose
@@ -45,42 +45,42 @@ public class WorkflowBrief extends AbstractModel {
     private String Description;
 
     /**
-    * <p>Creator UIN</p>
+    * <p>Creator UIN.</p>
     */
     @SerializedName("CreateUserUin")
     @Expose
     private String CreateUserUin;
 
     /**
-    * <p>Workflow owner userName</p>
+    * <p>Username of the workflow owner.</p>
     */
     @SerializedName("OwnerUserName")
     @Expose
     private String OwnerUserName;
 
     /**
-    * <p>Workflow owner UIN</p>
+    * <p>Workflow owner UIN.</p>
     */
     @SerializedName("OwnerUserUin")
     @Expose
     private String OwnerUserUin;
 
     /**
-    * <p>Display name of the workflow owner</p>
+    * <p>Display name of the workflow owner.</p>
     */
     @SerializedName("OwnerDisplayName")
     @Expose
     private String OwnerDisplayName;
 
     /**
-    * <p>Creation time. Unit: millisecond timestamp</p>
+    * <p>Creation time, in milliseconds timestamp.</p>
     */
     @SerializedName("CreateTime")
     @Expose
     private String CreateTime;
 
     /**
-    * <p>Last update time. Unit: timestamp in milliseconds</p>
+    * <p>Update time, in milliseconds timestamp.</p>
     */
     @SerializedName("UpdateTime")
     @Expose
@@ -101,56 +101,56 @@ public class WorkflowBrief extends AbstractModel {
     private WorkflowTriggerConfiguration [] Trigger;
 
     /**
-    * <p>Workflow runner UIN</p>
+    * <p>Workflow runner UIN.</p>
     */
     @SerializedName("RunUserUin")
     @Expose
     private String RunUserUin;
 
     /**
-    * <p>Workflow runner userName</p>
+    * <p>Username of the workflow runner.</p>
     */
     @SerializedName("RunUserName")
     @Expose
     private String RunUserName;
 
     /**
-    * <p>Workflow task node list</p>
+    * <p>List of workflow task nodes.</p>
     */
     @SerializedName("TaskList")
     @Expose
     private WorkflowTaskNodeBrief [] TaskList;
 
     /**
-    * <p>Workflow running status list</p>
+    * <p>List of workflow runs.</p>
     */
     @SerializedName("WorkflowRunList")
     @Expose
     private WorkflowRunBrief [] WorkflowRunList;
 
     /**
-    * <p>Resource group information list.</p>
+    * <p>List of resource group information.</p>
     */
     @SerializedName("ResourceGroupInfoList")
     @Expose
     private ResourceGroupInfo [] ResourceGroupInfoList;
 
     /**
-    * <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+    * <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
     */
     @SerializedName("Permission")
     @Expose
     private String Permission;
 
     /**
-    * <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
+    * <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
     */
     @SerializedName("BundleId")
     @Expose
     private String BundleId;
 
     /**
-    * <p>Bundle information</p>
+    * <p>Bundle information.</p>
     */
     @SerializedName("BundleInfo")
     @Expose
@@ -171,32 +171,32 @@ public class WorkflowBrief extends AbstractModel {
     private String GitBranch;
 
     /**
-     * Get <p>Workflow name</p> 
-     * @return WorkflowName <p>Workflow name</p>
+     * Get <p>Workflow name.</p> 
+     * @return WorkflowName <p>Workflow name.</p>
      */
     public String getWorkflowName() {
         return this.WorkflowName;
     }
 
     /**
-     * Set <p>Workflow name</p>
-     * @param WorkflowName <p>Workflow name</p>
+     * Set <p>Workflow name.</p>
+     * @param WorkflowName <p>Workflow name.</p>
      */
     public void setWorkflowName(String WorkflowName) {
         this.WorkflowName = WorkflowName;
     }
 
     /**
-     * Get <p>Workflow ID</p> 
-     * @return WorkflowId <p>Workflow ID</p>
+     * Get <p>Workflow ID.</p> 
+     * @return WorkflowId <p>Workflow ID.</p>
      */
     public String getWorkflowId() {
         return this.WorkflowId;
     }
 
     /**
-     * Set <p>Workflow ID</p>
-     * @param WorkflowId <p>Workflow ID</p>
+     * Set <p>Workflow ID.</p>
+     * @param WorkflowId <p>Workflow ID.</p>
      */
     public void setWorkflowId(String WorkflowId) {
         this.WorkflowId = WorkflowId;
@@ -219,96 +219,96 @@ public class WorkflowBrief extends AbstractModel {
     }
 
     /**
-     * Get <p>Creator UIN</p> 
-     * @return CreateUserUin <p>Creator UIN</p>
+     * Get <p>Creator UIN.</p> 
+     * @return CreateUserUin <p>Creator UIN.</p>
      */
     public String getCreateUserUin() {
         return this.CreateUserUin;
     }
 
     /**
-     * Set <p>Creator UIN</p>
-     * @param CreateUserUin <p>Creator UIN</p>
+     * Set <p>Creator UIN.</p>
+     * @param CreateUserUin <p>Creator UIN.</p>
      */
     public void setCreateUserUin(String CreateUserUin) {
         this.CreateUserUin = CreateUserUin;
     }
 
     /**
-     * Get <p>Workflow owner userName</p> 
-     * @return OwnerUserName <p>Workflow owner userName</p>
+     * Get <p>Username of the workflow owner.</p> 
+     * @return OwnerUserName <p>Username of the workflow owner.</p>
      */
     public String getOwnerUserName() {
         return this.OwnerUserName;
     }
 
     /**
-     * Set <p>Workflow owner userName</p>
-     * @param OwnerUserName <p>Workflow owner userName</p>
+     * Set <p>Username of the workflow owner.</p>
+     * @param OwnerUserName <p>Username of the workflow owner.</p>
      */
     public void setOwnerUserName(String OwnerUserName) {
         this.OwnerUserName = OwnerUserName;
     }
 
     /**
-     * Get <p>Workflow owner UIN</p> 
-     * @return OwnerUserUin <p>Workflow owner UIN</p>
+     * Get <p>Workflow owner UIN.</p> 
+     * @return OwnerUserUin <p>Workflow owner UIN.</p>
      */
     public String getOwnerUserUin() {
         return this.OwnerUserUin;
     }
 
     /**
-     * Set <p>Workflow owner UIN</p>
-     * @param OwnerUserUin <p>Workflow owner UIN</p>
+     * Set <p>Workflow owner UIN.</p>
+     * @param OwnerUserUin <p>Workflow owner UIN.</p>
      */
     public void setOwnerUserUin(String OwnerUserUin) {
         this.OwnerUserUin = OwnerUserUin;
     }
 
     /**
-     * Get <p>Display name of the workflow owner</p> 
-     * @return OwnerDisplayName <p>Display name of the workflow owner</p>
+     * Get <p>Display name of the workflow owner.</p> 
+     * @return OwnerDisplayName <p>Display name of the workflow owner.</p>
      */
     public String getOwnerDisplayName() {
         return this.OwnerDisplayName;
     }
 
     /**
-     * Set <p>Display name of the workflow owner</p>
-     * @param OwnerDisplayName <p>Display name of the workflow owner</p>
+     * Set <p>Display name of the workflow owner.</p>
+     * @param OwnerDisplayName <p>Display name of the workflow owner.</p>
      */
     public void setOwnerDisplayName(String OwnerDisplayName) {
         this.OwnerDisplayName = OwnerDisplayName;
     }
 
     /**
-     * Get <p>Creation time. Unit: millisecond timestamp</p> 
-     * @return CreateTime <p>Creation time. Unit: millisecond timestamp</p>
+     * Get <p>Creation time, in milliseconds timestamp.</p> 
+     * @return CreateTime <p>Creation time, in milliseconds timestamp.</p>
      */
     public String getCreateTime() {
         return this.CreateTime;
     }
 
     /**
-     * Set <p>Creation time. Unit: millisecond timestamp</p>
-     * @param CreateTime <p>Creation time. Unit: millisecond timestamp</p>
+     * Set <p>Creation time, in milliseconds timestamp.</p>
+     * @param CreateTime <p>Creation time, in milliseconds timestamp.</p>
      */
     public void setCreateTime(String CreateTime) {
         this.CreateTime = CreateTime;
     }
 
     /**
-     * Get <p>Last update time. Unit: timestamp in milliseconds</p> 
-     * @return UpdateTime <p>Last update time. Unit: timestamp in milliseconds</p>
+     * Get <p>Update time, in milliseconds timestamp.</p> 
+     * @return UpdateTime <p>Update time, in milliseconds timestamp.</p>
      */
     public String getUpdateTime() {
         return this.UpdateTime;
     }
 
     /**
-     * Set <p>Last update time. Unit: timestamp in milliseconds</p>
-     * @param UpdateTime <p>Last update time. Unit: timestamp in milliseconds</p>
+     * Set <p>Update time, in milliseconds timestamp.</p>
+     * @param UpdateTime <p>Update time, in milliseconds timestamp.</p>
      */
     public void setUpdateTime(String UpdateTime) {
         this.UpdateTime = UpdateTime;
@@ -347,128 +347,128 @@ public class WorkflowBrief extends AbstractModel {
     }
 
     /**
-     * Get <p>Workflow runner UIN</p> 
-     * @return RunUserUin <p>Workflow runner UIN</p>
+     * Get <p>Workflow runner UIN.</p> 
+     * @return RunUserUin <p>Workflow runner UIN.</p>
      */
     public String getRunUserUin() {
         return this.RunUserUin;
     }
 
     /**
-     * Set <p>Workflow runner UIN</p>
-     * @param RunUserUin <p>Workflow runner UIN</p>
+     * Set <p>Workflow runner UIN.</p>
+     * @param RunUserUin <p>Workflow runner UIN.</p>
      */
     public void setRunUserUin(String RunUserUin) {
         this.RunUserUin = RunUserUin;
     }
 
     /**
-     * Get <p>Workflow runner userName</p> 
-     * @return RunUserName <p>Workflow runner userName</p>
+     * Get <p>Username of the workflow runner.</p> 
+     * @return RunUserName <p>Username of the workflow runner.</p>
      */
     public String getRunUserName() {
         return this.RunUserName;
     }
 
     /**
-     * Set <p>Workflow runner userName</p>
-     * @param RunUserName <p>Workflow runner userName</p>
+     * Set <p>Username of the workflow runner.</p>
+     * @param RunUserName <p>Username of the workflow runner.</p>
      */
     public void setRunUserName(String RunUserName) {
         this.RunUserName = RunUserName;
     }
 
     /**
-     * Get <p>Workflow task node list</p> 
-     * @return TaskList <p>Workflow task node list</p>
+     * Get <p>List of workflow task nodes.</p> 
+     * @return TaskList <p>List of workflow task nodes.</p>
      */
     public WorkflowTaskNodeBrief [] getTaskList() {
         return this.TaskList;
     }
 
     /**
-     * Set <p>Workflow task node list</p>
-     * @param TaskList <p>Workflow task node list</p>
+     * Set <p>List of workflow task nodes.</p>
+     * @param TaskList <p>List of workflow task nodes.</p>
      */
     public void setTaskList(WorkflowTaskNodeBrief [] TaskList) {
         this.TaskList = TaskList;
     }
 
     /**
-     * Get <p>Workflow running status list</p> 
-     * @return WorkflowRunList <p>Workflow running status list</p>
+     * Get <p>List of workflow runs.</p> 
+     * @return WorkflowRunList <p>List of workflow runs.</p>
      */
     public WorkflowRunBrief [] getWorkflowRunList() {
         return this.WorkflowRunList;
     }
 
     /**
-     * Set <p>Workflow running status list</p>
-     * @param WorkflowRunList <p>Workflow running status list</p>
+     * Set <p>List of workflow runs.</p>
+     * @param WorkflowRunList <p>List of workflow runs.</p>
      */
     public void setWorkflowRunList(WorkflowRunBrief [] WorkflowRunList) {
         this.WorkflowRunList = WorkflowRunList;
     }
 
     /**
-     * Get <p>Resource group information list.</p> 
-     * @return ResourceGroupInfoList <p>Resource group information list.</p>
+     * Get <p>List of resource group information.</p> 
+     * @return ResourceGroupInfoList <p>List of resource group information.</p>
      */
     public ResourceGroupInfo [] getResourceGroupInfoList() {
         return this.ResourceGroupInfoList;
     }
 
     /**
-     * Set <p>Resource group information list.</p>
-     * @param ResourceGroupInfoList <p>Resource group information list.</p>
+     * Set <p>List of resource group information.</p>
+     * @param ResourceGroupInfoList <p>List of resource group information.</p>
      */
     public void setResourceGroupInfoList(ResourceGroupInfo [] ResourceGroupInfoList) {
         this.ResourceGroupInfoList = ResourceGroupInfoList;
     }
 
     /**
-     * Get <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p> 
-     * @return Permission <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+     * Get <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p> 
+     * @return Permission <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
      */
     public String getPermission() {
         return this.Permission;
     }
 
     /**
-     * Set <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
-     * @param Permission <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+     * Set <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
+     * @param Permission <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
      */
     public void setPermission(String Permission) {
         this.Permission = Permission;
     }
 
     /**
-     * Get <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p> 
-     * @return BundleId <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
+     * Get <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p> 
+     * @return BundleId <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
      */
     public String getBundleId() {
         return this.BundleId;
     }
 
     /**
-     * Set <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
-     * @param BundleId <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
+     * Set <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
+     * @param BundleId <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
      */
     public void setBundleId(String BundleId) {
         this.BundleId = BundleId;
     }
 
     /**
-     * Get <p>Bundle information</p> 
-     * @return BundleInfo <p>Bundle information</p>
+     * Get <p>Bundle information.</p> 
+     * @return BundleInfo <p>Bundle information.</p>
      */
     public String getBundleInfo() {
         return this.BundleInfo;
     }
 
     /**
-     * Set <p>Bundle information</p>
-     * @param BundleInfo <p>Bundle information</p>
+     * Set <p>Bundle information.</p>
+     * @param BundleInfo <p>Bundle information.</p>
      */
     public void setBundleInfo(String BundleInfo) {
         this.BundleInfo = BundleInfo;

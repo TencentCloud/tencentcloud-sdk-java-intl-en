@@ -31,35 +31,35 @@ public class ListWorkspacesRsp extends AbstractModel {
     private WorkspaceInfo [] Items;
 
     /**
-    * <p>Current page</p>
+    * <p>Current page number.</p>
     */
     @SerializedName("PageNumber")
     @Expose
     private Long PageNumber;
 
     /**
-    * <p>Page Size</p>
+    * <p>Page size.</p>
     */
     @SerializedName("PageSize")
     @Expose
     private Long PageSize;
 
     /**
-    * <p>Total number of records</p>
+    * <p>Total number of records.</p>
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * <p>Total number of pages</p>
+    * <p>Total number of pages.</p>
     */
     @SerializedName("TotalPageNumber")
     @Expose
     private Long TotalPageNumber;
 
     /**
-    * <p>Console administrator or not</p>
+    * <p>Indicates whether the user is a console administrator.</p>
     */
     @SerializedName("IsConsoleAdmin")
     @Expose
@@ -82,80 +82,80 @@ public class ListWorkspacesRsp extends AbstractModel {
     }
 
     /**
-     * Get <p>Current page</p> 
-     * @return PageNumber <p>Current page</p>
+     * Get <p>Current page number.</p> 
+     * @return PageNumber <p>Current page number.</p>
      */
     public Long getPageNumber() {
         return this.PageNumber;
     }
 
     /**
-     * Set <p>Current page</p>
-     * @param PageNumber <p>Current page</p>
+     * Set <p>Current page number.</p>
+     * @param PageNumber <p>Current page number.</p>
      */
     public void setPageNumber(Long PageNumber) {
         this.PageNumber = PageNumber;
     }
 
     /**
-     * Get <p>Page Size</p> 
-     * @return PageSize <p>Page Size</p>
+     * Get <p>Page size.</p> 
+     * @return PageSize <p>Page size.</p>
      */
     public Long getPageSize() {
         return this.PageSize;
     }
 
     /**
-     * Set <p>Page Size</p>
-     * @param PageSize <p>Page Size</p>
+     * Set <p>Page size.</p>
+     * @param PageSize <p>Page size.</p>
      */
     public void setPageSize(Long PageSize) {
         this.PageSize = PageSize;
     }
 
     /**
-     * Get <p>Total number of records</p> 
-     * @return TotalCount <p>Total number of records</p>
+     * Get <p>Total number of records.</p> 
+     * @return TotalCount <p>Total number of records.</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set <p>Total number of records</p>
-     * @param TotalCount <p>Total number of records</p>
+     * Set <p>Total number of records.</p>
+     * @param TotalCount <p>Total number of records.</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get <p>Total number of pages</p> 
-     * @return TotalPageNumber <p>Total number of pages</p>
+     * Get <p>Total number of pages.</p> 
+     * @return TotalPageNumber <p>Total number of pages.</p>
      */
     public Long getTotalPageNumber() {
         return this.TotalPageNumber;
     }
 
     /**
-     * Set <p>Total number of pages</p>
-     * @param TotalPageNumber <p>Total number of pages</p>
+     * Set <p>Total number of pages.</p>
+     * @param TotalPageNumber <p>Total number of pages.</p>
      */
     public void setTotalPageNumber(Long TotalPageNumber) {
         this.TotalPageNumber = TotalPageNumber;
     }
 
     /**
-     * Get <p>Console administrator or not</p> 
-     * @return IsConsoleAdmin <p>Console administrator or not</p>
+     * Get <p>Indicates whether the user is a console administrator.</p> 
+     * @return IsConsoleAdmin <p>Indicates whether the user is a console administrator.</p>
      */
     public Boolean getIsConsoleAdmin() {
         return this.IsConsoleAdmin;
     }
 
     /**
-     * Set <p>Console administrator or not</p>
-     * @param IsConsoleAdmin <p>Console administrator or not</p>
+     * Set <p>Indicates whether the user is a console administrator.</p>
+     * @param IsConsoleAdmin <p>Indicates whether the user is a console administrator.</p>
      */
     public void setIsConsoleAdmin(Boolean IsConsoleAdmin) {
         this.IsConsoleAdmin = IsConsoleAdmin;

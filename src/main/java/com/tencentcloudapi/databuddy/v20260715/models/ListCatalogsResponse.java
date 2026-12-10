@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class ListCatalogsResponse extends AbstractModel {
 
     /**
-    * <p>Operation result</p>
+    * <p>Operation result.</p>
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class ListCatalogsResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Operation result</p> 
-     * @return Data <p>Operation result</p>
+     * Get <p>Operation result.</p> 
+     * @return Data <p>Operation result.</p>
      */
     public ListCatalogsRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set <p>Operation result</p>
-     * @param Data <p>Operation result</p>
+     * Set <p>Operation result.</p>
+     * @param Data <p>Operation result.</p>
      */
     public void setData(ListCatalogsRsp Data) {
         this.Data = Data;

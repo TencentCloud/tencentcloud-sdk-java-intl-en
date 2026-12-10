@@ -31,7 +31,7 @@ public class ListWorkflowsRsp extends AbstractModel {
     private Long PageNumber;
 
     /**
-    * Page Size
+    * Page size
     */
     @SerializedName("PageSize")
     @Expose
@@ -75,16 +75,16 @@ public class ListWorkflowsRsp extends AbstractModel {
     }
 
     /**
-     * Get Page Size 
-     * @return PageSize Page Size
+     * Get Page size 
+     * @return PageSize Page size
      */
     public Long getPageSize() {
         return this.PageSize;
     }
 
     /**
-     * Set Page Size
-     * @param PageSize Page Size
+     * Set Page size
+     * @param PageSize Page size
      */
     public void setPageSize(Long PageSize) {
         this.PageSize = PageSize;

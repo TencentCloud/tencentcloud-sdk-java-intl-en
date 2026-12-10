@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class UpdateWorkflowRsp extends AbstractModel {
 
     /**
-    * Update status. `true` indicates success.
+    * Update status. true indicates success.
     */
     @SerializedName("Status")
     @Expose
     private Boolean Status;
 
     /**
-     * Get Update status. `true` indicates success. 
-     * @return Status Update status. `true` indicates success.
+     * Get Update status. true indicates success. 
+     * @return Status Update status. true indicates success.
      */
     public Boolean getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Update status. `true` indicates success.
-     * @param Status Update status. `true` indicates success.
+     * Set Update status. true indicates success.
+     * @param Status Update status. true indicates success.
      */
     public void setStatus(Boolean Status) {
         this.Status = Status;

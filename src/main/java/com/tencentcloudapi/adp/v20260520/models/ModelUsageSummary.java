@@ -31,6 +31,13 @@ public class ModelUsageSummary extends AbstractModel {
     private Float CallCount;
 
     /**
+    * <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+    */
+    @SerializedName("ConsumptionPU")
+    @Expose
+    private Float ConsumptionPU;
+
+    /**
     * <p>Whether it is the default knowledge base</p>
     */
     @SerializedName("IsDefaultKB")
@@ -45,18 +52,11 @@ public class ModelUsageSummary extends AbstractModel {
     private String ModelName;
 
     /**
-    * <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
+    * <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
     */
     @SerializedName("ResourceConsumptionList")
     @Expose
     private ResourceConsumption [] ResourceConsumptionList;
-
-    /**
-    * <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
-    */
-    @SerializedName("ConsumptionPU")
-    @Expose
-    private Float ConsumptionPU;
 
     /**
      * Get <p>Number of calls (top-level count of API calls)</p> 
@@ -72,6 +72,22 @@ public class ModelUsageSummary extends AbstractModel {
      */
     public void setCallCount(Float CallCount) {
         this.CallCount = CallCount;
+    }
+
+    /**
+     * Get <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p> 
+     * @return ConsumptionPU <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+     */
+    public Float getConsumptionPU() {
+        return this.ConsumptionPU;
+    }
+
+    /**
+     * Set <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+     * @param ConsumptionPU <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+     */
+    public void setConsumptionPU(Float ConsumptionPU) {
+        this.ConsumptionPU = ConsumptionPU;
     }
 
     /**
@@ -107,35 +123,19 @@ public class ModelUsageSummary extends AbstractModel {
     }
 
     /**
-     * Get <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p> 
-     * @return ResourceConsumptionList <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
+     * Get <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p> 
+     * @return ResourceConsumptionList <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
      */
     public ResourceConsumption [] getResourceConsumptionList() {
         return this.ResourceConsumptionList;
     }
 
     /**
-     * Set <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
-     * @param ResourceConsumptionList <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
+     * Set <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
+     * @param ResourceConsumptionList <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
      */
     public void setResourceConsumptionList(ResourceConsumption [] ResourceConsumptionList) {
         this.ResourceConsumptionList = ResourceConsumptionList;
-    }
-
-    /**
-     * Get <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p> 
-     * @return ConsumptionPU <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
-     */
-    public Float getConsumptionPU() {
-        return this.ConsumptionPU;
-    }
-
-    /**
-     * Set <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
-     * @param ConsumptionPU <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
-     */
-    public void setConsumptionPU(Float ConsumptionPU) {
-        this.ConsumptionPU = ConsumptionPU;
     }
 
     public ModelUsageSummary() {
@@ -149,6 +149,9 @@ public class ModelUsageSummary extends AbstractModel {
         if (source.CallCount != null) {
             this.CallCount = new Float(source.CallCount);
         }
+        if (source.ConsumptionPU != null) {
+            this.ConsumptionPU = new Float(source.ConsumptionPU);
+        }
         if (source.IsDefaultKB != null) {
             this.IsDefaultKB = new Boolean(source.IsDefaultKB);
         }
@@ -161,9 +164,6 @@ public class ModelUsageSummary extends AbstractModel {
                 this.ResourceConsumptionList[i] = new ResourceConsumption(source.ResourceConsumptionList[i]);
             }
         }
-        if (source.ConsumptionPU != null) {
-            this.ConsumptionPU = new Float(source.ConsumptionPU);
-        }
     }
 
 
@@ -172,10 +172,10 @@ public class ModelUsageSummary extends AbstractModel {
      */
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "CallCount", this.CallCount);
+        this.setParamSimple(map, prefix + "ConsumptionPU", this.ConsumptionPU);
         this.setParamSimple(map, prefix + "IsDefaultKB", this.IsDefaultKB);
         this.setParamSimple(map, prefix + "ModelName", this.ModelName);
         this.setParamArrayObj(map, prefix + "ResourceConsumptionList.", this.ResourceConsumptionList);
-        this.setParamSimple(map, prefix + "ConsumptionPU", this.ConsumptionPU);
 
     }
 }

@@ -31,49 +31,49 @@ public class Workflow extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>Workflow basic info</p>
+    * <p>Basic workflow information</p>
     */
     @SerializedName("BaseInfo")
     @Expose
     private WorkflowBaseInfo BaseInfo;
 
     /**
-    * <p>Workflow scheduling configuration.</p>
+    * <p>Workflow scheduling configuration</p>
     */
     @SerializedName("Trigger")
     @Expose
     private WorkflowTriggerConfiguration [] Trigger;
 
     /**
-    * <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
+    * <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
     */
     @SerializedName("ParamList")
     @Expose
     private ParamInfo [] ParamList;
 
     /**
-    * <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
+    * <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
     */
     @SerializedName("LabelList")
     @Expose
     private LabelBrief [] LabelList;
 
     /**
-    * <p>Workflow alert configuration.</p>
+    * <p>Workflow alarm configuration</p>
     */
     @SerializedName("Alarm")
     @Expose
     private AlarmBrief Alarm;
 
     /**
-    * <p>Monitoring metrics configuration</p>
+    * <p>Monitoring metric configuration</p>
     */
     @SerializedName("MonitorMetric")
     @Expose
     private MonitorMetricBrief MonitorMetric;
 
     /**
-    * <p>Workflow advanced setting.</p>
+    * <p>Advanced workflow settings</p>
     */
     @SerializedName("AdvanceConfig")
     @Expose
@@ -87,7 +87,7 @@ public class Workflow extends AbstractModel {
     private WorkflowTask [] TaskList;
 
     /**
-    * <p>BundleId, obtainable through the Bundle API</p>
+    * <p>BundleId, which can be obtained through Bundle-related APIs.</p>
     */
     @SerializedName("BundleId")
     @Expose
@@ -101,14 +101,14 @@ public class Workflow extends AbstractModel {
     private String BundleInfo;
 
     /**
-    * <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
+    * <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
     */
     @SerializedName("GitConfigId")
     @Expose
     private String GitConfigId;
 
     /**
-    * <p>Git branch information.</p>
+    * <p>Git branch information</p>
     */
     @SerializedName("GitBranch")
     @Expose
@@ -131,112 +131,112 @@ public class Workflow extends AbstractModel {
     }
 
     /**
-     * Get <p>Workflow basic info</p> 
-     * @return BaseInfo <p>Workflow basic info</p>
+     * Get <p>Basic workflow information</p> 
+     * @return BaseInfo <p>Basic workflow information</p>
      */
     public WorkflowBaseInfo getBaseInfo() {
         return this.BaseInfo;
     }
 
     /**
-     * Set <p>Workflow basic info</p>
-     * @param BaseInfo <p>Workflow basic info</p>
+     * Set <p>Basic workflow information</p>
+     * @param BaseInfo <p>Basic workflow information</p>
      */
     public void setBaseInfo(WorkflowBaseInfo BaseInfo) {
         this.BaseInfo = BaseInfo;
     }
 
     /**
-     * Get <p>Workflow scheduling configuration.</p> 
-     * @return Trigger <p>Workflow scheduling configuration.</p>
+     * Get <p>Workflow scheduling configuration</p> 
+     * @return Trigger <p>Workflow scheduling configuration</p>
      */
     public WorkflowTriggerConfiguration [] getTrigger() {
         return this.Trigger;
     }
 
     /**
-     * Set <p>Workflow scheduling configuration.</p>
-     * @param Trigger <p>Workflow scheduling configuration.</p>
+     * Set <p>Workflow scheduling configuration</p>
+     * @param Trigger <p>Workflow scheduling configuration</p>
      */
     public void setTrigger(WorkflowTriggerConfiguration [] Trigger) {
         this.Trigger = Trigger;
     }
 
     /**
-     * Get <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p> 
-     * @return ParamList <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
+     * Get <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p> 
+     * @return ParamList <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
      */
     public ParamInfo [] getParamList() {
         return this.ParamList;
     }
 
     /**
-     * Set <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
-     * @param ParamList <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
+     * Set <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
+     * @param ParamList <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
      */
     public void setParamList(ParamInfo [] ParamList) {
         this.ParamList = ParamList;
     }
 
     /**
-     * Get <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p> 
-     * @return LabelList <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
+     * Get <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p> 
+     * @return LabelList <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
      */
     public LabelBrief [] getLabelList() {
         return this.LabelList;
     }
 
     /**
-     * Set <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
-     * @param LabelList <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
+     * Set <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
+     * @param LabelList <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
      */
     public void setLabelList(LabelBrief [] LabelList) {
         this.LabelList = LabelList;
     }
 
     /**
-     * Get <p>Workflow alert configuration.</p> 
-     * @return Alarm <p>Workflow alert configuration.</p>
+     * Get <p>Workflow alarm configuration</p> 
+     * @return Alarm <p>Workflow alarm configuration</p>
      */
     public AlarmBrief getAlarm() {
         return this.Alarm;
     }
 
     /**
-     * Set <p>Workflow alert configuration.</p>
-     * @param Alarm <p>Workflow alert configuration.</p>
+     * Set <p>Workflow alarm configuration</p>
+     * @param Alarm <p>Workflow alarm configuration</p>
      */
     public void setAlarm(AlarmBrief Alarm) {
         this.Alarm = Alarm;
     }
 
     /**
-     * Get <p>Monitoring metrics configuration</p> 
-     * @return MonitorMetric <p>Monitoring metrics configuration</p>
+     * Get <p>Monitoring metric configuration</p> 
+     * @return MonitorMetric <p>Monitoring metric configuration</p>
      */
     public MonitorMetricBrief getMonitorMetric() {
         return this.MonitorMetric;
     }
 
     /**
-     * Set <p>Monitoring metrics configuration</p>
-     * @param MonitorMetric <p>Monitoring metrics configuration</p>
+     * Set <p>Monitoring metric configuration</p>
+     * @param MonitorMetric <p>Monitoring metric configuration</p>
      */
     public void setMonitorMetric(MonitorMetricBrief MonitorMetric) {
         this.MonitorMetric = MonitorMetric;
     }
 
     /**
-     * Get <p>Workflow advanced setting.</p> 
-     * @return AdvanceConfig <p>Workflow advanced setting.</p>
+     * Get <p>Advanced workflow settings</p> 
+     * @return AdvanceConfig <p>Advanced workflow settings</p>
      */
     public WorkflowAdvanceConfig getAdvanceConfig() {
         return this.AdvanceConfig;
     }
 
     /**
-     * Set <p>Workflow advanced setting.</p>
-     * @param AdvanceConfig <p>Workflow advanced setting.</p>
+     * Set <p>Advanced workflow settings</p>
+     * @param AdvanceConfig <p>Advanced workflow settings</p>
      */
     public void setAdvanceConfig(WorkflowAdvanceConfig AdvanceConfig) {
         this.AdvanceConfig = AdvanceConfig;
@@ -259,16 +259,16 @@ public class Workflow extends AbstractModel {
     }
 
     /**
-     * Get <p>BundleId, obtainable through the Bundle API</p> 
-     * @return BundleId <p>BundleId, obtainable through the Bundle API</p>
+     * Get <p>BundleId, which can be obtained through Bundle-related APIs.</p> 
+     * @return BundleId <p>BundleId, which can be obtained through Bundle-related APIs.</p>
      */
     public String getBundleId() {
         return this.BundleId;
     }
 
     /**
-     * Set <p>BundleId, obtainable through the Bundle API</p>
-     * @param BundleId <p>BundleId, obtainable through the Bundle API</p>
+     * Set <p>BundleId, which can be obtained through Bundle-related APIs.</p>
+     * @param BundleId <p>BundleId, which can be obtained through Bundle-related APIs.</p>
      */
     public void setBundleId(String BundleId) {
         this.BundleId = BundleId;
@@ -291,32 +291,32 @@ public class Workflow extends AbstractModel {
     }
 
     /**
-     * Get <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p> 
-     * @return GitConfigId <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
+     * Get <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    - 
+     * @return GitConfigId <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
      */
     public String getGitConfigId() {
         return this.GitConfigId;
     }
 
     /**
-     * Set <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
-     * @param GitConfigId <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
+     * Set <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
+     * @param GitConfigId <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
      */
     public void setGitConfigId(String GitConfigId) {
         this.GitConfigId = GitConfigId;
     }
 
     /**
-     * Get <p>Git branch information.</p> 
-     * @return GitBranch <p>Git branch information.</p>
+     * Get <p>Git branch information</p> 
+     * @return GitBranch <p>Git branch information</p>
      */
     public String getGitBranch() {
         return this.GitBranch;
     }
 
     /**
-     * Set <p>Git branch information.</p>
-     * @param GitBranch <p>Git branch information.</p>
+     * Set <p>Git branch information</p>
+     * @param GitBranch <p>Git branch information</p>
      */
     public void setGitBranch(String GitBranch) {
         this.GitBranch = GitBranch;

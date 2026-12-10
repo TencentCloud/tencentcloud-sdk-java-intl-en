@@ -31,7 +31,7 @@ public class CreateWorkflowRequest extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
+    * <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
     */
     @SerializedName("BaseInfo")
     @Expose
@@ -45,7 +45,7 @@ public class CreateWorkflowRequest extends AbstractModel {
     private WorkflowTriggerConfiguration [] Trigger;
 
     /**
-    * <p>Workflow parameter list</p>
+    * <p>Workflow parameter list.</p>
     */
     @SerializedName("ParamList")
     @Expose
@@ -59,49 +59,49 @@ public class CreateWorkflowRequest extends AbstractModel {
     private LabelBrief [] LabelList;
 
     /**
-    * <p>Workflow alert configuration.</p>
+    * <p>Workflow alarm configuration.</p>
     */
     @SerializedName("Alarm")
     @Expose
     private AlarmBrief Alarm;
 
     /**
-    * <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
+    * <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
     */
     @SerializedName("MonitorMetric")
     @Expose
     private MonitorMetricBrief MonitorMetric;
 
     /**
-    * <p>Workflow advanced setting.</p>
+    * <p>Advanced workflow settings.</p>
     */
     @SerializedName("AdvanceConfig")
     @Expose
     private WorkflowAdvanceConfig AdvanceConfig;
 
     /**
-    * <p>Workflow task list</p>
+    * <p>Workflow task list.</p>
     */
     @SerializedName("TaskList")
     @Expose
     private WorkflowTask [] TaskList;
 
     /**
-    * <p>BundleId, obtainable through the Bundle API</p>
+    * <p>BundleId, which can be obtained through Bundle-related APIs.</p>
     */
     @SerializedName("BundleId")
     @Expose
     private String BundleId;
 
     /**
-    * <p>Bundle information</p>
+    * <p>Bundle information.</p>
     */
     @SerializedName("BundleInfo")
     @Expose
     private String BundleInfo;
 
     /**
-    * <p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
+    * <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
     */
     @SerializedName("GitConfigId")
     @Expose
@@ -131,16 +131,16 @@ public class CreateWorkflowRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p> 
-     * @return BaseInfo <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
+     * Get <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p> 
+     * @return BaseInfo <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
      */
     public WorkflowBaseInfo getBaseInfo() {
         return this.BaseInfo;
     }
 
     /**
-     * Set <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
-     * @param BaseInfo <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
+     * Set <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
+     * @param BaseInfo <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
      */
     public void setBaseInfo(WorkflowBaseInfo BaseInfo) {
         this.BaseInfo = BaseInfo;
@@ -163,16 +163,16 @@ public class CreateWorkflowRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Workflow parameter list</p> 
-     * @return ParamList <p>Workflow parameter list</p>
+     * Get <p>Workflow parameter list.</p> 
+     * @return ParamList <p>Workflow parameter list.</p>
      */
     public ParamInfo [] getParamList() {
         return this.ParamList;
     }
 
     /**
-     * Set <p>Workflow parameter list</p>
-     * @param ParamList <p>Workflow parameter list</p>
+     * Set <p>Workflow parameter list.</p>
+     * @param ParamList <p>Workflow parameter list.</p>
      */
     public void setParamList(ParamInfo [] ParamList) {
         this.ParamList = ParamList;
@@ -195,112 +195,112 @@ public class CreateWorkflowRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Workflow alert configuration.</p> 
-     * @return Alarm <p>Workflow alert configuration.</p>
+     * Get <p>Workflow alarm configuration.</p> 
+     * @return Alarm <p>Workflow alarm configuration.</p>
      */
     public AlarmBrief getAlarm() {
         return this.Alarm;
     }
 
     /**
-     * Set <p>Workflow alert configuration.</p>
-     * @param Alarm <p>Workflow alert configuration.</p>
+     * Set <p>Workflow alarm configuration.</p>
+     * @param Alarm <p>Workflow alarm configuration.</p>
      */
     public void setAlarm(AlarmBrief Alarm) {
         this.Alarm = Alarm;
     }
 
     /**
-     * Get <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p> 
-     * @return MonitorMetric <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
+     * Get <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p> 
+     * @return MonitorMetric <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
      */
     public MonitorMetricBrief getMonitorMetric() {
         return this.MonitorMetric;
     }
 
     /**
-     * Set <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
-     * @param MonitorMetric <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
+     * Set <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
+     * @param MonitorMetric <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
      */
     public void setMonitorMetric(MonitorMetricBrief MonitorMetric) {
         this.MonitorMetric = MonitorMetric;
     }
 
     /**
-     * Get <p>Workflow advanced setting.</p> 
-     * @return AdvanceConfig <p>Workflow advanced setting.</p>
+     * Get <p>Advanced workflow settings.</p> 
+     * @return AdvanceConfig <p>Advanced workflow settings.</p>
      */
     public WorkflowAdvanceConfig getAdvanceConfig() {
         return this.AdvanceConfig;
     }
 
     /**
-     * Set <p>Workflow advanced setting.</p>
-     * @param AdvanceConfig <p>Workflow advanced setting.</p>
+     * Set <p>Advanced workflow settings.</p>
+     * @param AdvanceConfig <p>Advanced workflow settings.</p>
      */
     public void setAdvanceConfig(WorkflowAdvanceConfig AdvanceConfig) {
         this.AdvanceConfig = AdvanceConfig;
     }
 
     /**
-     * Get <p>Workflow task list</p> 
-     * @return TaskList <p>Workflow task list</p>
+     * Get <p>Workflow task list.</p> 
+     * @return TaskList <p>Workflow task list.</p>
      */
     public WorkflowTask [] getTaskList() {
         return this.TaskList;
     }
 
     /**
-     * Set <p>Workflow task list</p>
-     * @param TaskList <p>Workflow task list</p>
+     * Set <p>Workflow task list.</p>
+     * @param TaskList <p>Workflow task list.</p>
      */
     public void setTaskList(WorkflowTask [] TaskList) {
         this.TaskList = TaskList;
     }
 
     /**
-     * Get <p>BundleId, obtainable through the Bundle API</p> 
-     * @return BundleId <p>BundleId, obtainable through the Bundle API</p>
+     * Get <p>BundleId, which can be obtained through Bundle-related APIs.</p> 
+     * @return BundleId <p>BundleId, which can be obtained through Bundle-related APIs.</p>
      */
     public String getBundleId() {
         return this.BundleId;
     }
 
     /**
-     * Set <p>BundleId, obtainable through the Bundle API</p>
-     * @param BundleId <p>BundleId, obtainable through the Bundle API</p>
+     * Set <p>BundleId, which can be obtained through Bundle-related APIs.</p>
+     * @param BundleId <p>BundleId, which can be obtained through Bundle-related APIs.</p>
      */
     public void setBundleId(String BundleId) {
         this.BundleId = BundleId;
     }
 
     /**
-     * Get <p>Bundle information</p> 
-     * @return BundleInfo <p>Bundle information</p>
+     * Get <p>Bundle information.</p> 
+     * @return BundleInfo <p>Bundle information.</p>
      */
     public String getBundleInfo() {
         return this.BundleInfo;
     }
 
     /**
-     * Set <p>Bundle information</p>
-     * @param BundleInfo <p>Bundle information</p>
+     * Set <p>Bundle information.</p>
+     * @param BundleInfo <p>Bundle information.</p>
      */
     public void setBundleInfo(String BundleInfo) {
         this.BundleInfo = BundleInfo;
     }
 
     /**
-     * Get <p>Git configuration ID, which can be obtained through Git configuration APIs.</p> 
-     * @return GitConfigId <p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
+     * Get <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p> 
+     * @return GitConfigId <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
      */
     public String getGitConfigId() {
         return this.GitConfigId;
     }
 
     /**
-     * Set <p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
-     * @param GitConfigId <p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
+     * Set <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
+     * @param GitConfigId <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
      */
     public void setGitConfigId(String GitConfigId) {
         this.GitConfigId = GitConfigId;

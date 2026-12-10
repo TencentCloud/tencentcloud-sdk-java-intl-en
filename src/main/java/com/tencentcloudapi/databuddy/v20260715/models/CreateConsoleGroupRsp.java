@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class CreateConsoleGroupRsp extends AbstractModel {
 
     /**
-    * ID of the successfully created user group
+    * ID of the created user group.
     */
     @SerializedName("GroupId")
     @Expose
     private String GroupId;
 
     /**
-     * Get ID of the successfully created user group 
-     * @return GroupId ID of the successfully created user group
+     * Get ID of the created user group. 
+     * @return GroupId ID of the created user group.
      */
     public String getGroupId() {
         return this.GroupId;
     }
 
     /**
-     * Set ID of the successfully created user group
-     * @param GroupId ID of the successfully created user group
+     * Set ID of the created user group.
+     * @param GroupId ID of the created user group.
      */
     public void setGroupId(String GroupId) {
         this.GroupId = GroupId;

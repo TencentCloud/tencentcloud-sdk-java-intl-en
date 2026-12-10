@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class RemoveConsoleUsersResponse extends AbstractModel {
 
     /**
-    * <p>Batch remove console user result</p>
+    * <p>Result of batch removing console users</p>
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class RemoveConsoleUsersResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Batch remove console user result</p> 
-     * @return Data <p>Batch remove console user result</p>
+     * Get <p>Result of batch removing console users</p> 
+     * @return Data <p>Result of batch removing console users</p>
      */
     public RemoveConsoleUsersRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set <p>Batch remove console user result</p>
-     * @param Data <p>Batch remove console user result</p>
+     * Set <p>Result of batch removing console users</p>
+     * @param Data <p>Result of batch removing console users</p>
      */
     public void setData(RemoveConsoleUsersRsp Data) {
         this.Data = Data;

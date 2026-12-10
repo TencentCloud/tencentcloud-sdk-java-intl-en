@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class TaskTypeNotebookExt extends AbstractModel {
 
     /**
-    * <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
+    * <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
     */
     @SerializedName("Source")
     @Expose
     private String Source;
 
     /**
-    * <p>For frontend display usage, meaningless to the execution platform</p>
+    * <p>Used for frontend display only and has no meaning for the execution platform.</p>
     */
     @SerializedName("DisplayPath")
     @Expose
@@ -52,8 +52,8 @@ public class TaskTypeNotebookExt extends AbstractModel {
     private String NotebookAbsolutePath;
 
     /**
-     * Get <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p> 
-     * @return Source <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
+     * Get <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p> 
+     * @return Source <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
      * @deprecated
      */
     @Deprecated
@@ -62,8 +62,8 @@ public class TaskTypeNotebookExt extends AbstractModel {
     }
 
     /**
-     * Set <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
-     * @param Source <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
+     * Set <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
+     * @param Source <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
      * @deprecated
      */
     @Deprecated
@@ -72,8 +72,8 @@ public class TaskTypeNotebookExt extends AbstractModel {
     }
 
     /**
-     * Get <p>For frontend display usage, meaningless to the execution platform</p> 
-     * @return DisplayPath <p>For frontend display usage, meaningless to the execution platform</p>
+     * Get <p>Used for frontend display only and has no meaning for the execution platform.</p> 
+     * @return DisplayPath <p>Used for frontend display only and has no meaning for the execution platform.</p>
      * @deprecated
      */
     @Deprecated
@@ -82,8 +82,8 @@ public class TaskTypeNotebookExt extends AbstractModel {
     }
 
     /**
-     * Set <p>For frontend display usage, meaningless to the execution platform</p>
-     * @param DisplayPath <p>For frontend display usage, meaningless to the execution platform</p>
+     * Set <p>Used for frontend display only and has no meaning for the execution platform.</p>
+     * @param DisplayPath <p>Used for frontend display only and has no meaning for the execution platform.</p>
      * @deprecated
      */
     @Deprecated
