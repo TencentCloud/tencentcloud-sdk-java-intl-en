@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class EnableWhiteBoxKeysRequest extends AbstractModel {
 
     /**
-    * List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
+    * <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
     */
     @SerializedName("KeyIds")
     @Expose
     private String [] KeyIds;
 
     /**
-     * Get List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed. 
-     * @return KeyIds List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
+     * Get <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p> 
+     * @return KeyIds <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
      */
     public String [] getKeyIds() {
         return this.KeyIds;
     }
 
     /**
-     * Set List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
-     * @param KeyIds List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
+     * Set <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
+     * @param KeyIds <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
      */
     public void setKeyIds(String [] KeyIds) {
         this.KeyIds = KeyIds;

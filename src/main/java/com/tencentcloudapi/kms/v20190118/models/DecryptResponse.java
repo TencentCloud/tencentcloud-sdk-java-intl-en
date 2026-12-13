@@ -24,15 +24,14 @@ import java.util.HashMap;
 public class DecryptResponse extends AbstractModel {
 
     /**
-    * Globally unique CMK ID
+    * <p>Globally unique identifier of the CMK</p>
     */
     @SerializedName("KeyId")
     @Expose
     private String KeyId;
 
     /**
-    * If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+    * <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is Base64-encoded plaintext. You need to perform Base64 decoding to obtain the plaintext.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext.</p>
     */
     @SerializedName("Plaintext")
     @Expose
@@ -46,36 +45,32 @@ If `EncryptionPublicKey` is specified, this field will return the Base64-encoded
     private String RequestId;
 
     /**
-     * Get Globally unique CMK ID 
-     * @return KeyId Globally unique CMK ID
+     * Get <p>Globally unique identifier of the CMK</p> 
+     * @return KeyId <p>Globally unique identifier of the CMK</p>
      */
     public String getKeyId() {
         return this.KeyId;
     }
 
     /**
-     * Set Globally unique CMK ID
-     * @param KeyId Globally unique CMK ID
+     * Set <p>Globally unique identifier of the CMK</p>
+     * @param KeyId <p>Globally unique identifier of the CMK</p>
      */
     public void setKeyId(String KeyId) {
         this.KeyId = KeyId;
     }
 
     /**
-     * Get If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key. 
-     * @return Plaintext If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+     * Get <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is Base64-encoded plaintext. You need to perform Base64 decoding to obtain the plaintext.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext.</p> 
+     * @return Plaintext <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is Base64-encoded plaintext. You need to perform Base64 decoding to obtain the plaintext.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext.</p>
      */
     public String getPlaintext() {
         return this.Plaintext;
     }
 
     /**
-     * Set If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
-     * @param Plaintext If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+     * Set <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is Base64-encoded plaintext. You need to perform Base64 decoding to obtain the plaintext.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext.</p>
+     * @param Plaintext <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is Base64-encoded plaintext. You need to perform Base64 decoding to obtain the plaintext.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext.</p>
      */
     public void setPlaintext(String Plaintext) {
         this.Plaintext = Plaintext;

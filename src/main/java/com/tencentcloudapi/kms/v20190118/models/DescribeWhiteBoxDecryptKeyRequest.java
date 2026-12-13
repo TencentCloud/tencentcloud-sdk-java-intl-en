@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class DescribeWhiteBoxDecryptKeyRequest extends AbstractModel {
 
     /**
-    * Globally unique white-box key ID
+    * <p>Globally unique identifier of the white-box key</p>
     */
     @SerializedName("KeyId")
     @Expose
     private String KeyId;
 
     /**
-     * Get Globally unique white-box key ID 
-     * @return KeyId Globally unique white-box key ID
+     * Get <p>Globally unique identifier of the white-box key</p> 
+     * @return KeyId <p>Globally unique identifier of the white-box key</p>
      */
     public String getKeyId() {
         return this.KeyId;
     }
 
     /**
-     * Set Globally unique white-box key ID
-     * @param KeyId Globally unique white-box key ID
+     * Set <p>Globally unique identifier of the white-box key</p>
+     * @param KeyId <p>Globally unique identifier of the white-box key</p>
      */
     public void setKeyId(String KeyId) {
         this.KeyId = KeyId;

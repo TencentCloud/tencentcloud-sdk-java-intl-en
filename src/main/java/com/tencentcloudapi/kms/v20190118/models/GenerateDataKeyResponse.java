@@ -24,43 +24,42 @@ import java.util.HashMap;
 public class GenerateDataKeyResponse extends AbstractModel {
 
     /**
-    * Globally unique CMK ID
+    * <p>Globally unique identifier of the CMK</p>
     */
     @SerializedName("KeyId")
     @Expose
     private String KeyId;
 
     /**
-    * If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+    * <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p>
     */
     @SerializedName("Plaintext")
     @Expose
     private String Plaintext;
 
     /**
-    * Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`.
+    * <p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p>
     */
     @SerializedName("CiphertextBlob")
     @Expose
     private String CiphertextBlob;
 
     /**
-    * Globally unique id of the data key, returned when KMS hosting is enabled.
+    * <p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p>
     */
     @SerializedName("DataKeyId")
     @Expose
     private String DataKeyId;
 
     /**
-    * Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+    * <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
     */
     @SerializedName("TagCode")
     @Expose
     private Long TagCode;
 
     /**
-    * Response of the Tag operation.
+    * <p>Return message of the tag operation</p>
     */
     @SerializedName("TagMsg")
     @Expose
@@ -74,100 +73,96 @@ If `EncryptionPublicKey` is specified, this field will return the Base64-encoded
     private String RequestId;
 
     /**
-     * Get Globally unique CMK ID 
-     * @return KeyId Globally unique CMK ID
+     * Get <p>Globally unique identifier of the CMK</p> 
+     * @return KeyId <p>Globally unique identifier of the CMK</p>
      */
     public String getKeyId() {
         return this.KeyId;
     }
 
     /**
-     * Set Globally unique CMK ID
-     * @param KeyId Globally unique CMK ID
+     * Set <p>Globally unique identifier of the CMK</p>
+     * @param KeyId <p>Globally unique identifier of the CMK</p>
      */
     public void setKeyId(String KeyId) {
         this.KeyId = KeyId;
     }
 
     /**
-     * Get If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key. 
-     * @return Plaintext If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+     * Get <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p> 
+     * @return Plaintext <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p>
      */
     public String getPlaintext() {
         return this.Plaintext;
     }
 
     /**
-     * Set If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
-     * @param Plaintext If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+     * Set <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p>
+     * @param Plaintext <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p>
      */
     public void setPlaintext(String Plaintext) {
         this.Plaintext = Plaintext;
     }
 
     /**
-     * Get Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`. 
-     * @return CiphertextBlob Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`.
+     * Get <p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p> 
+     * @return CiphertextBlob <p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p>
      */
     public String getCiphertextBlob() {
         return this.CiphertextBlob;
     }
 
     /**
-     * Set Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`.
-     * @param CiphertextBlob Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`.
+     * Set <p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p>
+     * @param CiphertextBlob <p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p>
      */
     public void setCiphertextBlob(String CiphertextBlob) {
         this.CiphertextBlob = CiphertextBlob;
     }
 
     /**
-     * Get Globally unique id of the data key, returned when KMS hosting is enabled. 
-     * @return DataKeyId Globally unique id of the data key, returned when KMS hosting is enabled.
+     * Get <p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p> 
+     * @return DataKeyId <p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p>
      */
     public String getDataKeyId() {
         return this.DataKeyId;
     }
 
     /**
-     * Set Globally unique id of the data key, returned when KMS hosting is enabled.
-     * @param DataKeyId Globally unique id of the data key, returned when KMS hosting is enabled.
+     * Set <p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p>
+     * @param DataKeyId <p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p>
      */
     public void setDataKeyId(String DataKeyId) {
         this.DataKeyId = DataKeyId;
     }
 
     /**
-     * Get Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error. 
-     * @return TagCode Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+     * Get <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p> 
+     * @return TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
      */
     public Long getTagCode() {
         return this.TagCode;
     }
 
     /**
-     * Set Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
-     * @param TagCode Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+     * Set <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
+     * @param TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
      */
     public void setTagCode(Long TagCode) {
         this.TagCode = TagCode;
     }
 
     /**
-     * Get Response of the Tag operation. 
-     * @return TagMsg Response of the Tag operation.
+     * Get <p>Return message of the tag operation</p> 
+     * @return TagMsg <p>Return message of the tag operation</p>
      */
     public String getTagMsg() {
         return this.TagMsg;
     }
 
     /**
-     * Set Response of the Tag operation.
-     * @param TagMsg Response of the Tag operation.
+     * Set <p>Return message of the tag operation</p>
+     * @param TagMsg <p>Return message of the tag operation</p>
      */
     public void setTagMsg(String TagMsg) {
         this.TagMsg = TagMsg;

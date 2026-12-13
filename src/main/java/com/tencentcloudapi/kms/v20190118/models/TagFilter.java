@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class TagFilter extends AbstractModel {
 
     /**
-    * Tag key
+    * <p>Tag key.</p>
     */
     @SerializedName("TagKey")
     @Expose
     private String TagKey;
 
     /**
-    * Tag value
+    * <p>Tag value.</p>
     */
     @SerializedName("TagValue")
     @Expose
     private String [] TagValue;
 
     /**
-     * Get Tag key 
-     * @return TagKey Tag key
+     * Get <p>Tag key.</p> 
+     * @return TagKey <p>Tag key.</p>
      */
     public String getTagKey() {
         return this.TagKey;
     }
 
     /**
-     * Set Tag key
-     * @param TagKey Tag key
+     * Set <p>Tag key.</p>
+     * @param TagKey <p>Tag key.</p>
      */
     public void setTagKey(String TagKey) {
         this.TagKey = TagKey;
     }
 
     /**
-     * Get Tag value 
-     * @return TagValue Tag value
+     * Get <p>Tag value.</p> 
+     * @return TagValue <p>Tag value.</p>
      */
     public String [] getTagValue() {
         return this.TagValue;
     }
 
     /**
-     * Set Tag value
-     * @param TagValue Tag value
+     * Set <p>Tag value.</p>
+     * @param TagValue <p>Tag value.</p>
      */
     public void setTagValue(String [] TagValue) {
         this.TagValue = TagValue;

@@ -31,6 +31,20 @@ public class AigcImageTaskOutput extends AbstractModel {
     private AigcImageTaskOutputFileInfo [] FileInfos;
 
     /**
+    * <p>Usage of AIGC image generation tasks.</p>
+    */
+    @SerializedName("Usage")
+    @Expose
+    private AigcImageTaskUsage Usage;
+
+    /**
+    * <p>Average usage of AIGC image generation tasks.</p>
+    */
+    @SerializedName("SvgUsage")
+    @Expose
+    private AigcImageTaskSvgUsage SvgUsage;
+
+    /**
      * Get <p>Information of the output file of an AIGC image generation task.</p> 
      * @return FileInfos <p>Information of the output file of an AIGC image generation task.</p>
      */
@@ -44,6 +58,38 @@ public class AigcImageTaskOutput extends AbstractModel {
      */
     public void setFileInfos(AigcImageTaskOutputFileInfo [] FileInfos) {
         this.FileInfos = FileInfos;
+    }
+
+    /**
+     * Get <p>Usage of AIGC image generation tasks.</p> 
+     * @return Usage <p>Usage of AIGC image generation tasks.</p>
+     */
+    public AigcImageTaskUsage getUsage() {
+        return this.Usage;
+    }
+
+    /**
+     * Set <p>Usage of AIGC image generation tasks.</p>
+     * @param Usage <p>Usage of AIGC image generation tasks.</p>
+     */
+    public void setUsage(AigcImageTaskUsage Usage) {
+        this.Usage = Usage;
+    }
+
+    /**
+     * Get <p>Average usage of AIGC image generation tasks.</p> 
+     * @return SvgUsage <p>Average usage of AIGC image generation tasks.</p>
+     */
+    public AigcImageTaskSvgUsage getSvgUsage() {
+        return this.SvgUsage;
+    }
+
+    /**
+     * Set <p>Average usage of AIGC image generation tasks.</p>
+     * @param SvgUsage <p>Average usage of AIGC image generation tasks.</p>
+     */
+    public void setSvgUsage(AigcImageTaskSvgUsage SvgUsage) {
+        this.SvgUsage = SvgUsage;
     }
 
     public AigcImageTaskOutput() {
@@ -60,6 +106,12 @@ public class AigcImageTaskOutput extends AbstractModel {
                 this.FileInfos[i] = new AigcImageTaskOutputFileInfo(source.FileInfos[i]);
             }
         }
+        if (source.Usage != null) {
+            this.Usage = new AigcImageTaskUsage(source.Usage);
+        }
+        if (source.SvgUsage != null) {
+            this.SvgUsage = new AigcImageTaskSvgUsage(source.SvgUsage);
+        }
     }
 
 
@@ -68,6 +120,8 @@ public class AigcImageTaskOutput extends AbstractModel {
      */
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamArrayObj(map, prefix + "FileInfos.", this.FileInfos);
+        this.setParamObj(map, prefix + "Usage.", this.Usage);
+        this.setParamObj(map, prefix + "SvgUsage.", this.SvgUsage);
 
     }
 }

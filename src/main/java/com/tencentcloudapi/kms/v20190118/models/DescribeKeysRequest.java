@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class DescribeKeysRequest extends AbstractModel {
 
     /**
-    * List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
+    * <p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
     */
     @SerializedName("KeyIds")
     @Expose
     private String [] KeyIds;
 
     /**
-    * Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+    * <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
     */
     @SerializedName("MemberAccount")
     @Expose
     private MemberAccount MemberAccount;
 
     /**
-     * Get List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query. 
-     * @return KeyIds List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
+     * Get <p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p> 
+     * @return KeyIds <p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
      */
     public String [] getKeyIds() {
         return this.KeyIds;
     }
 
     /**
-     * Set List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
-     * @param KeyIds List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
+     * Set <p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
+     * @param KeyIds <p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
      */
     public void setKeyIds(String [] KeyIds) {
         this.KeyIds = KeyIds;
     }
 
     /**
-     * Get Trusted service member account information. valid at that time when the current account is admin or delegated admin. 
-     * @return MemberAccount Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+     * Get <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p> 
+     * @return MemberAccount <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
      */
     public MemberAccount getMemberAccount() {
         return this.MemberAccount;
     }
 
     /**
-     * Set Trusted service member account information. valid at that time when the current account is admin or delegated admin.
-     * @param MemberAccount Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+     * Set <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
+     * @param MemberAccount <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
      */
     public void setMemberAccount(MemberAccount MemberAccount) {
         this.MemberAccount = MemberAccount;

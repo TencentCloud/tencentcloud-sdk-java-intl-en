@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class DescribeDataKeysRequest extends AbstractModel {
 
     /**
-    * Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
+    * <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
     */
     @SerializedName("DataKeyIds")
     @Expose
     private String [] DataKeyIds;
 
     /**
-    * Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+    * <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
     */
     @SerializedName("MemberAccount")
     @Expose
     private MemberAccount MemberAccount;
 
     /**
-     * Get Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query. 
-     * @return DataKeyIds Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
+     * Get <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p> 
+     * @return DataKeyIds <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
      */
     public String [] getDataKeyIds() {
         return this.DataKeyIds;
     }
 
     /**
-     * Set Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
-     * @param DataKeyIds Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
+     * Set <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
+     * @param DataKeyIds <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
      */
     public void setDataKeyIds(String [] DataKeyIds) {
         this.DataKeyIds = DataKeyIds;
     }
 
     /**
-     * Get Trusted service member account information. valid at that time when the current account is admin or delegated admin. 
-     * @return MemberAccount Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+     * Get <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p> 
+     * @return MemberAccount <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
      */
     public MemberAccount getMemberAccount() {
         return this.MemberAccount;
     }
 
     /**
-     * Set Trusted service member account information. valid at that time when the current account is admin or delegated admin.
-     * @param MemberAccount Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+     * Set <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
+     * @param MemberAccount <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
      */
     public void setMemberAccount(MemberAccount MemberAccount) {
         this.MemberAccount = MemberAccount;

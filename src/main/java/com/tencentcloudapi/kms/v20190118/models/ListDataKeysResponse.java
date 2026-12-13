@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class ListDataKeysResponse extends AbstractModel {
 
     /**
-    * Specifies the list array of data key ids.
+    * <p>Array of data key Id lists</p>
     */
     @SerializedName("DataKeys")
     @Expose
     private DataKey [] DataKeys;
 
     /**
-    * Total number of data keys.
+    * <p>Total number of data keys</p>
     */
     @SerializedName("TotalCount")
     @Expose
@@ -45,32 +45,32 @@ public class ListDataKeysResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Specifies the list array of data key ids. 
-     * @return DataKeys Specifies the list array of data key ids.
+     * Get <p>Array of data key Id lists</p> 
+     * @return DataKeys <p>Array of data key Id lists</p>
      */
     public DataKey [] getDataKeys() {
         return this.DataKeys;
     }
 
     /**
-     * Set Specifies the list array of data key ids.
-     * @param DataKeys Specifies the list array of data key ids.
+     * Set <p>Array of data key Id lists</p>
+     * @param DataKeys <p>Array of data key Id lists</p>
      */
     public void setDataKeys(DataKey [] DataKeys) {
         this.DataKeys = DataKeys;
     }
 
     /**
-     * Get Total number of data keys. 
-     * @return TotalCount Total number of data keys.
+     * Get <p>Total number of data keys</p> 
+     * @return TotalCount <p>Total number of data keys</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Total number of data keys.
-     * @param TotalCount Total number of data keys.
+     * Set <p>Total number of data keys</p>
+     * @param TotalCount <p>Total number of data keys</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;

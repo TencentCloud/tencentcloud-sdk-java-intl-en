@@ -80,6 +80,14 @@ public class AdaptiveDynamicStreamingTaskInput extends AbstractModel {
     private ThirdPartyDrmInfo DrmInfo;
 
     /**
+    * <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+    */
+    @SerializedName("OutputObjectPath")
+    @Expose
+    private String OutputObjectPath;
+
+    /**
      * Get <p>Adaptive bitrate streaming template ID.</p> 
      * @return Definition <p>Adaptive bitrate streaming template ID.</p>
      */
@@ -207,6 +215,26 @@ public class AdaptiveDynamicStreamingTaskInput extends AbstractModel {
         this.DrmInfo = DrmInfo;
     }
 
+    /**
+     * Get <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p> 
+     * @return OutputObjectPath <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+     */
+    public String getOutputObjectPath() {
+        return this.OutputObjectPath;
+    }
+
+    /**
+     * Set <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+     * @param OutputObjectPath <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+     */
+    public void setOutputObjectPath(String OutputObjectPath) {
+        this.OutputObjectPath = OutputObjectPath;
+    }
+
     public AdaptiveDynamicStreamingTaskInput() {
     }
 
@@ -248,6 +276,9 @@ public class AdaptiveDynamicStreamingTaskInput extends AbstractModel {
         if (source.DrmInfo != null) {
             this.DrmInfo = new ThirdPartyDrmInfo(source.DrmInfo);
         }
+        if (source.OutputObjectPath != null) {
+            this.OutputObjectPath = new String(source.OutputObjectPath);
+        }
     }
 
 
@@ -263,6 +294,7 @@ public class AdaptiveDynamicStreamingTaskInput extends AbstractModel {
         this.setParamArraySimple(map, prefix + "SubtitleSet.", this.SubtitleSet);
         this.setParamArrayObj(map, prefix + "SubtitleInfoSet.", this.SubtitleInfoSet);
         this.setParamObj(map, prefix + "DrmInfo.", this.DrmInfo);
+        this.setParamSimple(map, prefix + "OutputObjectPath", this.OutputObjectPath);
 
     }
 }

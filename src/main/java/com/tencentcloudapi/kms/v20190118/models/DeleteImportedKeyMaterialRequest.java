@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class DeleteImportedKeyMaterialRequest extends AbstractModel {
 
     /**
-    * Specifies the EXTERNAL CMK for which to delete the key material.
+    * <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
     */
     @SerializedName("KeyId")
     @Expose
     private String KeyId;
 
     /**
-     * Get Specifies the EXTERNAL CMK for which to delete the key material. 
-     * @return KeyId Specifies the EXTERNAL CMK for which to delete the key material.
+     * Get <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p> 
+     * @return KeyId <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
      */
     public String getKeyId() {
         return this.KeyId;
     }
 
     /**
-     * Set Specifies the EXTERNAL CMK for which to delete the key material.
-     * @param KeyId Specifies the EXTERNAL CMK for which to delete the key material.
+     * Set <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
+     * @param KeyId <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
      */
     public void setKeyId(String KeyId) {
         this.KeyId = KeyId;

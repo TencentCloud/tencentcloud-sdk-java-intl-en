@@ -24,28 +24,28 @@ import java.util.HashMap;
 public class GetParametersForImportResponse extends AbstractModel {
 
     /**
-    * Unique ID of a CMK, which is used to specify the CMK into which to import key material.
+    * <p>Unique identifier of the CMK, used to specify the target CMK for importing key material.</p>
     */
     @SerializedName("KeyId")
     @Expose
     private String KeyId;
 
     /**
-    * The token required for importing key material, which is used as a parameter for `ImportKeyMaterial`.
+    * <p>token required for importing key material, used as a parameter of ImportKeyMaterial.</p>
     */
     @SerializedName("ImportToken")
     @Expose
     private String ImportToken;
 
     /**
-    * The Base64-encoded RSA public key used to encrypt key material before importing it with `ImportKeyMaterial`.
+    * <p>RSA public key used to encrypt key material, Base64-encoded. Use the public key decoded from the Base64-encoded PublicKey to encrypt the imported key material, and then use the ciphertext as a parameter of ImportKeyMaterial.</p>
     */
     @SerializedName("PublicKey")
     @Expose
     private String PublicKey;
 
     /**
-    * Validity period of the token and public key. A token and public key can only be imported when they are valid. If they are expired, you will need to call the `GetParametersForImport` API again to get a new token and public key.
+    * <p>Validity period of the export token and public key. After this period, the key material cannot be imported, and you need to call GetParametersForImport again to obtain new ones.</p>
     */
     @SerializedName("ParametersValidTo")
     @Expose
@@ -59,64 +59,64 @@ public class GetParametersForImportResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Unique ID of a CMK, which is used to specify the CMK into which to import key material. 
-     * @return KeyId Unique ID of a CMK, which is used to specify the CMK into which to import key material.
+     * Get <p>Unique identifier of the CMK, used to specify the target CMK for importing key material.</p> 
+     * @return KeyId <p>Unique identifier of the CMK, used to specify the target CMK for importing key material.</p>
      */
     public String getKeyId() {
         return this.KeyId;
     }
 
     /**
-     * Set Unique ID of a CMK, which is used to specify the CMK into which to import key material.
-     * @param KeyId Unique ID of a CMK, which is used to specify the CMK into which to import key material.
+     * Set <p>Unique identifier of the CMK, used to specify the target CMK for importing key material.</p>
+     * @param KeyId <p>Unique identifier of the CMK, used to specify the target CMK for importing key material.</p>
      */
     public void setKeyId(String KeyId) {
         this.KeyId = KeyId;
     }
 
     /**
-     * Get The token required for importing key material, which is used as a parameter for `ImportKeyMaterial`. 
-     * @return ImportToken The token required for importing key material, which is used as a parameter for `ImportKeyMaterial`.
+     * Get <p>token required for importing key material, used as a parameter of ImportKeyMaterial.</p> 
+     * @return ImportToken <p>token required for importing key material, used as a parameter of ImportKeyMaterial.</p>
      */
     public String getImportToken() {
         return this.ImportToken;
     }
 
     /**
-     * Set The token required for importing key material, which is used as a parameter for `ImportKeyMaterial`.
-     * @param ImportToken The token required for importing key material, which is used as a parameter for `ImportKeyMaterial`.
+     * Set <p>token required for importing key material, used as a parameter of ImportKeyMaterial.</p>
+     * @param ImportToken <p>token required for importing key material, used as a parameter of ImportKeyMaterial.</p>
      */
     public void setImportToken(String ImportToken) {
         this.ImportToken = ImportToken;
     }
 
     /**
-     * Get The Base64-encoded RSA public key used to encrypt key material before importing it with `ImportKeyMaterial`. 
-     * @return PublicKey The Base64-encoded RSA public key used to encrypt key material before importing it with `ImportKeyMaterial`.
+     * Get <p>RSA public key used to encrypt key material, Base64-encoded. Use the public key decoded from the Base64-encoded PublicKey to encrypt the imported key material, and then use the ciphertext as a parameter of ImportKeyMaterial.</p> 
+     * @return PublicKey <p>RSA public key used to encrypt key material, Base64-encoded. Use the public key decoded from the Base64-encoded PublicKey to encrypt the imported key material, and then use the ciphertext as a parameter of ImportKeyMaterial.</p>
      */
     public String getPublicKey() {
         return this.PublicKey;
     }
 
     /**
-     * Set The Base64-encoded RSA public key used to encrypt key material before importing it with `ImportKeyMaterial`.
-     * @param PublicKey The Base64-encoded RSA public key used to encrypt key material before importing it with `ImportKeyMaterial`.
+     * Set <p>RSA public key used to encrypt key material, Base64-encoded. Use the public key decoded from the Base64-encoded PublicKey to encrypt the imported key material, and then use the ciphertext as a parameter of ImportKeyMaterial.</p>
+     * @param PublicKey <p>RSA public key used to encrypt key material, Base64-encoded. Use the public key decoded from the Base64-encoded PublicKey to encrypt the imported key material, and then use the ciphertext as a parameter of ImportKeyMaterial.</p>
      */
     public void setPublicKey(String PublicKey) {
         this.PublicKey = PublicKey;
     }
 
     /**
-     * Get Validity period of the token and public key. A token and public key can only be imported when they are valid. If they are expired, you will need to call the `GetParametersForImport` API again to get a new token and public key. 
-     * @return ParametersValidTo Validity period of the token and public key. A token and public key can only be imported when they are valid. If they are expired, you will need to call the `GetParametersForImport` API again to get a new token and public key.
+     * Get <p>Validity period of the export token and public key. After this period, the key material cannot be imported, and you need to call GetParametersForImport again to obtain new ones.</p> 
+     * @return ParametersValidTo <p>Validity period of the export token and public key. After this period, the key material cannot be imported, and you need to call GetParametersForImport again to obtain new ones.</p>
      */
     public Long getParametersValidTo() {
         return this.ParametersValidTo;
     }
 
     /**
-     * Set Validity period of the token and public key. A token and public key can only be imported when they are valid. If they are expired, you will need to call the `GetParametersForImport` API again to get a new token and public key.
-     * @param ParametersValidTo Validity period of the token and public key. A token and public key can only be imported when they are valid. If they are expired, you will need to call the `GetParametersForImport` API again to get a new token and public key.
+     * Set <p>Validity period of the export token and public key. After this period, the key material cannot be imported, and you need to call GetParametersForImport again to obtain new ones.</p>
+     * @param ParametersValidTo <p>Validity period of the export token and public key. After this period, the key material cannot be imported, and you need to call GetParametersForImport again to obtain new ones.</p>
      */
     public void setParametersValidTo(Long ParametersValidTo) {
         this.ParametersValidTo = ParametersValidTo;

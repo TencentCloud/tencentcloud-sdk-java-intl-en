@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class GetPublicKeyRequest extends AbstractModel {
 
     /**
-    * Unique CMK ID.
+    * <p>Unique identifier of the CMK.</p>
     */
     @SerializedName("KeyId")
     @Expose
     private String KeyId;
 
     /**
-     * Get Unique CMK ID. 
-     * @return KeyId Unique CMK ID.
+     * Get <p>Unique identifier of the CMK.</p> 
+     * @return KeyId <p>Unique identifier of the CMK.</p>
      */
     public String getKeyId() {
         return this.KeyId;
     }
 
     /**
-     * Set Unique CMK ID.
-     * @param KeyId Unique CMK ID.
+     * Set <p>Unique identifier of the CMK.</p>
+     * @param KeyId <p>Unique identifier of the CMK.</p>
      */
     public void setKeyId(String KeyId) {
         this.KeyId = KeyId;

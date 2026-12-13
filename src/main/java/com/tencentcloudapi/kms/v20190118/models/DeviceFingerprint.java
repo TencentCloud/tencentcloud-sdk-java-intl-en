@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class DeviceFingerprint extends AbstractModel {
 
     /**
-    * Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
+    * <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
     */
     @SerializedName("Identity")
     @Expose
     private String Identity;
 
     /**
-    * Description information, such as IP and device name, with a maximum of 1024 bytes.
+    * <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
     */
     @SerializedName("Description")
     @Expose
     private String Description;
 
     /**
-     * Get Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$ 
-     * @return Identity Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
+     * Get <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p> 
+     * @return Identity <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
      */
     public String getIdentity() {
         return this.Identity;
     }
 
     /**
-     * Set Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
-     * @param Identity Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
+     * Set <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
+     * @param Identity <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
      */
     public void setIdentity(String Identity) {
         this.Identity = Identity;
     }
 
     /**
-     * Get Description information, such as IP and device name, with a maximum of 1024 bytes. 
-     * @return Description Description information, such as IP and device name, with a maximum of 1024 bytes.
+     * Get <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p> 
+     * @return Description <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set Description information, such as IP and device name, with a maximum of 1024 bytes.
-     * @param Description Description information, such as IP and device name, with a maximum of 1024 bytes.
+     * Set <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
+     * @param Description <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
      */
     public void setDescription(String Description) {
         this.Description = Description;

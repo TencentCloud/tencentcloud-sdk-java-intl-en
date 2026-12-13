@@ -24,21 +24,21 @@ import java.util.HashMap;
 public class GetPublicKeyResponse extends AbstractModel {
 
     /**
-    * Unique CMK ID.
+    * <p>Unique identifier of the CMK.</p>
     */
     @SerializedName("KeyId")
     @Expose
     private String KeyId;
 
     /**
-    * Base64-encoded public key content.
+    * <p>Base64-encoded public key content.</p>
     */
     @SerializedName("PublicKey")
     @Expose
     private String PublicKey;
 
     /**
-    * Public key content in PEM format.
+    * <p>Public key content in PEM format.</p>
     */
     @SerializedName("PublicKeyPem")
     @Expose
@@ -52,48 +52,48 @@ public class GetPublicKeyResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Unique CMK ID. 
-     * @return KeyId Unique CMK ID.
+     * Get <p>Unique identifier of the CMK.</p> 
+     * @return KeyId <p>Unique identifier of the CMK.</p>
      */
     public String getKeyId() {
         return this.KeyId;
     }
 
     /**
-     * Set Unique CMK ID.
-     * @param KeyId Unique CMK ID.
+     * Set <p>Unique identifier of the CMK.</p>
+     * @param KeyId <p>Unique identifier of the CMK.</p>
      */
     public void setKeyId(String KeyId) {
         this.KeyId = KeyId;
     }
 
     /**
-     * Get Base64-encoded public key content. 
-     * @return PublicKey Base64-encoded public key content.
+     * Get <p>Base64-encoded public key content.</p> 
+     * @return PublicKey <p>Base64-encoded public key content.</p>
      */
     public String getPublicKey() {
         return this.PublicKey;
     }
 
     /**
-     * Set Base64-encoded public key content.
-     * @param PublicKey Base64-encoded public key content.
+     * Set <p>Base64-encoded public key content.</p>
+     * @param PublicKey <p>Base64-encoded public key content.</p>
      */
     public void setPublicKey(String PublicKey) {
         this.PublicKey = PublicKey;
     }
 
     /**
-     * Get Public key content in PEM format. 
-     * @return PublicKeyPem Public key content in PEM format.
+     * Get <p>Public key content in PEM format.</p> 
+     * @return PublicKeyPem <p>Public key content in PEM format.</p>
      */
     public String getPublicKeyPem() {
         return this.PublicKeyPem;
     }
 
     /**
-     * Set Public key content in PEM format.
-     * @param PublicKeyPem Public key content in PEM format.
+     * Set <p>Public key content in PEM format.</p>
+     * @param PublicKeyPem <p>Public key content in PEM format.</p>
      */
     public void setPublicKeyPem(String PublicKeyPem) {
         this.PublicKeyPem = PublicKeyPem;

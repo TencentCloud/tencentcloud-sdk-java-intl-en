@@ -101,6 +101,14 @@ public class TranscodeTaskInput extends AbstractModel {
     private SubtitleInfoInput [] SubtitleInfoSet;
 
     /**
+    * <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+    */
+    @SerializedName("OutputObjectPath")
+    @Expose
+    private String OutputObjectPath;
+
+    /**
      * Get <p>Video transcoding template ID.</p> 
      * @return Definition <p>Video transcoding template ID.</p>
      */
@@ -276,6 +284,26 @@ public class TranscodeTaskInput extends AbstractModel {
         this.SubtitleInfoSet = SubtitleInfoSet;
     }
 
+    /**
+     * Get <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p> 
+     * @return OutputObjectPath <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+     */
+    public String getOutputObjectPath() {
+        return this.OutputObjectPath;
+    }
+
+    /**
+     * Set <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+     * @param OutputObjectPath <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+     */
+    public void setOutputObjectPath(String OutputObjectPath) {
+        this.OutputObjectPath = OutputObjectPath;
+    }
+
     public TranscodeTaskInput() {
     }
 
@@ -329,6 +357,9 @@ public class TranscodeTaskInput extends AbstractModel {
                 this.SubtitleInfoSet[i] = new SubtitleInfoInput(source.SubtitleInfoSet[i]);
             }
         }
+        if (source.OutputObjectPath != null) {
+            this.OutputObjectPath = new String(source.OutputObjectPath);
+        }
     }
 
 
@@ -347,6 +378,7 @@ public class TranscodeTaskInput extends AbstractModel {
         this.setParamSimple(map, prefix + "EndTimeOffset", this.EndTimeOffset);
         this.setParamObj(map, prefix + "OverrideParameter.", this.OverrideParameter);
         this.setParamArrayObj(map, prefix + "SubtitleInfoSet.", this.SubtitleInfoSet);
+        this.setParamSimple(map, prefix + "OutputObjectPath", this.OutputObjectPath);
 
     }
 }

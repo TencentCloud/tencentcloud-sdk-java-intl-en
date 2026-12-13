@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class AsymmetricRsaDecryptRequest extends AbstractModel {
 
     /**
-    * Unique CMK ID
+    * <p>Unique identifier of the CMK</p>
     */
     @SerializedName("KeyId")
     @Expose
     private String KeyId;
 
     /**
-    * Base64-encoded ciphertext encrypted with `PublicKey`
+    * <p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
     */
     @SerializedName("Ciphertext")
     @Expose
     private String Ciphertext;
 
     /**
-    * Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
+    * <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
     */
     @SerializedName("Algorithm")
     @Expose
     private String Algorithm;
 
     /**
-     * Get Unique CMK ID 
-     * @return KeyId Unique CMK ID
+     * Get <p>Unique identifier of the CMK</p> 
+     * @return KeyId <p>Unique identifier of the CMK</p>
      */
     public String getKeyId() {
         return this.KeyId;
     }
 
     /**
-     * Set Unique CMK ID
-     * @param KeyId Unique CMK ID
+     * Set <p>Unique identifier of the CMK</p>
+     * @param KeyId <p>Unique identifier of the CMK</p>
      */
     public void setKeyId(String KeyId) {
         this.KeyId = KeyId;
     }
 
     /**
-     * Get Base64-encoded ciphertext encrypted with `PublicKey` 
-     * @return Ciphertext Base64-encoded ciphertext encrypted with `PublicKey`
+     * Get <p>Ciphertext encrypted with PublicKey, Base64-encoded</p> 
+     * @return Ciphertext <p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
      */
     public String getCiphertext() {
         return this.Ciphertext;
     }
 
     /**
-     * Set Base64-encoded ciphertext encrypted with `PublicKey`
-     * @param Ciphertext Base64-encoded ciphertext encrypted with `PublicKey`
+     * Set <p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
+     * @param Ciphertext <p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
      */
     public void setCiphertext(String Ciphertext) {
         this.Ciphertext = Ciphertext;
     }
 
     /**
-     * Get Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256 
-     * @return Algorithm Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
+     * Get <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p> 
+     * @return Algorithm <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
      */
     public String getAlgorithm() {
         return this.Algorithm;
     }
 
     /**
-     * Set Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
-     * @param Algorithm Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
+     * Set <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
+     * @param Algorithm <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
      */
     public void setAlgorithm(String Algorithm) {
         this.Algorithm = Algorithm;

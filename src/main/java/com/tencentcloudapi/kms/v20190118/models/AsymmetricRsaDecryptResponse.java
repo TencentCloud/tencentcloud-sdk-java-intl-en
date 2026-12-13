@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class AsymmetricRsaDecryptResponse extends AbstractModel {
 
     /**
-    * Unique CMK ID
+    * <p>Unique identifier of the CMK</p>
     */
     @SerializedName("KeyId")
     @Expose
     private String KeyId;
 
     /**
-    * Base64-encoded plaintext after decryption
+    * <p>Decrypted plaintext, Base64-encoded</p>
     */
     @SerializedName("Plaintext")
     @Expose
@@ -45,32 +45,32 @@ public class AsymmetricRsaDecryptResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Unique CMK ID 
-     * @return KeyId Unique CMK ID
+     * Get <p>Unique identifier of the CMK</p> 
+     * @return KeyId <p>Unique identifier of the CMK</p>
      */
     public String getKeyId() {
         return this.KeyId;
     }
 
     /**
-     * Set Unique CMK ID
-     * @param KeyId Unique CMK ID
+     * Set <p>Unique identifier of the CMK</p>
+     * @param KeyId <p>Unique identifier of the CMK</p>
      */
     public void setKeyId(String KeyId) {
         this.KeyId = KeyId;
     }
 
     /**
-     * Get Base64-encoded plaintext after decryption 
-     * @return Plaintext Base64-encoded plaintext after decryption
+     * Get <p>Decrypted plaintext, Base64-encoded</p> 
+     * @return Plaintext <p>Decrypted plaintext, Base64-encoded</p>
      */
     public String getPlaintext() {
         return this.Plaintext;
     }
 
     /**
-     * Set Base64-encoded plaintext after decryption
-     * @param Plaintext Base64-encoded plaintext after decryption
+     * Set <p>Decrypted plaintext, Base64-encoded</p>
+     * @param Plaintext <p>Decrypted plaintext, Base64-encoded</p>
      */
     public void setPlaintext(String Plaintext) {
         this.Plaintext = Plaintext;

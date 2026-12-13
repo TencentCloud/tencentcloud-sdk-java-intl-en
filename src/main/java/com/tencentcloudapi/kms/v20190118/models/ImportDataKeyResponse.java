@@ -24,28 +24,28 @@ import java.util.HashMap;
 public class ImportDataKeyResponse extends AbstractModel {
 
     /**
-    * Globally unique CMK id.
+    * <p>Globally unique identifier of the CMK</p>
     */
     @SerializedName("KeyId")
     @Expose
     private String KeyId;
 
     /**
-    * Globally unique id of DataKey. no. show on portal/domestic and international sites.
+    * <p>Globally unique identifier of DataKey</p>
     */
     @SerializedName("DataKeyId")
     @Expose
     private String DataKeyId;
 
     /**
-    * Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+    * <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
     */
     @SerializedName("TagCode")
     @Expose
     private Long TagCode;
 
     /**
-    * Response of the Tag operation.
+    * <p>Return message of the tag operation</p>
     */
     @SerializedName("TagMsg")
     @Expose
@@ -59,64 +59,64 @@ public class ImportDataKeyResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Globally unique CMK id. 
-     * @return KeyId Globally unique CMK id.
+     * Get <p>Globally unique identifier of the CMK</p> 
+     * @return KeyId <p>Globally unique identifier of the CMK</p>
      */
     public String getKeyId() {
         return this.KeyId;
     }
 
     /**
-     * Set Globally unique CMK id.
-     * @param KeyId Globally unique CMK id.
+     * Set <p>Globally unique identifier of the CMK</p>
+     * @param KeyId <p>Globally unique identifier of the CMK</p>
      */
     public void setKeyId(String KeyId) {
         this.KeyId = KeyId;
     }
 
     /**
-     * Get Globally unique id of DataKey. no. show on portal/domestic and international sites. 
-     * @return DataKeyId Globally unique id of DataKey. no. show on portal/domestic and international sites.
+     * Get <p>Globally unique identifier of DataKey</p> 
+     * @return DataKeyId <p>Globally unique identifier of DataKey</p>
      */
     public String getDataKeyId() {
         return this.DataKeyId;
     }
 
     /**
-     * Set Globally unique id of DataKey. no. show on portal/domestic and international sites.
-     * @param DataKeyId Globally unique id of DataKey. no. show on portal/domestic and international sites.
+     * Set <p>Globally unique identifier of DataKey</p>
+     * @param DataKeyId <p>Globally unique identifier of DataKey</p>
      */
     public void setDataKeyId(String DataKeyId) {
         this.DataKeyId = DataKeyId;
     }
 
     /**
-     * Get Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error. 
-     * @return TagCode Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+     * Get <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p> 
+     * @return TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
      */
     public Long getTagCode() {
         return this.TagCode;
     }
 
     /**
-     * Set Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
-     * @param TagCode Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+     * Set <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
+     * @param TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
      */
     public void setTagCode(Long TagCode) {
         this.TagCode = TagCode;
     }
 
     /**
-     * Get Response of the Tag operation. 
-     * @return TagMsg Response of the Tag operation.
+     * Get <p>Return message of the tag operation</p> 
+     * @return TagMsg <p>Return message of the tag operation</p>
      */
     public String getTagMsg() {
         return this.TagMsg;
     }
 
     /**
-     * Set Response of the Tag operation.
-     * @param TagMsg Response of the Tag operation.
+     * Set <p>Return message of the tag operation</p>
+     * @param TagMsg <p>Return message of the tag operation</p>
      */
     public void setTagMsg(String TagMsg) {
         this.TagMsg = TagMsg;

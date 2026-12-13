@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class ListKeysResponse extends AbstractModel {
 
     /**
-    * CMK list array.
+    * <p>Array of CMK list</p>
     */
     @SerializedName("Keys")
     @Expose
     private Key [] Keys;
 
     /**
-    * Total number of CMKs
+    * <p>Total number of CMKs</p>
     */
     @SerializedName("TotalCount")
     @Expose
@@ -45,32 +45,32 @@ public class ListKeysResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get CMK list array. 
-     * @return Keys CMK list array.
+     * Get <p>Array of CMK list</p> 
+     * @return Keys <p>Array of CMK list</p>
      */
     public Key [] getKeys() {
         return this.Keys;
     }
 
     /**
-     * Set CMK list array.
-     * @param Keys CMK list array.
+     * Set <p>Array of CMK list</p>
+     * @param Keys <p>Array of CMK list</p>
      */
     public void setKeys(Key [] Keys) {
         this.Keys = Keys;
     }
 
     /**
-     * Get Total number of CMKs 
-     * @return TotalCount Total number of CMKs
+     * Get <p>Total number of CMKs</p> 
+     * @return TotalCount <p>Total number of CMKs</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Total number of CMKs
-     * @param TotalCount Total number of CMKs
+     * Set <p>Total number of CMKs</p>
+     * @param TotalCount <p>Total number of CMKs</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;

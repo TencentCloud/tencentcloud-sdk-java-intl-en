@@ -24,49 +24,95 @@ import java.util.HashMap;
 public class ExclusiveHSM extends AbstractModel {
 
     /**
-    * Dedicated cluster Id.
+    * <p>Dedicated cluster Id</p>
     */
     @SerializedName("HsmClusterId")
     @Expose
     private String HsmClusterId;
 
     /**
-    * Dedicated cluster name.
+    * <p>Dedicated cluster name</p>
     */
     @SerializedName("HsmClusterName")
     @Expose
     private String HsmClusterName;
 
     /**
-     * Get Dedicated cluster Id. 
-     * @return HsmClusterId Dedicated cluster Id.
+    * <p>Usage of the root key</p><p>Unit: count</p>
+    */
+    @SerializedName("CmkUserCount")
+    @Expose
+    private Long CmkUserCount;
+
+    /**
+    * <p>Quota of root keys</p><p>Unit: count</p>
+    */
+    @SerializedName("CmkLimit")
+    @Expose
+    private Long CmkLimit;
+
+    /**
+     * Get <p>Dedicated cluster Id</p> 
+     * @return HsmClusterId <p>Dedicated cluster Id</p>
      */
     public String getHsmClusterId() {
         return this.HsmClusterId;
     }
 
     /**
-     * Set Dedicated cluster Id.
-     * @param HsmClusterId Dedicated cluster Id.
+     * Set <p>Dedicated cluster Id</p>
+     * @param HsmClusterId <p>Dedicated cluster Id</p>
      */
     public void setHsmClusterId(String HsmClusterId) {
         this.HsmClusterId = HsmClusterId;
     }
 
     /**
-     * Get Dedicated cluster name. 
-     * @return HsmClusterName Dedicated cluster name.
+     * Get <p>Dedicated cluster name</p> 
+     * @return HsmClusterName <p>Dedicated cluster name</p>
      */
     public String getHsmClusterName() {
         return this.HsmClusterName;
     }
 
     /**
-     * Set Dedicated cluster name.
-     * @param HsmClusterName Dedicated cluster name.
+     * Set <p>Dedicated cluster name</p>
+     * @param HsmClusterName <p>Dedicated cluster name</p>
      */
     public void setHsmClusterName(String HsmClusterName) {
         this.HsmClusterName = HsmClusterName;
+    }
+
+    /**
+     * Get <p>Usage of the root key</p><p>Unit: count</p> 
+     * @return CmkUserCount <p>Usage of the root key</p><p>Unit: count</p>
+     */
+    public Long getCmkUserCount() {
+        return this.CmkUserCount;
+    }
+
+    /**
+     * Set <p>Usage of the root key</p><p>Unit: count</p>
+     * @param CmkUserCount <p>Usage of the root key</p><p>Unit: count</p>
+     */
+    public void setCmkUserCount(Long CmkUserCount) {
+        this.CmkUserCount = CmkUserCount;
+    }
+
+    /**
+     * Get <p>Quota of root keys</p><p>Unit: count</p> 
+     * @return CmkLimit <p>Quota of root keys</p><p>Unit: count</p>
+     */
+    public Long getCmkLimit() {
+        return this.CmkLimit;
+    }
+
+    /**
+     * Set <p>Quota of root keys</p><p>Unit: count</p>
+     * @param CmkLimit <p>Quota of root keys</p><p>Unit: count</p>
+     */
+    public void setCmkLimit(Long CmkLimit) {
+        this.CmkLimit = CmkLimit;
     }
 
     public ExclusiveHSM() {
@@ -83,6 +129,12 @@ public class ExclusiveHSM extends AbstractModel {
         if (source.HsmClusterName != null) {
             this.HsmClusterName = new String(source.HsmClusterName);
         }
+        if (source.CmkUserCount != null) {
+            this.CmkUserCount = new Long(source.CmkUserCount);
+        }
+        if (source.CmkLimit != null) {
+            this.CmkLimit = new Long(source.CmkLimit);
+        }
     }
 
 
@@ -92,6 +144,8 @@ public class ExclusiveHSM extends AbstractModel {
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "HsmClusterId", this.HsmClusterId);
         this.setParamSimple(map, prefix + "HsmClusterName", this.HsmClusterName);
+        this.setParamSimple(map, prefix + "CmkUserCount", this.CmkUserCount);
+        this.setParamSimple(map, prefix + "CmkLimit", this.CmkLimit);
 
     }
 }
