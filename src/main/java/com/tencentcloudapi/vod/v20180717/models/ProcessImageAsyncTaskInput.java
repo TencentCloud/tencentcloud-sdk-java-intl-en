@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class ProcessImageAsyncTaskInput extends AbstractModel {
 
     /**
-    * Image async processing template ID.
+    * <p>ID of the asynchronous image processing template.</p>
     */
     @SerializedName("Definition")
     @Expose
     private Long Definition;
 
     /**
-    * Extended parameters for asynchronous image processing.
+    * <p>Extended parameters for asynchronous image processing.</p>
     */
     @SerializedName("ExtendedParameter")
     @Expose
     private ProcessImageAsyncInputExtendedParameter ExtendedParameter;
 
     /**
-     * Get Image async processing template ID. 
-     * @return Definition Image async processing template ID.
+     * Get <p>ID of the asynchronous image processing template.</p> 
+     * @return Definition <p>ID of the asynchronous image processing template.</p>
      */
     public Long getDefinition() {
         return this.Definition;
     }
 
     /**
-     * Set Image async processing template ID.
-     * @param Definition Image async processing template ID.
+     * Set <p>ID of the asynchronous image processing template.</p>
+     * @param Definition <p>ID of the asynchronous image processing template.</p>
      */
     public void setDefinition(Long Definition) {
         this.Definition = Definition;
     }
 
     /**
-     * Get Extended parameters for asynchronous image processing. 
-     * @return ExtendedParameter Extended parameters for asynchronous image processing.
+     * Get <p>Extended parameters for asynchronous image processing.</p> 
+     * @return ExtendedParameter <p>Extended parameters for asynchronous image processing.</p>
      */
     public ProcessImageAsyncInputExtendedParameter getExtendedParameter() {
         return this.ExtendedParameter;
     }
 
     /**
-     * Set Extended parameters for asynchronous image processing.
-     * @param ExtendedParameter Extended parameters for asynchronous image processing.
+     * Set <p>Extended parameters for asynchronous image processing.</p>
+     * @param ExtendedParameter <p>Extended parameters for asynchronous image processing.</p>
      */
     public void setExtendedParameter(ProcessImageAsyncInputExtendedParameter ExtendedParameter) {
         this.ExtendedParameter = ExtendedParameter;

@@ -38,6 +38,20 @@ public class TextToSpeechAsyncRequest extends AbstractModel {
     private String VoiceId;
 
     /**
+    * <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+    */
+    @SerializedName("ModelName")
+    @Expose
+    private String ModelName;
+
+    /**
+    * <p>Model version. If not specified, the default version of the model series is used.</p><p>Supported versions for each model:</p><ul><li><p>MiniMax: minimax-speech-2.8-hd (default), minimax-speech-2.8-turbo, minimax-speech-2.6-hd, minimax-speech-2.6-turbo, minimax-speech-02-hd, minimax-speech-02-turbo</p></li></ul>
+    */
+    @SerializedName("ModelVersion")
+    @Expose
+    private String ModelVersion;
+
+    /**
     * <p>VOD application ID. From December 25, 2023, customers who activate on-demand services must fill in this field with the app ID when accessing resources in on-demand applications (whether the default application or a newly created application).</p>
     */
     @SerializedName("SubAppId")
@@ -109,6 +123,38 @@ public class TextToSpeechAsyncRequest extends AbstractModel {
      */
     public void setVoiceId(String VoiceId) {
         this.VoiceId = VoiceId;
+    }
+
+    /**
+     * Get <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul> 
+     * @return ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     */
+    public String getModelName() {
+        return this.ModelName;
+    }
+
+    /**
+     * Set <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     * @param ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     */
+    public void setModelName(String ModelName) {
+        this.ModelName = ModelName;
+    }
+
+    /**
+     * Get <p>Model version. If not specified, the default version of the model series is used.</p><p>Supported versions for each model:</p><ul><li><p>MiniMax: minimax-speech-2.8-hd (default), minimax-speech-2.8-turbo, minimax-speech-2.6-hd, minimax-speech-2.6-turbo, minimax-speech-02-hd, minimax-speech-02-turbo</p></li></ul> 
+     * @return ModelVersion <p>Model version. If not specified, the default version of the model series is used.</p><p>Supported versions for each model:</p><ul><li><p>MiniMax: minimax-speech-2.8-hd (default), minimax-speech-2.8-turbo, minimax-speech-2.6-hd, minimax-speech-2.6-turbo, minimax-speech-02-hd, minimax-speech-02-turbo</p></li></ul>
+     */
+    public String getModelVersion() {
+        return this.ModelVersion;
+    }
+
+    /**
+     * Set <p>Model version. If not specified, the default version of the model series is used.</p><p>Supported versions for each model:</p><ul><li><p>MiniMax: minimax-speech-2.8-hd (default), minimax-speech-2.8-turbo, minimax-speech-2.6-hd, minimax-speech-2.6-turbo, minimax-speech-02-hd, minimax-speech-02-turbo</p></li></ul>
+     * @param ModelVersion <p>Model version. If not specified, the default version of the model series is used.</p><p>Supported versions for each model:</p><ul><li><p>MiniMax: minimax-speech-2.8-hd (default), minimax-speech-2.8-turbo, minimax-speech-2.6-hd, minimax-speech-2.6-turbo, minimax-speech-02-hd, minimax-speech-02-turbo</p></li></ul>
+     */
+    public void setModelVersion(String ModelVersion) {
+        this.ModelVersion = ModelVersion;
     }
 
     /**
@@ -221,6 +267,12 @@ public class TextToSpeechAsyncRequest extends AbstractModel {
         if (source.VoiceId != null) {
             this.VoiceId = new String(source.VoiceId);
         }
+        if (source.ModelName != null) {
+            this.ModelName = new String(source.ModelName);
+        }
+        if (source.ModelVersion != null) {
+            this.ModelVersion = new String(source.ModelVersion);
+        }
         if (source.SubAppId != null) {
             this.SubAppId = new String(source.SubAppId);
         }
@@ -248,6 +300,8 @@ public class TextToSpeechAsyncRequest extends AbstractModel {
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "Text", this.Text);
         this.setParamSimple(map, prefix + "VoiceId", this.VoiceId);
+        this.setParamSimple(map, prefix + "ModelName", this.ModelName);
+        this.setParamSimple(map, prefix + "ModelVersion", this.ModelVersion);
         this.setParamSimple(map, prefix + "SubAppId", this.SubAppId);
         this.setParamSimple(map, prefix + "LanguageBoost", this.LanguageBoost);
         this.setParamSimple(map, prefix + "ExtParam", this.ExtParam);

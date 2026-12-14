@@ -24,86 +24,86 @@ import java.util.HashMap;
 public class HDRInfo extends AbstractModel {
 
     /**
-    * HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
+    * HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
     */
     @SerializedName("Switch")
     @Expose
     private String Switch;
 
     /**
-    * High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+    * HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
     */
     @SerializedName("Type")
     @Expose
     private String Type;
 
     /**
-     * Get HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li> 
-     * @return Switch HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
+     * Get HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li> 
+     * @return Switch HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
      */
     public String getSwitch() {
         return this.Switch;
     }
 
     /**
-     * Set HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
-     * @param Switch HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
+     * Set HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
+     * @param Switch HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
      */
     public void setSwitch(String Switch) {
         this.Switch = Switch;
     }
 
     /**
-     * Get High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+     * Get HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li> 
-     * @return Type High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li> 
+     * @return Type HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
      */
     public String getType() {
         return this.Type;
     }
 
     /**
-     * Set High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+     * Set HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
-     * @param Type High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
+     * @param Type HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
      */
     public void setType(String Type) {
         this.Type = Type;

@@ -32,7 +32,7 @@ public class RebuildMediaTask extends AbstractModel {
 
     /**
     * Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
     */
     @SerializedName("Status")
@@ -40,10 +40,10 @@ public class RebuildMediaTask extends AbstractModel {
     private String Status;
 
     /**
-    * Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
+    * Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
     */
     @SerializedName("ErrCode")
     @Expose
@@ -57,42 +57,42 @@ public class RebuildMediaTask extends AbstractModel {
     private String Message;
 
     /**
-    * Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+    * Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
     */
     @SerializedName("ErrCodeExt")
     @Expose
     private String ErrCodeExt;
 
     /**
-    * Progress of the audio and video quality regeneration task, in the range of [0,100].
+    * Progress of the audio/video remastering task. Value range: [0-100].
     */
     @SerializedName("Progress")
     @Expose
     private Long Progress;
 
     /**
-    * Input of the audio and video quality regeneration task.
+    * Input of the audio/video remastering task.
     */
     @SerializedName("Input")
     @Expose
     private RebuildMediaTaskInput Input;
 
     /**
-    * Output of the audio and video quality regeneration task.
+    * Output of the audio/video remastering task.
     */
     @SerializedName("Output")
     @Expose
     private RebuildMediaTaskOutput Output;
 
     /**
-    * Meta-information of the output video after audio and video quality revival.
+    * Metadata of the output video of audio/video remastering.
     */
     @SerializedName("MetaData")
     @Expose
     private MediaMetaData MetaData;
 
     /**
-    * An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+    * Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
     */
     @SerializedName("SessionId")
     @Expose
@@ -123,10 +123,10 @@ public class RebuildMediaTask extends AbstractModel {
 
     /**
      * Get Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li> 
      * @return Status Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
      */
     public String getStatus() {
@@ -135,10 +135,10 @@ public class RebuildMediaTask extends AbstractModel {
 
     /**
      * Set Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
      * @param Status Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
      */
     public void setStatus(String Status) {
@@ -146,28 +146,28 @@ public class RebuildMediaTask extends AbstractModel {
     }
 
     /**
-     * Get Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li> 
-     * @return ErrCode Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
+     * Get Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li> 
+     * @return ErrCode Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
      */
     public Long getErrCode() {
         return this.ErrCode;
     }
 
     /**
-     * Set Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
-     * @param ErrCode Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
+     * Set Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
+     * @param ErrCode Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
      */
     public void setErrCode(Long ErrCode) {
         this.ErrCode = ErrCode;
@@ -190,96 +190,96 @@ public class RebuildMediaTask extends AbstractModel {
     }
 
     /**
-     * Get Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81). 
-     * @return ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * Get Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81). 
+     * @return ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public String getErrCodeExt() {
         return this.ErrCodeExt;
     }
 
     /**
-     * Set Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
-     * @param ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * Set Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @param ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public void setErrCodeExt(String ErrCodeExt) {
         this.ErrCodeExt = ErrCodeExt;
     }
 
     /**
-     * Get Progress of the audio and video quality regeneration task, in the range of [0,100]. 
-     * @return Progress Progress of the audio and video quality regeneration task, in the range of [0,100].
+     * Get Progress of the audio/video remastering task. Value range: [0-100]. 
+     * @return Progress Progress of the audio/video remastering task. Value range: [0-100].
      */
     public Long getProgress() {
         return this.Progress;
     }
 
     /**
-     * Set Progress of the audio and video quality regeneration task, in the range of [0,100].
-     * @param Progress Progress of the audio and video quality regeneration task, in the range of [0,100].
+     * Set Progress of the audio/video remastering task. Value range: [0-100].
+     * @param Progress Progress of the audio/video remastering task. Value range: [0-100].
      */
     public void setProgress(Long Progress) {
         this.Progress = Progress;
     }
 
     /**
-     * Get Input of the audio and video quality regeneration task. 
-     * @return Input Input of the audio and video quality regeneration task.
+     * Get Input of the audio/video remastering task. 
+     * @return Input Input of the audio/video remastering task.
      */
     public RebuildMediaTaskInput getInput() {
         return this.Input;
     }
 
     /**
-     * Set Input of the audio and video quality regeneration task.
-     * @param Input Input of the audio and video quality regeneration task.
+     * Set Input of the audio/video remastering task.
+     * @param Input Input of the audio/video remastering task.
      */
     public void setInput(RebuildMediaTaskInput Input) {
         this.Input = Input;
     }
 
     /**
-     * Get Output of the audio and video quality regeneration task. 
-     * @return Output Output of the audio and video quality regeneration task.
+     * Get Output of the audio/video remastering task. 
+     * @return Output Output of the audio/video remastering task.
      */
     public RebuildMediaTaskOutput getOutput() {
         return this.Output;
     }
 
     /**
-     * Set Output of the audio and video quality regeneration task.
-     * @param Output Output of the audio and video quality regeneration task.
+     * Set Output of the audio/video remastering task.
+     * @param Output Output of the audio/video remastering task.
      */
     public void setOutput(RebuildMediaTaskOutput Output) {
         this.Output = Output;
     }
 
     /**
-     * Get Meta-information of the output video after audio and video quality revival. 
-     * @return MetaData Meta-information of the output video after audio and video quality revival.
+     * Get Metadata of the output video of audio/video remastering. 
+     * @return MetaData Metadata of the output video of audio/video remastering.
      */
     public MediaMetaData getMetaData() {
         return this.MetaData;
     }
 
     /**
-     * Set Meta-information of the output video after audio and video quality revival.
-     * @param MetaData Meta-information of the output video after audio and video quality revival.
+     * Set Metadata of the output video of audio/video remastering.
+     * @param MetaData Metadata of the output video of audio/video remastering.
      */
     public void setMetaData(MediaMetaData MetaData) {
         this.MetaData = MetaData;
     }
 
     /**
-     * Get An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required. 
-     * @return SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * Get Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed. 
+     * @return SessionId Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
      */
     public String getSessionId() {
         return this.SessionId;
     }
 
     /**
-     * Set An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
-     * @param SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * Set Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
+     * @param SessionId Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
      */
     public void setSessionId(String SessionId) {
         this.SessionId = SessionId;

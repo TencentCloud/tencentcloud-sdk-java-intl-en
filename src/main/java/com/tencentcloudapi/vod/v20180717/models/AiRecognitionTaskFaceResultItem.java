@@ -24,15 +24,15 @@ import java.util.HashMap;
 public class AiRecognitionTaskFaceResultItem extends AbstractModel {
 
     /**
-    * Unique identification ID of a person.
+    * Unique ID of the person.
     */
     @SerializedName("Id")
     @Expose
     private String Id;
 
     /**
-    * Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+    * Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
     */
     @SerializedName("Type")
@@ -40,41 +40,41 @@ public class AiRecognitionTaskFaceResultItem extends AbstractModel {
     private String Type;
 
     /**
-    * Figure name.
+    * Character name.
     */
     @SerializedName("Name")
     @Expose
     private String Name;
 
     /**
-    * Result set of segments where the person appears.
+    * Result set of segments where the character appears.
     */
     @SerializedName("SegmentSet")
     @Expose
     private AiRecognitionTaskFaceSegmentItem [] SegmentSet;
 
     /**
-     * Get Unique identification ID of a person. 
-     * @return Id Unique identification ID of a person.
+     * Get Unique ID of the person. 
+     * @return Id Unique ID of the person.
      */
     public String getId() {
         return this.Id;
     }
 
     /**
-     * Set Unique identification ID of a person.
-     * @param Id Unique identification ID of a person.
+     * Set Unique ID of the person.
+     * @param Id Unique ID of the person.
      */
     public void setId(String Id) {
         this.Id = Id;
     }
 
     /**
-     * Get Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+     * Get Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li> 
-     * @return Type Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+     * @return Type Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
      */
     public String getType() {
@@ -82,11 +82,11 @@ public class AiRecognitionTaskFaceResultItem extends AbstractModel {
     }
 
     /**
-     * Set Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+     * Set Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
-     * @param Type Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+     * @param Type Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
      */
     public void setType(String Type) {
@@ -94,32 +94,32 @@ public class AiRecognitionTaskFaceResultItem extends AbstractModel {
     }
 
     /**
-     * Get Figure name. 
-     * @return Name Figure name.
+     * Get Character name. 
+     * @return Name Character name.
      */
     public String getName() {
         return this.Name;
     }
 
     /**
-     * Set Figure name.
-     * @param Name Figure name.
+     * Set Character name.
+     * @param Name Character name.
      */
     public void setName(String Name) {
         this.Name = Name;
     }
 
     /**
-     * Get Result set of segments where the person appears. 
-     * @return SegmentSet Result set of segments where the person appears.
+     * Get Result set of segments where the character appears. 
+     * @return SegmentSet Result set of segments where the character appears.
      */
     public AiRecognitionTaskFaceSegmentItem [] getSegmentSet() {
         return this.SegmentSet;
     }
 
     /**
-     * Set Result set of segments where the person appears.
-     * @param SegmentSet Result set of segments where the person appears.
+     * Set Result set of segments where the character appears.
+     * @param SegmentSet Result set of segments where the character appears.
      */
     public void setSegmentSet(AiRecognitionTaskFaceSegmentItem [] SegmentSet) {
         this.SegmentSet = SegmentSet;

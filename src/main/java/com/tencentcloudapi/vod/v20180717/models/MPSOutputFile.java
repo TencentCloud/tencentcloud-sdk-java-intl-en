@@ -24,27 +24,21 @@ import java.util.HashMap;
 public class MPSOutputFile extends AbstractModel {
 
     /**
-    * File type. Used to identify the specific return file in the execution results of MPS video processing tasks.
-Parameter Value: <li>AiAnalysis.DeLogo.Video: video file generated after erasure in an intelligent erasure task, stored in the original file type by default;</li><li>AiAnalysis.DeLogo.OriginSubtitle: subtitle file extracted from video in an intelligent erasure task;</li><li>AiAnalysis.DeLogo.TranslateSubtitle: translation file of the subtitle extracted from video in an intelligent erasure task.</li><li>MediaProcess.Transcode.Video: enhanced audio/video file in an audio and video enhancement task, stored as a transcoded file type by default.</li>
-<li>AiAnalysis.HorizontalToVerticalTask.Video: Video file generated in a horizontal to vertical task. It is stored as an intelligent media type by default.</li>
-<li>AiAnalysis.VideoRemakeTaskk.Video: Video file generated in the intelligent deduplication task, stored as an intelligent media type by default.</li>
-<li>AiAnalysis.SegmentTask.Video: Video file generated in the intelligent splitting task, stored as an intelligent media type by default.</li>
-<li>SmartErase.Video: Video file generated in the intelligent erasure task, stored as an intelligent media type by default.</li>
-
+    * <p>File type, used to identify the specific returned file in the MPS video processing task execution result.<br>Valid values:<li>AiAnalysis.DeLogo.Video: Video file generated in the smart erasure task, stored in the original file type by default;</li><li>AiAnalysis.DeLogo.OriginSubtitle: Subtitle file extracted from frames in the smart erasure task;</li><li>AiAnalysis.DeLogo.TranslateSubtitle: Translated subtitle file extracted from frames in the smart erasure task.</li><li>MediaProcess.Transcode.Video: Enhanced audio/video file in the audio/video enhancement task, stored in the transcoded file type by default.</li></p><li>AiAnalysis.HorizontalToVerticalTask.Video: Video file generated in the horizontal-to-vertical task, stored in the smart media file type by default.</li><li>AiAnalysis.VideoRemakeTask.Video: Video file generated in the smart deduplication task, stored in the smart media file type by default.</li><li>AiAnalysis.SegmentTask.Video: Video file generated in the smart segmentation task, stored in the smart media file type by default.</li><li>SmartErase.Video: Video file generated in the smart erasure task, stored in the smart media file type by default.</li>
     */
     @SerializedName("FileType")
     @Expose
     private String FileType;
 
     /**
-    * Storage format. Used to represent the storage format of the result file. Valid values: <li> Permanent: retained permanently;</li><li> Temporary: temporary storage.</li>
+    * Storage type, indicating the storage type of the result file. Valid values:<li>Permanent: Permanent storage;</li><li>Temporary: Temporary storage.</li>
     */
     @SerializedName("StorageMode")
     @Expose
     private String StorageMode;
 
     /**
-    * Media file ID. Valid when `Type` is `Permanent`. It indicates that the result file is stored as a media asset on the VOD platform, and the field value is the `FileId` of the media asset.
+    * Media file ID, valid when Type is Permanent, indicating that the result file is stored as a video asset in the VOD platform. The field value is the FileId of the video asset.
     */
     @SerializedName("FileId")
     @Expose
@@ -58,86 +52,62 @@ Parameter Value: <li>AiAnalysis.DeLogo.Video: video file generated after erasure
     private String Url;
 
     /**
-    * Transcoding specification ID. Valid when FileType is equal to MediaProcess.Transcode.Video. A value of 0 represents the original file.
+    * Transcoding specification ID, valid when FileType is MediaProcess.Transcode.Video. A value of 0 indicates the original file. 
     */
     @SerializedName("Definition")
     @Expose
     private String Definition;
 
     /**
-    * Expiration time. Valid when StorageMode is Temporary. It indicates the expiration time of the Url in seconds.
+    * Expiration time, valid when StorageMode is Temporary, indicating the expiration time of the Url, in seconds.
     */
     @SerializedName("ExpiredTime")
     @Expose
     private Long ExpiredTime;
 
     /**
-     * Get File type. Used to identify the specific return file in the execution results of MPS video processing tasks.
-Parameter Value: <li>AiAnalysis.DeLogo.Video: video file generated after erasure in an intelligent erasure task, stored in the original file type by default;</li><li>AiAnalysis.DeLogo.OriginSubtitle: subtitle file extracted from video in an intelligent erasure task;</li><li>AiAnalysis.DeLogo.TranslateSubtitle: translation file of the subtitle extracted from video in an intelligent erasure task.</li><li>MediaProcess.Transcode.Video: enhanced audio/video file in an audio and video enhancement task, stored as a transcoded file type by default.</li>
-<li>AiAnalysis.HorizontalToVerticalTask.Video: Video file generated in a horizontal to vertical task. It is stored as an intelligent media type by default.</li>
-<li>AiAnalysis.VideoRemakeTaskk.Video: Video file generated in the intelligent deduplication task, stored as an intelligent media type by default.</li>
-<li>AiAnalysis.SegmentTask.Video: Video file generated in the intelligent splitting task, stored as an intelligent media type by default.</li>
-<li>SmartErase.Video: Video file generated in the intelligent erasure task, stored as an intelligent media type by default.</li>
- 
-     * @return FileType File type. Used to identify the specific return file in the execution results of MPS video processing tasks.
-Parameter Value: <li>AiAnalysis.DeLogo.Video: video file generated after erasure in an intelligent erasure task, stored in the original file type by default;</li><li>AiAnalysis.DeLogo.OriginSubtitle: subtitle file extracted from video in an intelligent erasure task;</li><li>AiAnalysis.DeLogo.TranslateSubtitle: translation file of the subtitle extracted from video in an intelligent erasure task.</li><li>MediaProcess.Transcode.Video: enhanced audio/video file in an audio and video enhancement task, stored as a transcoded file type by default.</li>
-<li>AiAnalysis.HorizontalToVerticalTask.Video: Video file generated in a horizontal to vertical task. It is stored as an intelligent media type by default.</li>
-<li>AiAnalysis.VideoRemakeTaskk.Video: Video file generated in the intelligent deduplication task, stored as an intelligent media type by default.</li>
-<li>AiAnalysis.SegmentTask.Video: Video file generated in the intelligent splitting task, stored as an intelligent media type by default.</li>
-<li>SmartErase.Video: Video file generated in the intelligent erasure task, stored as an intelligent media type by default.</li>
-
+     * Get <p>File type, used to identify the specific returned file in the MPS video processing task execution result.<br>Valid values:<li>AiAnalysis.DeLogo.Video: Video file generated in the smart erasure task, stored in the original file type by default;</li><li>AiAnalysis.DeLogo.OriginSubtitle: Subtitle file extracted from frames in the smart erasure task;</li><li>AiAnalysis.DeLogo.TranslateSubtitle: Translated subtitle file extracted from frames in the smart erasure task.</li><li>MediaProcess.Transcode.Video: Enhanced audio/video file in the audio/video enhancement task, stored in the transcoded file type by default.</li></p><li>AiAnalysis.HorizontalToVerticalTask.Video: Video file generated in the horizontal-to-vertical task, stored in the smart media file type by default.</li><li>AiAnalysis.VideoRemakeTask.Video: Video file generated in the smart deduplication task, stored in the smart media file type by default.</li><li>AiAnalysis.SegmentTask.Video: Video file generated in the smart segmentation task, stored in the smart media file type by default.</li><li>SmartErase.Video: Video file generated in the smart erasure task, stored in the smart media file type by default.</li> 
+     * @return FileType <p>File type, used to identify the specific returned file in the MPS video processing task execution result.<br>Valid values:<li>AiAnalysis.DeLogo.Video: Video file generated in the smart erasure task, stored in the original file type by default;</li><li>AiAnalysis.DeLogo.OriginSubtitle: Subtitle file extracted from frames in the smart erasure task;</li><li>AiAnalysis.DeLogo.TranslateSubtitle: Translated subtitle file extracted from frames in the smart erasure task.</li><li>MediaProcess.Transcode.Video: Enhanced audio/video file in the audio/video enhancement task, stored in the transcoded file type by default.</li></p><li>AiAnalysis.HorizontalToVerticalTask.Video: Video file generated in the horizontal-to-vertical task, stored in the smart media file type by default.</li><li>AiAnalysis.VideoRemakeTask.Video: Video file generated in the smart deduplication task, stored in the smart media file type by default.</li><li>AiAnalysis.SegmentTask.Video: Video file generated in the smart segmentation task, stored in the smart media file type by default.</li><li>SmartErase.Video: Video file generated in the smart erasure task, stored in the smart media file type by default.</li>
      */
     public String getFileType() {
         return this.FileType;
     }
 
     /**
-     * Set File type. Used to identify the specific return file in the execution results of MPS video processing tasks.
-Parameter Value: <li>AiAnalysis.DeLogo.Video: video file generated after erasure in an intelligent erasure task, stored in the original file type by default;</li><li>AiAnalysis.DeLogo.OriginSubtitle: subtitle file extracted from video in an intelligent erasure task;</li><li>AiAnalysis.DeLogo.TranslateSubtitle: translation file of the subtitle extracted from video in an intelligent erasure task.</li><li>MediaProcess.Transcode.Video: enhanced audio/video file in an audio and video enhancement task, stored as a transcoded file type by default.</li>
-<li>AiAnalysis.HorizontalToVerticalTask.Video: Video file generated in a horizontal to vertical task. It is stored as an intelligent media type by default.</li>
-<li>AiAnalysis.VideoRemakeTaskk.Video: Video file generated in the intelligent deduplication task, stored as an intelligent media type by default.</li>
-<li>AiAnalysis.SegmentTask.Video: Video file generated in the intelligent splitting task, stored as an intelligent media type by default.</li>
-<li>SmartErase.Video: Video file generated in the intelligent erasure task, stored as an intelligent media type by default.</li>
-
-     * @param FileType File type. Used to identify the specific return file in the execution results of MPS video processing tasks.
-Parameter Value: <li>AiAnalysis.DeLogo.Video: video file generated after erasure in an intelligent erasure task, stored in the original file type by default;</li><li>AiAnalysis.DeLogo.OriginSubtitle: subtitle file extracted from video in an intelligent erasure task;</li><li>AiAnalysis.DeLogo.TranslateSubtitle: translation file of the subtitle extracted from video in an intelligent erasure task.</li><li>MediaProcess.Transcode.Video: enhanced audio/video file in an audio and video enhancement task, stored as a transcoded file type by default.</li>
-<li>AiAnalysis.HorizontalToVerticalTask.Video: Video file generated in a horizontal to vertical task. It is stored as an intelligent media type by default.</li>
-<li>AiAnalysis.VideoRemakeTaskk.Video: Video file generated in the intelligent deduplication task, stored as an intelligent media type by default.</li>
-<li>AiAnalysis.SegmentTask.Video: Video file generated in the intelligent splitting task, stored as an intelligent media type by default.</li>
-<li>SmartErase.Video: Video file generated in the intelligent erasure task, stored as an intelligent media type by default.</li>
-
+     * Set <p>File type, used to identify the specific returned file in the MPS video processing task execution result.<br>Valid values:<li>AiAnalysis.DeLogo.Video: Video file generated in the smart erasure task, stored in the original file type by default;</li><li>AiAnalysis.DeLogo.OriginSubtitle: Subtitle file extracted from frames in the smart erasure task;</li><li>AiAnalysis.DeLogo.TranslateSubtitle: Translated subtitle file extracted from frames in the smart erasure task.</li><li>MediaProcess.Transcode.Video: Enhanced audio/video file in the audio/video enhancement task, stored in the transcoded file type by default.</li></p><li>AiAnalysis.HorizontalToVerticalTask.Video: Video file generated in the horizontal-to-vertical task, stored in the smart media file type by default.</li><li>AiAnalysis.VideoRemakeTask.Video: Video file generated in the smart deduplication task, stored in the smart media file type by default.</li><li>AiAnalysis.SegmentTask.Video: Video file generated in the smart segmentation task, stored in the smart media file type by default.</li><li>SmartErase.Video: Video file generated in the smart erasure task, stored in the smart media file type by default.</li>
+     * @param FileType <p>File type, used to identify the specific returned file in the MPS video processing task execution result.<br>Valid values:<li>AiAnalysis.DeLogo.Video: Video file generated in the smart erasure task, stored in the original file type by default;</li><li>AiAnalysis.DeLogo.OriginSubtitle: Subtitle file extracted from frames in the smart erasure task;</li><li>AiAnalysis.DeLogo.TranslateSubtitle: Translated subtitle file extracted from frames in the smart erasure task.</li><li>MediaProcess.Transcode.Video: Enhanced audio/video file in the audio/video enhancement task, stored in the transcoded file type by default.</li></p><li>AiAnalysis.HorizontalToVerticalTask.Video: Video file generated in the horizontal-to-vertical task, stored in the smart media file type by default.</li><li>AiAnalysis.VideoRemakeTask.Video: Video file generated in the smart deduplication task, stored in the smart media file type by default.</li><li>AiAnalysis.SegmentTask.Video: Video file generated in the smart segmentation task, stored in the smart media file type by default.</li><li>SmartErase.Video: Video file generated in the smart erasure task, stored in the smart media file type by default.</li>
      */
     public void setFileType(String FileType) {
         this.FileType = FileType;
     }
 
     /**
-     * Get Storage format. Used to represent the storage format of the result file. Valid values: <li> Permanent: retained permanently;</li><li> Temporary: temporary storage.</li> 
-     * @return StorageMode Storage format. Used to represent the storage format of the result file. Valid values: <li> Permanent: retained permanently;</li><li> Temporary: temporary storage.</li>
+     * Get Storage type, indicating the storage type of the result file. Valid values:<li>Permanent: Permanent storage;</li><li>Temporary: Temporary storage.</li> 
+     * @return StorageMode Storage type, indicating the storage type of the result file. Valid values:<li>Permanent: Permanent storage;</li><li>Temporary: Temporary storage.</li>
      */
     public String getStorageMode() {
         return this.StorageMode;
     }
 
     /**
-     * Set Storage format. Used to represent the storage format of the result file. Valid values: <li> Permanent: retained permanently;</li><li> Temporary: temporary storage.</li>
-     * @param StorageMode Storage format. Used to represent the storage format of the result file. Valid values: <li> Permanent: retained permanently;</li><li> Temporary: temporary storage.</li>
+     * Set Storage type, indicating the storage type of the result file. Valid values:<li>Permanent: Permanent storage;</li><li>Temporary: Temporary storage.</li>
+     * @param StorageMode Storage type, indicating the storage type of the result file. Valid values:<li>Permanent: Permanent storage;</li><li>Temporary: Temporary storage.</li>
      */
     public void setStorageMode(String StorageMode) {
         this.StorageMode = StorageMode;
     }
 
     /**
-     * Get Media file ID. Valid when `Type` is `Permanent`. It indicates that the result file is stored as a media asset on the VOD platform, and the field value is the `FileId` of the media asset. 
-     * @return FileId Media file ID. Valid when `Type` is `Permanent`. It indicates that the result file is stored as a media asset on the VOD platform, and the field value is the `FileId` of the media asset.
+     * Get Media file ID, valid when Type is Permanent, indicating that the result file is stored as a video asset in the VOD platform. The field value is the FileId of the video asset. 
+     * @return FileId Media file ID, valid when Type is Permanent, indicating that the result file is stored as a video asset in the VOD platform. The field value is the FileId of the video asset.
      */
     public String getFileId() {
         return this.FileId;
     }
 
     /**
-     * Set Media file ID. Valid when `Type` is `Permanent`. It indicates that the result file is stored as a media asset on the VOD platform, and the field value is the `FileId` of the media asset.
-     * @param FileId Media file ID. Valid when `Type` is `Permanent`. It indicates that the result file is stored as a media asset on the VOD platform, and the field value is the `FileId` of the media asset.
+     * Set Media file ID, valid when Type is Permanent, indicating that the result file is stored as a video asset in the VOD platform. The field value is the FileId of the video asset.
+     * @param FileId Media file ID, valid when Type is Permanent, indicating that the result file is stored as a video asset in the VOD platform. The field value is the FileId of the video asset.
      */
     public void setFileId(String FileId) {
         this.FileId = FileId;
@@ -160,32 +130,32 @@ Parameter Value: <li>AiAnalysis.DeLogo.Video: video file generated after erasure
     }
 
     /**
-     * Get Transcoding specification ID. Valid when FileType is equal to MediaProcess.Transcode.Video. A value of 0 represents the original file. 
-     * @return Definition Transcoding specification ID. Valid when FileType is equal to MediaProcess.Transcode.Video. A value of 0 represents the original file.
+     * Get Transcoding specification ID, valid when FileType is MediaProcess.Transcode.Video. A value of 0 indicates the original file.  
+     * @return Definition Transcoding specification ID, valid when FileType is MediaProcess.Transcode.Video. A value of 0 indicates the original file. 
      */
     public String getDefinition() {
         return this.Definition;
     }
 
     /**
-     * Set Transcoding specification ID. Valid when FileType is equal to MediaProcess.Transcode.Video. A value of 0 represents the original file.
-     * @param Definition Transcoding specification ID. Valid when FileType is equal to MediaProcess.Transcode.Video. A value of 0 represents the original file.
+     * Set Transcoding specification ID, valid when FileType is MediaProcess.Transcode.Video. A value of 0 indicates the original file. 
+     * @param Definition Transcoding specification ID, valid when FileType is MediaProcess.Transcode.Video. A value of 0 indicates the original file. 
      */
     public void setDefinition(String Definition) {
         this.Definition = Definition;
     }
 
     /**
-     * Get Expiration time. Valid when StorageMode is Temporary. It indicates the expiration time of the Url in seconds. 
-     * @return ExpiredTime Expiration time. Valid when StorageMode is Temporary. It indicates the expiration time of the Url in seconds.
+     * Get Expiration time, valid when StorageMode is Temporary, indicating the expiration time of the Url, in seconds. 
+     * @return ExpiredTime Expiration time, valid when StorageMode is Temporary, indicating the expiration time of the Url, in seconds.
      */
     public Long getExpiredTime() {
         return this.ExpiredTime;
     }
 
     /**
-     * Set Expiration time. Valid when StorageMode is Temporary. It indicates the expiration time of the Url in seconds.
-     * @param ExpiredTime Expiration time. Valid when StorageMode is Temporary. It indicates the expiration time of the Url in seconds.
+     * Set Expiration time, valid when StorageMode is Temporary, indicating the expiration time of the Url, in seconds.
+     * @param ExpiredTime Expiration time, valid when StorageMode is Temporary, indicating the expiration time of the Url, in seconds.
      */
     public void setExpiredTime(Long ExpiredTime) {
         this.ExpiredTime = ExpiredTime;

@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class AigcVideoSceneInfo extends AbstractModel {
 
     /**
-    * AI video generation scenario type. Optional values:
+    * AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
     */
     @SerializedName("Type")
@@ -32,16 +32,23 @@ public class AigcVideoSceneInfo extends AbstractModel {
     private String Type;
 
     /**
-    * Product display parameters
+    * Product showcase parameters.
     */
     @SerializedName("ProductShowcaseConfig")
     @Expose
     private ProductShowcaseConfig ProductShowcaseConfig;
 
     /**
-     * Get AI video generation scenario type. Optional values:
+    * <p>Character scenario parameter configuration.</p>
+    */
+    @SerializedName("CharacterSceneConfig")
+    @Expose
+    private CharacterSceneConfig CharacterSceneConfig;
+
+    /**
+     * Get AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase. 
-     * @return Type AI video generation scenario type. Optional values:
+     * @return Type AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
      */
     public String getType() {
@@ -49,9 +56,9 @@ public class AigcVideoSceneInfo extends AbstractModel {
     }
 
     /**
-     * Set AI video generation scenario type. Optional values:
+     * Set AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
-     * @param Type AI video generation scenario type. Optional values:
+     * @param Type AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
      */
     public void setType(String Type) {
@@ -59,19 +66,35 @@ public class AigcVideoSceneInfo extends AbstractModel {
     }
 
     /**
-     * Get Product display parameters 
-     * @return ProductShowcaseConfig Product display parameters
+     * Get Product showcase parameters. 
+     * @return ProductShowcaseConfig Product showcase parameters.
      */
     public ProductShowcaseConfig getProductShowcaseConfig() {
         return this.ProductShowcaseConfig;
     }
 
     /**
-     * Set Product display parameters
-     * @param ProductShowcaseConfig Product display parameters
+     * Set Product showcase parameters.
+     * @param ProductShowcaseConfig Product showcase parameters.
      */
     public void setProductShowcaseConfig(ProductShowcaseConfig ProductShowcaseConfig) {
         this.ProductShowcaseConfig = ProductShowcaseConfig;
+    }
+
+    /**
+     * Get <p>Character scenario parameter configuration.</p> 
+     * @return CharacterSceneConfig <p>Character scenario parameter configuration.</p>
+     */
+    public CharacterSceneConfig getCharacterSceneConfig() {
+        return this.CharacterSceneConfig;
+    }
+
+    /**
+     * Set <p>Character scenario parameter configuration.</p>
+     * @param CharacterSceneConfig <p>Character scenario parameter configuration.</p>
+     */
+    public void setCharacterSceneConfig(CharacterSceneConfig CharacterSceneConfig) {
+        this.CharacterSceneConfig = CharacterSceneConfig;
     }
 
     public AigcVideoSceneInfo() {
@@ -88,6 +111,9 @@ public class AigcVideoSceneInfo extends AbstractModel {
         if (source.ProductShowcaseConfig != null) {
             this.ProductShowcaseConfig = new ProductShowcaseConfig(source.ProductShowcaseConfig);
         }
+        if (source.CharacterSceneConfig != null) {
+            this.CharacterSceneConfig = new CharacterSceneConfig(source.CharacterSceneConfig);
+        }
     }
 
 
@@ -97,6 +123,7 @@ public class AigcVideoSceneInfo extends AbstractModel {
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "Type", this.Type);
         this.setParamObj(map, prefix + "ProductShowcaseConfig.", this.ProductShowcaseConfig);
+        this.setParamObj(map, prefix + "CharacterSceneConfig.", this.CharacterSceneConfig);
 
     }
 }

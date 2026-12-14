@@ -31,7 +31,7 @@ public class RebuildMediaTaskOutput extends AbstractModel {
     private String FileType;
 
     /**
-    * Media file playback address.
+    * Playback URL of the media file.
     */
     @SerializedName("FileUrl")
     @Expose
@@ -45,22 +45,22 @@ public class RebuildMediaTaskOutput extends AbstractModel {
     private String FileId;
 
     /**
-    * Output filename, up to 64 characters. By default, the system assigns a generated filename.
+    * Output file name, up to 64 characters. By default, the system generates a file name.
     */
     @SerializedName("MediaName")
     @Expose
     private String MediaName;
 
     /**
-    * Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
+    * Category ID, used for media category management. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
     */
     @SerializedName("ClassId")
     @Expose
     private Long ClassId;
 
     /**
-    * Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+    * Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The format follows the ISO 8601 standard. For details, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
     */
     @SerializedName("ExpireTime")
     @Expose
@@ -83,16 +83,16 @@ public class RebuildMediaTaskOutput extends AbstractModel {
     }
 
     /**
-     * Get Media file playback address. 
-     * @return FileUrl Media file playback address.
+     * Get Playback URL of the media file. 
+     * @return FileUrl Playback URL of the media file.
      */
     public String getFileUrl() {
         return this.FileUrl;
     }
 
     /**
-     * Set Media file playback address.
-     * @param FileUrl Media file playback address.
+     * Set Playback URL of the media file.
+     * @param FileUrl Playback URL of the media file.
      */
     public void setFileUrl(String FileUrl) {
         this.FileUrl = FileUrl;
@@ -115,52 +115,52 @@ public class RebuildMediaTaskOutput extends AbstractModel {
     }
 
     /**
-     * Get Output filename, up to 64 characters. By default, the system assigns a generated filename. 
-     * @return MediaName Output filename, up to 64 characters. By default, the system assigns a generated filename.
+     * Get Output file name, up to 64 characters. By default, the system generates a file name. 
+     * @return MediaName Output file name, up to 64 characters. By default, the system generates a file name.
      */
     public String getMediaName() {
         return this.MediaName;
     }
 
     /**
-     * Set Output filename, up to 64 characters. By default, the system assigns a generated filename.
-     * @param MediaName Output filename, up to 64 characters. By default, the system assigns a generated filename.
+     * Set Output file name, up to 64 characters. By default, the system generates a file name.
+     * @param MediaName Output file name, up to 64 characters. By default, the system generates a file name.
      */
     public void setMediaName(String MediaName) {
         this.MediaName = MediaName;
     }
 
     /**
-     * Get Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li> 
-     * @return ClassId Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
+     * Get Category ID, used for media category management. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li> 
+     * @return ClassId Category ID, used for media category management. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
      */
     public Long getClassId() {
         return this.ClassId;
     }
 
     /**
-     * Set Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
-     * @param ClassId Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
+     * Set Category ID, used for media category management. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
+     * @param ClassId Category ID, used for media category management. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
      */
     public void setClassId(Long ClassId) {
         this.ClassId = ClassId;
     }
 
     /**
-     * Get Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
-     * @return ExpireTime Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Get Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The format follows the ISO 8601 standard. For details, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
+     * @return ExpireTime Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The format follows the ISO 8601 standard. For details, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public String getExpireTime() {
         return this.ExpireTime;
     }
 
     /**
-     * Set Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param ExpireTime Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Set Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The format follows the ISO 8601 standard. For details, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param ExpireTime Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The format follows the ISO 8601 standard. For details, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public void setExpireTime(String ExpireTime) {
         this.ExpireTime = ExpireTime;

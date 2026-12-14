@@ -24,26 +24,49 @@ import java.util.HashMap;
 public class ProcessImageAsyncInputExtendedParameter extends AbstractModel {
 
     /**
-    * Prompt input to the model.
+    * <p>Prompt for the input model.</p>
     */
     @SerializedName("Prompts")
     @Expose
     private String [] Prompts;
 
     /**
-     * Get Prompt input to the model. 
-     * @return Prompts Prompt input to the model.
+    * <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
+    */
+    @SerializedName("MaskInfo")
+    @Expose
+    private ImageMaskInfo MaskInfo;
+
+    /**
+     * Get <p>Prompt for the input model.</p> 
+     * @return Prompts <p>Prompt for the input model.</p>
      */
     public String [] getPrompts() {
         return this.Prompts;
     }
 
     /**
-     * Set Prompt input to the model.
-     * @param Prompts Prompt input to the model.
+     * Set <p>Prompt for the input model.</p>
+     * @param Prompts <p>Prompt for the input model.</p>
      */
     public void setPrompts(String [] Prompts) {
         this.Prompts = Prompts;
+    }
+
+    /**
+     * Get <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p> 
+     * @return MaskInfo <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
+     */
+    public ImageMaskInfo getMaskInfo() {
+        return this.MaskInfo;
+    }
+
+    /**
+     * Set <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
+     * @param MaskInfo <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
+     */
+    public void setMaskInfo(ImageMaskInfo MaskInfo) {
+        this.MaskInfo = MaskInfo;
     }
 
     public ProcessImageAsyncInputExtendedParameter() {
@@ -60,6 +83,9 @@ public class ProcessImageAsyncInputExtendedParameter extends AbstractModel {
                 this.Prompts[i] = new String(source.Prompts[i]);
             }
         }
+        if (source.MaskInfo != null) {
+            this.MaskInfo = new ImageMaskInfo(source.MaskInfo);
+        }
     }
 
 
@@ -68,6 +94,7 @@ public class ProcessImageAsyncInputExtendedParameter extends AbstractModel {
      */
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamArraySimple(map, prefix + "Prompts.", this.Prompts);
+        this.setParamObj(map, prefix + "MaskInfo.", this.MaskInfo);
 
     }
 }

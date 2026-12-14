@@ -33,7 +33,7 @@ public class ImageTransform extends AbstractModel {
     private String Type;
 
     /**
-    * Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
+    * Angle by which the image is rotated around its center point. Value range: 0–360. This parameter is valid only when Type = Rotate.
     */
     @SerializedName("RotateAngle")
     @Expose
@@ -41,9 +41,9 @@ public class ImageTransform extends AbstractModel {
 
     /**
     * Image flipping action. Valid values:
-<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
-<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
-Valid when Type is set to Flip.
+<li>Horizental: horizontal flipping, that is, left-right mirroring.</li>
+<li>Vertical: vertical flipping, that is, top-bottom mirroring.</li>
+This parameter is valid only when Type = Flip.
     */
     @SerializedName("Flip")
     @Expose
@@ -74,16 +74,16 @@ Valid when Type is set to Flip.
     }
 
     /**
-     * Get Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate. 
-     * @return RotateAngle Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
+     * Get Angle by which the image is rotated around its center point. Value range: 0–360. This parameter is valid only when Type = Rotate. 
+     * @return RotateAngle Angle by which the image is rotated around its center point. Value range: 0–360. This parameter is valid only when Type = Rotate.
      */
     public Float getRotateAngle() {
         return this.RotateAngle;
     }
 
     /**
-     * Set Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
-     * @param RotateAngle Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
+     * Set Angle by which the image is rotated around its center point. Value range: 0–360. This parameter is valid only when Type = Rotate.
+     * @param RotateAngle Angle by which the image is rotated around its center point. Value range: 0–360. This parameter is valid only when Type = Rotate.
      */
     public void setRotateAngle(Float RotateAngle) {
         this.RotateAngle = RotateAngle;
@@ -91,13 +91,13 @@ Valid when Type is set to Flip.
 
     /**
      * Get Image flipping action. Valid values:
-<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
-<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
-Valid when Type is set to Flip. 
+<li>Horizental: horizontal flipping, that is, left-right mirroring.</li>
+<li>Vertical: vertical flipping, that is, top-bottom mirroring.</li>
+This parameter is valid only when Type = Flip. 
      * @return Flip Image flipping action. Valid values:
-<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
-<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
-Valid when Type is set to Flip.
+<li>Horizental: horizontal flipping, that is, left-right mirroring.</li>
+<li>Vertical: vertical flipping, that is, top-bottom mirroring.</li>
+This parameter is valid only when Type = Flip.
      */
     public String getFlip() {
         return this.Flip;
@@ -105,13 +105,13 @@ Valid when Type is set to Flip.
 
     /**
      * Set Image flipping action. Valid values:
-<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
-<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
-Valid when Type is set to Flip.
+<li>Horizental: horizontal flipping, that is, left-right mirroring.</li>
+<li>Vertical: vertical flipping, that is, top-bottom mirroring.</li>
+This parameter is valid only when Type = Flip.
      * @param Flip Image flipping action. Valid values:
-<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
-<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
-Valid when Type is set to Flip.
+<li>Horizental: horizontal flipping, that is, left-right mirroring.</li>
+<li>Vertical: vertical flipping, that is, top-bottom mirroring.</li>
+This parameter is valid only when Type = Flip.
      */
     public void setFlip(String Flip) {
         this.Flip = Flip;

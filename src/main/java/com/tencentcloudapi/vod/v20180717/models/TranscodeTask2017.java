@@ -31,9 +31,9 @@ public class TranscodeTask2017 extends AbstractModel {
     private String TaskId;
 
     /**
-    * Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+    * Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
     */
     @SerializedName("ErrCode")
     @Expose
@@ -47,7 +47,7 @@ public class TranscodeTask2017 extends AbstractModel {
     private String Message;
 
     /**
-    * Transcoded file ID.
+    * ID of the transcoded file.
     */
     @SerializedName("FileId")
     @Expose
@@ -68,7 +68,7 @@ public class TranscodeTask2017 extends AbstractModel {
     private Long Duration;
 
     /**
-    * Address of a cover.
+    * Cover URL.
     */
     @SerializedName("CoverUrl")
     @Expose
@@ -98,24 +98,24 @@ public class TranscodeTask2017 extends AbstractModel {
     }
 
     /**
-     * Get Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li> 
-     * @return ErrCode Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+     * Get Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li> 
+     * @return ErrCode Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
      */
     public Long getErrCode() {
         return this.ErrCode;
     }
 
     /**
-     * Set Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
-     * @param ErrCode Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+     * Set Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
+     * @param ErrCode Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
      */
     public void setErrCode(Long ErrCode) {
         this.ErrCode = ErrCode;
@@ -138,16 +138,16 @@ public class TranscodeTask2017 extends AbstractModel {
     }
 
     /**
-     * Get Transcoded file ID. 
-     * @return FileId Transcoded file ID.
+     * Get ID of the transcoded file. 
+     * @return FileId ID of the transcoded file.
      */
     public String getFileId() {
         return this.FileId;
     }
 
     /**
-     * Set Transcoded file ID.
-     * @param FileId Transcoded file ID.
+     * Set ID of the transcoded file.
+     * @param FileId ID of the transcoded file.
      */
     public void setFileId(String FileId) {
         this.FileId = FileId;
@@ -186,16 +186,16 @@ public class TranscodeTask2017 extends AbstractModel {
     }
 
     /**
-     * Get Address of a cover. 
-     * @return CoverUrl Address of a cover.
+     * Get Cover URL. 
+     * @return CoverUrl Cover URL.
      */
     public String getCoverUrl() {
         return this.CoverUrl;
     }
 
     /**
-     * Set Address of a cover.
-     * @param CoverUrl Address of a cover.
+     * Set Cover URL.
+     * @param CoverUrl Cover URL.
      */
     public void setCoverUrl(String CoverUrl) {
         this.CoverUrl = CoverUrl;

@@ -24,207 +24,207 @@ import java.util.HashMap;
 public class AigcAudioTaskOutputFileInfo extends AbstractModel {
 
     /**
-    * <p>Storage mode. Valid values: <li>Permanent: permanent storage;</li> <li>Temporary: temporary storage;</li><br>Default value: Temporary</p>
+    * <p>Storage mode. Valid values: <li>Permanent: Permanent storage;</li> <li>Temporary: Temporary storage;</li><br>Default value: Temporary</p>
     */
     @SerializedName("StorageMode")
     @Expose
     private String StorageMode;
 
     /**
-    * <p>Output filename, up to 64 characters. By default, the system specifies the generated filename. Valid when StorageMode is Permanent.</p>
+    * <p>Output file name, up to 64 characters. If not specified, the system generates a file name. This parameter is valid only when StorageMode is Permanent.</p>
     */
     @SerializedName("MediaName")
     @Expose
     private String MediaName;
 
     /**
-    * <p>Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the <a href="https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1">Create Category</a> API. Valid when StorageMode is Permanent.</p>
+    * <p>Category ID, used for category management of media. You can create a category and obtain the category ID through the <a href="https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1">Create Category</a> API. This parameter is valid only when StorageMode is Permanent.</p>
     */
     @SerializedName("ClassId")
     @Expose
     private Long ClassId;
 
     /**
-    * <p>Expiry date of the output file. The file will be deleted after this time. It is permanent with no expiration by default. The format is based on ISO 8601. For details, see <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format description</a>.</p>
+    * <p>Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in ISO 8601 format. For details, see <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO Date Format</a>.</p>
     */
     @SerializedName("ExpireTime")
     @Expose
     private String ExpireTime;
 
     /**
-    * <p>File type, for example, mp4 and flv.</p>
+    * <p>File type, such as mp4 and flv.</p>
     */
     @SerializedName("FileType")
     @Expose
     private String FileType;
 
     /**
-    * <p>Media file playback address.</p>
+    * <p>Playback URL of the media file.</p>
     */
     @SerializedName("FileUrl")
     @Expose
     private String FileUrl;
 
     /**
-    * <p>Media file ID. Valid when StorageMode is Permanent.</p>
+    * <p>Media file ID. This parameter is valid only when StorageMode is Permanent.</p>
     */
     @SerializedName("FileId")
     @Expose
     private String FileId;
 
     /**
-    * <p>Meta-information of the output audio.</p>
+    * <p>Metadata of the output audio.</p>
     */
     @SerializedName("MetaData")
     @Expose
     private MediaMetaData MetaData;
 
     /**
-    * <p>Duration</p><p>Unit: second</p>
+    * <p>Duration</p><p>Unit: Seconds</p>
     */
     @SerializedName("Duration")
     @Expose
     private Float Duration;
 
     /**
-     * Get <p>Storage mode. Valid values: <li>Permanent: permanent storage;</li> <li>Temporary: temporary storage;</li><br>Default value: Temporary</p> 
-     * @return StorageMode <p>Storage mode. Valid values: <li>Permanent: permanent storage;</li> <li>Temporary: temporary storage;</li><br>Default value: Temporary</p>
+     * Get <p>Storage mode. Valid values: <li>Permanent: Permanent storage;</li> <li>Temporary: Temporary storage;</li><br>Default value: Temporary</p> 
+     * @return StorageMode <p>Storage mode. Valid values: <li>Permanent: Permanent storage;</li> <li>Temporary: Temporary storage;</li><br>Default value: Temporary</p>
      */
     public String getStorageMode() {
         return this.StorageMode;
     }
 
     /**
-     * Set <p>Storage mode. Valid values: <li>Permanent: permanent storage;</li> <li>Temporary: temporary storage;</li><br>Default value: Temporary</p>
-     * @param StorageMode <p>Storage mode. Valid values: <li>Permanent: permanent storage;</li> <li>Temporary: temporary storage;</li><br>Default value: Temporary</p>
+     * Set <p>Storage mode. Valid values: <li>Permanent: Permanent storage;</li> <li>Temporary: Temporary storage;</li><br>Default value: Temporary</p>
+     * @param StorageMode <p>Storage mode. Valid values: <li>Permanent: Permanent storage;</li> <li>Temporary: Temporary storage;</li><br>Default value: Temporary</p>
      */
     public void setStorageMode(String StorageMode) {
         this.StorageMode = StorageMode;
     }
 
     /**
-     * Get <p>Output filename, up to 64 characters. By default, the system specifies the generated filename. Valid when StorageMode is Permanent.</p> 
-     * @return MediaName <p>Output filename, up to 64 characters. By default, the system specifies the generated filename. Valid when StorageMode is Permanent.</p>
+     * Get <p>Output file name, up to 64 characters. If not specified, the system generates a file name. This parameter is valid only when StorageMode is Permanent.</p> 
+     * @return MediaName <p>Output file name, up to 64 characters. If not specified, the system generates a file name. This parameter is valid only when StorageMode is Permanent.</p>
      */
     public String getMediaName() {
         return this.MediaName;
     }
 
     /**
-     * Set <p>Output filename, up to 64 characters. By default, the system specifies the generated filename. Valid when StorageMode is Permanent.</p>
-     * @param MediaName <p>Output filename, up to 64 characters. By default, the system specifies the generated filename. Valid when StorageMode is Permanent.</p>
+     * Set <p>Output file name, up to 64 characters. If not specified, the system generates a file name. This parameter is valid only when StorageMode is Permanent.</p>
+     * @param MediaName <p>Output file name, up to 64 characters. If not specified, the system generates a file name. This parameter is valid only when StorageMode is Permanent.</p>
      */
     public void setMediaName(String MediaName) {
         this.MediaName = MediaName;
     }
 
     /**
-     * Get <p>Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the <a href="https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1">Create Category</a> API. Valid when StorageMode is Permanent.</p> 
-     * @return ClassId <p>Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the <a href="https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1">Create Category</a> API. Valid when StorageMode is Permanent.</p>
+     * Get <p>Category ID, used for category management of media. You can create a category and obtain the category ID through the <a href="https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1">Create Category</a> API. This parameter is valid only when StorageMode is Permanent.</p> 
+     * @return ClassId <p>Category ID, used for category management of media. You can create a category and obtain the category ID through the <a href="https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1">Create Category</a> API. This parameter is valid only when StorageMode is Permanent.</p>
      */
     public Long getClassId() {
         return this.ClassId;
     }
 
     /**
-     * Set <p>Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the <a href="https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1">Create Category</a> API. Valid when StorageMode is Permanent.</p>
-     * @param ClassId <p>Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the <a href="https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1">Create Category</a> API. Valid when StorageMode is Permanent.</p>
+     * Set <p>Category ID, used for category management of media. You can create a category and obtain the category ID through the <a href="https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1">Create Category</a> API. This parameter is valid only when StorageMode is Permanent.</p>
+     * @param ClassId <p>Category ID, used for category management of media. You can create a category and obtain the category ID through the <a href="https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1">Create Category</a> API. This parameter is valid only when StorageMode is Permanent.</p>
      */
     public void setClassId(Long ClassId) {
         this.ClassId = ClassId;
     }
 
     /**
-     * Get <p>Expiry date of the output file. The file will be deleted after this time. It is permanent with no expiration by default. The format is based on ISO 8601. For details, see <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format description</a>.</p> 
-     * @return ExpireTime <p>Expiry date of the output file. The file will be deleted after this time. It is permanent with no expiration by default. The format is based on ISO 8601. For details, see <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format description</a>.</p>
+     * Get <p>Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in ISO 8601 format. For details, see <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO Date Format</a>.</p> 
+     * @return ExpireTime <p>Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in ISO 8601 format. For details, see <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO Date Format</a>.</p>
      */
     public String getExpireTime() {
         return this.ExpireTime;
     }
 
     /**
-     * Set <p>Expiry date of the output file. The file will be deleted after this time. It is permanent with no expiration by default. The format is based on ISO 8601. For details, see <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format description</a>.</p>
-     * @param ExpireTime <p>Expiry date of the output file. The file will be deleted after this time. It is permanent with no expiration by default. The format is based on ISO 8601. For details, see <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format description</a>.</p>
+     * Set <p>Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in ISO 8601 format. For details, see <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO Date Format</a>.</p>
+     * @param ExpireTime <p>Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in ISO 8601 format. For details, see <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO Date Format</a>.</p>
      */
     public void setExpireTime(String ExpireTime) {
         this.ExpireTime = ExpireTime;
     }
 
     /**
-     * Get <p>File type, for example, mp4 and flv.</p> 
-     * @return FileType <p>File type, for example, mp4 and flv.</p>
+     * Get <p>File type, such as mp4 and flv.</p> 
+     * @return FileType <p>File type, such as mp4 and flv.</p>
      */
     public String getFileType() {
         return this.FileType;
     }
 
     /**
-     * Set <p>File type, for example, mp4 and flv.</p>
-     * @param FileType <p>File type, for example, mp4 and flv.</p>
+     * Set <p>File type, such as mp4 and flv.</p>
+     * @param FileType <p>File type, such as mp4 and flv.</p>
      */
     public void setFileType(String FileType) {
         this.FileType = FileType;
     }
 
     /**
-     * Get <p>Media file playback address.</p> 
-     * @return FileUrl <p>Media file playback address.</p>
+     * Get <p>Playback URL of the media file.</p> 
+     * @return FileUrl <p>Playback URL of the media file.</p>
      */
     public String getFileUrl() {
         return this.FileUrl;
     }
 
     /**
-     * Set <p>Media file playback address.</p>
-     * @param FileUrl <p>Media file playback address.</p>
+     * Set <p>Playback URL of the media file.</p>
+     * @param FileUrl <p>Playback URL of the media file.</p>
      */
     public void setFileUrl(String FileUrl) {
         this.FileUrl = FileUrl;
     }
 
     /**
-     * Get <p>Media file ID. Valid when StorageMode is Permanent.</p> 
-     * @return FileId <p>Media file ID. Valid when StorageMode is Permanent.</p>
+     * Get <p>Media file ID. This parameter is valid only when StorageMode is Permanent.</p> 
+     * @return FileId <p>Media file ID. This parameter is valid only when StorageMode is Permanent.</p>
      */
     public String getFileId() {
         return this.FileId;
     }
 
     /**
-     * Set <p>Media file ID. Valid when StorageMode is Permanent.</p>
-     * @param FileId <p>Media file ID. Valid when StorageMode is Permanent.</p>
+     * Set <p>Media file ID. This parameter is valid only when StorageMode is Permanent.</p>
+     * @param FileId <p>Media file ID. This parameter is valid only when StorageMode is Permanent.</p>
      */
     public void setFileId(String FileId) {
         this.FileId = FileId;
     }
 
     /**
-     * Get <p>Meta-information of the output audio.</p> 
-     * @return MetaData <p>Meta-information of the output audio.</p>
+     * Get <p>Metadata of the output audio.</p> 
+     * @return MetaData <p>Metadata of the output audio.</p>
      */
     public MediaMetaData getMetaData() {
         return this.MetaData;
     }
 
     /**
-     * Set <p>Meta-information of the output audio.</p>
-     * @param MetaData <p>Meta-information of the output audio.</p>
+     * Set <p>Metadata of the output audio.</p>
+     * @param MetaData <p>Metadata of the output audio.</p>
      */
     public void setMetaData(MediaMetaData MetaData) {
         this.MetaData = MetaData;
     }
 
     /**
-     * Get <p>Duration</p><p>Unit: second</p> 
-     * @return Duration <p>Duration</p><p>Unit: second</p>
+     * Get <p>Duration</p><p>Unit: Seconds</p> 
+     * @return Duration <p>Duration</p><p>Unit: Seconds</p>
      */
     public Float getDuration() {
         return this.Duration;
     }
 
     /**
-     * Set <p>Duration</p><p>Unit: second</p>
-     * @param Duration <p>Duration</p><p>Unit: second</p>
+     * Set <p>Duration</p><p>Unit: Seconds</p>
+     * @param Duration <p>Duration</p><p>Unit: Seconds</p>
      */
     public void setDuration(Float Duration) {
         this.Duration = Duration;

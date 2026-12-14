@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class SnapshotByTimeOffsetTask2017 extends AbstractModel {
 
     /**
-    * Screenshot job ID.
+    * Screenshot task ID.
     */
     @SerializedName("TaskId")
     @Expose
@@ -38,30 +38,30 @@ public class SnapshotByTimeOffsetTask2017 extends AbstractModel {
     private String FileId;
 
     /**
-    * Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+    * Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
     */
     @SerializedName("Definition")
     @Expose
     private Long Definition;
 
     /**
-    * Screenshot result info.
+    * Screenshot result information.
     */
     @SerializedName("SnapshotInfoSet")
     @Expose
     private SnapshotByTimeOffset2017 [] SnapshotInfoSet;
 
     /**
-     * Get Screenshot job ID. 
-     * @return TaskId Screenshot job ID.
+     * Get Screenshot task ID. 
+     * @return TaskId Screenshot task ID.
      */
     public String getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set Screenshot job ID.
-     * @param TaskId Screenshot job ID.
+     * Set Screenshot task ID.
+     * @param TaskId Screenshot task ID.
      */
     public void setTaskId(String TaskId) {
         this.TaskId = TaskId;
@@ -84,32 +84,32 @@ public class SnapshotByTimeOffsetTask2017 extends AbstractModel {
     }
 
     /**
-     * Get Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF). 
-     * @return Definition Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+     * Get Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF). 
+     * @return Definition Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
      */
     public Long getDefinition() {
         return this.Definition;
     }
 
     /**
-     * Set Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-     * @param Definition Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+     * Set Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+     * @param Definition Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
      */
     public void setDefinition(Long Definition) {
         this.Definition = Definition;
     }
 
     /**
-     * Get Screenshot result info. 
-     * @return SnapshotInfoSet Screenshot result info.
+     * Get Screenshot result information. 
+     * @return SnapshotInfoSet Screenshot result information.
      */
     public SnapshotByTimeOffset2017 [] getSnapshotInfoSet() {
         return this.SnapshotInfoSet;
     }
 
     /**
-     * Set Screenshot result info.
-     * @param SnapshotInfoSet Screenshot result info.
+     * Set Screenshot result information.
+     * @param SnapshotInfoSet Screenshot result information.
      */
     public void setSnapshotInfoSet(SnapshotByTimeOffset2017 [] SnapshotInfoSet) {
         this.SnapshotInfoSet = SnapshotInfoSet;

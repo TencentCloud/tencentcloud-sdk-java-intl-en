@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class Audit extends AbstractModel {
 
     /**
-    * Creator. Note: This field may return null, indicating that no valid values can be obtained.
+    * Creator. Note: This field may return null, indicating that no valid value can be obtained.
     */
     @SerializedName("Creator")
     @Expose
@@ -38,14 +38,14 @@ public class Audit extends AbstractModel {
     private String CreatedAt;
 
     /**
-    * Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
+    * Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
     */
     @SerializedName("LastModifier")
     @Expose
     private String LastModifier;
 
     /**
-    * Last modification timestamp
+    * Last modified timestamp.
     */
     @SerializedName("LastModifiedAt")
     @Expose
@@ -59,23 +59,23 @@ public class Audit extends AbstractModel {
     private String CreatorName;
 
     /**
-    * Name of the last modifier
+    * Last modified by name.
     */
     @SerializedName("LastModifierName")
     @Expose
     private String LastModifierName;
 
     /**
-     * Get Creator. Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return Creator Creator. Note: This field may return null, indicating that no valid values can be obtained.
+     * Get Creator. Note: This field may return null, indicating that no valid value can be obtained. 
+     * @return Creator Creator. Note: This field may return null, indicating that no valid value can be obtained.
      */
     public String getCreator() {
         return this.Creator;
     }
 
     /**
-     * Set Creator. Note: This field may return null, indicating that no valid values can be obtained.
-     * @param Creator Creator. Note: This field may return null, indicating that no valid values can be obtained.
+     * Set Creator. Note: This field may return null, indicating that no valid value can be obtained.
+     * @param Creator Creator. Note: This field may return null, indicating that no valid value can be obtained.
      */
     public void setCreator(String Creator) {
         this.Creator = Creator;
@@ -98,32 +98,32 @@ public class Audit extends AbstractModel {
     }
 
     /**
-     * Get Last modifier. Note: This field may return null, indicating that no valid value can be obtained. 
-     * @return LastModifier Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
+     * Get Last modified by. Note: This field may return null, indicating that no valid value can be obtained. 
+     * @return LastModifier Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
      */
     public String getLastModifier() {
         return this.LastModifier;
     }
 
     /**
-     * Set Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
-     * @param LastModifier Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
+     * Set Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
+     * @param LastModifier Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
      */
     public void setLastModifier(String LastModifier) {
         this.LastModifier = LastModifier;
     }
 
     /**
-     * Get Last modification timestamp 
-     * @return LastModifiedAt Last modification timestamp
+     * Get Last modified timestamp. 
+     * @return LastModifiedAt Last modified timestamp.
      */
     public String getLastModifiedAt() {
         return this.LastModifiedAt;
     }
 
     /**
-     * Set Last modification timestamp
-     * @param LastModifiedAt Last modification timestamp
+     * Set Last modified timestamp.
+     * @param LastModifiedAt Last modified timestamp.
      */
     public void setLastModifiedAt(String LastModifiedAt) {
         this.LastModifiedAt = LastModifiedAt;
@@ -146,16 +146,16 @@ public class Audit extends AbstractModel {
     }
 
     /**
-     * Get Name of the last modifier 
-     * @return LastModifierName Name of the last modifier
+     * Get Last modified by name. 
+     * @return LastModifierName Last modified by name.
      */
     public String getLastModifierName() {
         return this.LastModifierName;
     }
 
     /**
-     * Set Name of the last modifier
-     * @param LastModifierName Name of the last modifier
+     * Set Last modified by name.
+     * @param LastModifierName Last modified by name.
      */
     public void setLastModifierName(String LastModifierName) {
         this.LastModifierName = LastModifierName;

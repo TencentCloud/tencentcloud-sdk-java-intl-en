@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class ClipTask2017 extends AbstractModel {
 
     /**
-    * Video clipping task ID.
+    * Video editing task ID.
     */
     @SerializedName("TaskId")
     @Expose
     private String TaskId;
 
     /**
-    * Video editing task source file ID.
+    * Source file ID of the video editing task.
     */
     @SerializedName("SrcFileId")
     @Expose
     private String SrcFileId;
 
     /**
-    * Video editing output file information.
+    * File information of the video editing output.
     */
     @SerializedName("FileInfo")
     @Expose
     private ClipFileInfo2017 FileInfo;
 
     /**
-     * Get Video clipping task ID. 
-     * @return TaskId Video clipping task ID.
+     * Get Video editing task ID. 
+     * @return TaskId Video editing task ID.
      */
     public String getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set Video clipping task ID.
-     * @param TaskId Video clipping task ID.
+     * Set Video editing task ID.
+     * @param TaskId Video editing task ID.
      */
     public void setTaskId(String TaskId) {
         this.TaskId = TaskId;
     }
 
     /**
-     * Get Video editing task source file ID. 
-     * @return SrcFileId Video editing task source file ID.
+     * Get Source file ID of the video editing task. 
+     * @return SrcFileId Source file ID of the video editing task.
      */
     public String getSrcFileId() {
         return this.SrcFileId;
     }
 
     /**
-     * Set Video editing task source file ID.
-     * @param SrcFileId Video editing task source file ID.
+     * Set Source file ID of the video editing task.
+     * @param SrcFileId Source file ID of the video editing task.
      */
     public void setSrcFileId(String SrcFileId) {
         this.SrcFileId = SrcFileId;
     }
 
     /**
-     * Get Video editing output file information. 
-     * @return FileInfo Video editing output file information.
+     * Get File information of the video editing output. 
+     * @return FileInfo File information of the video editing output.
      */
     public ClipFileInfo2017 getFileInfo() {
         return this.FileInfo;
     }
 
     /**
-     * Set Video editing output file information.
-     * @param FileInfo Video editing output file information.
+     * Set File information of the video editing output.
+     * @param FileInfo File information of the video editing output.
      */
     public void setFileInfo(ClipFileInfo2017 FileInfo) {
         this.FileInfo = FileInfo;

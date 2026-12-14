@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class CreateImageSpriteTask2017 extends AbstractModel {
 
     /**
-    * <p>Screenshot image sprite task ID.</p>
+    * <p>Sprite capture task ID.</p>
     */
     @SerializedName("TaskId")
     @Expose
     private String TaskId;
 
     /**
-    * <p>Error code</p><li>0: Successful;</li><li>Other values: Failed.</li>
+    * <p>Error code</p><li>0: Success;</li><li>Other values: Failure.</li>
     */
     @SerializedName("ErrCode")
     @Expose
@@ -45,67 +45,67 @@ public class CreateImageSpriteTask2017 extends AbstractModel {
     private String Message;
 
     /**
-    * <p>Capture the file ID of CSS sprites.</p>
+    * <p>Sprite capture file ID.</p>
     */
     @SerializedName("FileId")
     @Expose
     private String FileId;
 
     /**
-    * <p>Image sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">image sprite screenshot template</a>.</p>
+    * <p>Sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">sprite capture template</a>.</p>
     */
     @SerializedName("Definition")
     @Expose
     private Long Definition;
 
     /**
-    * <p>Total number of small images in the sprite sheet.</p>
+    * <p>Total number of sprite sub-images.</p>
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * <p>Capture the domain names or IP addresses output by CSS sprites.</p>
+    * <p>Address of the sprite capture output.</p>
     */
     @SerializedName("ImageSpriteUrlSet")
     @Expose
     private String [] ImageSpriteUrlSet;
 
     /**
-    * <p>Sprite sheet sub-image position and temporal relationship WebVtt file address.</p>
+    * <p>Address of the WebVtt file that describes the relationship between sprite sub-image positions and time.</p>
     */
     @SerializedName("WebVttUrl")
     @Expose
     private String WebVttUrl;
 
     /**
-     * Get <p>Screenshot image sprite task ID.</p> 
-     * @return TaskId <p>Screenshot image sprite task ID.</p>
+     * Get <p>Sprite capture task ID.</p> 
+     * @return TaskId <p>Sprite capture task ID.</p>
      */
     public String getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set <p>Screenshot image sprite task ID.</p>
-     * @param TaskId <p>Screenshot image sprite task ID.</p>
+     * Set <p>Sprite capture task ID.</p>
+     * @param TaskId <p>Sprite capture task ID.</p>
      */
     public void setTaskId(String TaskId) {
         this.TaskId = TaskId;
     }
 
     /**
-     * Get <p>Error code</p><li>0: Successful;</li><li>Other values: Failed.</li> 
-     * @return ErrCode <p>Error code</p><li>0: Successful;</li><li>Other values: Failed.</li>
+     * Get <p>Error code</p><li>0: Success;</li><li>Other values: Failure.</li> 
+     * @return ErrCode <p>Error code</p><li>0: Success;</li><li>Other values: Failure.</li>
      */
     public Long getErrCode() {
         return this.ErrCode;
     }
 
     /**
-     * Set <p>Error code</p><li>0: Successful;</li><li>Other values: Failed.</li>
-     * @param ErrCode <p>Error code</p><li>0: Successful;</li><li>Other values: Failed.</li>
+     * Set <p>Error code</p><li>0: Success;</li><li>Other values: Failure.</li>
+     * @param ErrCode <p>Error code</p><li>0: Success;</li><li>Other values: Failure.</li>
      */
     public void setErrCode(Long ErrCode) {
         this.ErrCode = ErrCode;
@@ -128,80 +128,80 @@ public class CreateImageSpriteTask2017 extends AbstractModel {
     }
 
     /**
-     * Get <p>Capture the file ID of CSS sprites.</p> 
-     * @return FileId <p>Capture the file ID of CSS sprites.</p>
+     * Get <p>Sprite capture file ID.</p> 
+     * @return FileId <p>Sprite capture file ID.</p>
      */
     public String getFileId() {
         return this.FileId;
     }
 
     /**
-     * Set <p>Capture the file ID of CSS sprites.</p>
-     * @param FileId <p>Capture the file ID of CSS sprites.</p>
+     * Set <p>Sprite capture file ID.</p>
+     * @param FileId <p>Sprite capture file ID.</p>
      */
     public void setFileId(String FileId) {
         this.FileId = FileId;
     }
 
     /**
-     * Get <p>Image sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">image sprite screenshot template</a>.</p> 
-     * @return Definition <p>Image sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">image sprite screenshot template</a>.</p>
+     * Get <p>Sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">sprite capture template</a>.</p> 
+     * @return Definition <p>Sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">sprite capture template</a>.</p>
      */
     public Long getDefinition() {
         return this.Definition;
     }
 
     /**
-     * Set <p>Image sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">image sprite screenshot template</a>.</p>
-     * @param Definition <p>Image sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">image sprite screenshot template</a>.</p>
+     * Set <p>Sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">sprite capture template</a>.</p>
+     * @param Definition <p>Sprite specification. See <a href="https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E9.9B.AA.E7.A2.A7.E5.9B.BE.E6.A8.A1.E6.9D.BF">sprite capture template</a>.</p>
      */
     public void setDefinition(Long Definition) {
         this.Definition = Definition;
     }
 
     /**
-     * Get <p>Total number of small images in the sprite sheet.</p> 
-     * @return TotalCount <p>Total number of small images in the sprite sheet.</p>
+     * Get <p>Total number of sprite sub-images.</p> 
+     * @return TotalCount <p>Total number of sprite sub-images.</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set <p>Total number of small images in the sprite sheet.</p>
-     * @param TotalCount <p>Total number of small images in the sprite sheet.</p>
+     * Set <p>Total number of sprite sub-images.</p>
+     * @param TotalCount <p>Total number of sprite sub-images.</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get <p>Capture the domain names or IP addresses output by CSS sprites.</p> 
-     * @return ImageSpriteUrlSet <p>Capture the domain names or IP addresses output by CSS sprites.</p>
+     * Get <p>Address of the sprite capture output.</p> 
+     * @return ImageSpriteUrlSet <p>Address of the sprite capture output.</p>
      */
     public String [] getImageSpriteUrlSet() {
         return this.ImageSpriteUrlSet;
     }
 
     /**
-     * Set <p>Capture the domain names or IP addresses output by CSS sprites.</p>
-     * @param ImageSpriteUrlSet <p>Capture the domain names or IP addresses output by CSS sprites.</p>
+     * Set <p>Address of the sprite capture output.</p>
+     * @param ImageSpriteUrlSet <p>Address of the sprite capture output.</p>
      */
     public void setImageSpriteUrlSet(String [] ImageSpriteUrlSet) {
         this.ImageSpriteUrlSet = ImageSpriteUrlSet;
     }
 
     /**
-     * Get <p>Sprite sheet sub-image position and temporal relationship WebVtt file address.</p> 
-     * @return WebVttUrl <p>Sprite sheet sub-image position and temporal relationship WebVtt file address.</p>
+     * Get <p>Address of the WebVtt file that describes the relationship between sprite sub-image positions and time.</p> 
+     * @return WebVttUrl <p>Address of the WebVtt file that describes the relationship between sprite sub-image positions and time.</p>
      */
     public String getWebVttUrl() {
         return this.WebVttUrl;
     }
 
     /**
-     * Set <p>Sprite sheet sub-image position and temporal relationship WebVtt file address.</p>
-     * @param WebVttUrl <p>Sprite sheet sub-image position and temporal relationship WebVtt file address.</p>
+     * Set <p>Address of the WebVtt file that describes the relationship between sprite sub-image positions and time.</p>
+     * @param WebVttUrl <p>Address of the WebVtt file that describes the relationship between sprite sub-image positions and time.</p>
      */
     public void setWebVttUrl(String WebVttUrl) {
         this.WebVttUrl = WebVttUrl;

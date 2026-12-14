@@ -24,115 +24,115 @@ import java.util.HashMap;
 public class LocationInfo extends AbstractModel {
 
     /**
-    * Storage location name
+    * Storage location name.
     */
     @SerializedName("LocationName")
     @Expose
     private String LocationName;
 
     /**
-    * Storage location URI
+    * Storage location URI.
     */
     @SerializedName("LocationUri")
     @Expose
     private String LocationUri;
 
     /**
-    * Storage location description
+    * Storage location description.
     */
     @SerializedName("Comment")
     @Expose
     private String Comment;
 
     /**
-    * Storage location properties
+    * Storage location attributes.
     */
     @SerializedName("Properties")
     @Expose
     private KVPair [] Properties;
 
     /**
-    * Audit information
+    * Audit information.
     */
     @SerializedName("Audit")
     @Expose
     private Audit Audit;
 
     /**
-     * Get Storage location name 
-     * @return LocationName Storage location name
+     * Get Storage location name. 
+     * @return LocationName Storage location name.
      */
     public String getLocationName() {
         return this.LocationName;
     }
 
     /**
-     * Set Storage location name
-     * @param LocationName Storage location name
+     * Set Storage location name.
+     * @param LocationName Storage location name.
      */
     public void setLocationName(String LocationName) {
         this.LocationName = LocationName;
     }
 
     /**
-     * Get Storage location URI 
-     * @return LocationUri Storage location URI
+     * Get Storage location URI. 
+     * @return LocationUri Storage location URI.
      */
     public String getLocationUri() {
         return this.LocationUri;
     }
 
     /**
-     * Set Storage location URI
-     * @param LocationUri Storage location URI
+     * Set Storage location URI.
+     * @param LocationUri Storage location URI.
      */
     public void setLocationUri(String LocationUri) {
         this.LocationUri = LocationUri;
     }
 
     /**
-     * Get Storage location description 
-     * @return Comment Storage location description
+     * Get Storage location description. 
+     * @return Comment Storage location description.
      */
     public String getComment() {
         return this.Comment;
     }
 
     /**
-     * Set Storage location description
-     * @param Comment Storage location description
+     * Set Storage location description.
+     * @param Comment Storage location description.
      */
     public void setComment(String Comment) {
         this.Comment = Comment;
     }
 
     /**
-     * Get Storage location properties 
-     * @return Properties Storage location properties
+     * Get Storage location attributes. 
+     * @return Properties Storage location attributes.
      */
     public KVPair [] getProperties() {
         return this.Properties;
     }
 
     /**
-     * Set Storage location properties
-     * @param Properties Storage location properties
+     * Set Storage location attributes.
+     * @param Properties Storage location attributes.
      */
     public void setProperties(KVPair [] Properties) {
         this.Properties = Properties;
     }
 
     /**
-     * Get Audit information 
-     * @return Audit Audit information
+     * Get Audit information. 
+     * @return Audit Audit information.
      */
     public Audit getAudit() {
         return this.Audit;
     }
 
     /**
-     * Set Audit information
-     * @param Audit Audit information
+     * Set Audit information.
+     * @param Audit Audit information.
      */
     public void setAudit(Audit Audit) {
         this.Audit = Audit;

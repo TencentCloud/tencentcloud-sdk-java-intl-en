@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class AiReviewPoliticalTaskOutput extends AbstractModel {
 
     /**
-    * Score of inappropriate information in the video. Value range: 0-100.
+    * Score for videos involving inappropriate information. The score ranges from 0 to 100.
     */
     @SerializedName("Confidence")
     @Expose
     private Float Confidence;
 
     /**
-    * Result suggestions involving inappropriate information. Value range:
+    * Suggestion for results involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -41,11 +41,11 @@ public class AiReviewPoliticalTaskOutput extends AbstractModel {
     private String Suggestion;
 
     /**
-    * Result tag for videos involving inappropriate information. Mapping between the LabelSet parameter in the screen image authentication task control parameter (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) of the audio/video moderation template and the value range of this parameter:
+    * Result label for videos involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [political image moderation task control parameters](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
 <li>violation_photo: Violation icon.</li>
-Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>politician: relevant people.</li>
+Others (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: Related person.</li>
     */
     @SerializedName("Label")
     @Expose
@@ -53,48 +53,48 @@ Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
 
     /**
     * List of video segments suspected of involving inappropriate information.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
     */
     @SerializedName("SegmentSet")
     @Expose
     private MediaContentReviewPoliticalSegmentItem [] SegmentSet;
 
     /**
-    * URL of the segment list file that may contain inappropriate information. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file will not be retained permanently. It will be deleted after the SegmentSetFileUrlExpireTime is reached.)
+    * URL of the file containing the list of video segments suspected of involving inappropriate information. The file content is in JSON format, and its data structure is the same as the SegmentSet field. (The file will not be stored permanently and will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
     */
     @SerializedName("SegmentSetFileUrl")
     @Expose
     private String SegmentSetFileUrl;
 
     /**
-    * Expiration time of the URL of the Segment List File of the video suspected of involving inappropriate information in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+    * Expiration time of the URL of the file containing the list of video segments suspected of involving inappropriate information, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
     */
     @SerializedName("SegmentSetFileUrlExpireTime")
     @Expose
     private String SegmentSetFileUrlExpireTime;
 
     /**
-     * Get Score of inappropriate information in the video. Value range: 0-100. 
-     * @return Confidence Score of inappropriate information in the video. Value range: 0-100.
+     * Get Score for videos involving inappropriate information. The score ranges from 0 to 100. 
+     * @return Confidence Score for videos involving inappropriate information. The score ranges from 0 to 100.
      */
     public Float getConfidence() {
         return this.Confidence;
     }
 
     /**
-     * Set Score of inappropriate information in the video. Value range: 0-100.
-     * @param Confidence Score of inappropriate information in the video. Value range: 0-100.
+     * Set Score for videos involving inappropriate information. The score ranges from 0 to 100.
+     * @param Confidence Score for videos involving inappropriate information. The score ranges from 0 to 100.
      */
     public void setConfidence(Float Confidence) {
         this.Confidence = Confidence;
     }
 
     /**
-     * Get Result suggestions involving inappropriate information. Value range:
+     * Get Suggestion for results involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li> 
-     * @return Suggestion Result suggestions involving inappropriate information. Value range:
+     * @return Suggestion Suggestion for results involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -104,11 +104,11 @@ Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
     }
 
     /**
-     * Set Result suggestions involving inappropriate information. Value range:
+     * Set Suggestion for results involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-     * @param Suggestion Result suggestions involving inappropriate information. Value range:
+     * @param Suggestion Suggestion for results involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -118,32 +118,32 @@ Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
     }
 
     /**
-     * Get Result tag for videos involving inappropriate information. Mapping between the LabelSet parameter in the screen image authentication task control parameter (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) of the audio/video moderation template and the value range of this parameter:
+     * Get Result label for videos involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [political image moderation task control parameters](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
 <li>violation_photo: Violation icon.</li>
-Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>politician: relevant people.</li> 
-     * @return Label Result tag for videos involving inappropriate information. Mapping between the LabelSet parameter in the screen image authentication task control parameter (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) of the audio/video moderation template and the value range of this parameter:
+Others (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: Related person.</li> 
+     * @return Label Result label for videos involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [political image moderation task control parameters](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
 <li>violation_photo: Violation icon.</li>
-Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>politician: relevant people.</li>
+Others (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: Related person.</li>
      */
     public String getLabel() {
         return this.Label;
     }
 
     /**
-     * Set Result tag for videos involving inappropriate information. Mapping between the LabelSet parameter in the screen image authentication task control parameter (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) of the audio/video moderation template and the value range of this parameter:
+     * Set Result label for videos involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [political image moderation task control parameters](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
 <li>violation_photo: Violation icon.</li>
-Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>politician: relevant people.</li>
-     * @param Label Result tag for videos involving inappropriate information. Mapping between the LabelSet parameter in the screen image authentication task control parameter (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) of the audio/video moderation template and the value range of this parameter:
+Others (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: Related person.</li>
+     * @param Label Result label for videos involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [political image moderation task control parameters](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
 <li>violation_photo: Violation icon.</li>
-Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
-<li>politician: relevant people.</li>
+Others (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
+<li>politician: Related person.</li>
      */
     public void setLabel(String Label) {
         this.Label = Label;
@@ -151,9 +151,9 @@ Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
 
     /**
      * Get List of video segments suspected of involving inappropriate information.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl. 
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl. 
      * @return SegmentSet List of video segments suspected of involving inappropriate information.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
      */
     public MediaContentReviewPoliticalSegmentItem [] getSegmentSet() {
         return this.SegmentSet;
@@ -161,41 +161,41 @@ Other (politician/entertainment/sport/entrepreneur/scholar/celebrity/military):
 
     /**
      * Set List of video segments suspected of involving inappropriate information.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
      * @param SegmentSet List of video segments suspected of involving inappropriate information.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
      */
     public void setSegmentSet(MediaContentReviewPoliticalSegmentItem [] SegmentSet) {
         this.SegmentSet = SegmentSet;
     }
 
     /**
-     * Get URL of the segment list file that may contain inappropriate information. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file will not be retained permanently. It will be deleted after the SegmentSetFileUrlExpireTime is reached.) 
-     * @return SegmentSetFileUrl URL of the segment list file that may contain inappropriate information. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file will not be retained permanently. It will be deleted after the SegmentSetFileUrlExpireTime is reached.)
+     * Get URL of the file containing the list of video segments suspected of involving inappropriate information. The file content is in JSON format, and its data structure is the same as the SegmentSet field. (The file will not be stored permanently and will be deleted after the time specified by SegmentSetFileUrlExpireTime.) 
+     * @return SegmentSetFileUrl URL of the file containing the list of video segments suspected of involving inappropriate information. The file content is in JSON format, and its data structure is the same as the SegmentSet field. (The file will not be stored permanently and will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
      */
     public String getSegmentSetFileUrl() {
         return this.SegmentSetFileUrl;
     }
 
     /**
-     * Set URL of the segment list file that may contain inappropriate information. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file will not be retained permanently. It will be deleted after the SegmentSetFileUrlExpireTime is reached.)
-     * @param SegmentSetFileUrl URL of the segment list file that may contain inappropriate information. The file content is in JSON format, and its data structure is consistent with the SegmentSet fields. (The file will not be retained permanently. It will be deleted after the SegmentSetFileUrlExpireTime is reached.)
+     * Set URL of the file containing the list of video segments suspected of involving inappropriate information. The file content is in JSON format, and its data structure is the same as the SegmentSet field. (The file will not be stored permanently and will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
+     * @param SegmentSetFileUrl URL of the file containing the list of video segments suspected of involving inappropriate information. The file content is in JSON format, and its data structure is the same as the SegmentSet field. (The file will not be stored permanently and will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
      */
     public void setSegmentSetFileUrl(String SegmentSetFileUrl) {
         this.SegmentSetFileUrl = SegmentSetFileUrl;
     }
 
     /**
-     * Get Expiration time of the URL of the Segment List File of the video suspected of involving inappropriate information in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
-     * @return SegmentSetFileUrlExpireTime Expiration time of the URL of the Segment List File of the video suspected of involving inappropriate information in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Get Expiration time of the URL of the file containing the list of video segments suspected of involving inappropriate information, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
+     * @return SegmentSetFileUrlExpireTime Expiration time of the URL of the file containing the list of video segments suspected of involving inappropriate information, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public String getSegmentSetFileUrlExpireTime() {
         return this.SegmentSetFileUrlExpireTime;
     }
 
     /**
-     * Set Expiration time of the URL of the Segment List File of the video suspected of involving inappropriate information in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param SegmentSetFileUrlExpireTime Expiration time of the URL of the Segment List File of the video suspected of involving inappropriate information in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Set Expiration time of the URL of the file containing the list of video segments suspected of involving inappropriate information, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param SegmentSetFileUrlExpireTime Expiration time of the URL of the file containing the list of video segments suspected of involving inappropriate information, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public void setSegmentSetFileUrlExpireTime(String SegmentSetFileUrlExpireTime) {
         this.SegmentSetFileUrlExpireTime = SegmentSetFileUrlExpireTime;

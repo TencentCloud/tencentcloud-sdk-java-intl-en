@@ -31,7 +31,7 @@ public class ConcatTask2017 extends AbstractModel {
     private String TaskId;
 
     /**
-    * Source file information for video splicing.
+    * Video splicing source file information.
     */
     @SerializedName("FileInfoSet")
     @Expose
@@ -54,16 +54,16 @@ public class ConcatTask2017 extends AbstractModel {
     }
 
     /**
-     * Get Source file information for video splicing. 
-     * @return FileInfoSet Source file information for video splicing.
+     * Get Video splicing source file information. 
+     * @return FileInfoSet Video splicing source file information.
      */
     public ConcatFileInfo2017 [] getFileInfoSet() {
         return this.FileInfoSet;
     }
 
     /**
-     * Set Source file information for video splicing.
-     * @param FileInfoSet Source file information for video splicing.
+     * Set Video splicing source file information.
+     * @param FileInfoSet Video splicing source file information.
      */
     public void setFileInfoSet(ConcatFileInfo2017 [] FileInfoSet) {
         this.FileInfoSet = FileInfoSet;

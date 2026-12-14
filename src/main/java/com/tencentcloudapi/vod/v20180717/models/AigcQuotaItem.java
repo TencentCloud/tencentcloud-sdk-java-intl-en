@@ -24,95 +24,187 @@ import java.util.HashMap;
 public class AigcQuotaItem extends AbstractModel {
 
     /**
-    * <p>Quota type</p><p>Enumeration values:</p><ul><li>Image: AIGC image task</li><li>Video: AIGC video task</li><li>Text: AIGC text task</li></ul>
+    * <p>Quota type</p><p>Valid values:</p><ul><li>Image: AIGC image generation task</li><li>Video: AIGC video generation task</li><li>Text: AIGC text generation task</li></ul>
     */
     @SerializedName("QuotaType")
     @Expose
     private String QuotaType;
 
     /**
-    * <p>Valid only when QuotaLimit is Text. It is used to select the ApiToken that needs a quota limit.</p>
+    * <p>This parameter is valid only when QuotaLimit=Text. It is used to select the ApiToken for quota limiting.</p>
     */
     @SerializedName("ApiToken")
     @Expose
     private String ApiToken;
 
     /**
-    * <p>Number of task quotas</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
+    * <p>Task quota</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
     */
     @SerializedName("QuotaLimit")
     @Expose
     private Long QuotaLimit;
 
     /**
-    * <p>Already used amount</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
+    * <p>Used quota</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
     */
     @SerializedName("Usage")
     @Expose
     private Long Usage;
 
     /**
-     * Get <p>Quota type</p><p>Enumeration values:</p><ul><li>Image: AIGC image task</li><li>Video: AIGC video task</li><li>Text: AIGC text task</li></ul> 
-     * @return QuotaType <p>Quota type</p><p>Enumeration values:</p><ul><li>Image: AIGC image task</li><li>Video: AIGC video task</li><li>Text: AIGC text task</li></ul>
+    * <p>Quota reset cycle.</p><p>Valid values:</p><ul><li>Day: Reset daily.</li><li>Month: Reset on a specified day each month.</li><li>Total: Never reset. The QuotaLimit parameter is the total quota.</li></ul>
+    */
+    @SerializedName("QuotaPeriod")
+    @Expose
+    private String QuotaPeriod;
+
+    /**
+    * <p>Reset date of the monthly quota. This parameter is valid only when QuotaPeriod=Month.</p><p>If the selected date does not exist in the current month, the quota is reset at 00:00 on the 1st day of the next month.</p>
+    */
+    @SerializedName("ResetDay")
+    @Expose
+    private Long ResetDay;
+
+    /**
+    * <p>Whether to enable quota setting by model</p><p>Valid values:</p><ul><li>ON: Enable</li><li>OFF: Disable</li></ul><p>Default value: OFF</p>
+    */
+    @SerializedName("ModelQuotaSwitch")
+    @Expose
+    private String ModelQuotaSwitch;
+
+    /**
+    * <p>Quota set by model. This parameter is valid only when ModelQuotaSwitch=ON.</p>
+    */
+    @SerializedName("ModelQuotas")
+    @Expose
+    private AigcModelQuotaWithUsage [] ModelQuotas;
+
+    /**
+     * Get <p>Quota type</p><p>Valid values:</p><ul><li>Image: AIGC image generation task</li><li>Video: AIGC video generation task</li><li>Text: AIGC text generation task</li></ul> 
+     * @return QuotaType <p>Quota type</p><p>Valid values:</p><ul><li>Image: AIGC image generation task</li><li>Video: AIGC video generation task</li><li>Text: AIGC text generation task</li></ul>
      */
     public String getQuotaType() {
         return this.QuotaType;
     }
 
     /**
-     * Set <p>Quota type</p><p>Enumeration values:</p><ul><li>Image: AIGC image task</li><li>Video: AIGC video task</li><li>Text: AIGC text task</li></ul>
-     * @param QuotaType <p>Quota type</p><p>Enumeration values:</p><ul><li>Image: AIGC image task</li><li>Video: AIGC video task</li><li>Text: AIGC text task</li></ul>
+     * Set <p>Quota type</p><p>Valid values:</p><ul><li>Image: AIGC image generation task</li><li>Video: AIGC video generation task</li><li>Text: AIGC text generation task</li></ul>
+     * @param QuotaType <p>Quota type</p><p>Valid values:</p><ul><li>Image: AIGC image generation task</li><li>Video: AIGC video generation task</li><li>Text: AIGC text generation task</li></ul>
      */
     public void setQuotaType(String QuotaType) {
         this.QuotaType = QuotaType;
     }
 
     /**
-     * Get <p>Valid only when QuotaLimit is Text. It is used to select the ApiToken that needs a quota limit.</p> 
-     * @return ApiToken <p>Valid only when QuotaLimit is Text. It is used to select the ApiToken that needs a quota limit.</p>
+     * Get <p>This parameter is valid only when QuotaLimit=Text. It is used to select the ApiToken for quota limiting.</p> 
+     * @return ApiToken <p>This parameter is valid only when QuotaLimit=Text. It is used to select the ApiToken for quota limiting.</p>
      */
     public String getApiToken() {
         return this.ApiToken;
     }
 
     /**
-     * Set <p>Valid only when QuotaLimit is Text. It is used to select the ApiToken that needs a quota limit.</p>
-     * @param ApiToken <p>Valid only when QuotaLimit is Text. It is used to select the ApiToken that needs a quota limit.</p>
+     * Set <p>This parameter is valid only when QuotaLimit=Text. It is used to select the ApiToken for quota limiting.</p>
+     * @param ApiToken <p>This parameter is valid only when QuotaLimit=Text. It is used to select the ApiToken for quota limiting.</p>
      */
     public void setApiToken(String ApiToken) {
         this.ApiToken = ApiToken;
     }
 
     /**
-     * Get <p>Number of task quotas</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul> 
-     * @return QuotaLimit <p>Number of task quotas</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
+     * Get <p>Task quota</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul> 
+     * @return QuotaLimit <p>Task quota</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
      */
     public Long getQuotaLimit() {
         return this.QuotaLimit;
     }
 
     /**
-     * Set <p>Number of task quotas</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
-     * @param QuotaLimit <p>Number of task quotas</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
+     * Set <p>Task quota</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
+     * @param QuotaLimit <p>Task quota</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
      */
     public void setQuotaLimit(Long QuotaLimit) {
         this.QuotaLimit = QuotaLimit;
     }
 
     /**
-     * Get <p>Already used amount</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul> 
-     * @return Usage <p>Already used amount</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
+     * Get <p>Used quota</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul> 
+     * @return Usage <p>Used quota</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
      */
     public Long getUsage() {
         return this.Usage;
     }
 
     /**
-     * Set <p>Already used amount</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
-     * @param Usage <p>Already used amount</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
+     * Set <p>Used quota</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
+     * @param Usage <p>Used quota</p><p>Unit:</p><ul><li>When QuotaLimit=Image, the unit is images</li><li>When QuotaLimit=Video, the unit is seconds</li><li>When QuotaLimit=Text, the unit is tokens</li></ul>
      */
     public void setUsage(Long Usage) {
         this.Usage = Usage;
+    }
+
+    /**
+     * Get <p>Quota reset cycle.</p><p>Valid values:</p><ul><li>Day: Reset daily.</li><li>Month: Reset on a specified day each month.</li><li>Total: Never reset. The QuotaLimit parameter is the total quota.</li></ul> 
+     * @return QuotaPeriod <p>Quota reset cycle.</p><p>Valid values:</p><ul><li>Day: Reset daily.</li><li>Month: Reset on a specified day each month.</li><li>Total: Never reset. The QuotaLimit parameter is the total quota.</li></ul>
+     */
+    public String getQuotaPeriod() {
+        return this.QuotaPeriod;
+    }
+
+    /**
+     * Set <p>Quota reset cycle.</p><p>Valid values:</p><ul><li>Day: Reset daily.</li><li>Month: Reset on a specified day each month.</li><li>Total: Never reset. The QuotaLimit parameter is the total quota.</li></ul>
+     * @param QuotaPeriod <p>Quota reset cycle.</p><p>Valid values:</p><ul><li>Day: Reset daily.</li><li>Month: Reset on a specified day each month.</li><li>Total: Never reset. The QuotaLimit parameter is the total quota.</li></ul>
+     */
+    public void setQuotaPeriod(String QuotaPeriod) {
+        this.QuotaPeriod = QuotaPeriod;
+    }
+
+    /**
+     * Get <p>Reset date of the monthly quota. This parameter is valid only when QuotaPeriod=Month.</p><p>If the selected date does not exist in the current month, the quota is reset at 00:00 on the 1st day of the next month.</p> 
+     * @return ResetDay <p>Reset date of the monthly quota. This parameter is valid only when QuotaPeriod=Month.</p><p>If the selected date does not exist in the current month, the quota is reset at 00:00 on the 1st day of the next month.</p>
+     */
+    public Long getResetDay() {
+        return this.ResetDay;
+    }
+
+    /**
+     * Set <p>Reset date of the monthly quota. This parameter is valid only when QuotaPeriod=Month.</p><p>If the selected date does not exist in the current month, the quota is reset at 00:00 on the 1st day of the next month.</p>
+     * @param ResetDay <p>Reset date of the monthly quota. This parameter is valid only when QuotaPeriod=Month.</p><p>If the selected date does not exist in the current month, the quota is reset at 00:00 on the 1st day of the next month.</p>
+     */
+    public void setResetDay(Long ResetDay) {
+        this.ResetDay = ResetDay;
+    }
+
+    /**
+     * Get <p>Whether to enable quota setting by model</p><p>Valid values:</p><ul><li>ON: Enable</li><li>OFF: Disable</li></ul><p>Default value: OFF</p> 
+     * @return ModelQuotaSwitch <p>Whether to enable quota setting by model</p><p>Valid values:</p><ul><li>ON: Enable</li><li>OFF: Disable</li></ul><p>Default value: OFF</p>
+     */
+    public String getModelQuotaSwitch() {
+        return this.ModelQuotaSwitch;
+    }
+
+    /**
+     * Set <p>Whether to enable quota setting by model</p><p>Valid values:</p><ul><li>ON: Enable</li><li>OFF: Disable</li></ul><p>Default value: OFF</p>
+     * @param ModelQuotaSwitch <p>Whether to enable quota setting by model</p><p>Valid values:</p><ul><li>ON: Enable</li><li>OFF: Disable</li></ul><p>Default value: OFF</p>
+     */
+    public void setModelQuotaSwitch(String ModelQuotaSwitch) {
+        this.ModelQuotaSwitch = ModelQuotaSwitch;
+    }
+
+    /**
+     * Get <p>Quota set by model. This parameter is valid only when ModelQuotaSwitch=ON.</p> 
+     * @return ModelQuotas <p>Quota set by model. This parameter is valid only when ModelQuotaSwitch=ON.</p>
+     */
+    public AigcModelQuotaWithUsage [] getModelQuotas() {
+        return this.ModelQuotas;
+    }
+
+    /**
+     * Set <p>Quota set by model. This parameter is valid only when ModelQuotaSwitch=ON.</p>
+     * @param ModelQuotas <p>Quota set by model. This parameter is valid only when ModelQuotaSwitch=ON.</p>
+     */
+    public void setModelQuotas(AigcModelQuotaWithUsage [] ModelQuotas) {
+        this.ModelQuotas = ModelQuotas;
     }
 
     public AigcQuotaItem() {
@@ -135,6 +227,21 @@ public class AigcQuotaItem extends AbstractModel {
         if (source.Usage != null) {
             this.Usage = new Long(source.Usage);
         }
+        if (source.QuotaPeriod != null) {
+            this.QuotaPeriod = new String(source.QuotaPeriod);
+        }
+        if (source.ResetDay != null) {
+            this.ResetDay = new Long(source.ResetDay);
+        }
+        if (source.ModelQuotaSwitch != null) {
+            this.ModelQuotaSwitch = new String(source.ModelQuotaSwitch);
+        }
+        if (source.ModelQuotas != null) {
+            this.ModelQuotas = new AigcModelQuotaWithUsage[source.ModelQuotas.length];
+            for (int i = 0; i < source.ModelQuotas.length; i++) {
+                this.ModelQuotas[i] = new AigcModelQuotaWithUsage(source.ModelQuotas[i]);
+            }
+        }
     }
 
 
@@ -146,6 +253,10 @@ public class AigcQuotaItem extends AbstractModel {
         this.setParamSimple(map, prefix + "ApiToken", this.ApiToken);
         this.setParamSimple(map, prefix + "QuotaLimit", this.QuotaLimit);
         this.setParamSimple(map, prefix + "Usage", this.Usage);
+        this.setParamSimple(map, prefix + "QuotaPeriod", this.QuotaPeriod);
+        this.setParamSimple(map, prefix + "ResetDay", this.ResetDay);
+        this.setParamSimple(map, prefix + "ModelQuotaSwitch", this.ModelQuotaSwitch);
+        this.setParamArrayObj(map, prefix + "ModelQuotas.", this.ModelQuotas);
 
     }
 }

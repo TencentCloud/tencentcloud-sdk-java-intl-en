@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class SceneAigcVideoOutputConfig extends AbstractModel {
 
     /**
-    * Storage mode. Valid values: <li>Permanent: retained permanently. The generated image file will be stored in VOD, and the FileId can be obtained from the event notification;</li> <li>Temporary: temporary storage. The generated image file will not be stored in VOD, and a temporary access URL can be obtained from the event notification;</li>
+    * Storage mode. Valid values: <li>Permanent: Permanent storage. The generated image files will be stored in VOD, and the FileId can be obtained in the event notification.</li> <li>Temporary: Temporary storage. The generated image files will not be stored in VOD, and the temporary access URL can be obtained in the event notification.</li>
 Default value: Temporary
     */
     @SerializedName("StorageMode")
@@ -32,45 +32,52 @@ Default value: Temporary
     private String StorageMode;
 
     /**
-    * Output filename. It can contain up to 64 characters. By default, the system specifies the filename.
+    * Output file name, up to 64 characters. By default, the system generates the file name.
     */
     @SerializedName("MediaName")
     @Expose
     private String MediaName;
 
     /**
-    * Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
-<li>Default value: 0, indicate other categories.</li>
+    * Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, which indicates other categories.</li>
     */
     @SerializedName("ClassId")
     @Expose
     private Long ClassId;
 
     /**
-    * Expiry date of the output file. The file will be deleted after this time. The default is permanent with no expiration. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+    * Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The format follows the ISO 8601 standard. For details, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
     */
     @SerializedName("ExpireTime")
     @Expose
     private String ExpireTime;
 
     /**
-    * Aspect ratio of the generated video. Input format: W:H. Only valid for product image scenarios. Options: 16:9, 9:16.
+    * Specifies the aspect ratio of the generated video. The input format is W:H. This parameter is only valid for the product image generation scenario. Valid values: 16:9 and 9:16.
     */
     @SerializedName("AspectRatio")
     @Expose
     private String AspectRatio;
 
     /**
-    * Duration of the generated video. Available values: 4, 6, 8 seconds.
+    * Duration of the generated video. Valid values: 4, 6, and 8 seconds.
     */
     @SerializedName("Duration")
     @Expose
     private Float Duration;
 
     /**
-     * Get Storage mode. Valid values: <li>Permanent: retained permanently. The generated image file will be stored in VOD, and the FileId can be obtained from the event notification;</li> <li>Temporary: temporary storage. The generated image file will not be stored in VOD, and a temporary access URL can be obtained from the event notification;</li>
+    * <p>Resolution. This parameter is only valid for character scenarios. Valid values:</p><ul><li>When Model is character_scene_standard, 480P, 720P, 1080P, and 4K are supported.</li><li>When Model is character_scene_mini, 480P and 720P are supported.</li><li>When Model is character_scene_fast, 720P is supported.</li></ul>
+    */
+    @SerializedName("Resolution")
+    @Expose
+    private String Resolution;
+
+    /**
+     * Get Storage mode. Valid values: <li>Permanent: Permanent storage. The generated image files will be stored in VOD, and the FileId can be obtained in the event notification.</li> <li>Temporary: Temporary storage. The generated image files will not be stored in VOD, and the temporary access URL can be obtained in the event notification.</li>
 Default value: Temporary 
-     * @return StorageMode Storage mode. Valid values: <li>Permanent: retained permanently. The generated image file will be stored in VOD, and the FileId can be obtained from the event notification;</li> <li>Temporary: temporary storage. The generated image file will not be stored in VOD, and a temporary access URL can be obtained from the event notification;</li>
+     * @return StorageMode Storage mode. Valid values: <li>Permanent: Permanent storage. The generated image files will be stored in VOD, and the FileId can be obtained in the event notification.</li> <li>Temporary: Temporary storage. The generated image files will not be stored in VOD, and the temporary access URL can be obtained in the event notification.</li>
 Default value: Temporary
      */
     public String getStorageMode() {
@@ -78,9 +85,9 @@ Default value: Temporary
     }
 
     /**
-     * Set Storage mode. Valid values: <li>Permanent: retained permanently. The generated image file will be stored in VOD, and the FileId can be obtained from the event notification;</li> <li>Temporary: temporary storage. The generated image file will not be stored in VOD, and a temporary access URL can be obtained from the event notification;</li>
+     * Set Storage mode. Valid values: <li>Permanent: Permanent storage. The generated image files will be stored in VOD, and the FileId can be obtained in the event notification.</li> <li>Temporary: Temporary storage. The generated image files will not be stored in VOD, and the temporary access URL can be obtained in the event notification.</li>
 Default value: Temporary
-     * @param StorageMode Storage mode. Valid values: <li>Permanent: retained permanently. The generated image file will be stored in VOD, and the FileId can be obtained from the event notification;</li> <li>Temporary: temporary storage. The generated image file will not be stored in VOD, and a temporary access URL can be obtained from the event notification;</li>
+     * @param StorageMode Storage mode. Valid values: <li>Permanent: Permanent storage. The generated image files will be stored in VOD, and the FileId can be obtained in the event notification.</li> <li>Temporary: Temporary storage. The generated image files will not be stored in VOD, and the temporary access URL can be obtained in the event notification.</li>
 Default value: Temporary
      */
     public void setStorageMode(String StorageMode) {
@@ -88,87 +95,103 @@ Default value: Temporary
     }
 
     /**
-     * Get Output filename. It can contain up to 64 characters. By default, the system specifies the filename. 
-     * @return MediaName Output filename. It can contain up to 64 characters. By default, the system specifies the filename.
+     * Get Output file name, up to 64 characters. By default, the system generates the file name. 
+     * @return MediaName Output file name, up to 64 characters. By default, the system generates the file name.
      */
     public String getMediaName() {
         return this.MediaName;
     }
 
     /**
-     * Set Output filename. It can contain up to 64 characters. By default, the system specifies the filename.
-     * @param MediaName Output filename. It can contain up to 64 characters. By default, the system specifies the filename.
+     * Set Output file name, up to 64 characters. By default, the system generates the file name.
+     * @param MediaName Output file name, up to 64 characters. By default, the system generates the file name.
      */
     public void setMediaName(String MediaName) {
         this.MediaName = MediaName;
     }
 
     /**
-     * Get Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
-<li>Default value: 0, indicate other categories.</li> 
-     * @return ClassId Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
-<li>Default value: 0, indicate other categories.</li>
+     * Get Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, which indicates other categories.</li> 
+     * @return ClassId Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, which indicates other categories.</li>
      */
     public Long getClassId() {
         return this.ClassId;
     }
 
     /**
-     * Set Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
-<li>Default value: 0, indicate other categories.</li>
-     * @param ClassId Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
-<li>Default value: 0, indicate other categories.</li>
+     * Set Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, which indicates other categories.</li>
+     * @param ClassId Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, which indicates other categories.</li>
      */
     public void setClassId(Long ClassId) {
         this.ClassId = ClassId;
     }
 
     /**
-     * Get Expiry date of the output file. The file will be deleted after this time. The default is permanent with no expiration. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
-     * @return ExpireTime Expiry date of the output file. The file will be deleted after this time. The default is permanent with no expiration. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Get Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The format follows the ISO 8601 standard. For details, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
+     * @return ExpireTime Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The format follows the ISO 8601 standard. For details, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public String getExpireTime() {
         return this.ExpireTime;
     }
 
     /**
-     * Set Expiry date of the output file. The file will be deleted after this time. The default is permanent with no expiration. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param ExpireTime Expiry date of the output file. The file will be deleted after this time. The default is permanent with no expiration. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Set Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The format follows the ISO 8601 standard. For details, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param ExpireTime Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The format follows the ISO 8601 standard. For details, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public void setExpireTime(String ExpireTime) {
         this.ExpireTime = ExpireTime;
     }
 
     /**
-     * Get Aspect ratio of the generated video. Input format: W:H. Only valid for product image scenarios. Options: 16:9, 9:16. 
-     * @return AspectRatio Aspect ratio of the generated video. Input format: W:H. Only valid for product image scenarios. Options: 16:9, 9:16.
+     * Get Specifies the aspect ratio of the generated video. The input format is W:H. This parameter is only valid for the product image generation scenario. Valid values: 16:9 and 9:16. 
+     * @return AspectRatio Specifies the aspect ratio of the generated video. The input format is W:H. This parameter is only valid for the product image generation scenario. Valid values: 16:9 and 9:16.
      */
     public String getAspectRatio() {
         return this.AspectRatio;
     }
 
     /**
-     * Set Aspect ratio of the generated video. Input format: W:H. Only valid for product image scenarios. Options: 16:9, 9:16.
-     * @param AspectRatio Aspect ratio of the generated video. Input format: W:H. Only valid for product image scenarios. Options: 16:9, 9:16.
+     * Set Specifies the aspect ratio of the generated video. The input format is W:H. This parameter is only valid for the product image generation scenario. Valid values: 16:9 and 9:16.
+     * @param AspectRatio Specifies the aspect ratio of the generated video. The input format is W:H. This parameter is only valid for the product image generation scenario. Valid values: 16:9 and 9:16.
      */
     public void setAspectRatio(String AspectRatio) {
         this.AspectRatio = AspectRatio;
     }
 
     /**
-     * Get Duration of the generated video. Available values: 4, 6, 8 seconds. 
-     * @return Duration Duration of the generated video. Available values: 4, 6, 8 seconds.
+     * Get Duration of the generated video. Valid values: 4, 6, and 8 seconds. 
+     * @return Duration Duration of the generated video. Valid values: 4, 6, and 8 seconds.
      */
     public Float getDuration() {
         return this.Duration;
     }
 
     /**
-     * Set Duration of the generated video. Available values: 4, 6, 8 seconds.
-     * @param Duration Duration of the generated video. Available values: 4, 6, 8 seconds.
+     * Set Duration of the generated video. Valid values: 4, 6, and 8 seconds.
+     * @param Duration Duration of the generated video. Valid values: 4, 6, and 8 seconds.
      */
     public void setDuration(Float Duration) {
         this.Duration = Duration;
+    }
+
+    /**
+     * Get <p>Resolution. This parameter is only valid for character scenarios. Valid values:</p><ul><li>When Model is character_scene_standard, 480P, 720P, 1080P, and 4K are supported.</li><li>When Model is character_scene_mini, 480P and 720P are supported.</li><li>When Model is character_scene_fast, 720P is supported.</li></ul> 
+     * @return Resolution <p>Resolution. This parameter is only valid for character scenarios. Valid values:</p><ul><li>When Model is character_scene_standard, 480P, 720P, 1080P, and 4K are supported.</li><li>When Model is character_scene_mini, 480P and 720P are supported.</li><li>When Model is character_scene_fast, 720P is supported.</li></ul>
+     */
+    public String getResolution() {
+        return this.Resolution;
+    }
+
+    /**
+     * Set <p>Resolution. This parameter is only valid for character scenarios. Valid values:</p><ul><li>When Model is character_scene_standard, 480P, 720P, 1080P, and 4K are supported.</li><li>When Model is character_scene_mini, 480P and 720P are supported.</li><li>When Model is character_scene_fast, 720P is supported.</li></ul>
+     * @param Resolution <p>Resolution. This parameter is only valid for character scenarios. Valid values:</p><ul><li>When Model is character_scene_standard, 480P, 720P, 1080P, and 4K are supported.</li><li>When Model is character_scene_mini, 480P and 720P are supported.</li><li>When Model is character_scene_fast, 720P is supported.</li></ul>
+     */
+    public void setResolution(String Resolution) {
+        this.Resolution = Resolution;
     }
 
     public SceneAigcVideoOutputConfig() {
@@ -197,6 +220,9 @@ Default value: Temporary
         if (source.Duration != null) {
             this.Duration = new Float(source.Duration);
         }
+        if (source.Resolution != null) {
+            this.Resolution = new String(source.Resolution);
+        }
     }
 
 
@@ -210,6 +236,7 @@ Default value: Temporary
         this.setParamSimple(map, prefix + "ExpireTime", this.ExpireTime);
         this.setParamSimple(map, prefix + "AspectRatio", this.AspectRatio);
         this.setParamSimple(map, prefix + "Duration", this.Duration);
+        this.setParamSimple(map, prefix + "Resolution", this.Resolution);
 
     }
 }

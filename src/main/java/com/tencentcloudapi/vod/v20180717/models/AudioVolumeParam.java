@@ -24,9 +24,9 @@ import java.util.HashMap;
 public class AudioVolumeParam extends AbstractModel {
 
     /**
-    * Whether to mute. Value range: 0 or 1.
-<li>0 means unmuted.</li>
-<li>1 means mute.</li>
+    * Whether to mute. Valid values: 0 and 1.
+<li>0: Not muted.</li>
+<li>1: Muted.</li>
 Default value: 0.
     */
     @SerializedName("Mute")
@@ -34,10 +34,10 @@ Default value: 0.
     private Long Mute;
 
     /**
-    * Audio gain. Value range: 0-10.
-<li>A value greater than 1 means volume increase.</li>
-<li>Less than 1 means low volume.</li>
-<li>0 and 1: means do not change.</li>
+    * Audio gain. Valid range: 0–10.
+<li>Greater than 1: Increase the volume.</li>
+<li>Less than 1: Decrease the volume.</li>
+<li>0 and 1: No change.</li>
 Default value: 0.
     */
     @SerializedName("Gain")
@@ -45,13 +45,13 @@ Default value: 0.
     private Float Gain;
 
     /**
-     * Get Whether to mute. Value range: 0 or 1.
-<li>0 means unmuted.</li>
-<li>1 means mute.</li>
+     * Get Whether to mute. Valid values: 0 and 1.
+<li>0: Not muted.</li>
+<li>1: Muted.</li>
 Default value: 0. 
-     * @return Mute Whether to mute. Value range: 0 or 1.
-<li>0 means unmuted.</li>
-<li>1 means mute.</li>
+     * @return Mute Whether to mute. Valid values: 0 and 1.
+<li>0: Not muted.</li>
+<li>1: Muted.</li>
 Default value: 0.
      */
     public Long getMute() {
@@ -59,13 +59,13 @@ Default value: 0.
     }
 
     /**
-     * Set Whether to mute. Value range: 0 or 1.
-<li>0 means unmuted.</li>
-<li>1 means mute.</li>
+     * Set Whether to mute. Valid values: 0 and 1.
+<li>0: Not muted.</li>
+<li>1: Muted.</li>
 Default value: 0.
-     * @param Mute Whether to mute. Value range: 0 or 1.
-<li>0 means unmuted.</li>
-<li>1 means mute.</li>
+     * @param Mute Whether to mute. Valid values: 0 and 1.
+<li>0: Not muted.</li>
+<li>1: Muted.</li>
 Default value: 0.
      */
     public void setMute(Long Mute) {
@@ -73,15 +73,15 @@ Default value: 0.
     }
 
     /**
-     * Get Audio gain. Value range: 0-10.
-<li>A value greater than 1 means volume increase.</li>
-<li>Less than 1 means low volume.</li>
-<li>0 and 1: means do not change.</li>
+     * Get Audio gain. Valid range: 0–10.
+<li>Greater than 1: Increase the volume.</li>
+<li>Less than 1: Decrease the volume.</li>
+<li>0 and 1: No change.</li>
 Default value: 0. 
-     * @return Gain Audio gain. Value range: 0-10.
-<li>A value greater than 1 means volume increase.</li>
-<li>Less than 1 means low volume.</li>
-<li>0 and 1: means do not change.</li>
+     * @return Gain Audio gain. Valid range: 0–10.
+<li>Greater than 1: Increase the volume.</li>
+<li>Less than 1: Decrease the volume.</li>
+<li>0 and 1: No change.</li>
 Default value: 0.
      */
     public Float getGain() {
@@ -89,15 +89,15 @@ Default value: 0.
     }
 
     /**
-     * Set Audio gain. Value range: 0-10.
-<li>A value greater than 1 means volume increase.</li>
-<li>Less than 1 means low volume.</li>
-<li>0 and 1: means do not change.</li>
+     * Set Audio gain. Valid range: 0–10.
+<li>Greater than 1: Increase the volume.</li>
+<li>Less than 1: Decrease the volume.</li>
+<li>0 and 1: No change.</li>
 Default value: 0.
-     * @param Gain Audio gain. Value range: 0-10.
-<li>A value greater than 1 means volume increase.</li>
-<li>Less than 1 means low volume.</li>
-<li>0 and 1: means do not change.</li>
+     * @param Gain Audio gain. Valid range: 0–10.
+<li>Greater than 1: Increase the volume.</li>
+<li>Less than 1: Decrease the volume.</li>
+<li>0 and 1: No change.</li>
 Default value: 0.
      */
     public void setGain(Float Gain) {

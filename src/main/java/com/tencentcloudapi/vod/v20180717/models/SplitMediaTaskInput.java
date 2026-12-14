@@ -31,34 +31,34 @@ public class SplitMediaTaskInput extends AbstractModel {
     private String FileId;
 
     /**
-    * Start time offset of video splitting, in seconds.
-<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+    * Offset time of the start of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video starts from the beginning of the original video;</li>
 <li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
-<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
     */
     @SerializedName("StartTimeOffset")
     @Expose
     private Float StartTimeOffset;
 
     /**
-    * End time offset of video splitting, in seconds.
-<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
-<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
-<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
+    * Offset time of the end of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video continues to the end of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video ends at the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video ends n seconds before the end of the original video.</li>
     */
     @SerializedName("EndTimeOffset")
     @Expose
     private Float EndTimeOffset;
 
     /**
-    * [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
+    * Name of the [task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81), which is required if you want to execute a task flow on the generated new video.
     */
     @SerializedName("ProcedureName")
     @Expose
     private String ProcedureName;
 
     /**
-    * Output information of video splitting.
+    * Video splitting output information.
     */
     @SerializedName("OutputConfig")
     @Expose
@@ -81,88 +81,88 @@ public class SplitMediaTaskInput extends AbstractModel {
     }
 
     /**
-     * Get Start time offset of video splitting, in seconds.
-<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+     * Get Offset time of the start of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video starts from the beginning of the original video;</li>
 <li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
-<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li> 
-     * @return StartTimeOffset Start time offset of video splitting, in seconds.
-<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li> 
+     * @return StartTimeOffset Offset time of the start of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video starts from the beginning of the original video;</li>
 <li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
-<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
      */
     public Float getStartTimeOffset() {
         return this.StartTimeOffset;
     }
 
     /**
-     * Set Start time offset of video splitting, in seconds.
-<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+     * Set Offset time of the start of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video starts from the beginning of the original video;</li>
 <li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
-<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
-     * @param StartTimeOffset Start time offset of video splitting, in seconds.
-<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
+     * @param StartTimeOffset Offset time of the start of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video starts from the beginning of the original video;</li>
 <li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
-<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
      */
     public void setStartTimeOffset(Float StartTimeOffset) {
         this.StartTimeOffset = StartTimeOffset;
     }
 
     /**
-     * Get End time offset of video splitting, in seconds.
-<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
-<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
-<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li> 
-     * @return EndTimeOffset End time offset of video splitting, in seconds.
-<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
-<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
-<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
+     * Get Offset time of the end of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video continues to the end of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video ends at the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video ends n seconds before the end of the original video.</li> 
+     * @return EndTimeOffset Offset time of the end of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video continues to the end of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video ends at the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video ends n seconds before the end of the original video.</li>
      */
     public Float getEndTimeOffset() {
         return this.EndTimeOffset;
     }
 
     /**
-     * Set End time offset of video splitting, in seconds.
-<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
-<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
-<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
-     * @param EndTimeOffset End time offset of video splitting, in seconds.
-<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
-<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
-<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
+     * Set Offset time of the end of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video continues to the end of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video ends at the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video ends n seconds before the end of the original video.</li>
+     * @param EndTimeOffset Offset time of the end of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video continues to the end of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video ends at the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video ends n seconds before the end of the original video.</li>
      */
     public void setEndTimeOffset(Float EndTimeOffset) {
         this.EndTimeOffset = EndTimeOffset;
     }
 
     /**
-     * Get [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video. 
-     * @return ProcedureName [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
+     * Get Name of the [task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81), which is required if you want to execute a task flow on the generated new video. 
+     * @return ProcedureName Name of the [task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81), which is required if you want to execute a task flow on the generated new video.
      */
     public String getProcedureName() {
         return this.ProcedureName;
     }
 
     /**
-     * Set [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
-     * @param ProcedureName [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
+     * Set Name of the [task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81), which is required if you want to execute a task flow on the generated new video.
+     * @param ProcedureName Name of the [task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81), which is required if you want to execute a task flow on the generated new video.
      */
     public void setProcedureName(String ProcedureName) {
         this.ProcedureName = ProcedureName;
     }
 
     /**
-     * Get Output information of video splitting. 
-     * @return OutputConfig Output information of video splitting.
+     * Get Video splitting output information. 
+     * @return OutputConfig Video splitting output information.
      */
     public SplitMediaOutputConfig getOutputConfig() {
         return this.OutputConfig;
     }
 
     /**
-     * Set Output information of video splitting.
-     * @param OutputConfig Output information of video splitting.
+     * Set Video splitting output information.
+     * @param OutputConfig Video splitting output information.
      */
     public void setOutputConfig(SplitMediaOutputConfig OutputConfig) {
         this.OutputConfig = OutputConfig;

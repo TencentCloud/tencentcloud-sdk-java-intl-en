@@ -24,28 +24,28 @@ import java.util.HashMap;
 public class CreateAigcVideoRedrawTaskRequest extends AbstractModel {
 
     /**
-    * <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, this field must be filled in as the app ID when accessing resources in on-demand applications (whether default or newly created).</b></p>
+    * <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activated VOD after December 25, 2023, this field must be set to the application ID when accessing resources in a VOD application (whether the default application or a newly created application).</b></p>
     */
     @SerializedName("SubAppId")
     @Expose
     private Long SubAppId;
 
     /**
-    * <p>File information of the input video for the AIGC video conversion task. The input video duration must be less than 90 seconds, and the size must be within 2 GB.</p>
+    * <p>Input video file information of the AIGC video stylization task. The input video must be shorter than 90 seconds and smaller than 2 GB.</p>
     */
     @SerializedName("FileInfo")
     @Expose
     private AigcVideoRedrawTaskInputFileInfo FileInfo;
 
     /**
-    * <p>AIGC video redrawing task parameter information.</p>
+    * <p>Parameter information of the AIGC video stylization task.</p>
     */
     @SerializedName("TaskInfo")
     @Expose
     private AigcVideoRedrawTaskInfo TaskInfo;
 
     /**
-    * <p>Configuration of the output media file for an AIGC video conversion task.</p>
+    * <p>Output media file configuration of the AIGC video stylization task.</p>
     */
     @SerializedName("OutputConfig")
     @Expose
@@ -59,85 +59,85 @@ public class CreateAigcVideoRedrawTaskRequest extends AbstractModel {
     private String SessionId;
 
     /**
-    * <p>Source context. This is used to pass user request information. The audio and video quality revival complete callback returns the value of this field. The maximum length is 1000 characters.</p>
+    * <p>Source context, used to pass through user request information. The value of this field will be returned in the audio/video remastering completion callback. Maximum length: 1,000 characters.</p>
     */
     @SerializedName("SessionContext")
     @Expose
     private String SessionContext;
 
     /**
-    * <p>Task priority. The higher the value, the higher the priority. The value range is from -10 to 10. If this is not specified, the default value is 0.</p>
+    * <p>Task priority. A larger value indicates a higher priority. The value range is -10 to 10. If not specified, the default value is 0.</p>
     */
     @SerializedName("TasksPriority")
     @Expose
     private Long TasksPriority;
 
     /**
-    * <p>Reserved field, used for special purpose.</p>
+    * <p>Reserved field for special use.</p>
     */
     @SerializedName("ExtInfo")
     @Expose
     private String ExtInfo;
 
     /**
-     * Get <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, this field must be filled in as the app ID when accessing resources in on-demand applications (whether default or newly created).</b></p> 
-     * @return SubAppId <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, this field must be filled in as the app ID when accessing resources in on-demand applications (whether default or newly created).</b></p>
+     * Get <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activated VOD after December 25, 2023, this field must be set to the application ID when accessing resources in a VOD application (whether the default application or a newly created application).</b></p> 
+     * @return SubAppId <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activated VOD after December 25, 2023, this field must be set to the application ID when accessing resources in a VOD application (whether the default application or a newly created application).</b></p>
      */
     public Long getSubAppId() {
         return this.SubAppId;
     }
 
     /**
-     * Set <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, this field must be filled in as the app ID when accessing resources in on-demand applications (whether default or newly created).</b></p>
-     * @param SubAppId <p><b>Video-on-demand (VOD) <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activate on-demand services from December 25, 2023, this field must be filled in as the app ID when accessing resources in on-demand applications (whether default or newly created).</b></p>
+     * Set <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activated VOD after December 25, 2023, this field must be set to the application ID when accessing resources in a VOD application (whether the default application or a newly created application).</b></p>
+     * @param SubAppId <p><b>VOD <a href="https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1">application</a> ID. For customers who activated VOD after December 25, 2023, this field must be set to the application ID when accessing resources in a VOD application (whether the default application or a newly created application).</b></p>
      */
     public void setSubAppId(Long SubAppId) {
         this.SubAppId = SubAppId;
     }
 
     /**
-     * Get <p>File information of the input video for the AIGC video conversion task. The input video duration must be less than 90 seconds, and the size must be within 2 GB.</p> 
-     * @return FileInfo <p>File information of the input video for the AIGC video conversion task. The input video duration must be less than 90 seconds, and the size must be within 2 GB.</p>
+     * Get <p>Input video file information of the AIGC video stylization task. The input video must be shorter than 90 seconds and smaller than 2 GB.</p> 
+     * @return FileInfo <p>Input video file information of the AIGC video stylization task. The input video must be shorter than 90 seconds and smaller than 2 GB.</p>
      */
     public AigcVideoRedrawTaskInputFileInfo getFileInfo() {
         return this.FileInfo;
     }
 
     /**
-     * Set <p>File information of the input video for the AIGC video conversion task. The input video duration must be less than 90 seconds, and the size must be within 2 GB.</p>
-     * @param FileInfo <p>File information of the input video for the AIGC video conversion task. The input video duration must be less than 90 seconds, and the size must be within 2 GB.</p>
+     * Set <p>Input video file information of the AIGC video stylization task. The input video must be shorter than 90 seconds and smaller than 2 GB.</p>
+     * @param FileInfo <p>Input video file information of the AIGC video stylization task. The input video must be shorter than 90 seconds and smaller than 2 GB.</p>
      */
     public void setFileInfo(AigcVideoRedrawTaskInputFileInfo FileInfo) {
         this.FileInfo = FileInfo;
     }
 
     /**
-     * Get <p>AIGC video redrawing task parameter information.</p> 
-     * @return TaskInfo <p>AIGC video redrawing task parameter information.</p>
+     * Get <p>Parameter information of the AIGC video stylization task.</p> 
+     * @return TaskInfo <p>Parameter information of the AIGC video stylization task.</p>
      */
     public AigcVideoRedrawTaskInfo getTaskInfo() {
         return this.TaskInfo;
     }
 
     /**
-     * Set <p>AIGC video redrawing task parameter information.</p>
-     * @param TaskInfo <p>AIGC video redrawing task parameter information.</p>
+     * Set <p>Parameter information of the AIGC video stylization task.</p>
+     * @param TaskInfo <p>Parameter information of the AIGC video stylization task.</p>
      */
     public void setTaskInfo(AigcVideoRedrawTaskInfo TaskInfo) {
         this.TaskInfo = TaskInfo;
     }
 
     /**
-     * Get <p>Configuration of the output media file for an AIGC video conversion task.</p> 
-     * @return OutputConfig <p>Configuration of the output media file for an AIGC video conversion task.</p>
+     * Get <p>Output media file configuration of the AIGC video stylization task.</p> 
+     * @return OutputConfig <p>Output media file configuration of the AIGC video stylization task.</p>
      */
     public AigcVideoRedrawOutputConfig getOutputConfig() {
         return this.OutputConfig;
     }
 
     /**
-     * Set <p>Configuration of the output media file for an AIGC video conversion task.</p>
-     * @param OutputConfig <p>Configuration of the output media file for an AIGC video conversion task.</p>
+     * Set <p>Output media file configuration of the AIGC video stylization task.</p>
+     * @param OutputConfig <p>Output media file configuration of the AIGC video stylization task.</p>
      */
     public void setOutputConfig(AigcVideoRedrawOutputConfig OutputConfig) {
         this.OutputConfig = OutputConfig;
@@ -160,48 +160,48 @@ public class CreateAigcVideoRedrawTaskRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Source context. This is used to pass user request information. The audio and video quality revival complete callback returns the value of this field. The maximum length is 1000 characters.</p> 
-     * @return SessionContext <p>Source context. This is used to pass user request information. The audio and video quality revival complete callback returns the value of this field. The maximum length is 1000 characters.</p>
+     * Get <p>Source context, used to pass through user request information. The value of this field will be returned in the audio/video remastering completion callback. Maximum length: 1,000 characters.</p> 
+     * @return SessionContext <p>Source context, used to pass through user request information. The value of this field will be returned in the audio/video remastering completion callback. Maximum length: 1,000 characters.</p>
      */
     public String getSessionContext() {
         return this.SessionContext;
     }
 
     /**
-     * Set <p>Source context. This is used to pass user request information. The audio and video quality revival complete callback returns the value of this field. The maximum length is 1000 characters.</p>
-     * @param SessionContext <p>Source context. This is used to pass user request information. The audio and video quality revival complete callback returns the value of this field. The maximum length is 1000 characters.</p>
+     * Set <p>Source context, used to pass through user request information. The value of this field will be returned in the audio/video remastering completion callback. Maximum length: 1,000 characters.</p>
+     * @param SessionContext <p>Source context, used to pass through user request information. The value of this field will be returned in the audio/video remastering completion callback. Maximum length: 1,000 characters.</p>
      */
     public void setSessionContext(String SessionContext) {
         this.SessionContext = SessionContext;
     }
 
     /**
-     * Get <p>Task priority. The higher the value, the higher the priority. The value range is from -10 to 10. If this is not specified, the default value is 0.</p> 
-     * @return TasksPriority <p>Task priority. The higher the value, the higher the priority. The value range is from -10 to 10. If this is not specified, the default value is 0.</p>
+     * Get <p>Task priority. A larger value indicates a higher priority. The value range is -10 to 10. If not specified, the default value is 0.</p> 
+     * @return TasksPriority <p>Task priority. A larger value indicates a higher priority. The value range is -10 to 10. If not specified, the default value is 0.</p>
      */
     public Long getTasksPriority() {
         return this.TasksPriority;
     }
 
     /**
-     * Set <p>Task priority. The higher the value, the higher the priority. The value range is from -10 to 10. If this is not specified, the default value is 0.</p>
-     * @param TasksPriority <p>Task priority. The higher the value, the higher the priority. The value range is from -10 to 10. If this is not specified, the default value is 0.</p>
+     * Set <p>Task priority. A larger value indicates a higher priority. The value range is -10 to 10. If not specified, the default value is 0.</p>
+     * @param TasksPriority <p>Task priority. A larger value indicates a higher priority. The value range is -10 to 10. If not specified, the default value is 0.</p>
      */
     public void setTasksPriority(Long TasksPriority) {
         this.TasksPriority = TasksPriority;
     }
 
     /**
-     * Get <p>Reserved field, used for special purpose.</p> 
-     * @return ExtInfo <p>Reserved field, used for special purpose.</p>
+     * Get <p>Reserved field for special use.</p> 
+     * @return ExtInfo <p>Reserved field for special use.</p>
      */
     public String getExtInfo() {
         return this.ExtInfo;
     }
 
     /**
-     * Set <p>Reserved field, used for special purpose.</p>
-     * @param ExtInfo <p>Reserved field, used for special purpose.</p>
+     * Set <p>Reserved field for special use.</p>
+     * @param ExtInfo <p>Reserved field for special use.</p>
      */
     public void setExtInfo(String ExtInfo) {
         this.ExtInfo = ExtInfo;

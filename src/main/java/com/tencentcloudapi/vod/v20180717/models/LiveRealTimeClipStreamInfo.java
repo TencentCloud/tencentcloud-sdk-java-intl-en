@@ -33,8 +33,8 @@ public class LiveRealTimeClipStreamInfo extends AbstractModel {
     private String Type;
 
     /**
-    * Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
+    * Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
     */
     @SerializedName("TemplateId")
     @Expose
@@ -65,20 +65,20 @@ public class LiveRealTimeClipStreamInfo extends AbstractModel {
     }
 
     /**
-     * Get Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b> 
-     * @return TemplateId Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
+     * Get Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b> 
+     * @return TemplateId Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
      */
     public Long getTemplateId() {
         return this.TemplateId;
     }
 
     /**
-     * Set Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
-     * @param TemplateId Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
+     * Set Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
+     * @param TemplateId Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
      */
     public void setTemplateId(Long TemplateId) {
         this.TemplateId = TemplateId;

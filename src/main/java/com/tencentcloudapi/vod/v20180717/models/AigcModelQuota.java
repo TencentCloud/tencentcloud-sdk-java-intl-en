@@ -31,7 +31,7 @@ public class AigcModelQuota extends AbstractModel {
     private String ModelName;
 
     /**
-    * <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
+    * <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
     */
     @SerializedName("QuotaLimit")
     @Expose
@@ -61,16 +61,16 @@ public class AigcModelQuota extends AbstractModel {
     }
 
     /**
-     * Get <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul> 
-     * @return QuotaLimit <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
+     * Get <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul> 
+     * @return QuotaLimit <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
      */
     public Long getQuotaLimit() {
         return this.QuotaLimit;
     }
 
     /**
-     * Set <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
-     * @param QuotaLimit <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
+     * Set <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
+     * @param QuotaLimit <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
      */
     public void setQuotaLimit(Long QuotaLimit) {
         this.QuotaLimit = QuotaLimit;

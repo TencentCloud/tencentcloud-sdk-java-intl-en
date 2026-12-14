@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class ProcedureTask extends AbstractModel {
 
     /**
-    * Media processing task ID.
+    * Audio/video processing task ID.
     */
     @SerializedName("TaskId")
     @Expose
@@ -32,7 +32,7 @@ public class ProcedureTask extends AbstractModel {
 
     /**
     * Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
     */
     @SerializedName("Status")
@@ -40,14 +40,14 @@ public class ProcedureTask extends AbstractModel {
     private String Status;
 
     /**
-    * Deprecated. Please use the ErrCode of each specific task.
+    * Deprecated. Use ErrCode of each specific task instead.
     */
     @SerializedName("ErrCode")
     @Expose
     private Long ErrCode;
 
     /**
-    * Deprecated. Please use the Message of each specific task.
+    * Deprecated. Use Message of each specific task instead.
     */
     @SerializedName("Message")
     @Expose
@@ -55,8 +55,8 @@ public class ProcedureTask extends AbstractModel {
 
     /**
     * Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
     */
     @SerializedName("FileId")
     @Expose
@@ -64,17 +64,17 @@ public class ProcedureTask extends AbstractModel {
 
     /**
     * Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
     */
     @SerializedName("FileName")
     @Expose
     private String FileName;
 
     /**
-    * Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+    * Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
     */
     @SerializedName("FileUrl")
     @Expose
@@ -88,28 +88,28 @@ public class ProcedureTask extends AbstractModel {
     private MediaMetaData MetaData;
 
     /**
-    * Execution status and results of the audio/video processing task.
+    * Execution status and result of the audio/video processing task.
     */
     @SerializedName("MediaProcessResultSet")
     @Expose
     private MediaProcessTaskResult [] MediaProcessResultSet;
 
     /**
-    * Execution status and results of a video moderation task.
+    * Execution status and result of the audio/video moderation task.
     */
     @SerializedName("AiContentReviewResultSet")
     @Expose
     private AiContentReviewResult [] AiContentReviewResultSet;
 
     /**
-    * Execution status and results of an audio/video content analysis task.
+    * Execution status and result of the audio/video content analysis task.
     */
     @SerializedName("AiAnalysisResultSet")
     @Expose
     private AiAnalysisResult [] AiAnalysisResultSet;
 
     /**
-    * Execution status and results of an audio/video content recognition task.
+    * Execution status and result of the audio/video content recognition task.
     */
     @SerializedName("AiRecognitionResultSet")
     @Expose
@@ -123,10 +123,10 @@ public class ProcedureTask extends AbstractModel {
     private Long TasksPriority;
 
     /**
-    * Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
+    * Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
     */
     @SerializedName("TasksNotifyMode")
     @Expose
@@ -140,15 +140,15 @@ public class ProcedureTask extends AbstractModel {
     private String SessionContext;
 
     /**
-    * An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+    * Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
     */
     @SerializedName("SessionId")
     @Expose
     private String SessionId;
 
     /**
-    * Operator. Value range:
-<li>System: indicates a system trigger.</li>
+    * Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
     */
     @SerializedName("Operator")
     @Expose
@@ -156,23 +156,23 @@ public class ProcedureTask extends AbstractModel {
 
     /**
     * Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
     */
     @SerializedName("OperationType")
     @Expose
     private String OperationType;
 
     /**
-     * Get Media processing task ID. 
-     * @return TaskId Media processing task ID.
+     * Get Audio/video processing task ID. 
+     * @return TaskId Audio/video processing task ID.
      */
     public String getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set Media processing task ID.
-     * @param TaskId Media processing task ID.
+     * Set Audio/video processing task ID.
+     * @param TaskId Audio/video processing task ID.
      */
     public void setTaskId(String TaskId) {
         this.TaskId = TaskId;
@@ -180,10 +180,10 @@ public class ProcedureTask extends AbstractModel {
 
     /**
      * Get Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li> 
      * @return Status Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
      */
     public String getStatus() {
@@ -192,10 +192,10 @@ public class ProcedureTask extends AbstractModel {
 
     /**
      * Set Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
      * @param Status Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
      */
     public void setStatus(String Status) {
@@ -203,8 +203,8 @@ public class ProcedureTask extends AbstractModel {
     }
 
     /**
-     * Get Deprecated. Please use the ErrCode of each specific task. 
-     * @return ErrCode Deprecated. Please use the ErrCode of each specific task.
+     * Get Deprecated. Use ErrCode of each specific task instead. 
+     * @return ErrCode Deprecated. Use ErrCode of each specific task instead.
      * @deprecated
      */
     @Deprecated
@@ -213,8 +213,8 @@ public class ProcedureTask extends AbstractModel {
     }
 
     /**
-     * Set Deprecated. Please use the ErrCode of each specific task.
-     * @param ErrCode Deprecated. Please use the ErrCode of each specific task.
+     * Set Deprecated. Use ErrCode of each specific task instead.
+     * @param ErrCode Deprecated. Use ErrCode of each specific task instead.
      * @deprecated
      */
     @Deprecated
@@ -223,8 +223,8 @@ public class ProcedureTask extends AbstractModel {
     }
 
     /**
-     * Get Deprecated. Please use the Message of each specific task. 
-     * @return Message Deprecated. Please use the Message of each specific task.
+     * Get Deprecated. Use Message of each specific task instead. 
+     * @return Message Deprecated. Use Message of each specific task instead.
      * @deprecated
      */
     @Deprecated
@@ -233,8 +233,8 @@ public class ProcedureTask extends AbstractModel {
     }
 
     /**
-     * Set Deprecated. Please use the Message of each specific task.
-     * @param Message Deprecated. Please use the Message of each specific task.
+     * Set Deprecated. Use Message of each specific task instead.
+     * @param Message Deprecated. Use Message of each specific task instead.
      * @deprecated
      */
     @Deprecated
@@ -244,11 +244,11 @@ public class ProcedureTask extends AbstractModel {
 
     /**
      * Get Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li> 
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li> 
      * @return FileId Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      */
     public String getFileId() {
         return this.FileId;
@@ -256,11 +256,11 @@ public class ProcedureTask extends AbstractModel {
 
     /**
      * Set Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      * @param FileId Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      */
     public void setFileId(String FileId) {
         this.FileId = FileId;
@@ -268,11 +268,11 @@ public class ProcedureTask extends AbstractModel {
 
     /**
      * Get Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li> 
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li> 
      * @return FileName Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      */
     public String getFileName() {
         return this.FileName;
@@ -280,35 +280,35 @@ public class ProcedureTask extends AbstractModel {
 
     /**
      * Set Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      * @param FileName Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      */
     public void setFileName(String FileName) {
         this.FileName = FileName;
     }
 
     /**
-     * Get Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li> 
-     * @return FileUrl Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+     * Get Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li> 
+     * @return FileUrl Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      */
     public String getFileUrl() {
         return this.FileUrl;
     }
 
     /**
-     * Set Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
-     * @param FileUrl Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+     * Set Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+     * @param FileUrl Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
      */
     public void setFileUrl(String FileUrl) {
         this.FileUrl = FileUrl;
@@ -331,64 +331,64 @@ public class ProcedureTask extends AbstractModel {
     }
 
     /**
-     * Get Execution status and results of the audio/video processing task. 
-     * @return MediaProcessResultSet Execution status and results of the audio/video processing task.
+     * Get Execution status and result of the audio/video processing task. 
+     * @return MediaProcessResultSet Execution status and result of the audio/video processing task.
      */
     public MediaProcessTaskResult [] getMediaProcessResultSet() {
         return this.MediaProcessResultSet;
     }
 
     /**
-     * Set Execution status and results of the audio/video processing task.
-     * @param MediaProcessResultSet Execution status and results of the audio/video processing task.
+     * Set Execution status and result of the audio/video processing task.
+     * @param MediaProcessResultSet Execution status and result of the audio/video processing task.
      */
     public void setMediaProcessResultSet(MediaProcessTaskResult [] MediaProcessResultSet) {
         this.MediaProcessResultSet = MediaProcessResultSet;
     }
 
     /**
-     * Get Execution status and results of a video moderation task. 
-     * @return AiContentReviewResultSet Execution status and results of a video moderation task.
+     * Get Execution status and result of the audio/video moderation task. 
+     * @return AiContentReviewResultSet Execution status and result of the audio/video moderation task.
      */
     public AiContentReviewResult [] getAiContentReviewResultSet() {
         return this.AiContentReviewResultSet;
     }
 
     /**
-     * Set Execution status and results of a video moderation task.
-     * @param AiContentReviewResultSet Execution status and results of a video moderation task.
+     * Set Execution status and result of the audio/video moderation task.
+     * @param AiContentReviewResultSet Execution status and result of the audio/video moderation task.
      */
     public void setAiContentReviewResultSet(AiContentReviewResult [] AiContentReviewResultSet) {
         this.AiContentReviewResultSet = AiContentReviewResultSet;
     }
 
     /**
-     * Get Execution status and results of an audio/video content analysis task. 
-     * @return AiAnalysisResultSet Execution status and results of an audio/video content analysis task.
+     * Get Execution status and result of the audio/video content analysis task. 
+     * @return AiAnalysisResultSet Execution status and result of the audio/video content analysis task.
      */
     public AiAnalysisResult [] getAiAnalysisResultSet() {
         return this.AiAnalysisResultSet;
     }
 
     /**
-     * Set Execution status and results of an audio/video content analysis task.
-     * @param AiAnalysisResultSet Execution status and results of an audio/video content analysis task.
+     * Set Execution status and result of the audio/video content analysis task.
+     * @param AiAnalysisResultSet Execution status and result of the audio/video content analysis task.
      */
     public void setAiAnalysisResultSet(AiAnalysisResult [] AiAnalysisResultSet) {
         this.AiAnalysisResultSet = AiAnalysisResultSet;
     }
 
     /**
-     * Get Execution status and results of an audio/video content recognition task. 
-     * @return AiRecognitionResultSet Execution status and results of an audio/video content recognition task.
+     * Get Execution status and result of the audio/video content recognition task. 
+     * @return AiRecognitionResultSet Execution status and result of the audio/video content recognition task.
      */
     public AiRecognitionResult [] getAiRecognitionResultSet() {
         return this.AiRecognitionResultSet;
     }
 
     /**
-     * Set Execution status and results of an audio/video content recognition task.
-     * @param AiRecognitionResultSet Execution status and results of an audio/video content recognition task.
+     * Set Execution status and result of the audio/video content recognition task.
+     * @param AiRecognitionResultSet Execution status and result of the audio/video content recognition task.
      */
     public void setAiRecognitionResultSet(AiRecognitionResult [] AiRecognitionResultSet) {
         this.AiRecognitionResultSet = AiRecognitionResultSet;
@@ -411,28 +411,28 @@ public class ProcedureTask extends AbstractModel {
     }
 
     /**
-     * Get Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li> 
-     * @return TasksNotifyMode Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
+     * Get Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li> 
+     * @return TasksNotifyMode Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
      */
     public String getTasksNotifyMode() {
         return this.TasksNotifyMode;
     }
 
     /**
-     * Set Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
-     * @param TasksNotifyMode Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
+     * Set Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
+     * @param TasksNotifyMode Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
      */
     public void setTasksNotifyMode(String TasksNotifyMode) {
         this.TasksNotifyMode = TasksNotifyMode;
@@ -455,36 +455,36 @@ public class ProcedureTask extends AbstractModel {
     }
 
     /**
-     * Get An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required. 
-     * @return SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * Get Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed. 
+     * @return SessionId Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
      */
     public String getSessionId() {
         return this.SessionId;
     }
 
     /**
-     * Set An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
-     * @param SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * Set Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
+     * @param SessionId Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
      */
     public void setSessionId(String SessionId) {
         this.SessionId = SessionId;
     }
 
     /**
-     * Get Operator. Value range:
-<li>System: indicates a system trigger.</li> 
-     * @return Operator Operator. Value range:
-<li>System: indicates a system trigger.</li>
+     * Get Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li> 
+     * @return Operator Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
      */
     public String getOperator() {
         return this.Operator;
     }
 
     /**
-     * Set Operator. Value range:
-<li>System: indicates a system trigger.</li>
-     * @param Operator Operator. Value range:
-<li>System: indicates a system trigger.</li>
+     * Set Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
+     * @param Operator Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
      */
     public void setOperator(String Operator) {
         this.Operator = Operator;
@@ -492,9 +492,9 @@ public class ProcedureTask extends AbstractModel {
 
     /**
      * Get Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li> 
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li> 
      * @return OperationType Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
      */
     public String getOperationType() {
         return this.OperationType;
@@ -502,9 +502,9 @@ public class ProcedureTask extends AbstractModel {
 
     /**
      * Set Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
      * @param OperationType Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
      */
     public void setOperationType(String OperationType) {
         this.OperationType = OperationType;

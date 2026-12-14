@@ -38,6 +38,13 @@ public class DesignVoiceAsyncRequest extends AbstractModel {
     private String SubAppId;
 
     /**
+    * <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+    */
+    @SerializedName("ModelName")
+    @Expose
+    private String ModelName;
+
+    /**
     * <p>Voice settings</p>
     */
     @SerializedName("VoiceSettings")
@@ -102,6 +109,22 @@ public class DesignVoiceAsyncRequest extends AbstractModel {
      */
     public void setSubAppId(String SubAppId) {
         this.SubAppId = SubAppId;
+    }
+
+    /**
+     * Get <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul> 
+     * @return ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     */
+    public String getModelName() {
+        return this.ModelName;
+    }
+
+    /**
+     * Set <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     * @param ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     */
+    public void setModelName(String ModelName) {
+        this.ModelName = ModelName;
     }
 
     /**
@@ -198,6 +221,9 @@ public class DesignVoiceAsyncRequest extends AbstractModel {
         if (source.SubAppId != null) {
             this.SubAppId = new String(source.SubAppId);
         }
+        if (source.ModelName != null) {
+            this.ModelName = new String(source.ModelName);
+        }
         if (source.VoiceSettings != null) {
             this.VoiceSettings = new VoiceSettings(source.VoiceSettings);
         }
@@ -222,6 +248,7 @@ public class DesignVoiceAsyncRequest extends AbstractModel {
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "Prompt", this.Prompt);
         this.setParamSimple(map, prefix + "SubAppId", this.SubAppId);
+        this.setParamSimple(map, prefix + "ModelName", this.ModelName);
         this.setParamObj(map, prefix + "VoiceSettings.", this.VoiceSettings);
         this.setParamSimple(map, prefix + "PreviewText", this.PreviewText);
         this.setParamSimple(map, prefix + "ExtParam", this.ExtParam);

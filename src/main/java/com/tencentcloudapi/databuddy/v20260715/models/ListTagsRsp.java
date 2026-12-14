@@ -38,28 +38,28 @@ public class ListTagsRsp extends AbstractModel {
     private TagItem [] Items;
 
     /**
-    * Total number of data entries that meet the query criteria.
+    * Total number of entries that meet the query conditions.
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * Number of data pages in the current request.
+    * Page number of the current request.
     */
     @SerializedName("PageNumber")
     @Expose
     private Long PageNumber;
 
     /**
-    * Number of data entries per page in the current request.
+    * Number of entries per page in the current request.
     */
     @SerializedName("PageSize")
     @Expose
     private Long PageSize;
 
     /**
-    * Total number of data pages that meet the query criteria.
+    * Total number of pages that meet the query conditions.
     */
     @SerializedName("TotalPageNumber")
     @Expose
@@ -98,64 +98,64 @@ public class ListTagsRsp extends AbstractModel {
     }
 
     /**
-     * Get Total number of data entries that meet the query criteria. 
-     * @return TotalCount Total number of data entries that meet the query criteria.
+     * Get Total number of entries that meet the query conditions. 
+     * @return TotalCount Total number of entries that meet the query conditions.
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Total number of data entries that meet the query criteria.
-     * @param TotalCount Total number of data entries that meet the query criteria.
+     * Set Total number of entries that meet the query conditions.
+     * @param TotalCount Total number of entries that meet the query conditions.
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get Number of data pages in the current request. 
-     * @return PageNumber Number of data pages in the current request.
+     * Get Page number of the current request. 
+     * @return PageNumber Page number of the current request.
      */
     public Long getPageNumber() {
         return this.PageNumber;
     }
 
     /**
-     * Set Number of data pages in the current request.
-     * @param PageNumber Number of data pages in the current request.
+     * Set Page number of the current request.
+     * @param PageNumber Page number of the current request.
      */
     public void setPageNumber(Long PageNumber) {
         this.PageNumber = PageNumber;
     }
 
     /**
-     * Get Number of data entries per page in the current request. 
-     * @return PageSize Number of data entries per page in the current request.
+     * Get Number of entries per page in the current request. 
+     * @return PageSize Number of entries per page in the current request.
      */
     public Long getPageSize() {
         return this.PageSize;
     }
 
     /**
-     * Set Number of data entries per page in the current request.
-     * @param PageSize Number of data entries per page in the current request.
+     * Set Number of entries per page in the current request.
+     * @param PageSize Number of entries per page in the current request.
      */
     public void setPageSize(Long PageSize) {
         this.PageSize = PageSize;
     }
 
     /**
-     * Get Total number of data pages that meet the query criteria. 
-     * @return TotalPageNumber Total number of data pages that meet the query criteria.
+     * Get Total number of pages that meet the query conditions. 
+     * @return TotalPageNumber Total number of pages that meet the query conditions.
      */
     public Long getTotalPageNumber() {
         return this.TotalPageNumber;
     }
 
     /**
-     * Set Total number of data pages that meet the query criteria.
-     * @param TotalPageNumber Total number of data pages that meet the query criteria.
+     * Set Total number of pages that meet the query conditions.
+     * @param TotalPageNumber Total number of pages that meet the query conditions.
      */
     public void setTotalPageNumber(Long TotalPageNumber) {
         this.TotalPageNumber = TotalPageNumber;

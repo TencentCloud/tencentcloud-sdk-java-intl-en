@@ -24,28 +24,28 @@ import java.util.HashMap;
 public class MediaContentReviewPoliticalSegmentItem extends AbstractModel {
 
     /**
-    * Time offset of the start of the suspected segment. Unit: second.
+    * Offset time of the start of the suspect segment, in seconds.
     */
     @SerializedName("StartTimeOffset")
     @Expose
     private Float StartTimeOffset;
 
     /**
-    * End time offset of the suspected segment, in seconds.
+    * Offset time of the end of the suspect segment, in seconds.
     */
     @SerializedName("EndTimeOffset")
     @Expose
     private Float EndTimeOffset;
 
     /**
-    * Suspected segment score.
+    * Score of the suspect segment.
     */
     @SerializedName("Confidence")
     @Expose
     private Float Confidence;
 
     /**
-    * Result suggestions for suspected segments involving inappropriate information. Value range:
+    * Suggested result for the suspect segment involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -55,125 +55,125 @@ public class MediaContentReviewPoliticalSegmentItem extends AbstractModel {
     private String Suggestion;
 
     /**
-    * Involves inappropriate information and violative icon names.
+    * Name of the icon involving inappropriate information or violations.
     */
     @SerializedName("Name")
     @Expose
     private String Name;
 
     /**
-    * Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
+    * Result label for the suspect segment involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [task control parameters for frames involving inappropriate information](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
-<li>violation_photo: Violation icon.</li>
+<li>violation_photo: Violating icon.</li>
 politician:
-<li>nation_politician: State leaders;</li>
-<li>province_politician: provincial and ministerial leaders;</li>
-<li>bureau_politician: bureau-level official;</li>
-<li>county_politician: county-level official;</li>
-<li>rural_politician: township-level official;</li>
-<li>sensitive_politician: relevant people involved in rule violations;</li>
-<li>foreign_politician: state leaders of other countries.</li>
+<li>nation_politician: National leader.</li>
+<li>province_politician: Provincial or ministerial leader.</li>
+<li>bureau_politician: Bureau-level leader.</li>
+<li>county_politician: County-level leader.</li>
+<li>rural_politician: Township-level leader.</li>
+<li>sensitive_politician: Person related to violations.</li>
+<li>foreign_politician: Foreign leader.</li>
 entertainment:
-<li>sensitive_entertainment: banned people in the entertainment industry.</li>
+<li>sensitive_entertainment: Entertainment celebrity related to violations.</li>
 sport:
-<li>sensitive_sport: sports celebrity involved in rule violations.</li>
+<li>sensitive_sport: Sports figure related to violations.</li>
 entrepreneur:
-<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
+<li>sensitive_entrepreneur: Business figure related to violations.</li>
 scholar:
-<li>sensitive_scholar: Educational scholar with rule violation.</li>
+<li>sensitive_scholar: Education scholar related to violations.</li>
 celebrity:
-<li>sensitive_celebrity: rule-violating celebrity;</li>
-<li>historical_celebrity: historic celebrity.</li>
+<li>sensitive_celebrity: Celebrity related to violations.</li>
+<li>historical_celebrity: Historical celebrity.</li>
 military:
-<li>sensitive_military: relevant people involved in rule violation.</li>
+<li>sensitive_military: Person related to violations.</li>
     */
     @SerializedName("Label")
     @Expose
     private String Label;
 
     /**
-    * Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
+    * URL of the suspicious image. (Images are not stored permanently.
+ The image will be deleted after PicUrlExpireTime.)
     */
     @SerializedName("Url")
     @Expose
     private String Url;
 
     /**
-    * Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
+    * Coordinates of the area where inappropriate information or violation icons appear, in pixels. [x1, y1, x2, y2] represents the coordinates of the upper-left corner and lower-right corner.
     */
     @SerializedName("AreaCoordSet")
     @Expose
     private Long [] AreaCoordSet;
 
     /**
-    * Deprecated. Please use PicUrlExpireTime.
+    * This field is deprecated. Use PicUrlExpireTime instead.
     */
     @SerializedName("PicUrlExpireTimeStamp")
     @Expose
     private Long PicUrlExpireTimeStamp;
 
     /**
-    * Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+    * Expiration time of the suspicious image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
     */
     @SerializedName("PicUrlExpireTime")
     @Expose
     private String PicUrlExpireTime;
 
     /**
-     * Get Time offset of the start of the suspected segment. Unit: second. 
-     * @return StartTimeOffset Time offset of the start of the suspected segment. Unit: second.
+     * Get Offset time of the start of the suspect segment, in seconds. 
+     * @return StartTimeOffset Offset time of the start of the suspect segment, in seconds.
      */
     public Float getStartTimeOffset() {
         return this.StartTimeOffset;
     }
 
     /**
-     * Set Time offset of the start of the suspected segment. Unit: second.
-     * @param StartTimeOffset Time offset of the start of the suspected segment. Unit: second.
+     * Set Offset time of the start of the suspect segment, in seconds.
+     * @param StartTimeOffset Offset time of the start of the suspect segment, in seconds.
      */
     public void setStartTimeOffset(Float StartTimeOffset) {
         this.StartTimeOffset = StartTimeOffset;
     }
 
     /**
-     * Get End time offset of the suspected segment, in seconds. 
-     * @return EndTimeOffset End time offset of the suspected segment, in seconds.
+     * Get Offset time of the end of the suspect segment, in seconds. 
+     * @return EndTimeOffset Offset time of the end of the suspect segment, in seconds.
      */
     public Float getEndTimeOffset() {
         return this.EndTimeOffset;
     }
 
     /**
-     * Set End time offset of the suspected segment, in seconds.
-     * @param EndTimeOffset End time offset of the suspected segment, in seconds.
+     * Set Offset time of the end of the suspect segment, in seconds.
+     * @param EndTimeOffset Offset time of the end of the suspect segment, in seconds.
      */
     public void setEndTimeOffset(Float EndTimeOffset) {
         this.EndTimeOffset = EndTimeOffset;
     }
 
     /**
-     * Get Suspected segment score. 
-     * @return Confidence Suspected segment score.
+     * Get Score of the suspect segment. 
+     * @return Confidence Score of the suspect segment.
      */
     public Float getConfidence() {
         return this.Confidence;
     }
 
     /**
-     * Set Suspected segment score.
-     * @param Confidence Suspected segment score.
+     * Set Score of the suspect segment.
+     * @param Confidence Score of the suspect segment.
      */
     public void setConfidence(Float Confidence) {
         this.Confidence = Confidence;
     }
 
     /**
-     * Get Result suggestions for suspected segments involving inappropriate information. Value range:
+     * Get Suggested result for the suspect segment involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li> 
-     * @return Suggestion Result suggestions for suspected segments involving inappropriate information. Value range:
+     * @return Suggestion Suggested result for the suspect segment involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -183,11 +183,11 @@ Images will be deleted after the PicUrlExpireTime time point).
     }
 
     /**
-     * Set Result suggestions for suspected segments involving inappropriate information. Value range:
+     * Set Suggested result for the suspect segment involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-     * @param Suggestion Result suggestions for suspected segments involving inappropriate information. Value range:
+     * @param Suggestion Suggested result for the suspect segment involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -197,168 +197,168 @@ Images will be deleted after the PicUrlExpireTime time point).
     }
 
     /**
-     * Get Involves inappropriate information and violative icon names. 
-     * @return Name Involves inappropriate information and violative icon names.
+     * Get Name of the icon involving inappropriate information or violations. 
+     * @return Name Name of the icon involving inappropriate information or violations.
      */
     public String getName() {
         return this.Name;
     }
 
     /**
-     * Set Involves inappropriate information and violative icon names.
-     * @param Name Involves inappropriate information and violative icon names.
+     * Set Name of the icon involving inappropriate information or violations.
+     * @param Name Name of the icon involving inappropriate information or violations.
      */
     public void setName(String Name) {
         this.Name = Name;
     }
 
     /**
-     * Get Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
+     * Get Result label for the suspect segment involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [task control parameters for frames involving inappropriate information](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
-<li>violation_photo: Violation icon.</li>
+<li>violation_photo: Violating icon.</li>
 politician:
-<li>nation_politician: State leaders;</li>
-<li>province_politician: provincial and ministerial leaders;</li>
-<li>bureau_politician: bureau-level official;</li>
-<li>county_politician: county-level official;</li>
-<li>rural_politician: township-level official;</li>
-<li>sensitive_politician: relevant people involved in rule violations;</li>
-<li>foreign_politician: state leaders of other countries.</li>
+<li>nation_politician: National leader.</li>
+<li>province_politician: Provincial or ministerial leader.</li>
+<li>bureau_politician: Bureau-level leader.</li>
+<li>county_politician: County-level leader.</li>
+<li>rural_politician: Township-level leader.</li>
+<li>sensitive_politician: Person related to violations.</li>
+<li>foreign_politician: Foreign leader.</li>
 entertainment:
-<li>sensitive_entertainment: banned people in the entertainment industry.</li>
+<li>sensitive_entertainment: Entertainment celebrity related to violations.</li>
 sport:
-<li>sensitive_sport: sports celebrity involved in rule violations.</li>
+<li>sensitive_sport: Sports figure related to violations.</li>
 entrepreneur:
-<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
+<li>sensitive_entrepreneur: Business figure related to violations.</li>
 scholar:
-<li>sensitive_scholar: Educational scholar with rule violation.</li>
+<li>sensitive_scholar: Education scholar related to violations.</li>
 celebrity:
-<li>sensitive_celebrity: rule-violating celebrity;</li>
-<li>historical_celebrity: historic celebrity.</li>
+<li>sensitive_celebrity: Celebrity related to violations.</li>
+<li>historical_celebrity: Historical celebrity.</li>
 military:
-<li>sensitive_military: relevant people involved in rule violation.</li> 
-     * @return Label Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
+<li>sensitive_military: Person related to violations.</li> 
+     * @return Label Result label for the suspect segment involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [task control parameters for frames involving inappropriate information](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
-<li>violation_photo: Violation icon.</li>
+<li>violation_photo: Violating icon.</li>
 politician:
-<li>nation_politician: State leaders;</li>
-<li>province_politician: provincial and ministerial leaders;</li>
-<li>bureau_politician: bureau-level official;</li>
-<li>county_politician: county-level official;</li>
-<li>rural_politician: township-level official;</li>
-<li>sensitive_politician: relevant people involved in rule violations;</li>
-<li>foreign_politician: state leaders of other countries.</li>
+<li>nation_politician: National leader.</li>
+<li>province_politician: Provincial or ministerial leader.</li>
+<li>bureau_politician: Bureau-level leader.</li>
+<li>county_politician: County-level leader.</li>
+<li>rural_politician: Township-level leader.</li>
+<li>sensitive_politician: Person related to violations.</li>
+<li>foreign_politician: Foreign leader.</li>
 entertainment:
-<li>sensitive_entertainment: banned people in the entertainment industry.</li>
+<li>sensitive_entertainment: Entertainment celebrity related to violations.</li>
 sport:
-<li>sensitive_sport: sports celebrity involved in rule violations.</li>
+<li>sensitive_sport: Sports figure related to violations.</li>
 entrepreneur:
-<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
+<li>sensitive_entrepreneur: Business figure related to violations.</li>
 scholar:
-<li>sensitive_scholar: Educational scholar with rule violation.</li>
+<li>sensitive_scholar: Education scholar related to violations.</li>
 celebrity:
-<li>sensitive_celebrity: rule-violating celebrity;</li>
-<li>historical_celebrity: historic celebrity.</li>
+<li>sensitive_celebrity: Celebrity related to violations.</li>
+<li>historical_celebrity: Historical celebrity.</li>
 military:
-<li>sensitive_military: relevant people involved in rule violation.</li>
+<li>sensitive_military: Person related to violations.</li>
      */
     public String getLabel() {
         return this.Label;
     }
 
     /**
-     * Set Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
+     * Set Result label for the suspect segment involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [task control parameters for frames involving inappropriate information](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
-<li>violation_photo: Violation icon.</li>
+<li>violation_photo: Violating icon.</li>
 politician:
-<li>nation_politician: State leaders;</li>
-<li>province_politician: provincial and ministerial leaders;</li>
-<li>bureau_politician: bureau-level official;</li>
-<li>county_politician: county-level official;</li>
-<li>rural_politician: township-level official;</li>
-<li>sensitive_politician: relevant people involved in rule violations;</li>
-<li>foreign_politician: state leaders of other countries.</li>
+<li>nation_politician: National leader.</li>
+<li>province_politician: Provincial or ministerial leader.</li>
+<li>bureau_politician: Bureau-level leader.</li>
+<li>county_politician: County-level leader.</li>
+<li>rural_politician: Township-level leader.</li>
+<li>sensitive_politician: Person related to violations.</li>
+<li>foreign_politician: Foreign leader.</li>
 entertainment:
-<li>sensitive_entertainment: banned people in the entertainment industry.</li>
+<li>sensitive_entertainment: Entertainment celebrity related to violations.</li>
 sport:
-<li>sensitive_sport: sports celebrity involved in rule violations.</li>
+<li>sensitive_sport: Sports figure related to violations.</li>
 entrepreneur:
-<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
+<li>sensitive_entrepreneur: Business figure related to violations.</li>
 scholar:
-<li>sensitive_scholar: Educational scholar with rule violation.</li>
+<li>sensitive_scholar: Education scholar related to violations.</li>
 celebrity:
-<li>sensitive_celebrity: rule-violating celebrity;</li>
-<li>historical_celebrity: historic celebrity.</li>
+<li>sensitive_celebrity: Celebrity related to violations.</li>
+<li>historical_celebrity: Historical celebrity.</li>
 military:
-<li>sensitive_military: relevant people involved in rule violation.</li>
-     * @param Label Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
+<li>sensitive_military: Person related to violations.</li>
+     * @param Label Result label for the suspect segment involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [task control parameters for frames involving inappropriate information](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
-<li>violation_photo: Violation icon.</li>
+<li>violation_photo: Violating icon.</li>
 politician:
-<li>nation_politician: State leaders;</li>
-<li>province_politician: provincial and ministerial leaders;</li>
-<li>bureau_politician: bureau-level official;</li>
-<li>county_politician: county-level official;</li>
-<li>rural_politician: township-level official;</li>
-<li>sensitive_politician: relevant people involved in rule violations;</li>
-<li>foreign_politician: state leaders of other countries.</li>
+<li>nation_politician: National leader.</li>
+<li>province_politician: Provincial or ministerial leader.</li>
+<li>bureau_politician: Bureau-level leader.</li>
+<li>county_politician: County-level leader.</li>
+<li>rural_politician: Township-level leader.</li>
+<li>sensitive_politician: Person related to violations.</li>
+<li>foreign_politician: Foreign leader.</li>
 entertainment:
-<li>sensitive_entertainment: banned people in the entertainment industry.</li>
+<li>sensitive_entertainment: Entertainment celebrity related to violations.</li>
 sport:
-<li>sensitive_sport: sports celebrity involved in rule violations.</li>
+<li>sensitive_sport: Sports figure related to violations.</li>
 entrepreneur:
-<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
+<li>sensitive_entrepreneur: Business figure related to violations.</li>
 scholar:
-<li>sensitive_scholar: Educational scholar with rule violation.</li>
+<li>sensitive_scholar: Education scholar related to violations.</li>
 celebrity:
-<li>sensitive_celebrity: rule-violating celebrity;</li>
-<li>historical_celebrity: historic celebrity.</li>
+<li>sensitive_celebrity: Celebrity related to violations.</li>
+<li>historical_celebrity: Historical celebrity.</li>
 military:
-<li>sensitive_military: relevant people involved in rule violation.</li>
+<li>sensitive_military: Person related to violations.</li>
      */
     public void setLabel(String Label) {
         this.Label = Label;
     }
 
     /**
-     * Get Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point). 
-     * @return Url Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
+     * Get URL of the suspicious image. (Images are not stored permanently.
+ The image will be deleted after PicUrlExpireTime.) 
+     * @return Url URL of the suspicious image. (Images are not stored permanently.
+ The image will be deleted after PicUrlExpireTime.)
      */
     public String getUrl() {
         return this.Url;
     }
 
     /**
-     * Set Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
-     * @param Url Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
+     * Set URL of the suspicious image. (Images are not stored permanently.
+ The image will be deleted after PicUrlExpireTime.)
+     * @param Url URL of the suspicious image. (Images are not stored permanently.
+ The image will be deleted after PicUrlExpireTime.)
      */
     public void setUrl(String Url) {
         this.Url = Url;
     }
 
     /**
-     * Get Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner. 
-     * @return AreaCoordSet Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
+     * Get Coordinates of the area where inappropriate information or violation icons appear, in pixels. [x1, y1, x2, y2] represents the coordinates of the upper-left corner and lower-right corner. 
+     * @return AreaCoordSet Coordinates of the area where inappropriate information or violation icons appear, in pixels. [x1, y1, x2, y2] represents the coordinates of the upper-left corner and lower-right corner.
      */
     public Long [] getAreaCoordSet() {
         return this.AreaCoordSet;
     }
 
     /**
-     * Set Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
-     * @param AreaCoordSet Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
+     * Set Coordinates of the area where inappropriate information or violation icons appear, in pixels. [x1, y1, x2, y2] represents the coordinates of the upper-left corner and lower-right corner.
+     * @param AreaCoordSet Coordinates of the area where inappropriate information or violation icons appear, in pixels. [x1, y1, x2, y2] represents the coordinates of the upper-left corner and lower-right corner.
      */
     public void setAreaCoordSet(Long [] AreaCoordSet) {
         this.AreaCoordSet = AreaCoordSet;
     }
 
     /**
-     * Get Deprecated. Please use PicUrlExpireTime. 
-     * @return PicUrlExpireTimeStamp Deprecated. Please use PicUrlExpireTime.
+     * Get This field is deprecated. Use PicUrlExpireTime instead. 
+     * @return PicUrlExpireTimeStamp This field is deprecated. Use PicUrlExpireTime instead.
      * @deprecated
      */
     @Deprecated
@@ -367,8 +367,8 @@ Images will be deleted after the PicUrlExpireTime time point).
     }
 
     /**
-     * Set Deprecated. Please use PicUrlExpireTime.
-     * @param PicUrlExpireTimeStamp Deprecated. Please use PicUrlExpireTime.
+     * Set This field is deprecated. Use PicUrlExpireTime instead.
+     * @param PicUrlExpireTimeStamp This field is deprecated. Use PicUrlExpireTime instead.
      * @deprecated
      */
     @Deprecated
@@ -377,16 +377,16 @@ Images will be deleted after the PicUrlExpireTime time point).
     }
 
     /**
-     * Get Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
-     * @return PicUrlExpireTime Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Get Expiration time of the suspicious image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
+     * @return PicUrlExpireTime Expiration time of the suspicious image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public String getPicUrlExpireTime() {
         return this.PicUrlExpireTime;
     }
 
     /**
-     * Set Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param PicUrlExpireTime Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Set Expiration time of the suspicious image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param PicUrlExpireTime Expiration time of the suspicious image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public void setPicUrlExpireTime(String PicUrlExpireTime) {
         this.PicUrlExpireTime = PicUrlExpireTime;

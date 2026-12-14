@@ -26,9 +26,9 @@ public class MediaTrack extends AbstractModel {
     /**
     * Track type. Valid values:
 <ul>
-<li>Video: video track. A video track consists of the following items: <ul><li>VideoTrackItem</li><li>MediaTransitionItem</li> <li>EmptyTrackItem</li></ul> </li>
-<li>Audio: Audio track. An audio track consists of the following items: <ul><li>AudioTrackItem</li><li>MediaTransitionItem</li><li>EmptyTrackItem</li></ul></li>
-<li>Sticker: Texture track. The texture track consists of the following items:<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
+<li>Video: video track. A video track consists of the following items:<ul><li>VideoTrackItem</li><li>MediaTransitionItem</li> <li>EmptyTrackItem</li></ul> </li>
+<li>Audio: audio track. An audio track consists of the following items:<ul><li>AudioTrackItem</li><li>MediaTransitionItem</li><li>EmptyTrackItem</li></ul></li>
+<li>Sticker: sticker track. A sticker track consists of the following items:<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
 </ul>
     */
     @SerializedName("Type")
@@ -36,7 +36,7 @@ public class MediaTrack extends AbstractModel {
     private String Type;
 
     /**
-    * List of media segments on track.
+    * List of media segments on the track.
     */
     @SerializedName("TrackItems")
     @Expose
@@ -45,15 +45,15 @@ public class MediaTrack extends AbstractModel {
     /**
      * Get Track type. Valid values:
 <ul>
-<li>Video: video track. A video track consists of the following items: <ul><li>VideoTrackItem</li><li>MediaTransitionItem</li> <li>EmptyTrackItem</li></ul> </li>
-<li>Audio: Audio track. An audio track consists of the following items: <ul><li>AudioTrackItem</li><li>MediaTransitionItem</li><li>EmptyTrackItem</li></ul></li>
-<li>Sticker: Texture track. The texture track consists of the following items:<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
+<li>Video: video track. A video track consists of the following items:<ul><li>VideoTrackItem</li><li>MediaTransitionItem</li> <li>EmptyTrackItem</li></ul> </li>
+<li>Audio: audio track. An audio track consists of the following items:<ul><li>AudioTrackItem</li><li>MediaTransitionItem</li><li>EmptyTrackItem</li></ul></li>
+<li>Sticker: sticker track. A sticker track consists of the following items:<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
 </ul> 
      * @return Type Track type. Valid values:
 <ul>
-<li>Video: video track. A video track consists of the following items: <ul><li>VideoTrackItem</li><li>MediaTransitionItem</li> <li>EmptyTrackItem</li></ul> </li>
-<li>Audio: Audio track. An audio track consists of the following items: <ul><li>AudioTrackItem</li><li>MediaTransitionItem</li><li>EmptyTrackItem</li></ul></li>
-<li>Sticker: Texture track. The texture track consists of the following items:<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
+<li>Video: video track. A video track consists of the following items:<ul><li>VideoTrackItem</li><li>MediaTransitionItem</li> <li>EmptyTrackItem</li></ul> </li>
+<li>Audio: audio track. An audio track consists of the following items:<ul><li>AudioTrackItem</li><li>MediaTransitionItem</li><li>EmptyTrackItem</li></ul></li>
+<li>Sticker: sticker track. A sticker track consists of the following items:<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
 </ul>
      */
     public String getType() {
@@ -63,15 +63,15 @@ public class MediaTrack extends AbstractModel {
     /**
      * Set Track type. Valid values:
 <ul>
-<li>Video: video track. A video track consists of the following items: <ul><li>VideoTrackItem</li><li>MediaTransitionItem</li> <li>EmptyTrackItem</li></ul> </li>
-<li>Audio: Audio track. An audio track consists of the following items: <ul><li>AudioTrackItem</li><li>MediaTransitionItem</li><li>EmptyTrackItem</li></ul></li>
-<li>Sticker: Texture track. The texture track consists of the following items:<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
+<li>Video: video track. A video track consists of the following items:<ul><li>VideoTrackItem</li><li>MediaTransitionItem</li> <li>EmptyTrackItem</li></ul> </li>
+<li>Audio: audio track. An audio track consists of the following items:<ul><li>AudioTrackItem</li><li>MediaTransitionItem</li><li>EmptyTrackItem</li></ul></li>
+<li>Sticker: sticker track. A sticker track consists of the following items:<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
 </ul>
      * @param Type Track type. Valid values:
 <ul>
-<li>Video: video track. A video track consists of the following items: <ul><li>VideoTrackItem</li><li>MediaTransitionItem</li> <li>EmptyTrackItem</li></ul> </li>
-<li>Audio: Audio track. An audio track consists of the following items: <ul><li>AudioTrackItem</li><li>MediaTransitionItem</li><li>EmptyTrackItem</li></ul></li>
-<li>Sticker: Texture track. The texture track consists of the following items:<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
+<li>Video: video track. A video track consists of the following items:<ul><li>VideoTrackItem</li><li>MediaTransitionItem</li> <li>EmptyTrackItem</li></ul> </li>
+<li>Audio: audio track. An audio track consists of the following items:<ul><li>AudioTrackItem</li><li>MediaTransitionItem</li><li>EmptyTrackItem</li></ul></li>
+<li>Sticker: sticker track. A sticker track consists of the following items:<ul><li> StickerTrackItem</li><li>EmptyTrackItem</li></ul></li>	
 </ul>
      */
     public void setType(String Type) {
@@ -79,16 +79,16 @@ public class MediaTrack extends AbstractModel {
     }
 
     /**
-     * Get List of media segments on track. 
-     * @return TrackItems List of media segments on track.
+     * Get List of media segments on the track. 
+     * @return TrackItems List of media segments on the track.
      */
     public MediaTrackItem [] getTrackItems() {
         return this.TrackItems;
     }
 
     /**
-     * Set List of media segments on track.
-     * @param TrackItems List of media segments on track.
+     * Set List of media segments on the track.
+     * @param TrackItems List of media segments on the track.
      */
     public void setTrackItems(MediaTrackItem [] TrackItems) {
         this.TrackItems = TrackItems;

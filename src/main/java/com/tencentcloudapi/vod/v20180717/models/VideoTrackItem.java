@@ -25,9 +25,9 @@ public class VideoTrackItem extends AbstractModel {
 
     /**
     * Media material source of the video clip, which can be:
-<li>Media file ID of on-demand video;</li>
+<li>VOD media file ID.</li>
 <li>Download URL of other media files.</li>
-Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+Note: When you use the download URL of other media files as the material source and access control (such as hotlink protection) is enabled, you need to include access control parameters (such as the hotlink protection signature) in the URL.
     */
     @SerializedName("SourceMedia")
     @Expose
@@ -41,7 +41,7 @@ Note: When using the download URL of another media file as the material source, 
     private Float SourceMediaStartTime;
 
     /**
-    * Video segment duration in seconds. The default value is the length of the video material itself, which means the entire material is captured. If the source file is an image, Duration must be greater than 0.
+    * Duration of the video clip, in seconds. By default, the length of the video material itself is used, indicating that the entire material is captured. If the source file is an image, Duration must be greater than 0.
     */
     @SerializedName("Duration")
     @Expose
@@ -49,8 +49,8 @@ Note: When using the download URL of another media file as the material source, 
 
     /**
     * Target duration of the video clip, in seconds.
-<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
-<li>When TargetDuration is set to a value more than 0, the video clip will be fast-forwarded or slowed down so that the duration of the output segment equals TargetDuration.</li>
+<li>When TargetDuration is not specified or is set to 0, the target duration is the same as Duration.</li>
+<li>When TargetDuration is set to a value greater than 0, the video clip will be sped up or slowed down so that the duration of the output clip equals TargetDuration.</li>
     */
     @SerializedName("TargetDuration")
     @Expose
@@ -58,7 +58,7 @@ Note: When using the download URL of another media file as the material source, 
 
     /**
     * Video origin position. Valid values:
-<li>Center: The coordinate origin is the central position, such as the center of the canvas.</li>
+<li>Center: The coordinate origin is the center position, such as the center of the canvas.</li>
 Default value: Center.
     */
     @SerializedName("CoordinateOrigin")
@@ -66,9 +66,9 @@ Default value: Center.
     private String CoordinateOrigin;
 
     /**
-    * Horizontal position of the origin point of a video clip relative to the origin of the canvas. Supports two formats: % and px.
-<li>When the string ends with %, it means the video clip XPos is at a position of the specified percentage of the canvas width. For example, 10% means XPos is at 10% of the canvas width.</li>
-<li>If a string ends with px, it means the unit of the video clip XPos is pixel. For example, 100px means XPos is 100 pixels.</li>
+    * Horizontal distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that XPos of the video clip is at the specified percentage of the canvas width. For example, 10% means XPos is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of XPos of the video clip is pixel. For example, 100px means XPos is 100 pixels.</li>
 Default value: 0px.
     */
     @SerializedName("XPos")
@@ -76,9 +76,9 @@ Default value: 0px.
     private String XPos;
 
     /**
-    * Vertical position of the origin point of a video clip relative to the origin of the canvas. Supports % and px.
-<li>If a string ends with %, it indicates that the `YPos` of a video clip is at a specified percentage of the canvas height. For example, `10%` means that `YPos` is at 10% of the canvas height.</li>
-<li>If a string ends with px, it means the unit of the video clip YPos is pixel. For example, 100px means YPos is 100 pixels.</li>
+    * Vertical distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that YPos of the video clip is at the specified percentage of the canvas height. For example, 10% means YPos is 10% of the canvas height.</li>
+<li>When the string ends with px, it indicates that the unit of YPos of the video clip is pixel. For example, 100px means YPos is 100 pixels.</li>
 Default value: 0px.
     */
     @SerializedName("YPos")
@@ -86,38 +86,38 @@ Default value: 0px.
     private String YPos;
 
     /**
-    * Width of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Width` of a video clip is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If a string ends with px, it means the video clip Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+    * Width of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Width of the video clip is a percentage of the canvas width. For example, 10% means Width is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of Width of the video clip is pixel. For example, 100px means Width is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
     */
     @SerializedName("Width")
     @Expose
     private String Width;
 
     /**
-    * Height of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Height` of a video clip is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
-</li><li>If a string ends with px, it means the video clip Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+    * Height of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Height of the video clip is a percentage of the canvas height. For example, 10% means Height is 10% of the canvas height;
+</li><li>When the string ends with px, it indicates that the unit of Height of the video clip is pixel. For example, 100px means Height is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
     */
     @SerializedName("Height")
     @Expose
     private String Height;
 
     /**
-    * Perform operations on audio, such as muting.
+    * Performs operations on the audio, such as muting.
     */
     @SerializedName("AudioOperations")
     @Expose
     private AudioTransform [] AudioOperations;
 
     /**
-    * Operation performed on the image, such as image rotation.
+    * Performs operations on the image, such as image rotation.
     */
     @SerializedName("ImageOperations")
     @Expose
@@ -125,13 +125,13 @@ Default value: 0px.
 
     /**
      * Get Media material source of the video clip, which can be:
-<li>Media file ID of on-demand video;</li>
+<li>VOD media file ID.</li>
 <li>Download URL of other media files.</li>
-Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature). 
+Note: When you use the download URL of other media files as the material source and access control (such as hotlink protection) is enabled, you need to include access control parameters (such as the hotlink protection signature) in the URL. 
      * @return SourceMedia Media material source of the video clip, which can be:
-<li>Media file ID of on-demand video;</li>
+<li>VOD media file ID.</li>
 <li>Download URL of other media files.</li>
-Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+Note: When you use the download URL of other media files as the material source and access control (such as hotlink protection) is enabled, you need to include access control parameters (such as the hotlink protection signature) in the URL.
      */
     public String getSourceMedia() {
         return this.SourceMedia;
@@ -139,13 +139,13 @@ Note: When using the download URL of another media file as the material source, 
 
     /**
      * Set Media material source of the video clip, which can be:
-<li>Media file ID of on-demand video;</li>
+<li>VOD media file ID.</li>
 <li>Download URL of other media files.</li>
-Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+Note: When you use the download URL of other media files as the material source and access control (such as hotlink protection) is enabled, you need to include access control parameters (such as the hotlink protection signature) in the URL.
      * @param SourceMedia Media material source of the video clip, which can be:
-<li>Media file ID of on-demand video;</li>
+<li>VOD media file ID.</li>
 <li>Download URL of other media files.</li>
-Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+Note: When you use the download URL of other media files as the material source and access control (such as hotlink protection) is enabled, you need to include access control parameters (such as the hotlink protection signature) in the URL.
      */
     public void setSourceMedia(String SourceMedia) {
         this.SourceMedia = SourceMedia;
@@ -168,16 +168,16 @@ Note: When using the download URL of another media file as the material source, 
     }
 
     /**
-     * Get Video segment duration in seconds. The default value is the length of the video material itself, which means the entire material is captured. If the source file is an image, Duration must be greater than 0. 
-     * @return Duration Video segment duration in seconds. The default value is the length of the video material itself, which means the entire material is captured. If the source file is an image, Duration must be greater than 0.
+     * Get Duration of the video clip, in seconds. By default, the length of the video material itself is used, indicating that the entire material is captured. If the source file is an image, Duration must be greater than 0. 
+     * @return Duration Duration of the video clip, in seconds. By default, the length of the video material itself is used, indicating that the entire material is captured. If the source file is an image, Duration must be greater than 0.
      */
     public Float getDuration() {
         return this.Duration;
     }
 
     /**
-     * Set Video segment duration in seconds. The default value is the length of the video material itself, which means the entire material is captured. If the source file is an image, Duration must be greater than 0.
-     * @param Duration Video segment duration in seconds. The default value is the length of the video material itself, which means the entire material is captured. If the source file is an image, Duration must be greater than 0.
+     * Set Duration of the video clip, in seconds. By default, the length of the video material itself is used, indicating that the entire material is captured. If the source file is an image, Duration must be greater than 0.
+     * @param Duration Duration of the video clip, in seconds. By default, the length of the video material itself is used, indicating that the entire material is captured. If the source file is an image, Duration must be greater than 0.
      */
     public void setDuration(Float Duration) {
         this.Duration = Duration;
@@ -185,11 +185,11 @@ Note: When using the download URL of another media file as the material source, 
 
     /**
      * Get Target duration of the video clip, in seconds.
-<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
-<li>When TargetDuration is set to a value more than 0, the video clip will be fast-forwarded or slowed down so that the duration of the output segment equals TargetDuration.</li> 
+<li>When TargetDuration is not specified or is set to 0, the target duration is the same as Duration.</li>
+<li>When TargetDuration is set to a value greater than 0, the video clip will be sped up or slowed down so that the duration of the output clip equals TargetDuration.</li> 
      * @return TargetDuration Target duration of the video clip, in seconds.
-<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
-<li>When TargetDuration is set to a value more than 0, the video clip will be fast-forwarded or slowed down so that the duration of the output segment equals TargetDuration.</li>
+<li>When TargetDuration is not specified or is set to 0, the target duration is the same as Duration.</li>
+<li>When TargetDuration is set to a value greater than 0, the video clip will be sped up or slowed down so that the duration of the output clip equals TargetDuration.</li>
      */
     public Float getTargetDuration() {
         return this.TargetDuration;
@@ -197,11 +197,11 @@ Note: When using the download URL of another media file as the material source, 
 
     /**
      * Set Target duration of the video clip, in seconds.
-<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
-<li>When TargetDuration is set to a value more than 0, the video clip will be fast-forwarded or slowed down so that the duration of the output segment equals TargetDuration.</li>
+<li>When TargetDuration is not specified or is set to 0, the target duration is the same as Duration.</li>
+<li>When TargetDuration is set to a value greater than 0, the video clip will be sped up or slowed down so that the duration of the output clip equals TargetDuration.</li>
      * @param TargetDuration Target duration of the video clip, in seconds.
-<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
-<li>When TargetDuration is set to a value more than 0, the video clip will be fast-forwarded or slowed down so that the duration of the output segment equals TargetDuration.</li>
+<li>When TargetDuration is not specified or is set to 0, the target duration is the same as Duration.</li>
+<li>When TargetDuration is set to a value greater than 0, the video clip will be sped up or slowed down so that the duration of the output clip equals TargetDuration.</li>
      */
     public void setTargetDuration(Float TargetDuration) {
         this.TargetDuration = TargetDuration;
@@ -209,10 +209,10 @@ Note: When using the download URL of another media file as the material source, 
 
     /**
      * Get Video origin position. Valid values:
-<li>Center: The coordinate origin is the central position, such as the center of the canvas.</li>
+<li>Center: The coordinate origin is the center position, such as the center of the canvas.</li>
 Default value: Center. 
      * @return CoordinateOrigin Video origin position. Valid values:
-<li>Center: The coordinate origin is the central position, such as the center of the canvas.</li>
+<li>Center: The coordinate origin is the center position, such as the center of the canvas.</li>
 Default value: Center.
      */
     public String getCoordinateOrigin() {
@@ -221,10 +221,10 @@ Default value: Center.
 
     /**
      * Set Video origin position. Valid values:
-<li>Center: The coordinate origin is the central position, such as the center of the canvas.</li>
+<li>Center: The coordinate origin is the center position, such as the center of the canvas.</li>
 Default value: Center.
      * @param CoordinateOrigin Video origin position. Valid values:
-<li>Center: The coordinate origin is the central position, such as the center of the canvas.</li>
+<li>Center: The coordinate origin is the center position, such as the center of the canvas.</li>
 Default value: Center.
      */
     public void setCoordinateOrigin(String CoordinateOrigin) {
@@ -232,13 +232,13 @@ Default value: Center.
     }
 
     /**
-     * Get Horizontal position of the origin point of a video clip relative to the origin of the canvas. Supports two formats: % and px.
-<li>When the string ends with %, it means the video clip XPos is at a position of the specified percentage of the canvas width. For example, 10% means XPos is at 10% of the canvas width.</li>
-<li>If a string ends with px, it means the unit of the video clip XPos is pixel. For example, 100px means XPos is 100 pixels.</li>
+     * Get Horizontal distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that XPos of the video clip is at the specified percentage of the canvas width. For example, 10% means XPos is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of XPos of the video clip is pixel. For example, 100px means XPos is 100 pixels.</li>
 Default value: 0px. 
-     * @return XPos Horizontal position of the origin point of a video clip relative to the origin of the canvas. Supports two formats: % and px.
-<li>When the string ends with %, it means the video clip XPos is at a position of the specified percentage of the canvas width. For example, 10% means XPos is at 10% of the canvas width.</li>
-<li>If a string ends with px, it means the unit of the video clip XPos is pixel. For example, 100px means XPos is 100 pixels.</li>
+     * @return XPos Horizontal distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that XPos of the video clip is at the specified percentage of the canvas width. For example, 10% means XPos is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of XPos of the video clip is pixel. For example, 100px means XPos is 100 pixels.</li>
 Default value: 0px.
      */
     public String getXPos() {
@@ -246,13 +246,13 @@ Default value: 0px.
     }
 
     /**
-     * Set Horizontal position of the origin point of a video clip relative to the origin of the canvas. Supports two formats: % and px.
-<li>When the string ends with %, it means the video clip XPos is at a position of the specified percentage of the canvas width. For example, 10% means XPos is at 10% of the canvas width.</li>
-<li>If a string ends with px, it means the unit of the video clip XPos is pixel. For example, 100px means XPos is 100 pixels.</li>
+     * Set Horizontal distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that XPos of the video clip is at the specified percentage of the canvas width. For example, 10% means XPos is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of XPos of the video clip is pixel. For example, 100px means XPos is 100 pixels.</li>
 Default value: 0px.
-     * @param XPos Horizontal position of the origin point of a video clip relative to the origin of the canvas. Supports two formats: % and px.
-<li>When the string ends with %, it means the video clip XPos is at a position of the specified percentage of the canvas width. For example, 10% means XPos is at 10% of the canvas width.</li>
-<li>If a string ends with px, it means the unit of the video clip XPos is pixel. For example, 100px means XPos is 100 pixels.</li>
+     * @param XPos Horizontal distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that XPos of the video clip is at the specified percentage of the canvas width. For example, 10% means XPos is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of XPos of the video clip is pixel. For example, 100px means XPos is 100 pixels.</li>
 Default value: 0px.
      */
     public void setXPos(String XPos) {
@@ -260,13 +260,13 @@ Default value: 0px.
     }
 
     /**
-     * Get Vertical position of the origin point of a video clip relative to the origin of the canvas. Supports % and px.
-<li>If a string ends with %, it indicates that the `YPos` of a video clip is at a specified percentage of the canvas height. For example, `10%` means that `YPos` is at 10% of the canvas height.</li>
-<li>If a string ends with px, it means the unit of the video clip YPos is pixel. For example, 100px means YPos is 100 pixels.</li>
+     * Get Vertical distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that YPos of the video clip is at the specified percentage of the canvas height. For example, 10% means YPos is 10% of the canvas height.</li>
+<li>When the string ends with px, it indicates that the unit of YPos of the video clip is pixel. For example, 100px means YPos is 100 pixels.</li>
 Default value: 0px. 
-     * @return YPos Vertical position of the origin point of a video clip relative to the origin of the canvas. Supports % and px.
-<li>If a string ends with %, it indicates that the `YPos` of a video clip is at a specified percentage of the canvas height. For example, `10%` means that `YPos` is at 10% of the canvas height.</li>
-<li>If a string ends with px, it means the unit of the video clip YPos is pixel. For example, 100px means YPos is 100 pixels.</li>
+     * @return YPos Vertical distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that YPos of the video clip is at the specified percentage of the canvas height. For example, 10% means YPos is 10% of the canvas height.</li>
+<li>When the string ends with px, it indicates that the unit of YPos of the video clip is pixel. For example, 100px means YPos is 100 pixels.</li>
 Default value: 0px.
      */
     public String getYPos() {
@@ -274,13 +274,13 @@ Default value: 0px.
     }
 
     /**
-     * Set Vertical position of the origin point of a video clip relative to the origin of the canvas. Supports % and px.
-<li>If a string ends with %, it indicates that the `YPos` of a video clip is at a specified percentage of the canvas height. For example, `10%` means that `YPos` is at 10% of the canvas height.</li>
-<li>If a string ends with px, it means the unit of the video clip YPos is pixel. For example, 100px means YPos is 100 pixels.</li>
+     * Set Vertical distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that YPos of the video clip is at the specified percentage of the canvas height. For example, 10% means YPos is 10% of the canvas height.</li>
+<li>When the string ends with px, it indicates that the unit of YPos of the video clip is pixel. For example, 100px means YPos is 100 pixels.</li>
 Default value: 0px.
-     * @param YPos Vertical position of the origin point of a video clip relative to the origin of the canvas. Supports % and px.
-<li>If a string ends with %, it indicates that the `YPos` of a video clip is at a specified percentage of the canvas height. For example, `10%` means that `YPos` is at 10% of the canvas height.</li>
-<li>If a string ends with px, it means the unit of the video clip YPos is pixel. For example, 100px means YPos is 100 pixels.</li>
+     * @param YPos Vertical distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that YPos of the video clip is at the specified percentage of the canvas height. For example, 10% means YPos is 10% of the canvas height.</li>
+<li>When the string ends with px, it indicates that the unit of YPos of the video clip is pixel. For example, 100px means YPos is 100 pixels.</li>
 Default value: 0px.
      */
     public void setYPos(String YPos) {
@@ -288,104 +288,104 @@ Default value: 0px.
     }
 
     /**
-     * Get Width of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Width` of a video clip is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If a string ends with px, it means the video clip Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li> 
-     * @return Width Width of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Width` of a video clip is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If a string ends with px, it means the video clip Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+     * Get Width of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Width of the video clip is a percentage of the canvas width. For example, 10% means Width is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of Width of the video clip is pixel. For example, 100px means Width is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li> 
+     * @return Width Width of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Width of the video clip is a percentage of the canvas width. For example, 10% means Width is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of Width of the video clip is pixel. For example, 100px means Width is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
      */
     public String getWidth() {
         return this.Width;
     }
 
     /**
-     * Set Width of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Width` of a video clip is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If a string ends with px, it means the video clip Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
-     * @param Width Width of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Width` of a video clip is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If a string ends with px, it means the video clip Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+     * Set Width of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Width of the video clip is a percentage of the canvas width. For example, 10% means Width is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of Width of the video clip is pixel. For example, 100px means Width is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
+     * @param Width Width of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Width of the video clip is a percentage of the canvas width. For example, 10% means Width is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of Width of the video clip is pixel. For example, 100px means Width is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
      */
     public void setWidth(String Width) {
         this.Width = Width;
     }
 
     /**
-     * Get Height of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Height` of a video clip is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
-</li><li>If a string ends with px, it means the video clip Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li> 
-     * @return Height Height of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Height` of a video clip is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
-</li><li>If a string ends with px, it means the video clip Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+     * Get Height of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Height of the video clip is a percentage of the canvas height. For example, 10% means Height is 10% of the canvas height;
+</li><li>When the string ends with px, it indicates that the unit of Height of the video clip is pixel. For example, 100px means Height is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li> 
+     * @return Height Height of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Height of the video clip is a percentage of the canvas height. For example, 10% means Height is 10% of the canvas height;
+</li><li>When the string ends with px, it indicates that the unit of Height of the video clip is pixel. For example, 100px means Height is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
      */
     public String getHeight() {
         return this.Height;
     }
 
     /**
-     * Set Height of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Height` of a video clip is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
-</li><li>If a string ends with px, it means the video clip Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
-     * @param Height Height of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Height` of a video clip is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
-</li><li>If a string ends with px, it means the video clip Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+     * Set Height of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Height of the video clip is a percentage of the canvas height. For example, 10% means Height is 10% of the canvas height;
+</li><li>When the string ends with px, it indicates that the unit of Height of the video clip is pixel. For example, 100px means Height is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
+     * @param Height Height of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Height of the video clip is a percentage of the canvas height. For example, 10% means Height is 10% of the canvas height;
+</li><li>When the string ends with px, it indicates that the unit of Height of the video clip is pixel. For example, 100px means Height is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
      */
     public void setHeight(String Height) {
         this.Height = Height;
     }
 
     /**
-     * Get Perform operations on audio, such as muting. 
-     * @return AudioOperations Perform operations on audio, such as muting.
+     * Get Performs operations on the audio, such as muting. 
+     * @return AudioOperations Performs operations on the audio, such as muting.
      */
     public AudioTransform [] getAudioOperations() {
         return this.AudioOperations;
     }
 
     /**
-     * Set Perform operations on audio, such as muting.
-     * @param AudioOperations Perform operations on audio, such as muting.
+     * Set Performs operations on the audio, such as muting.
+     * @param AudioOperations Performs operations on the audio, such as muting.
      */
     public void setAudioOperations(AudioTransform [] AudioOperations) {
         this.AudioOperations = AudioOperations;
     }
 
     /**
-     * Get Operation performed on the image, such as image rotation. 
-     * @return ImageOperations Operation performed on the image, such as image rotation.
+     * Get Performs operations on the image, such as image rotation. 
+     * @return ImageOperations Performs operations on the image, such as image rotation.
      */
     public ImageTransform [] getImageOperations() {
         return this.ImageOperations;
     }
 
     /**
-     * Set Operation performed on the image, such as image rotation.
-     * @param ImageOperations Operation performed on the image, such as image rotation.
+     * Set Performs operations on the image, such as image rotation.
+     * @param ImageOperations Performs operations on the image, such as image rotation.
      */
     public void setImageOperations(ImageTransform [] ImageOperations) {
         this.ImageOperations = ImageOperations;

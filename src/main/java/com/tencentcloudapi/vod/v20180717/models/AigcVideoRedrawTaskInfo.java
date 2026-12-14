@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class AigcVideoRedrawTaskInfo extends AbstractModel {
 
     /**
-    * <p>For description of the style. Limited to 50 characters.</p>
+    * <p>Used to describe the stylization style. Maximum length: 50 characters.</p>
     */
     @SerializedName("Style")
     @Expose
     private String Style;
 
     /**
-     * Get <p>For description of the style. Limited to 50 characters.</p> 
-     * @return Style <p>For description of the style. Limited to 50 characters.</p>
+     * Get <p>Used to describe the stylization style. Maximum length: 50 characters.</p> 
+     * @return Style <p>Used to describe the stylization style. Maximum length: 50 characters.</p>
      */
     public String getStyle() {
         return this.Style;
     }
 
     /**
-     * Set <p>For description of the style. Limited to 50 characters.</p>
-     * @param Style <p>For description of the style. Limited to 50 characters.</p>
+     * Set <p>Used to describe the stylization style. Maximum length: 50 characters.</p>
+     * @param Style <p>Used to describe the stylization style. Maximum length: 50 characters.</p>
      */
     public void setStyle(String Style) {
         this.Style = Style;

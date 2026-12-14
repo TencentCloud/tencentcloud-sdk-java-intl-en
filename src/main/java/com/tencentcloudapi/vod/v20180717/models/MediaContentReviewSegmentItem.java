@@ -24,35 +24,35 @@ import java.util.HashMap;
 public class MediaContentReviewSegmentItem extends AbstractModel {
 
     /**
-    * Start time offset of a suspected segment, in seconds.
+    * Offset time of the start of the suspected segment, in seconds.
     */
     @SerializedName("StartTimeOffset")
     @Expose
     private Float StartTimeOffset;
 
     /**
-    * End time offset of a suspected segment, in seconds.
+    * Offset time of the end of the suspected segment, in seconds.
     */
     @SerializedName("EndTimeOffset")
     @Expose
     private Float EndTimeOffset;
 
     /**
-    * Score of offensive information involved in suspected clips.
+    * Score of the suspected segment involving objectionable information.
     */
     @SerializedName("Confidence")
     @Expose
     private Float Confidence;
 
     /**
-    * Tag of the result that the suspected segment involves offensive content.
+    * Result label of the suspected segment involving objectionable information.
     */
     @SerializedName("Label")
     @Expose
     private String Label;
 
     /**
-    * Result suggestions for identifying offensive content in suspected segments. Value range:
+    * Suggestion for the suspected segment identified as involving objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -62,97 +62,97 @@ public class MediaContentReviewSegmentItem extends AbstractModel {
     private String Suggestion;
 
     /**
-    * Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
+    * URL of the suspected image (the image will not be stored permanently. It will be deleted at
+ The image will be deleted after PicUrlExpireTime).
     */
     @SerializedName("Url")
     @Expose
     private String Url;
 
     /**
-    * Deprecated. Please use PicUrlExpireTime.
+    * This field is deprecated. Use PicUrlExpireTime instead.
     */
     @SerializedName("PicUrlExpireTimeStamp")
     @Expose
     private Long PicUrlExpireTimeStamp;
 
     /**
-    * Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+    * Expiration time of the suspected image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
     */
     @SerializedName("PicUrlExpireTime")
     @Expose
     private String PicUrlExpireTime;
 
     /**
-     * Get Start time offset of a suspected segment, in seconds. 
-     * @return StartTimeOffset Start time offset of a suspected segment, in seconds.
+     * Get Offset time of the start of the suspected segment, in seconds. 
+     * @return StartTimeOffset Offset time of the start of the suspected segment, in seconds.
      */
     public Float getStartTimeOffset() {
         return this.StartTimeOffset;
     }
 
     /**
-     * Set Start time offset of a suspected segment, in seconds.
-     * @param StartTimeOffset Start time offset of a suspected segment, in seconds.
+     * Set Offset time of the start of the suspected segment, in seconds.
+     * @param StartTimeOffset Offset time of the start of the suspected segment, in seconds.
      */
     public void setStartTimeOffset(Float StartTimeOffset) {
         this.StartTimeOffset = StartTimeOffset;
     }
 
     /**
-     * Get End time offset of a suspected segment, in seconds. 
-     * @return EndTimeOffset End time offset of a suspected segment, in seconds.
+     * Get Offset time of the end of the suspected segment, in seconds. 
+     * @return EndTimeOffset Offset time of the end of the suspected segment, in seconds.
      */
     public Float getEndTimeOffset() {
         return this.EndTimeOffset;
     }
 
     /**
-     * Set End time offset of a suspected segment, in seconds.
-     * @param EndTimeOffset End time offset of a suspected segment, in seconds.
+     * Set Offset time of the end of the suspected segment, in seconds.
+     * @param EndTimeOffset Offset time of the end of the suspected segment, in seconds.
      */
     public void setEndTimeOffset(Float EndTimeOffset) {
         this.EndTimeOffset = EndTimeOffset;
     }
 
     /**
-     * Get Score of offensive information involved in suspected clips. 
-     * @return Confidence Score of offensive information involved in suspected clips.
+     * Get Score of the suspected segment involving objectionable information. 
+     * @return Confidence Score of the suspected segment involving objectionable information.
      */
     public Float getConfidence() {
         return this.Confidence;
     }
 
     /**
-     * Set Score of offensive information involved in suspected clips.
-     * @param Confidence Score of offensive information involved in suspected clips.
+     * Set Score of the suspected segment involving objectionable information.
+     * @param Confidence Score of the suspected segment involving objectionable information.
      */
     public void setConfidence(Float Confidence) {
         this.Confidence = Confidence;
     }
 
     /**
-     * Get Tag of the result that the suspected segment involves offensive content. 
-     * @return Label Tag of the result that the suspected segment involves offensive content.
+     * Get Result label of the suspected segment involving objectionable information. 
+     * @return Label Result label of the suspected segment involving objectionable information.
      */
     public String getLabel() {
         return this.Label;
     }
 
     /**
-     * Set Tag of the result that the suspected segment involves offensive content.
-     * @param Label Tag of the result that the suspected segment involves offensive content.
+     * Set Result label of the suspected segment involving objectionable information.
+     * @param Label Result label of the suspected segment involving objectionable information.
      */
     public void setLabel(String Label) {
         this.Label = Label;
     }
 
     /**
-     * Get Result suggestions for identifying offensive content in suspected segments. Value range:
+     * Get Suggestion for the suspected segment identified as involving objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li> 
-     * @return Suggestion Result suggestions for identifying offensive content in suspected segments. Value range:
+     * @return Suggestion Suggestion for the suspected segment identified as involving objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -162,11 +162,11 @@ Images will be deleted after the PicUrlExpireTime time point).
     }
 
     /**
-     * Set Result suggestions for identifying offensive content in suspected segments. Value range:
+     * Set Suggestion for the suspected segment identified as involving objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-     * @param Suggestion Result suggestions for identifying offensive content in suspected segments. Value range:
+     * @param Suggestion Suggestion for the suspected segment identified as involving objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -176,28 +176,28 @@ Images will be deleted after the PicUrlExpireTime time point).
     }
 
     /**
-     * Get Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point). 
-     * @return Url Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
+     * Get URL of the suspected image (the image will not be stored permanently. It will be deleted at
+ The image will be deleted after PicUrlExpireTime). 
+     * @return Url URL of the suspected image (the image will not be stored permanently. It will be deleted at
+ The image will be deleted after PicUrlExpireTime).
      */
     public String getUrl() {
         return this.Url;
     }
 
     /**
-     * Set Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
-     * @param Url Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
+     * Set URL of the suspected image (the image will not be stored permanently. It will be deleted at
+ The image will be deleted after PicUrlExpireTime).
+     * @param Url URL of the suspected image (the image will not be stored permanently. It will be deleted at
+ The image will be deleted after PicUrlExpireTime).
      */
     public void setUrl(String Url) {
         this.Url = Url;
     }
 
     /**
-     * Get Deprecated. Please use PicUrlExpireTime. 
-     * @return PicUrlExpireTimeStamp Deprecated. Please use PicUrlExpireTime.
+     * Get This field is deprecated. Use PicUrlExpireTime instead. 
+     * @return PicUrlExpireTimeStamp This field is deprecated. Use PicUrlExpireTime instead.
      * @deprecated
      */
     @Deprecated
@@ -206,8 +206,8 @@ Images will be deleted after the PicUrlExpireTime time point).
     }
 
     /**
-     * Set Deprecated. Please use PicUrlExpireTime.
-     * @param PicUrlExpireTimeStamp Deprecated. Please use PicUrlExpireTime.
+     * Set This field is deprecated. Use PicUrlExpireTime instead.
+     * @param PicUrlExpireTimeStamp This field is deprecated. Use PicUrlExpireTime instead.
      * @deprecated
      */
     @Deprecated
@@ -216,16 +216,16 @@ Images will be deleted after the PicUrlExpireTime time point).
     }
 
     /**
-     * Get Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
-     * @return PicUrlExpireTime Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Get Expiration time of the suspected image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
+     * @return PicUrlExpireTime Expiration time of the suspected image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public String getPicUrlExpireTime() {
         return this.PicUrlExpireTime;
     }
 
     /**
-     * Set Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param PicUrlExpireTime Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Set Expiration time of the suspected image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param PicUrlExpireTime Expiration time of the suspected image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public void setPicUrlExpireTime(String PicUrlExpireTime) {
         this.PicUrlExpireTime = PicUrlExpireTime;

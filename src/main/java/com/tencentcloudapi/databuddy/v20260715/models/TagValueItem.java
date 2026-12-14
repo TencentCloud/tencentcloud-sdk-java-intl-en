@@ -45,21 +45,21 @@ public class TagValueItem extends AbstractModel {
     private String TagValue;
 
     /**
-    * Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+    * Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
     */
     @SerializedName("Weight")
     @Expose
     private Long Weight;
 
     /**
-    * UIN of the Tencent Cloud sub-account that created the tag value.
+    * UIN of the Tencent Cloud sub-account that created the tag.
     */
     @SerializedName("CreateUserUin")
     @Expose
     private String CreateUserUin;
 
     /**
-    * UIN of the Tencent Cloud sub-account that last modified the tag value.
+    * UIN of the Tencent Cloud sub-account that last modified the tag.
     */
     @SerializedName("UpdateUserUin")
     @Expose
@@ -128,48 +128,48 @@ public class TagValueItem extends AbstractModel {
     }
 
     /**
-     * Get Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1. 
-     * @return Weight Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+     * Get Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1. 
+     * @return Weight Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
      */
     public Long getWeight() {
         return this.Weight;
     }
 
     /**
-     * Set Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
-     * @param Weight Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+     * Set Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+     * @param Weight Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
      */
     public void setWeight(Long Weight) {
         this.Weight = Weight;
     }
 
     /**
-     * Get UIN of the Tencent Cloud sub-account that created the tag value. 
-     * @return CreateUserUin UIN of the Tencent Cloud sub-account that created the tag value.
+     * Get UIN of the Tencent Cloud sub-account that created the tag. 
+     * @return CreateUserUin UIN of the Tencent Cloud sub-account that created the tag.
      */
     public String getCreateUserUin() {
         return this.CreateUserUin;
     }
 
     /**
-     * Set UIN of the Tencent Cloud sub-account that created the tag value.
-     * @param CreateUserUin UIN of the Tencent Cloud sub-account that created the tag value.
+     * Set UIN of the Tencent Cloud sub-account that created the tag.
+     * @param CreateUserUin UIN of the Tencent Cloud sub-account that created the tag.
      */
     public void setCreateUserUin(String CreateUserUin) {
         this.CreateUserUin = CreateUserUin;
     }
 
     /**
-     * Get UIN of the Tencent Cloud sub-account that last modified the tag value. 
-     * @return UpdateUserUin UIN of the Tencent Cloud sub-account that last modified the tag value.
+     * Get UIN of the Tencent Cloud sub-account that last modified the tag. 
+     * @return UpdateUserUin UIN of the Tencent Cloud sub-account that last modified the tag.
      */
     public String getUpdateUserUin() {
         return this.UpdateUserUin;
     }
 
     /**
-     * Set UIN of the Tencent Cloud sub-account that last modified the tag value.
-     * @param UpdateUserUin UIN of the Tencent Cloud sub-account that last modified the tag value.
+     * Set UIN of the Tencent Cloud sub-account that last modified the tag.
+     * @param UpdateUserUin UIN of the Tencent Cloud sub-account that last modified the tag.
      */
     public void setUpdateUserUin(String UpdateUserUin) {
         this.UpdateUserUin = UpdateUserUin;

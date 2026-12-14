@@ -26,48 +26,48 @@ public class TransitionOperation extends AbstractModel {
     /**
     * Transition type. Valid values:
 <ul>
-<li>Image transition operation, used for transition processing between two video clip images:</li>
+<li>Image transition operation, used for transition processing between images of two video clips:
 <ul>
-<li>ImageFadeInFadeOut: image fade-in and fade-out. </li>
-<li>BowTieHorizontal: horizontal bow. </li>
-<li>BowTieVertical: vertical bow. </li>
-<li>ButterflyWaveScrawler: shake. </li>
+<li>ImageFadeInFadeOut: images fade in and fade out. </li>
+<li>BowTieHorizontal: horizontal bow tie. </li>
+<li>BowTieVertical: vertical bow tie. </li>
+<li>ButterflyWaveScrawler: wave. </li>
 <li>Cannabisleaf: maple leaf. </li>
-<li>Circle: retract and release in an arc. </li>
-<li>CircleCrop: Ring gather. </li>
+<li>Circle: arc shrink and expand. </li>
+<li>CircleCrop: circle gather. </li>
 <li>Circleopen: ellipse gather. </li>
-<li>Crosswarp: horizontal warping. </li>
+<li>Crosswarp: horizontal warp. </li>
 <li>Cube: cube. </li>
 <li>DoomScreenTransition: curtain. </li>
-<li>Doorway: Porch. </li>
+<li>Doorway: doorway. </li>
 <li>Dreamy: wave. </li>
-<li>DreamyZoom: horizontal gathering. </li>
-<li>FilmBurn: Burning clouds. </li>
-<li>GlitchMemories: Jitter. </li>
-<li>Heart: heart shape. </li>
-<li>InvertedPageCurl: Page turning. </li>
-<li>Luma: Corrode. </li>
-<li>Mosaic: nine-grid. </li>
-<li>Pinwheel: windmill. </li>
-<li>PolarFunction: elliptic diffusion. </li>
-<li>PolkaDotsCurtain: Arc diffusion. </li>
-<li>Radial: radar scanning</li>
-<li>RotateScaleFade: up-down retraction. </li>
-<li>Squeeze: vertical gathering. </li>
-<li>Swap: enlarge and switch.</li>
-<li>Swirl: spiral. </li>
-<li>UndulatingBurnOutSwirl: Water flow spread. </li>
-<li>Windowblinds: window blind. </li>
-<li>WipeDown: collapse downward. </li>
-<li>WipeLeft: Collapse to the left. </li>
-<li>WipeRight: collapse rightward. </li>
-<li>WipeUp: collapse upward. </li>
-<li>ZoomInCircles: water ripple. </li>
+<li>DreamyZoom: horizontal gather. </li>
+<li>FilmBurn: fire burn. </li>
+<li>GlitchMemories: shake. </li>
+<li>Heart: heart. </li>
+<li>InvertedPageCurl: page curl. </li>
+<li>Luma: erosion. </li>
+<li>Mosaic: mosaic. </li>
+<li>Pinwheel: pinwheel. </li>
+<li>PolarFunction: elliptical diffusion. </li>
+<li>PolkaDotsCurtain: arc diffusion. </li>
+<li>Radial: radar scan </li>
+<li>RotateScaleFade: rotate scale fade. </li>
+<li>Squeeze: squeeze. </li>
+<li>Swap: swap. </li>
+<li>Swirl: swirl. </li>
+<li>UndulatingBurnOutSwirl: undulating burn out swirl. </li>
+<li>Windowblinds: window blinds. </li>
+<li>WipeDown: wipe down. </li>
+<li>WipeLeft: wipe left. </li>
+<li>WipeRight: wipe right. </li>
+<li>WipeUp: wipe up. </li>
+<li>ZoomInCircles: zoom in circles. </li>
 </ul>
 </li>
-<li>Audio transition operation, used for transition processing between two audio clips:
+<li>Audio transition operations, used for transition processing between two audio clips:
 <ul>
-<li>AudioFadeInFadeOut: sound fade-in and fade-out.</li>
+<li>AudioFadeInFadeOut: audio fade in and fade out. </li>
 </ul>
 </li>
 </ul>
@@ -79,95 +79,95 @@ public class TransitionOperation extends AbstractModel {
     /**
      * Get Transition type. Valid values:
 <ul>
-<li>Image transition operation, used for transition processing between two video clip images:</li>
+<li>Image transition operation, used for transition processing between images of two video clips:
 <ul>
-<li>ImageFadeInFadeOut: image fade-in and fade-out. </li>
-<li>BowTieHorizontal: horizontal bow. </li>
-<li>BowTieVertical: vertical bow. </li>
-<li>ButterflyWaveScrawler: shake. </li>
+<li>ImageFadeInFadeOut: images fade in and fade out. </li>
+<li>BowTieHorizontal: horizontal bow tie. </li>
+<li>BowTieVertical: vertical bow tie. </li>
+<li>ButterflyWaveScrawler: wave. </li>
 <li>Cannabisleaf: maple leaf. </li>
-<li>Circle: retract and release in an arc. </li>
-<li>CircleCrop: Ring gather. </li>
+<li>Circle: arc shrink and expand. </li>
+<li>CircleCrop: circle gather. </li>
 <li>Circleopen: ellipse gather. </li>
-<li>Crosswarp: horizontal warping. </li>
+<li>Crosswarp: horizontal warp. </li>
 <li>Cube: cube. </li>
 <li>DoomScreenTransition: curtain. </li>
-<li>Doorway: Porch. </li>
+<li>Doorway: doorway. </li>
 <li>Dreamy: wave. </li>
-<li>DreamyZoom: horizontal gathering. </li>
-<li>FilmBurn: Burning clouds. </li>
-<li>GlitchMemories: Jitter. </li>
-<li>Heart: heart shape. </li>
-<li>InvertedPageCurl: Page turning. </li>
-<li>Luma: Corrode. </li>
-<li>Mosaic: nine-grid. </li>
-<li>Pinwheel: windmill. </li>
-<li>PolarFunction: elliptic diffusion. </li>
-<li>PolkaDotsCurtain: Arc diffusion. </li>
-<li>Radial: radar scanning</li>
-<li>RotateScaleFade: up-down retraction. </li>
-<li>Squeeze: vertical gathering. </li>
-<li>Swap: enlarge and switch.</li>
-<li>Swirl: spiral. </li>
-<li>UndulatingBurnOutSwirl: Water flow spread. </li>
-<li>Windowblinds: window blind. </li>
-<li>WipeDown: collapse downward. </li>
-<li>WipeLeft: Collapse to the left. </li>
-<li>WipeRight: collapse rightward. </li>
-<li>WipeUp: collapse upward. </li>
-<li>ZoomInCircles: water ripple. </li>
+<li>DreamyZoom: horizontal gather. </li>
+<li>FilmBurn: fire burn. </li>
+<li>GlitchMemories: shake. </li>
+<li>Heart: heart. </li>
+<li>InvertedPageCurl: page curl. </li>
+<li>Luma: erosion. </li>
+<li>Mosaic: mosaic. </li>
+<li>Pinwheel: pinwheel. </li>
+<li>PolarFunction: elliptical diffusion. </li>
+<li>PolkaDotsCurtain: arc diffusion. </li>
+<li>Radial: radar scan </li>
+<li>RotateScaleFade: rotate scale fade. </li>
+<li>Squeeze: squeeze. </li>
+<li>Swap: swap. </li>
+<li>Swirl: swirl. </li>
+<li>UndulatingBurnOutSwirl: undulating burn out swirl. </li>
+<li>Windowblinds: window blinds. </li>
+<li>WipeDown: wipe down. </li>
+<li>WipeLeft: wipe left. </li>
+<li>WipeRight: wipe right. </li>
+<li>WipeUp: wipe up. </li>
+<li>ZoomInCircles: zoom in circles. </li>
 </ul>
 </li>
-<li>Audio transition operation, used for transition processing between two audio clips:
+<li>Audio transition operations, used for transition processing between two audio clips:
 <ul>
-<li>AudioFadeInFadeOut: sound fade-in and fade-out.</li>
+<li>AudioFadeInFadeOut: audio fade in and fade out. </li>
 </ul>
 </li>
 </ul> 
      * @return Type Transition type. Valid values:
 <ul>
-<li>Image transition operation, used for transition processing between two video clip images:</li>
+<li>Image transition operation, used for transition processing between images of two video clips:
 <ul>
-<li>ImageFadeInFadeOut: image fade-in and fade-out. </li>
-<li>BowTieHorizontal: horizontal bow. </li>
-<li>BowTieVertical: vertical bow. </li>
-<li>ButterflyWaveScrawler: shake. </li>
+<li>ImageFadeInFadeOut: images fade in and fade out. </li>
+<li>BowTieHorizontal: horizontal bow tie. </li>
+<li>BowTieVertical: vertical bow tie. </li>
+<li>ButterflyWaveScrawler: wave. </li>
 <li>Cannabisleaf: maple leaf. </li>
-<li>Circle: retract and release in an arc. </li>
-<li>CircleCrop: Ring gather. </li>
+<li>Circle: arc shrink and expand. </li>
+<li>CircleCrop: circle gather. </li>
 <li>Circleopen: ellipse gather. </li>
-<li>Crosswarp: horizontal warping. </li>
+<li>Crosswarp: horizontal warp. </li>
 <li>Cube: cube. </li>
 <li>DoomScreenTransition: curtain. </li>
-<li>Doorway: Porch. </li>
+<li>Doorway: doorway. </li>
 <li>Dreamy: wave. </li>
-<li>DreamyZoom: horizontal gathering. </li>
-<li>FilmBurn: Burning clouds. </li>
-<li>GlitchMemories: Jitter. </li>
-<li>Heart: heart shape. </li>
-<li>InvertedPageCurl: Page turning. </li>
-<li>Luma: Corrode. </li>
-<li>Mosaic: nine-grid. </li>
-<li>Pinwheel: windmill. </li>
-<li>PolarFunction: elliptic diffusion. </li>
-<li>PolkaDotsCurtain: Arc diffusion. </li>
-<li>Radial: radar scanning</li>
-<li>RotateScaleFade: up-down retraction. </li>
-<li>Squeeze: vertical gathering. </li>
-<li>Swap: enlarge and switch.</li>
-<li>Swirl: spiral. </li>
-<li>UndulatingBurnOutSwirl: Water flow spread. </li>
-<li>Windowblinds: window blind. </li>
-<li>WipeDown: collapse downward. </li>
-<li>WipeLeft: Collapse to the left. </li>
-<li>WipeRight: collapse rightward. </li>
-<li>WipeUp: collapse upward. </li>
-<li>ZoomInCircles: water ripple. </li>
+<li>DreamyZoom: horizontal gather. </li>
+<li>FilmBurn: fire burn. </li>
+<li>GlitchMemories: shake. </li>
+<li>Heart: heart. </li>
+<li>InvertedPageCurl: page curl. </li>
+<li>Luma: erosion. </li>
+<li>Mosaic: mosaic. </li>
+<li>Pinwheel: pinwheel. </li>
+<li>PolarFunction: elliptical diffusion. </li>
+<li>PolkaDotsCurtain: arc diffusion. </li>
+<li>Radial: radar scan </li>
+<li>RotateScaleFade: rotate scale fade. </li>
+<li>Squeeze: squeeze. </li>
+<li>Swap: swap. </li>
+<li>Swirl: swirl. </li>
+<li>UndulatingBurnOutSwirl: undulating burn out swirl. </li>
+<li>Windowblinds: window blinds. </li>
+<li>WipeDown: wipe down. </li>
+<li>WipeLeft: wipe left. </li>
+<li>WipeRight: wipe right. </li>
+<li>WipeUp: wipe up. </li>
+<li>ZoomInCircles: zoom in circles. </li>
 </ul>
 </li>
-<li>Audio transition operation, used for transition processing between two audio clips:
+<li>Audio transition operations, used for transition processing between two audio clips:
 <ul>
-<li>AudioFadeInFadeOut: sound fade-in and fade-out.</li>
+<li>AudioFadeInFadeOut: audio fade in and fade out. </li>
 </ul>
 </li>
 </ul>
@@ -179,95 +179,95 @@ public class TransitionOperation extends AbstractModel {
     /**
      * Set Transition type. Valid values:
 <ul>
-<li>Image transition operation, used for transition processing between two video clip images:</li>
+<li>Image transition operation, used for transition processing between images of two video clips:
 <ul>
-<li>ImageFadeInFadeOut: image fade-in and fade-out. </li>
-<li>BowTieHorizontal: horizontal bow. </li>
-<li>BowTieVertical: vertical bow. </li>
-<li>ButterflyWaveScrawler: shake. </li>
+<li>ImageFadeInFadeOut: images fade in and fade out. </li>
+<li>BowTieHorizontal: horizontal bow tie. </li>
+<li>BowTieVertical: vertical bow tie. </li>
+<li>ButterflyWaveScrawler: wave. </li>
 <li>Cannabisleaf: maple leaf. </li>
-<li>Circle: retract and release in an arc. </li>
-<li>CircleCrop: Ring gather. </li>
+<li>Circle: arc shrink and expand. </li>
+<li>CircleCrop: circle gather. </li>
 <li>Circleopen: ellipse gather. </li>
-<li>Crosswarp: horizontal warping. </li>
+<li>Crosswarp: horizontal warp. </li>
 <li>Cube: cube. </li>
 <li>DoomScreenTransition: curtain. </li>
-<li>Doorway: Porch. </li>
+<li>Doorway: doorway. </li>
 <li>Dreamy: wave. </li>
-<li>DreamyZoom: horizontal gathering. </li>
-<li>FilmBurn: Burning clouds. </li>
-<li>GlitchMemories: Jitter. </li>
-<li>Heart: heart shape. </li>
-<li>InvertedPageCurl: Page turning. </li>
-<li>Luma: Corrode. </li>
-<li>Mosaic: nine-grid. </li>
-<li>Pinwheel: windmill. </li>
-<li>PolarFunction: elliptic diffusion. </li>
-<li>PolkaDotsCurtain: Arc diffusion. </li>
-<li>Radial: radar scanning</li>
-<li>RotateScaleFade: up-down retraction. </li>
-<li>Squeeze: vertical gathering. </li>
-<li>Swap: enlarge and switch.</li>
-<li>Swirl: spiral. </li>
-<li>UndulatingBurnOutSwirl: Water flow spread. </li>
-<li>Windowblinds: window blind. </li>
-<li>WipeDown: collapse downward. </li>
-<li>WipeLeft: Collapse to the left. </li>
-<li>WipeRight: collapse rightward. </li>
-<li>WipeUp: collapse upward. </li>
-<li>ZoomInCircles: water ripple. </li>
+<li>DreamyZoom: horizontal gather. </li>
+<li>FilmBurn: fire burn. </li>
+<li>GlitchMemories: shake. </li>
+<li>Heart: heart. </li>
+<li>InvertedPageCurl: page curl. </li>
+<li>Luma: erosion. </li>
+<li>Mosaic: mosaic. </li>
+<li>Pinwheel: pinwheel. </li>
+<li>PolarFunction: elliptical diffusion. </li>
+<li>PolkaDotsCurtain: arc diffusion. </li>
+<li>Radial: radar scan </li>
+<li>RotateScaleFade: rotate scale fade. </li>
+<li>Squeeze: squeeze. </li>
+<li>Swap: swap. </li>
+<li>Swirl: swirl. </li>
+<li>UndulatingBurnOutSwirl: undulating burn out swirl. </li>
+<li>Windowblinds: window blinds. </li>
+<li>WipeDown: wipe down. </li>
+<li>WipeLeft: wipe left. </li>
+<li>WipeRight: wipe right. </li>
+<li>WipeUp: wipe up. </li>
+<li>ZoomInCircles: zoom in circles. </li>
 </ul>
 </li>
-<li>Audio transition operation, used for transition processing between two audio clips:
+<li>Audio transition operations, used for transition processing between two audio clips:
 <ul>
-<li>AudioFadeInFadeOut: sound fade-in and fade-out.</li>
+<li>AudioFadeInFadeOut: audio fade in and fade out. </li>
 </ul>
 </li>
 </ul>
      * @param Type Transition type. Valid values:
 <ul>
-<li>Image transition operation, used for transition processing between two video clip images:</li>
+<li>Image transition operation, used for transition processing between images of two video clips:
 <ul>
-<li>ImageFadeInFadeOut: image fade-in and fade-out. </li>
-<li>BowTieHorizontal: horizontal bow. </li>
-<li>BowTieVertical: vertical bow. </li>
-<li>ButterflyWaveScrawler: shake. </li>
+<li>ImageFadeInFadeOut: images fade in and fade out. </li>
+<li>BowTieHorizontal: horizontal bow tie. </li>
+<li>BowTieVertical: vertical bow tie. </li>
+<li>ButterflyWaveScrawler: wave. </li>
 <li>Cannabisleaf: maple leaf. </li>
-<li>Circle: retract and release in an arc. </li>
-<li>CircleCrop: Ring gather. </li>
+<li>Circle: arc shrink and expand. </li>
+<li>CircleCrop: circle gather. </li>
 <li>Circleopen: ellipse gather. </li>
-<li>Crosswarp: horizontal warping. </li>
+<li>Crosswarp: horizontal warp. </li>
 <li>Cube: cube. </li>
 <li>DoomScreenTransition: curtain. </li>
-<li>Doorway: Porch. </li>
+<li>Doorway: doorway. </li>
 <li>Dreamy: wave. </li>
-<li>DreamyZoom: horizontal gathering. </li>
-<li>FilmBurn: Burning clouds. </li>
-<li>GlitchMemories: Jitter. </li>
-<li>Heart: heart shape. </li>
-<li>InvertedPageCurl: Page turning. </li>
-<li>Luma: Corrode. </li>
-<li>Mosaic: nine-grid. </li>
-<li>Pinwheel: windmill. </li>
-<li>PolarFunction: elliptic diffusion. </li>
-<li>PolkaDotsCurtain: Arc diffusion. </li>
-<li>Radial: radar scanning</li>
-<li>RotateScaleFade: up-down retraction. </li>
-<li>Squeeze: vertical gathering. </li>
-<li>Swap: enlarge and switch.</li>
-<li>Swirl: spiral. </li>
-<li>UndulatingBurnOutSwirl: Water flow spread. </li>
-<li>Windowblinds: window blind. </li>
-<li>WipeDown: collapse downward. </li>
-<li>WipeLeft: Collapse to the left. </li>
-<li>WipeRight: collapse rightward. </li>
-<li>WipeUp: collapse upward. </li>
-<li>ZoomInCircles: water ripple. </li>
+<li>DreamyZoom: horizontal gather. </li>
+<li>FilmBurn: fire burn. </li>
+<li>GlitchMemories: shake. </li>
+<li>Heart: heart. </li>
+<li>InvertedPageCurl: page curl. </li>
+<li>Luma: erosion. </li>
+<li>Mosaic: mosaic. </li>
+<li>Pinwheel: pinwheel. </li>
+<li>PolarFunction: elliptical diffusion. </li>
+<li>PolkaDotsCurtain: arc diffusion. </li>
+<li>Radial: radar scan </li>
+<li>RotateScaleFade: rotate scale fade. </li>
+<li>Squeeze: squeeze. </li>
+<li>Swap: swap. </li>
+<li>Swirl: swirl. </li>
+<li>UndulatingBurnOutSwirl: undulating burn out swirl. </li>
+<li>Windowblinds: window blinds. </li>
+<li>WipeDown: wipe down. </li>
+<li>WipeLeft: wipe left. </li>
+<li>WipeRight: wipe right. </li>
+<li>WipeUp: wipe up. </li>
+<li>ZoomInCircles: zoom in circles. </li>
 </ul>
 </li>
-<li>Audio transition operation, used for transition processing between two audio clips:
+<li>Audio transition operations, used for transition processing between two audio clips:
 <ul>
-<li>AudioFadeInFadeOut: sound fade-in and fade-out.</li>
+<li>AudioFadeInFadeOut: audio fade in and fade out. </li>
 </ul>
 </li>
 </ul>

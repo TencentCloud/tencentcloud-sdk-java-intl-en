@@ -25,22 +25,22 @@ public class ReduceMediaBitrateMediaProcessTaskResult extends AbstractModel {
 
     /**
     * Task type. Valid values:
-<li>Transcode: transcode</li>
-<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
+<li>Transcode: Transcoding</li>
+<li>AdaptiveDynamicStreaming: Adaptive bitrate streaming</li>
     */
     @SerializedName("Type")
     @Expose
     private String Type;
 
     /**
-    * Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`.
+    * Query result of the video transcoding task in the bitrate reduction task. This parameter is valid only when the task type is Transcode.
     */
     @SerializedName("TranscodeTask")
     @Expose
     private ReduceMediaBitrateTranscodeResult TranscodeTask;
 
     /**
-    * Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`.
+    * Query result of the adaptive bitrate streaming task in the bitrate reduction task. This parameter is valid only when the task type is AdaptiveDynamicStreaming.
     */
     @SerializedName("AdaptiveDynamicStreamingTask")
     @Expose
@@ -48,11 +48,11 @@ public class ReduceMediaBitrateMediaProcessTaskResult extends AbstractModel {
 
     /**
      * Get Task type. Valid values:
-<li>Transcode: transcode</li>
-<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li> 
+<li>Transcode: Transcoding</li>
+<li>AdaptiveDynamicStreaming: Adaptive bitrate streaming</li> 
      * @return Type Task type. Valid values:
-<li>Transcode: transcode</li>
-<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
+<li>Transcode: Transcoding</li>
+<li>AdaptiveDynamicStreaming: Adaptive bitrate streaming</li>
      */
     public String getType() {
         return this.Type;
@@ -60,43 +60,43 @@ public class ReduceMediaBitrateMediaProcessTaskResult extends AbstractModel {
 
     /**
      * Set Task type. Valid values:
-<li>Transcode: transcode</li>
-<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
+<li>Transcode: Transcoding</li>
+<li>AdaptiveDynamicStreaming: Adaptive bitrate streaming</li>
      * @param Type Task type. Valid values:
-<li>Transcode: transcode</li>
-<li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
+<li>Transcode: Transcoding</li>
+<li>AdaptiveDynamicStreaming: Adaptive bitrate streaming</li>
      */
     public void setType(String Type) {
         this.Type = Type;
     }
 
     /**
-     * Get Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`. 
-     * @return TranscodeTask Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`.
+     * Get Query result of the video transcoding task in the bitrate reduction task. This parameter is valid only when the task type is Transcode. 
+     * @return TranscodeTask Query result of the video transcoding task in the bitrate reduction task. This parameter is valid only when the task type is Transcode.
      */
     public ReduceMediaBitrateTranscodeResult getTranscodeTask() {
         return this.TranscodeTask;
     }
 
     /**
-     * Set Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`.
-     * @param TranscodeTask Query result of the video transcoding task in the bitrate reduction task. Valid when the task type is `Transcode`.
+     * Set Query result of the video transcoding task in the bitrate reduction task. This parameter is valid only when the task type is Transcode.
+     * @param TranscodeTask Query result of the video transcoding task in the bitrate reduction task. This parameter is valid only when the task type is Transcode.
      */
     public void setTranscodeTask(ReduceMediaBitrateTranscodeResult TranscodeTask) {
         this.TranscodeTask = TranscodeTask;
     }
 
     /**
-     * Get Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`. 
-     * @return AdaptiveDynamicStreamingTask Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`.
+     * Get Query result of the adaptive bitrate streaming task in the bitrate reduction task. This parameter is valid only when the task type is AdaptiveDynamicStreaming. 
+     * @return AdaptiveDynamicStreamingTask Query result of the adaptive bitrate streaming task in the bitrate reduction task. This parameter is valid only when the task type is AdaptiveDynamicStreaming.
      */
     public ReduceMediaBitrateAdaptiveDynamicStreamingResult getAdaptiveDynamicStreamingTask() {
         return this.AdaptiveDynamicStreamingTask;
     }
 
     /**
-     * Set Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`.
-     * @param AdaptiveDynamicStreamingTask Query result of the video to adaptive streaming task in a bitrate reduction task. Valid when the task type is `AdaptiveDynamicStreaming`.
+     * Set Query result of the adaptive bitrate streaming task in the bitrate reduction task. This parameter is valid only when the task type is AdaptiveDynamicStreaming.
+     * @param AdaptiveDynamicStreamingTask Query result of the adaptive bitrate streaming task in the bitrate reduction task. This parameter is valid only when the task type is AdaptiveDynamicStreaming.
      */
     public void setAdaptiveDynamicStreamingTask(ReduceMediaBitrateAdaptiveDynamicStreamingResult AdaptiveDynamicStreamingTask) {
         this.AdaptiveDynamicStreamingTask = AdaptiveDynamicStreamingTask;

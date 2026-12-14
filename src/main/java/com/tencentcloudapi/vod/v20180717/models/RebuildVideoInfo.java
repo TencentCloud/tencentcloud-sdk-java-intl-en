@@ -38,21 +38,21 @@ public class RebuildVideoInfo extends AbstractModel {
     private VideoFrameInterpolationInfo VideoFrameInterpolationInfo;
 
     /**
-    * Image super-resolution control parameters.
+    * Frame super-resolution control parameters.
     */
     @SerializedName("SuperResolutionInfo")
     @Expose
     private SuperResolutionInfo SuperResolutionInfo;
 
     /**
-    * High dynamic range type control parameter.
+    * HDR type control parameters.
     */
     @SerializedName("HDRInfo")
     @Expose
     private HDRInfo HDRInfo;
 
     /**
-    * Video noise reduction control parameters.
+    * Video denoising control parameters.
     */
     @SerializedName("VideoDenoiseInfo")
     @Expose
@@ -80,21 +80,21 @@ public class RebuildVideoInfo extends AbstractModel {
     private FaceEnhanceInfo FaceInfo;
 
     /**
-    * Low-light control parameters.
+    * Low-light enhancement control parameters.
     */
     @SerializedName("LowLightInfo")
     @Expose
     private LowLightEnhanceInfo LowLightInfo;
 
     /**
-    * Scratch removal control parameter.
+    * Scratch removal control parameters.
     */
     @SerializedName("ScratchRepairInfo")
     @Expose
     private ScratchRepairInfo ScratchRepairInfo;
 
     /**
-    * Artifact removal control parameter.
+    * Artifact removal control parameters.
     */
     @SerializedName("ArtifactRepairInfo")
     @Expose
@@ -133,48 +133,48 @@ public class RebuildVideoInfo extends AbstractModel {
     }
 
     /**
-     * Get Image super-resolution control parameters. 
-     * @return SuperResolutionInfo Image super-resolution control parameters.
+     * Get Frame super-resolution control parameters. 
+     * @return SuperResolutionInfo Frame super-resolution control parameters.
      */
     public SuperResolutionInfo getSuperResolutionInfo() {
         return this.SuperResolutionInfo;
     }
 
     /**
-     * Set Image super-resolution control parameters.
-     * @param SuperResolutionInfo Image super-resolution control parameters.
+     * Set Frame super-resolution control parameters.
+     * @param SuperResolutionInfo Frame super-resolution control parameters.
      */
     public void setSuperResolutionInfo(SuperResolutionInfo SuperResolutionInfo) {
         this.SuperResolutionInfo = SuperResolutionInfo;
     }
 
     /**
-     * Get High dynamic range type control parameter. 
-     * @return HDRInfo High dynamic range type control parameter.
+     * Get HDR type control parameters. 
+     * @return HDRInfo HDR type control parameters.
      */
     public HDRInfo getHDRInfo() {
         return this.HDRInfo;
     }
 
     /**
-     * Set High dynamic range type control parameter.
-     * @param HDRInfo High dynamic range type control parameter.
+     * Set HDR type control parameters.
+     * @param HDRInfo HDR type control parameters.
      */
     public void setHDRInfo(HDRInfo HDRInfo) {
         this.HDRInfo = HDRInfo;
     }
 
     /**
-     * Get Video noise reduction control parameters. 
-     * @return VideoDenoiseInfo Video noise reduction control parameters.
+     * Get Video denoising control parameters. 
+     * @return VideoDenoiseInfo Video denoising control parameters.
      */
     public VideoDenoiseInfo getVideoDenoiseInfo() {
         return this.VideoDenoiseInfo;
     }
 
     /**
-     * Set Video noise reduction control parameters.
-     * @param VideoDenoiseInfo Video noise reduction control parameters.
+     * Set Video denoising control parameters.
+     * @param VideoDenoiseInfo Video denoising control parameters.
      */
     public void setVideoDenoiseInfo(VideoDenoiseInfo VideoDenoiseInfo) {
         this.VideoDenoiseInfo = VideoDenoiseInfo;
@@ -229,48 +229,48 @@ public class RebuildVideoInfo extends AbstractModel {
     }
 
     /**
-     * Get Low-light control parameters. 
-     * @return LowLightInfo Low-light control parameters.
+     * Get Low-light enhancement control parameters. 
+     * @return LowLightInfo Low-light enhancement control parameters.
      */
     public LowLightEnhanceInfo getLowLightInfo() {
         return this.LowLightInfo;
     }
 
     /**
-     * Set Low-light control parameters.
-     * @param LowLightInfo Low-light control parameters.
+     * Set Low-light enhancement control parameters.
+     * @param LowLightInfo Low-light enhancement control parameters.
      */
     public void setLowLightInfo(LowLightEnhanceInfo LowLightInfo) {
         this.LowLightInfo = LowLightInfo;
     }
 
     /**
-     * Get Scratch removal control parameter. 
-     * @return ScratchRepairInfo Scratch removal control parameter.
+     * Get Scratch removal control parameters. 
+     * @return ScratchRepairInfo Scratch removal control parameters.
      */
     public ScratchRepairInfo getScratchRepairInfo() {
         return this.ScratchRepairInfo;
     }
 
     /**
-     * Set Scratch removal control parameter.
-     * @param ScratchRepairInfo Scratch removal control parameter.
+     * Set Scratch removal control parameters.
+     * @param ScratchRepairInfo Scratch removal control parameters.
      */
     public void setScratchRepairInfo(ScratchRepairInfo ScratchRepairInfo) {
         this.ScratchRepairInfo = ScratchRepairInfo;
     }
 
     /**
-     * Get Artifact removal control parameter. 
-     * @return ArtifactRepairInfo Artifact removal control parameter.
+     * Get Artifact removal control parameters. 
+     * @return ArtifactRepairInfo Artifact removal control parameters.
      */
     public ArtifactRepairInfo getArtifactRepairInfo() {
         return this.ArtifactRepairInfo;
     }
 
     /**
-     * Set Artifact removal control parameter.
-     * @param ArtifactRepairInfo Artifact removal control parameter.
+     * Set Artifact removal control parameters.
+     * @param ArtifactRepairInfo Artifact removal control parameters.
      */
     public void setArtifactRepairInfo(ArtifactRepairInfo ArtifactRepairInfo) {
         this.ArtifactRepairInfo = ArtifactRepairInfo;

@@ -24,16 +24,16 @@ import java.util.HashMap;
 public class AiRecognitionTaskAsrFullTextResultOutputSubtitleItem extends AbstractModel {
 
     /**
-    * Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+    * Media asset subtitle ID, used for media asset subtitle management. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
     */
     @SerializedName("Id")
     @Expose
     private String Id;
 
     /**
-    * Media asset subtitle name for player display. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+    * Media asset subtitle name, used for player display. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
     */
     @SerializedName("Name")
     @Expose
@@ -49,7 +49,7 @@ public class AiRecognitionTaskAsrFullTextResultOutputSubtitleItem extends Abstra
     /**
     * Subtitle file format. Valid values:
 <li>vtt: WebVTT subtitle file;</li>
-<li>srt: SRT Subtitle File.</li>
+<li>srt: SRT subtitle file.</li>
     */
     @SerializedName("Format")
     @Expose
@@ -63,40 +63,40 @@ public class AiRecognitionTaskAsrFullTextResultOutputSubtitleItem extends Abstra
     private String Url;
 
     /**
-     * Get Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid. 
-     * @return Id Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+     * Get Media asset subtitle ID, used for media asset subtitle management. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z. 
+     * @return Id Media asset subtitle ID, used for media asset subtitle management. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
      */
     public String getId() {
         return this.Id;
     }
 
     /**
-     * Set Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
-     * @param Id Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+     * Set Media asset subtitle ID, used for media asset subtitle management. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
+     * @param Id Media asset subtitle ID, used for media asset subtitle management. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
      */
     public void setId(String Id) {
         this.Id = Id;
     }
 
     /**
-     * Get Media asset subtitle name for player display. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid. 
-     * @return Name Media asset subtitle name for player display. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+     * Get Media asset subtitle name, used for player display. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z. 
+     * @return Name Media asset subtitle name, used for player display. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
      */
     public String getName() {
         return this.Name;
     }
 
     /**
-     * Set Media asset subtitle name for player display. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
-     * @param Name Media asset subtitle name for player display. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+     * Set Media asset subtitle name, used for player display. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
+     * @param Name Media asset subtitle name, used for player display. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
      */
     public void setName(String Name) {
         this.Name = Name;
@@ -121,10 +121,10 @@ public class AiRecognitionTaskAsrFullTextResultOutputSubtitleItem extends Abstra
     /**
      * Get Subtitle file format. Valid values:
 <li>vtt: WebVTT subtitle file;</li>
-<li>srt: SRT Subtitle File.</li> 
+<li>srt: SRT subtitle file.</li> 
      * @return Format Subtitle file format. Valid values:
 <li>vtt: WebVTT subtitle file;</li>
-<li>srt: SRT Subtitle File.</li>
+<li>srt: SRT subtitle file.</li>
      */
     public String getFormat() {
         return this.Format;
@@ -133,10 +133,10 @@ public class AiRecognitionTaskAsrFullTextResultOutputSubtitleItem extends Abstra
     /**
      * Set Subtitle file format. Valid values:
 <li>vtt: WebVTT subtitle file;</li>
-<li>srt: SRT Subtitle File.</li>
+<li>srt: SRT subtitle file.</li>
      * @param Format Subtitle file format. Valid values:
 <li>vtt: WebVTT subtitle file;</li>
-<li>srt: SRT Subtitle File.</li>
+<li>srt: SRT subtitle file.</li>
      */
     public void setFormat(String Format) {
         this.Format = Format;

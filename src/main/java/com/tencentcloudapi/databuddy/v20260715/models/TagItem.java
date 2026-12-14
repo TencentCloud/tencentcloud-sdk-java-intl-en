@@ -52,7 +52,7 @@ public class TagItem extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
+    * Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
     */
     @SerializedName("Control")
     @Expose
@@ -87,21 +87,21 @@ public class TagItem extends AbstractModel {
     private String ModifyTime;
 
     /**
-    * List of tag values. It can be empty when TagType=4 (desensitized tag).
+    * List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
     */
     @SerializedName("TagValues")
     @Expose
     private TagValueItem [] TagValues;
 
     /**
-    * Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
+    * Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
     */
     @SerializedName("Type")
     @Expose
     private Long Type;
 
     /**
-    * Tag source type. Valid values: 1-System; 2-Custom.
+    * Tag source type. Valid values: 1 - system; 2 - custom.
     */
     @SerializedName("SourceType")
     @Expose
@@ -186,16 +186,16 @@ public class TagItem extends AbstractModel {
     }
 
     /**
-     * Get Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed. 
-     * @return Control Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
+     * Get Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed. 
+     * @return Control Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
      */
     public Long getControl() {
         return this.Control;
     }
 
     /**
-     * Set Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
-     * @param Control Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
+     * Set Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
+     * @param Control Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
      */
     public void setControl(Long Control) {
         this.Control = Control;
@@ -266,48 +266,48 @@ public class TagItem extends AbstractModel {
     }
 
     /**
-     * Get List of tag values. It can be empty when TagType=4 (desensitized tag). 
-     * @return TagValues List of tag values. It can be empty when TagType=4 (desensitized tag).
+     * Get List of tag values. This parameter can be empty when TagType=4 (desensitized tag). 
+     * @return TagValues List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
      */
     public TagValueItem [] getTagValues() {
         return this.TagValues;
     }
 
     /**
-     * Set List of tag values. It can be empty when TagType=4 (desensitized tag).
-     * @param TagValues List of tag values. It can be empty when TagType=4 (desensitized tag).
+     * Set List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
+     * @param TagValues List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
      */
     public void setTagValues(TagValueItem [] TagValues) {
         this.TagValues = TagValues;
     }
 
     /**
-     * Get Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag. 
-     * @return Type Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
+     * Get Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag. 
+     * @return Type Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
      */
     public Long getType() {
         return this.Type;
     }
 
     /**
-     * Set Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
-     * @param Type Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
+     * Set Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
+     * @param Type Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
      */
     public void setType(Long Type) {
         this.Type = Type;
     }
 
     /**
-     * Get Tag source type. Valid values: 1-System; 2-Custom. 
-     * @return SourceType Tag source type. Valid values: 1-System; 2-Custom.
+     * Get Tag source type. Valid values: 1 - system; 2 - custom. 
+     * @return SourceType Tag source type. Valid values: 1 - system; 2 - custom.
      */
     public Long getSourceType() {
         return this.SourceType;
     }
 
     /**
-     * Set Tag source type. Valid values: 1-System; 2-Custom.
-     * @param SourceType Tag source type. Valid values: 1-System; 2-Custom.
+     * Set Tag source type. Valid values: 1 - system; 2 - custom.
+     * @param SourceType Tag source type. Valid values: 1 - system; 2 - custom.
      */
     public void setSourceType(Long SourceType) {
         this.SourceType = SourceType;

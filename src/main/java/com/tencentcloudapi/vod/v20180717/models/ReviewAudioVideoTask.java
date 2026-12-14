@@ -32,7 +32,7 @@ public class ReviewAudioVideoTask extends AbstractModel {
 
     /**
     * Task status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
     */
     @SerializedName("Status")
@@ -40,7 +40,7 @@ public class ReviewAudioVideoTask extends AbstractModel {
     private String Status;
 
     /**
-    * Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+    * Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
     */
     @SerializedName("ErrCodeExt")
     @Expose
@@ -54,7 +54,7 @@ public class ReviewAudioVideoTask extends AbstractModel {
     private String Message;
 
     /**
-    * Input of an audio/video moderation task.
+    * Input of the audio/video moderation task.
     */
     @SerializedName("Input")
     @Expose
@@ -68,14 +68,14 @@ public class ReviewAudioVideoTask extends AbstractModel {
     private ReviewAudioVideoTaskOutput Output;
 
     /**
-    * An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+    * Deduplication identifier. If a request with the same identifier was made within the last 7 days, an error is returned for this request. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
     */
     @SerializedName("SessionId")
     @Expose
     private String SessionId;
 
     /**
-    * Source context, used to pass through user request information. The audio/video moderation completed callback will return the value of this field. Maximum length: 1000 characters.
+    * Source context, used to pass through user request information. The audio/video moderation completion callback returns the value of this field. The maximum length is 1,000 characters.
     */
     @SerializedName("SessionContext")
     @Expose
@@ -99,10 +99,10 @@ public class ReviewAudioVideoTask extends AbstractModel {
 
     /**
      * Get Task status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li> 
      * @return Status Task status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
      */
     public String getStatus() {
@@ -111,10 +111,10 @@ public class ReviewAudioVideoTask extends AbstractModel {
 
     /**
      * Set Task status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
      * @param Status Task status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
      */
     public void setStatus(String Status) {
@@ -122,16 +122,16 @@ public class ReviewAudioVideoTask extends AbstractModel {
     }
 
     /**
-     * Get Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81). 
-     * @return ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * Get Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81). 
+     * @return ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public String getErrCodeExt() {
         return this.ErrCodeExt;
     }
 
     /**
-     * Set Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
-     * @param ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * Set Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+     * @param ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
      */
     public void setErrCodeExt(String ErrCodeExt) {
         this.ErrCodeExt = ErrCodeExt;
@@ -154,16 +154,16 @@ public class ReviewAudioVideoTask extends AbstractModel {
     }
 
     /**
-     * Get Input of an audio/video moderation task. 
-     * @return Input Input of an audio/video moderation task.
+     * Get Input of the audio/video moderation task. 
+     * @return Input Input of the audio/video moderation task.
      */
     public ReviewAudioVideoTaskInput getInput() {
         return this.Input;
     }
 
     /**
-     * Set Input of an audio/video moderation task.
-     * @param Input Input of an audio/video moderation task.
+     * Set Input of the audio/video moderation task.
+     * @param Input Input of the audio/video moderation task.
      */
     public void setInput(ReviewAudioVideoTaskInput Input) {
         this.Input = Input;
@@ -186,32 +186,32 @@ public class ReviewAudioVideoTask extends AbstractModel {
     }
 
     /**
-     * Get An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required. 
-     * @return SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * Get Deduplication identifier. If a request with the same identifier was made within the last 7 days, an error is returned for this request. The maximum length is 50 characters. An empty string or no value indicates no deduplication. 
+     * @return SessionId Deduplication identifier. If a request with the same identifier was made within the last 7 days, an error is returned for this request. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
      */
     public String getSessionId() {
         return this.SessionId;
     }
 
     /**
-     * Set An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
-     * @param SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+     * Set Deduplication identifier. If a request with the same identifier was made within the last 7 days, an error is returned for this request. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
+     * @param SessionId Deduplication identifier. If a request with the same identifier was made within the last 7 days, an error is returned for this request. The maximum length is 50 characters. An empty string or no value indicates no deduplication.
      */
     public void setSessionId(String SessionId) {
         this.SessionId = SessionId;
     }
 
     /**
-     * Get Source context, used to pass through user request information. The audio/video moderation completed callback will return the value of this field. Maximum length: 1000 characters. 
-     * @return SessionContext Source context, used to pass through user request information. The audio/video moderation completed callback will return the value of this field. Maximum length: 1000 characters.
+     * Get Source context, used to pass through user request information. The audio/video moderation completion callback returns the value of this field. The maximum length is 1,000 characters. 
+     * @return SessionContext Source context, used to pass through user request information. The audio/video moderation completion callback returns the value of this field. The maximum length is 1,000 characters.
      */
     public String getSessionContext() {
         return this.SessionContext;
     }
 
     /**
-     * Set Source context, used to pass through user request information. The audio/video moderation completed callback will return the value of this field. Maximum length: 1000 characters.
-     * @param SessionContext Source context, used to pass through user request information. The audio/video moderation completed callback will return the value of this field. Maximum length: 1000 characters.
+     * Set Source context, used to pass through user request information. The audio/video moderation completion callback returns the value of this field. The maximum length is 1,000 characters.
+     * @param SessionContext Source context, used to pass through user request information. The audio/video moderation completion callback returns the value of this field. The maximum length is 1,000 characters.
      */
     public void setSessionContext(String SessionContext) {
         this.SessionContext = SessionContext;

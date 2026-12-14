@@ -24,49 +24,49 @@ import java.util.HashMap;
 public class MediaMetaData extends AbstractModel {
 
     /**
-    * Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), unit: byte.
+    * Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), in bytes.
     */
     @SerializedName("Size")
     @Expose
     private Long Size;
 
     /**
-    * Container type, such as m4a, mp4.
+    * Container type, such as m4a and mp4.
     */
     @SerializedName("Container")
     @Expose
     private String Container;
 
     /**
-    * Sum of the average video stream bitrate and average audio stream bitrate, in bps.
+    * Sum of the average video bitrate and average audio bitrate, in bps.
     */
     @SerializedName("Bitrate")
     @Expose
     private Long Bitrate;
 
     /**
-    * Maximum value of the video stream height in px.
+    * Maximum video height, in px.
     */
     @SerializedName("Height")
     @Expose
     private Long Height;
 
     /**
-    * Maximum value of the video stream width in px.
+    * Maximum video width, in px.
     */
     @SerializedName("Width")
     @Expose
     private Long Width;
 
     /**
-    * Video duration, unit: seconds.
+    * Video duration, in seconds.
     */
     @SerializedName("Duration")
     @Expose
     private Float Duration;
 
     /**
-    * Selection angle during video shooting. Unit: degree.
+    * Angle selected when shooting the video, in degrees.
     */
     @SerializedName("Rotate")
     @Expose
@@ -87,7 +87,7 @@ public class MediaMetaData extends AbstractModel {
     private MediaAudioStreamItem [] AudioStreamSet;
 
     /**
-    * Video duration, unit: seconds.
+    * Video duration, in seconds.
     */
     @SerializedName("VideoDuration")
     @Expose
@@ -102,119 +102,119 @@ public class MediaMetaData extends AbstractModel {
 
     /**
     * Md5 value of the media file.
-<li><font color=red>Note</font>: To get the Md5 of a media file, call the DescribeFileAttributes API and get it after the task is completed.</li>
+<li><font color=red>Note</font>: To get the Md5 value of a media file, call the DescribeFileAttributes API after the task is completed.</li>
     */
     @SerializedName("Md5")
     @Expose
     private String Md5;
 
     /**
-     * Get Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), unit: byte. 
-     * @return Size Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), unit: byte.
+     * Get Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), in bytes. 
+     * @return Size Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), in bytes.
      */
     public Long getSize() {
         return this.Size;
     }
 
     /**
-     * Set Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), unit: byte.
-     * @param Size Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), unit: byte.
+     * Set Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), in bytes.
+     * @param Size Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), in bytes.
      */
     public void setSize(Long Size) {
         this.Size = Size;
     }
 
     /**
-     * Get Container type, such as m4a, mp4. 
-     * @return Container Container type, such as m4a, mp4.
+     * Get Container type, such as m4a and mp4. 
+     * @return Container Container type, such as m4a and mp4.
      */
     public String getContainer() {
         return this.Container;
     }
 
     /**
-     * Set Container type, such as m4a, mp4.
-     * @param Container Container type, such as m4a, mp4.
+     * Set Container type, such as m4a and mp4.
+     * @param Container Container type, such as m4a and mp4.
      */
     public void setContainer(String Container) {
         this.Container = Container;
     }
 
     /**
-     * Get Sum of the average video stream bitrate and average audio stream bitrate, in bps. 
-     * @return Bitrate Sum of the average video stream bitrate and average audio stream bitrate, in bps.
+     * Get Sum of the average video bitrate and average audio bitrate, in bps. 
+     * @return Bitrate Sum of the average video bitrate and average audio bitrate, in bps.
      */
     public Long getBitrate() {
         return this.Bitrate;
     }
 
     /**
-     * Set Sum of the average video stream bitrate and average audio stream bitrate, in bps.
-     * @param Bitrate Sum of the average video stream bitrate and average audio stream bitrate, in bps.
+     * Set Sum of the average video bitrate and average audio bitrate, in bps.
+     * @param Bitrate Sum of the average video bitrate and average audio bitrate, in bps.
      */
     public void setBitrate(Long Bitrate) {
         this.Bitrate = Bitrate;
     }
 
     /**
-     * Get Maximum value of the video stream height in px. 
-     * @return Height Maximum value of the video stream height in px.
+     * Get Maximum video height, in px. 
+     * @return Height Maximum video height, in px.
      */
     public Long getHeight() {
         return this.Height;
     }
 
     /**
-     * Set Maximum value of the video stream height in px.
-     * @param Height Maximum value of the video stream height in px.
+     * Set Maximum video height, in px.
+     * @param Height Maximum video height, in px.
      */
     public void setHeight(Long Height) {
         this.Height = Height;
     }
 
     /**
-     * Get Maximum value of the video stream width in px. 
-     * @return Width Maximum value of the video stream width in px.
+     * Get Maximum video width, in px. 
+     * @return Width Maximum video width, in px.
      */
     public Long getWidth() {
         return this.Width;
     }
 
     /**
-     * Set Maximum value of the video stream width in px.
-     * @param Width Maximum value of the video stream width in px.
+     * Set Maximum video width, in px.
+     * @param Width Maximum video width, in px.
      */
     public void setWidth(Long Width) {
         this.Width = Width;
     }
 
     /**
-     * Get Video duration, unit: seconds. 
-     * @return Duration Video duration, unit: seconds.
+     * Get Video duration, in seconds. 
+     * @return Duration Video duration, in seconds.
      */
     public Float getDuration() {
         return this.Duration;
     }
 
     /**
-     * Set Video duration, unit: seconds.
-     * @param Duration Video duration, unit: seconds.
+     * Set Video duration, in seconds.
+     * @param Duration Video duration, in seconds.
      */
     public void setDuration(Float Duration) {
         this.Duration = Duration;
     }
 
     /**
-     * Get Selection angle during video shooting. Unit: degree. 
-     * @return Rotate Selection angle during video shooting. Unit: degree.
+     * Get Angle selected when shooting the video, in degrees. 
+     * @return Rotate Angle selected when shooting the video, in degrees.
      */
     public Long getRotate() {
         return this.Rotate;
     }
 
     /**
-     * Set Selection angle during video shooting. Unit: degree.
-     * @param Rotate Selection angle during video shooting. Unit: degree.
+     * Set Angle selected when shooting the video, in degrees.
+     * @param Rotate Angle selected when shooting the video, in degrees.
      */
     public void setRotate(Long Rotate) {
         this.Rotate = Rotate;
@@ -253,16 +253,16 @@ public class MediaMetaData extends AbstractModel {
     }
 
     /**
-     * Get Video duration, unit: seconds. 
-     * @return VideoDuration Video duration, unit: seconds.
+     * Get Video duration, in seconds. 
+     * @return VideoDuration Video duration, in seconds.
      */
     public Float getVideoDuration() {
         return this.VideoDuration;
     }
 
     /**
-     * Set Video duration, unit: seconds.
-     * @param VideoDuration Video duration, unit: seconds.
+     * Set Video duration, in seconds.
+     * @param VideoDuration Video duration, in seconds.
      */
     public void setVideoDuration(Float VideoDuration) {
         this.VideoDuration = VideoDuration;
@@ -286,9 +286,9 @@ public class MediaMetaData extends AbstractModel {
 
     /**
      * Get Md5 value of the media file.
-<li><font color=red>Note</font>: To get the Md5 of a media file, call the DescribeFileAttributes API and get it after the task is completed.</li> 
+<li><font color=red>Note</font>: To get the Md5 value of a media file, call the DescribeFileAttributes API after the task is completed.</li> 
      * @return Md5 Md5 value of the media file.
-<li><font color=red>Note</font>: To get the Md5 of a media file, call the DescribeFileAttributes API and get it after the task is completed.</li>
+<li><font color=red>Note</font>: To get the Md5 value of a media file, call the DescribeFileAttributes API after the task is completed.</li>
      */
     public String getMd5() {
         return this.Md5;
@@ -296,9 +296,9 @@ public class MediaMetaData extends AbstractModel {
 
     /**
      * Set Md5 value of the media file.
-<li><font color=red>Note</font>: To get the Md5 of a media file, call the DescribeFileAttributes API and get it after the task is completed.</li>
+<li><font color=red>Note</font>: To get the Md5 value of a media file, call the DescribeFileAttributes API after the task is completed.</li>
      * @param Md5 Md5 value of the media file.
-<li><font color=red>Note</font>: To get the Md5 of a media file, call the DescribeFileAttributes API and get it after the task is completed.</li>
+<li><font color=red>Note</font>: To get the Md5 value of a media file, call the DescribeFileAttributes API after the task is completed.</li>
      */
     public void setMd5(String Md5) {
         this.Md5 = Md5;

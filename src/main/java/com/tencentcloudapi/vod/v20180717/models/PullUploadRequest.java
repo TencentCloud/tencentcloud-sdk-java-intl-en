@@ -129,6 +129,13 @@ public class PullUploadRequest extends AbstractModel {
     private String MediaStoragePath;
 
     /**
+    * <p>Tag.</p>
+    */
+    @SerializedName("Tags")
+    @Expose
+    private String [] Tags;
+
+    /**
      * Get <p>Media URL to be pulled. Pulling Dash format is not currently supported (HLS is supported).<br>For supported extensions, see <a href="https://www.tencentcloud.com/document/product/266/9760?from_cn_redirect=1#.E5.AA.92.E4.BD.93.E7.B1.BB.E5.9E.8B">Media Type</a>. Please ensure the media URL can be accessed.</p> 
      * @return MediaUrl <p>Media URL to be pulled. Pulling Dash format is not currently supported (HLS is supported).<br>For supported extensions, see <a href="https://www.tencentcloud.com/document/product/266/9760?from_cn_redirect=1#.E5.AA.92.E4.BD.93.E7.B1.BB.E5.9E.8B">Media Type</a>. Please ensure the media URL can be accessed.</p>
      */
@@ -368,6 +375,22 @@ public class PullUploadRequest extends AbstractModel {
         this.MediaStoragePath = MediaStoragePath;
     }
 
+    /**
+     * Get <p>Tag.</p> 
+     * @return Tags <p>Tag.</p>
+     */
+    public String [] getTags() {
+        return this.Tags;
+    }
+
+    /**
+     * Set <p>Tag.</p>
+     * @param Tags <p>Tag.</p>
+     */
+    public void setTags(String [] Tags) {
+        this.Tags = Tags;
+    }
+
     public PullUploadRequest() {
     }
 
@@ -421,6 +444,12 @@ public class PullUploadRequest extends AbstractModel {
         if (source.MediaStoragePath != null) {
             this.MediaStoragePath = new String(source.MediaStoragePath);
         }
+        if (source.Tags != null) {
+            this.Tags = new String[source.Tags.length];
+            for (int i = 0; i < source.Tags.length; i++) {
+                this.Tags[i] = new String(source.Tags[i]);
+            }
+        }
     }
 
 
@@ -443,6 +472,7 @@ public class PullUploadRequest extends AbstractModel {
         this.setParamSimple(map, prefix + "ExtInfo", this.ExtInfo);
         this.setParamSimple(map, prefix + "SourceContext", this.SourceContext);
         this.setParamSimple(map, prefix + "MediaStoragePath", this.MediaStoragePath);
+        this.setParamArraySimple(map, prefix + "Tags.", this.Tags);
 
     }
 }

@@ -156,6 +156,18 @@ public class DatabuddyClient extends AbstractClient{
     }
 
     /**
+     *This API is used to create a storage location.
+Use case: This API is used to create a new storage location in a data lake warehouse.
+     * @param req CreateLocationRequest
+     * @return CreateLocationResponse
+     * @throws TencentCloudSDKException
+     */
+    public CreateLocationResponse CreateLocation(CreateLocationRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "CreateLocation", CreateLocationResponse.class);
+    }
+
+    /**
      *This API is used to create a model.
      * @param req CreateModelRequest
      * @return CreateModelResponse
@@ -773,6 +785,17 @@ public class DatabuddyClient extends AbstractClient{
     }
 
     /**
+     *This API is used to query the list of analysis spaces with page-based pagination. Enterprise sharing: visible to all members in the same workspace of the enterprise. The list is sorted by creation time in descending order.
+     * @param req ListAnalysisSpacesRequest
+     * @return ListAnalysisSpacesResponse
+     * @throws TencentCloudSDKException
+     */
+    public ListAnalysisSpacesResponse ListAnalysisSpaces(ListAnalysisSpacesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ListAnalysisSpaces", ListAnalysisSpacesResponse.class);
+    }
+
+    /**
      *This API is used to query the data catalog name list by page.
      * @param req ListCatalogNamesRequest
      * @return ListCatalogNamesResponse
@@ -1376,6 +1399,20 @@ Prerequisite: The data catalog must exist.
     public UpdateFolderResponse UpdateFolder(UpdateFolderRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "UpdateFolder", UpdateFolderResponse.class);
+    }
+
+    /**
+     *Modify the storage location
+Use case: Modify the name, description, or attribute information of a storage location
+Prerequisite: The storage location name must exist
+Error code: MetaLakeNotFound - The storage location does not exist.
+     * @param req UpdateLocationRequest
+     * @return UpdateLocationResponse
+     * @throws TencentCloudSDKException
+     */
+    public UpdateLocationResponse UpdateLocation(UpdateLocationRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "UpdateLocation", UpdateLocationResponse.class);
     }
 
     /**

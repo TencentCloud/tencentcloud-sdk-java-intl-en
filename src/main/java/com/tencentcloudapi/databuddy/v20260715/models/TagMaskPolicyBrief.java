@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class TagMaskPolicyBrief extends AbstractModel {
 
     /**
-    * Masking policy ID (used by the frontend to navigate to the masking policy details page)
+    * Masking policy ID (used by the frontend to redirect to the masking policy details page).
     */
     @SerializedName("PolicyId")
     @Expose
@@ -38,23 +38,23 @@ public class TagMaskPolicyBrief extends AbstractModel {
     private String PolicyName;
 
     /**
-    * Time when the association was established (13-digit timestamp).
+    * Time when the association was established (a 13-digit timestamp).
     */
     @SerializedName("BindTime")
     @Expose
     private String BindTime;
 
     /**
-     * Get Masking policy ID (used by the frontend to navigate to the masking policy details page) 
-     * @return PolicyId Masking policy ID (used by the frontend to navigate to the masking policy details page)
+     * Get Masking policy ID (used by the frontend to redirect to the masking policy details page). 
+     * @return PolicyId Masking policy ID (used by the frontend to redirect to the masking policy details page).
      */
     public String getPolicyId() {
         return this.PolicyId;
     }
 
     /**
-     * Set Masking policy ID (used by the frontend to navigate to the masking policy details page)
-     * @param PolicyId Masking policy ID (used by the frontend to navigate to the masking policy details page)
+     * Set Masking policy ID (used by the frontend to redirect to the masking policy details page).
+     * @param PolicyId Masking policy ID (used by the frontend to redirect to the masking policy details page).
      */
     public void setPolicyId(String PolicyId) {
         this.PolicyId = PolicyId;
@@ -77,16 +77,16 @@ public class TagMaskPolicyBrief extends AbstractModel {
     }
 
     /**
-     * Get Time when the association was established (13-digit timestamp). 
-     * @return BindTime Time when the association was established (13-digit timestamp).
+     * Get Time when the association was established (a 13-digit timestamp). 
+     * @return BindTime Time when the association was established (a 13-digit timestamp).
      */
     public String getBindTime() {
         return this.BindTime;
     }
 
     /**
-     * Set Time when the association was established (13-digit timestamp).
-     * @param BindTime Time when the association was established (13-digit timestamp).
+     * Set Time when the association was established (a 13-digit timestamp).
+     * @param BindTime Time when the association was established (a 13-digit timestamp).
      */
     public void setBindTime(String BindTime) {
         this.BindTime = BindTime;

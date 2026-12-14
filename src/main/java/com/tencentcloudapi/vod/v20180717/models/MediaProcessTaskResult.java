@@ -25,12 +25,12 @@ public class MediaProcessTaskResult extends AbstractModel {
 
     /**
     * Task type. Valid values:
-<li>Transcode: transcode</li>
+<li>Transcode: transcoding</li>
 <li>AnimatedGraphics: animated image</li>
-<li>SnapshotByTimeOffset: time point screenshot.</li>
-<li>SampleSnapshot: sampled screenshot.</li>
-<li>ImageSprites: sprite sheet</li>
-<li>CoverBySnapshot: screencapturing for cover image</li>
+<li>SnapshotByTimeOffset: time point screenshot</li>
+<li>SampleSnapshot: sampled screenshot</li>
+<li>ImageSprites: image sprite</li>
+<li>CoverBySnapshot: cover by screenshot</li>
 <li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
     */
     @SerializedName("Type")
@@ -38,49 +38,49 @@ public class MediaProcessTaskResult extends AbstractModel {
     private String Type;
 
     /**
-    * Query result of a video transcoding task. Valid when the task type is Transcode.
+    * Query result of a video transcoding task. This parameter is valid only when the task type is `Transcode`.
     */
     @SerializedName("TranscodeTask")
     @Expose
     private MediaProcessTaskTranscodeResult TranscodeTask;
 
     /**
-    * Query result of a video-to-GIF task. Valid when the task type is AnimatedGraphics.
+    * Query result of an animated image task. This parameter is valid only when the task type is `AnimatedGraphics`.
     */
     @SerializedName("AnimatedGraphicTask")
     @Expose
     private MediaProcessTaskAnimatedGraphicResult AnimatedGraphicTask;
 
     /**
-    * Query result of a video time point screenshot task. Valid when the task type is `SnapshotByTimeOffset`.
+    * Query result of a time point screenshot task. This parameter is valid only when the task type is `SnapshotByTimeOffset`.
     */
     @SerializedName("SnapshotByTimeOffsetTask")
     @Expose
     private MediaProcessTaskSnapshotByTimeOffsetResult SnapshotByTimeOffsetTask;
 
     /**
-    * Query result of the video sampling screenshot task. Valid when the task type is `SampleSnapshot`.
+    * Query result of a sampled screenshot task. This parameter is valid only when the task type is `SampleSnapshot`.
     */
     @SerializedName("SampleSnapshotTask")
     @Expose
     private MediaProcessTaskSampleSnapshotResult SampleSnapshotTask;
 
     /**
-    * Query result of the image sprite task for a video. Valid when the task type is `ImageSprite`.
+    * Query result of an image sprite task. This parameter is valid only when the task type is `ImageSprite`.
     */
     @SerializedName("ImageSpriteTask")
     @Expose
     private MediaProcessTaskImageSpriteResult ImageSpriteTask;
 
     /**
-    * Query result of the video screencapturing for cover image task. Valid when the task type is `CoverBySnapshot`.
+    * Query result of a cover by snapshot task. This parameter is valid only when the task type is `CoverBySnapshot`.
     */
     @SerializedName("CoverBySnapshotTask")
     @Expose
     private MediaProcessTaskCoverBySnapshotResult CoverBySnapshotTask;
 
     /**
-    * Query result of the video to adaptive streaming task. Valid when the task type is AdaptiveDynamicStreaming.
+    * Query result of an adaptive bitrate streaming task. This parameter is valid only when the task type is `AdaptiveDynamicStreaming`.
     */
     @SerializedName("AdaptiveDynamicStreamingTask")
     @Expose
@@ -88,20 +88,20 @@ public class MediaProcessTaskResult extends AbstractModel {
 
     /**
      * Get Task type. Valid values:
-<li>Transcode: transcode</li>
+<li>Transcode: transcoding</li>
 <li>AnimatedGraphics: animated image</li>
-<li>SnapshotByTimeOffset: time point screenshot.</li>
-<li>SampleSnapshot: sampled screenshot.</li>
-<li>ImageSprites: sprite sheet</li>
-<li>CoverBySnapshot: screencapturing for cover image</li>
+<li>SnapshotByTimeOffset: time point screenshot</li>
+<li>SampleSnapshot: sampled screenshot</li>
+<li>ImageSprites: image sprite</li>
+<li>CoverBySnapshot: cover by screenshot</li>
 <li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li> 
      * @return Type Task type. Valid values:
-<li>Transcode: transcode</li>
+<li>Transcode: transcoding</li>
 <li>AnimatedGraphics: animated image</li>
-<li>SnapshotByTimeOffset: time point screenshot.</li>
-<li>SampleSnapshot: sampled screenshot.</li>
-<li>ImageSprites: sprite sheet</li>
-<li>CoverBySnapshot: screencapturing for cover image</li>
+<li>SnapshotByTimeOffset: time point screenshot</li>
+<li>SampleSnapshot: sampled screenshot</li>
+<li>ImageSprites: image sprite</li>
+<li>CoverBySnapshot: cover by screenshot</li>
 <li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
      */
     public String getType() {
@@ -110,20 +110,20 @@ public class MediaProcessTaskResult extends AbstractModel {
 
     /**
      * Set Task type. Valid values:
-<li>Transcode: transcode</li>
+<li>Transcode: transcoding</li>
 <li>AnimatedGraphics: animated image</li>
-<li>SnapshotByTimeOffset: time point screenshot.</li>
-<li>SampleSnapshot: sampled screenshot.</li>
-<li>ImageSprites: sprite sheet</li>
-<li>CoverBySnapshot: screencapturing for cover image</li>
+<li>SnapshotByTimeOffset: time point screenshot</li>
+<li>SampleSnapshot: sampled screenshot</li>
+<li>ImageSprites: image sprite</li>
+<li>CoverBySnapshot: cover by screenshot</li>
 <li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
      * @param Type Task type. Valid values:
-<li>Transcode: transcode</li>
+<li>Transcode: transcoding</li>
 <li>AnimatedGraphics: animated image</li>
-<li>SnapshotByTimeOffset: time point screenshot.</li>
-<li>SampleSnapshot: sampled screenshot.</li>
-<li>ImageSprites: sprite sheet</li>
-<li>CoverBySnapshot: screencapturing for cover image</li>
+<li>SnapshotByTimeOffset: time point screenshot</li>
+<li>SampleSnapshot: sampled screenshot</li>
+<li>ImageSprites: image sprite</li>
+<li>CoverBySnapshot: cover by screenshot</li>
 <li>AdaptiveDynamicStreaming: adaptive bitrate streaming</li>
      */
     public void setType(String Type) {
@@ -131,112 +131,112 @@ public class MediaProcessTaskResult extends AbstractModel {
     }
 
     /**
-     * Get Query result of a video transcoding task. Valid when the task type is Transcode. 
-     * @return TranscodeTask Query result of a video transcoding task. Valid when the task type is Transcode.
+     * Get Query result of a video transcoding task. This parameter is valid only when the task type is `Transcode`. 
+     * @return TranscodeTask Query result of a video transcoding task. This parameter is valid only when the task type is `Transcode`.
      */
     public MediaProcessTaskTranscodeResult getTranscodeTask() {
         return this.TranscodeTask;
     }
 
     /**
-     * Set Query result of a video transcoding task. Valid when the task type is Transcode.
-     * @param TranscodeTask Query result of a video transcoding task. Valid when the task type is Transcode.
+     * Set Query result of a video transcoding task. This parameter is valid only when the task type is `Transcode`.
+     * @param TranscodeTask Query result of a video transcoding task. This parameter is valid only when the task type is `Transcode`.
      */
     public void setTranscodeTask(MediaProcessTaskTranscodeResult TranscodeTask) {
         this.TranscodeTask = TranscodeTask;
     }
 
     /**
-     * Get Query result of a video-to-GIF task. Valid when the task type is AnimatedGraphics. 
-     * @return AnimatedGraphicTask Query result of a video-to-GIF task. Valid when the task type is AnimatedGraphics.
+     * Get Query result of an animated image task. This parameter is valid only when the task type is `AnimatedGraphics`. 
+     * @return AnimatedGraphicTask Query result of an animated image task. This parameter is valid only when the task type is `AnimatedGraphics`.
      */
     public MediaProcessTaskAnimatedGraphicResult getAnimatedGraphicTask() {
         return this.AnimatedGraphicTask;
     }
 
     /**
-     * Set Query result of a video-to-GIF task. Valid when the task type is AnimatedGraphics.
-     * @param AnimatedGraphicTask Query result of a video-to-GIF task. Valid when the task type is AnimatedGraphics.
+     * Set Query result of an animated image task. This parameter is valid only when the task type is `AnimatedGraphics`.
+     * @param AnimatedGraphicTask Query result of an animated image task. This parameter is valid only when the task type is `AnimatedGraphics`.
      */
     public void setAnimatedGraphicTask(MediaProcessTaskAnimatedGraphicResult AnimatedGraphicTask) {
         this.AnimatedGraphicTask = AnimatedGraphicTask;
     }
 
     /**
-     * Get Query result of a video time point screenshot task. Valid when the task type is `SnapshotByTimeOffset`. 
-     * @return SnapshotByTimeOffsetTask Query result of a video time point screenshot task. Valid when the task type is `SnapshotByTimeOffset`.
+     * Get Query result of a time point screenshot task. This parameter is valid only when the task type is `SnapshotByTimeOffset`. 
+     * @return SnapshotByTimeOffsetTask Query result of a time point screenshot task. This parameter is valid only when the task type is `SnapshotByTimeOffset`.
      */
     public MediaProcessTaskSnapshotByTimeOffsetResult getSnapshotByTimeOffsetTask() {
         return this.SnapshotByTimeOffsetTask;
     }
 
     /**
-     * Set Query result of a video time point screenshot task. Valid when the task type is `SnapshotByTimeOffset`.
-     * @param SnapshotByTimeOffsetTask Query result of a video time point screenshot task. Valid when the task type is `SnapshotByTimeOffset`.
+     * Set Query result of a time point screenshot task. This parameter is valid only when the task type is `SnapshotByTimeOffset`.
+     * @param SnapshotByTimeOffsetTask Query result of a time point screenshot task. This parameter is valid only when the task type is `SnapshotByTimeOffset`.
      */
     public void setSnapshotByTimeOffsetTask(MediaProcessTaskSnapshotByTimeOffsetResult SnapshotByTimeOffsetTask) {
         this.SnapshotByTimeOffsetTask = SnapshotByTimeOffsetTask;
     }
 
     /**
-     * Get Query result of the video sampling screenshot task. Valid when the task type is `SampleSnapshot`. 
-     * @return SampleSnapshotTask Query result of the video sampling screenshot task. Valid when the task type is `SampleSnapshot`.
+     * Get Query result of a sampled screenshot task. This parameter is valid only when the task type is `SampleSnapshot`. 
+     * @return SampleSnapshotTask Query result of a sampled screenshot task. This parameter is valid only when the task type is `SampleSnapshot`.
      */
     public MediaProcessTaskSampleSnapshotResult getSampleSnapshotTask() {
         return this.SampleSnapshotTask;
     }
 
     /**
-     * Set Query result of the video sampling screenshot task. Valid when the task type is `SampleSnapshot`.
-     * @param SampleSnapshotTask Query result of the video sampling screenshot task. Valid when the task type is `SampleSnapshot`.
+     * Set Query result of a sampled screenshot task. This parameter is valid only when the task type is `SampleSnapshot`.
+     * @param SampleSnapshotTask Query result of a sampled screenshot task. This parameter is valid only when the task type is `SampleSnapshot`.
      */
     public void setSampleSnapshotTask(MediaProcessTaskSampleSnapshotResult SampleSnapshotTask) {
         this.SampleSnapshotTask = SampleSnapshotTask;
     }
 
     /**
-     * Get Query result of the image sprite task for a video. Valid when the task type is `ImageSprite`. 
-     * @return ImageSpriteTask Query result of the image sprite task for a video. Valid when the task type is `ImageSprite`.
+     * Get Query result of an image sprite task. This parameter is valid only when the task type is `ImageSprite`. 
+     * @return ImageSpriteTask Query result of an image sprite task. This parameter is valid only when the task type is `ImageSprite`.
      */
     public MediaProcessTaskImageSpriteResult getImageSpriteTask() {
         return this.ImageSpriteTask;
     }
 
     /**
-     * Set Query result of the image sprite task for a video. Valid when the task type is `ImageSprite`.
-     * @param ImageSpriteTask Query result of the image sprite task for a video. Valid when the task type is `ImageSprite`.
+     * Set Query result of an image sprite task. This parameter is valid only when the task type is `ImageSprite`.
+     * @param ImageSpriteTask Query result of an image sprite task. This parameter is valid only when the task type is `ImageSprite`.
      */
     public void setImageSpriteTask(MediaProcessTaskImageSpriteResult ImageSpriteTask) {
         this.ImageSpriteTask = ImageSpriteTask;
     }
 
     /**
-     * Get Query result of the video screencapturing for cover image task. Valid when the task type is `CoverBySnapshot`. 
-     * @return CoverBySnapshotTask Query result of the video screencapturing for cover image task. Valid when the task type is `CoverBySnapshot`.
+     * Get Query result of a cover by snapshot task. This parameter is valid only when the task type is `CoverBySnapshot`. 
+     * @return CoverBySnapshotTask Query result of a cover by snapshot task. This parameter is valid only when the task type is `CoverBySnapshot`.
      */
     public MediaProcessTaskCoverBySnapshotResult getCoverBySnapshotTask() {
         return this.CoverBySnapshotTask;
     }
 
     /**
-     * Set Query result of the video screencapturing for cover image task. Valid when the task type is `CoverBySnapshot`.
-     * @param CoverBySnapshotTask Query result of the video screencapturing for cover image task. Valid when the task type is `CoverBySnapshot`.
+     * Set Query result of a cover by snapshot task. This parameter is valid only when the task type is `CoverBySnapshot`.
+     * @param CoverBySnapshotTask Query result of a cover by snapshot task. This parameter is valid only when the task type is `CoverBySnapshot`.
      */
     public void setCoverBySnapshotTask(MediaProcessTaskCoverBySnapshotResult CoverBySnapshotTask) {
         this.CoverBySnapshotTask = CoverBySnapshotTask;
     }
 
     /**
-     * Get Query result of the video to adaptive streaming task. Valid when the task type is AdaptiveDynamicStreaming. 
-     * @return AdaptiveDynamicStreamingTask Query result of the video to adaptive streaming task. Valid when the task type is AdaptiveDynamicStreaming.
+     * Get Query result of an adaptive bitrate streaming task. This parameter is valid only when the task type is `AdaptiveDynamicStreaming`. 
+     * @return AdaptiveDynamicStreamingTask Query result of an adaptive bitrate streaming task. This parameter is valid only when the task type is `AdaptiveDynamicStreaming`.
      */
     public MediaProcessTaskAdaptiveDynamicStreamingResult getAdaptiveDynamicStreamingTask() {
         return this.AdaptiveDynamicStreamingTask;
     }
 
     /**
-     * Set Query result of the video to adaptive streaming task. Valid when the task type is AdaptiveDynamicStreaming.
-     * @param AdaptiveDynamicStreamingTask Query result of the video to adaptive streaming task. Valid when the task type is AdaptiveDynamicStreaming.
+     * Set Query result of an adaptive bitrate streaming task. This parameter is valid only when the task type is `AdaptiveDynamicStreaming`.
+     * @param AdaptiveDynamicStreamingTask Query result of an adaptive bitrate streaming task. This parameter is valid only when the task type is `AdaptiveDynamicStreaming`.
      */
     public void setAdaptiveDynamicStreamingTask(MediaProcessTaskAdaptiveDynamicStreamingResult AdaptiveDynamicStreamingTask) {
         this.AdaptiveDynamicStreamingTask = AdaptiveDynamicStreamingTask;

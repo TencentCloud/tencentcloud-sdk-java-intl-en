@@ -24,58 +24,58 @@ import java.util.HashMap;
 public class ComposeMediaOutput extends AbstractModel {
 
     /**
-    * Filename, up to 64 characters.
+    * File name, up to 64 characters.
     */
     @SerializedName("FileName")
     @Expose
     private String FileName;
 
     /**
-    * Description. The maximum length is 128 characters.
+    * Description, up to 128 characters.
     */
     @SerializedName("Description")
     @Expose
     private String Description;
 
     /**
-    * Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
+    * Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
     */
     @SerializedName("ClassId")
     @Expose
     private Long ClassId;
 
     /**
-    * Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+    * Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in the ISO 8601 format. For more information, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
     */
     @SerializedName("ExpireTime")
     @Expose
     private String ExpireTime;
 
     /**
-    * Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
+    * Container format. Valid values: mp4 and mp3. mp3 is a pure audio file.
     */
     @SerializedName("Container")
     @Expose
     private String Container;
 
     /**
-    * Output video information.
+    * Information about the output video.
     */
     @SerializedName("VideoStream")
     @Expose
     private OutputVideoStream VideoStream;
 
     /**
-    * Output audio content.
+    * Information about the output audio.
     */
     @SerializedName("AudioStream")
     @Expose
     private OutputAudioStream AudioStream;
 
     /**
-    * Indicates whether to remove video data. Available values:
-<li>`0`: reserved</li>
+    * Indicates whether to remove video data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
     */
@@ -84,8 +84,8 @@ Default value: 0.
     private Long RemoveVideo;
 
     /**
-    * Indicates whether to remove audio data. Available values:
-<li>`0`: reserved</li>
+    * Indicates whether to remove audio data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
     */
@@ -94,128 +94,128 @@ Default value: 0.
     private Long RemoveAudio;
 
     /**
-     * Get Filename, up to 64 characters. 
-     * @return FileName Filename, up to 64 characters.
+     * Get File name, up to 64 characters. 
+     * @return FileName File name, up to 64 characters.
      */
     public String getFileName() {
         return this.FileName;
     }
 
     /**
-     * Set Filename, up to 64 characters.
-     * @param FileName Filename, up to 64 characters.
+     * Set File name, up to 64 characters.
+     * @param FileName File name, up to 64 characters.
      */
     public void setFileName(String FileName) {
         this.FileName = FileName;
     }
 
     /**
-     * Get Description. The maximum length is 128 characters. 
-     * @return Description Description. The maximum length is 128 characters.
+     * Get Description, up to 128 characters. 
+     * @return Description Description, up to 128 characters.
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set Description. The maximum length is 128 characters.
-     * @param Description Description. The maximum length is 128 characters.
+     * Set Description, up to 128 characters.
+     * @param Description Description, up to 128 characters.
      */
     public void setDescription(String Description) {
         this.Description = Description;
     }
 
     /**
-     * Get Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li> 
-     * @return ClassId Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
+     * Get Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li> 
+     * @return ClassId Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
      */
     public Long getClassId() {
         return this.ClassId;
     }
 
     /**
-     * Set Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
-     * @param ClassId Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
+     * Set Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
+     * @param ClassId Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
      */
     public void setClassId(Long ClassId) {
         this.ClassId = ClassId;
     }
 
     /**
-     * Get Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
-     * @return ExpireTime Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Get Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in the ISO 8601 format. For more information, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I). 
+     * @return ExpireTime Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in the ISO 8601 format. For more information, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public String getExpireTime() {
         return this.ExpireTime;
     }
 
     /**
-     * Set Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-     * @param ExpireTime Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * Set Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in the ISO 8601 format. For more information, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+     * @param ExpireTime Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in the ISO 8601 format. For more information, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
      */
     public void setExpireTime(String ExpireTime) {
         this.ExpireTime = ExpireTime;
     }
 
     /**
-     * Get Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files. 
-     * @return Container Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
+     * Get Container format. Valid values: mp4 and mp3. mp3 is a pure audio file. 
+     * @return Container Container format. Valid values: mp4 and mp3. mp3 is a pure audio file.
      */
     public String getContainer() {
         return this.Container;
     }
 
     /**
-     * Set Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
-     * @param Container Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
+     * Set Container format. Valid values: mp4 and mp3. mp3 is a pure audio file.
+     * @param Container Container format. Valid values: mp4 and mp3. mp3 is a pure audio file.
      */
     public void setContainer(String Container) {
         this.Container = Container;
     }
 
     /**
-     * Get Output video information. 
-     * @return VideoStream Output video information.
+     * Get Information about the output video. 
+     * @return VideoStream Information about the output video.
      */
     public OutputVideoStream getVideoStream() {
         return this.VideoStream;
     }
 
     /**
-     * Set Output video information.
-     * @param VideoStream Output video information.
+     * Set Information about the output video.
+     * @param VideoStream Information about the output video.
      */
     public void setVideoStream(OutputVideoStream VideoStream) {
         this.VideoStream = VideoStream;
     }
 
     /**
-     * Get Output audio content. 
-     * @return AudioStream Output audio content.
+     * Get Information about the output audio. 
+     * @return AudioStream Information about the output audio.
      */
     public OutputAudioStream getAudioStream() {
         return this.AudioStream;
     }
 
     /**
-     * Set Output audio content.
-     * @param AudioStream Output audio content.
+     * Set Information about the output audio.
+     * @param AudioStream Information about the output audio.
      */
     public void setAudioStream(OutputAudioStream AudioStream) {
         this.AudioStream = AudioStream;
     }
 
     /**
-     * Get Indicates whether to remove video data. Available values:
-<li>`0`: reserved</li>
+     * Get Indicates whether to remove video data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0. 
-     * @return RemoveVideo Indicates whether to remove video data. Available values:
-<li>`0`: reserved</li>
+     * @return RemoveVideo Indicates whether to remove video data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
      */
@@ -224,12 +224,12 @@ Default value: 0.
     }
 
     /**
-     * Set Indicates whether to remove video data. Available values:
-<li>`0`: reserved</li>
+     * Set Indicates whether to remove video data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
-     * @param RemoveVideo Indicates whether to remove video data. Available values:
-<li>`0`: reserved</li>
+     * @param RemoveVideo Indicates whether to remove video data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
      */
@@ -238,12 +238,12 @@ Default value: 0.
     }
 
     /**
-     * Get Indicates whether to remove audio data. Available values:
-<li>`0`: reserved</li>
+     * Get Indicates whether to remove audio data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0. 
-     * @return RemoveAudio Indicates whether to remove audio data. Available values:
-<li>`0`: reserved</li>
+     * @return RemoveAudio Indicates whether to remove audio data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
      */
@@ -252,12 +252,12 @@ Default value: 0.
     }
 
     /**
-     * Set Indicates whether to remove audio data. Available values:
-<li>`0`: reserved</li>
+     * Set Indicates whether to remove audio data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
-     * @param RemoveAudio Indicates whether to remove audio data. Available values:
-<li>`0`: reserved</li>
+     * @param RemoveAudio Indicates whether to remove audio data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
      */

@@ -24,16 +24,16 @@ import java.util.HashMap;
 public class SnapshotByTimeOffset2017 extends AbstractModel {
 
     /**
-    * Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+    * Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
     */
     @SerializedName("ErrCode")
     @Expose
     private Long ErrCode;
 
     /**
-    * Screenshot time, in ms.
+    * The specific time point of the screenshot, in milliseconds.
     */
     @SerializedName("TimeOffset")
     @Expose
@@ -47,40 +47,40 @@ public class SnapshotByTimeOffset2017 extends AbstractModel {
     private String Url;
 
     /**
-     * Get Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li> 
-     * @return ErrCode Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+     * Get Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li> 
+     * @return ErrCode Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
      */
     public Long getErrCode() {
         return this.ErrCode;
     }
 
     /**
-     * Set Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
-     * @param ErrCode Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+     * Set Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
+     * @param ErrCode Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
      */
     public void setErrCode(Long ErrCode) {
         this.ErrCode = ErrCode;
     }
 
     /**
-     * Get Screenshot time, in ms. 
-     * @return TimeOffset Screenshot time, in ms.
+     * Get The specific time point of the screenshot, in milliseconds. 
+     * @return TimeOffset The specific time point of the screenshot, in milliseconds.
      */
     public Long getTimeOffset() {
         return this.TimeOffset;
     }
 
     /**
-     * Set Screenshot time, in ms.
-     * @param TimeOffset Screenshot time, in ms.
+     * Set The specific time point of the screenshot, in milliseconds.
+     * @param TimeOffset The specific time point of the screenshot, in milliseconds.
      */
     public void setTimeOffset(Long TimeOffset) {
         this.TimeOffset = TimeOffset;

@@ -31,6 +31,13 @@ public class DescribeVoicesRequest extends AbstractModel {
     private String SubAppId;
 
     /**
+    * <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+    */
+    @SerializedName("ModelName")
+    @Expose
+    private String ModelName;
+
+    /**
     * <p>Voice ID.</p>
     */
     @SerializedName("VoiceId")
@@ -115,6 +122,22 @@ voiceName (String): Voice name, fuzzy matching. labels (Array of String): Tags. 
      */
     public void setSubAppId(String SubAppId) {
         this.SubAppId = SubAppId;
+    }
+
+    /**
+     * Get <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul> 
+     * @return ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     */
+    public String getModelName() {
+        return this.ModelName;
+    }
+
+    /**
+     * Set <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     * @param ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li><p>MiniMax </p></li><li><p>ElevenLabs</p></li></ul>
+     */
+    public void setModelName(String ModelName) {
+        this.ModelName = ModelName;
     }
 
     /**
@@ -292,6 +315,9 @@ voiceName (String): Voice name, fuzzy matching. labels (Array of String): Tags. 
         if (source.SubAppId != null) {
             this.SubAppId = new String(source.SubAppId);
         }
+        if (source.ModelName != null) {
+            this.ModelName = new String(source.ModelName);
+        }
         if (source.VoiceId != null) {
             this.VoiceId = new String(source.VoiceId);
         }
@@ -339,6 +365,7 @@ voiceName (String): Voice name, fuzzy matching. labels (Array of String): Tags. 
      */
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "SubAppId", this.SubAppId);
+        this.setParamSimple(map, prefix + "ModelName", this.ModelName);
         this.setParamSimple(map, prefix + "VoiceId", this.VoiceId);
         this.setParamSimple(map, prefix + "VoiceType", this.VoiceType);
         this.setParamSimple(map, prefix + "VoiceName", this.VoiceName);

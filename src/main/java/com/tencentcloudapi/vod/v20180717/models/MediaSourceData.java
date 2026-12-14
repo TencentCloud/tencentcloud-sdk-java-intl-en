@@ -24,12 +24,12 @@ import java.util.HashMap;
 public class MediaSourceData extends AbstractModel {
 
     /**
-    * Media file source category:
-<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
-<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
-<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
-<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
-<li>WebPageRecord: comes from panoramic recording.</li>
+    * Source type of the media file:
+<li>Record: From recording, such as live recording and live time-shift recording.</li>
+<li>Upload: From upload, such as pull-based upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: From video processing, such as video concatenation and video clipping.</li>
+<li>TrtcRecord: From TRTC companion recording.</li>
+<li>WebPageRecord: From panoramic recording.</li>
 <li>Unknown: Unknown source.</li>
     */
     @SerializedName("SourceType")
@@ -37,47 +37,47 @@ public class MediaSourceData extends AbstractModel {
     private String SourceType;
 
     /**
-    * Field passed through when the user creates a file.
+    * Field passed through when the user creates the file.
     */
     @SerializedName("SourceContext")
     @Expose
     private String SourceContext;
 
     /**
-    * Live recording information is valid when the file source is Record.
+    * Live recording information. This parameter is valid only when the file source is Record.
     */
     @SerializedName("LiveRecordInfo")
     @Expose
     private LiveRecordInfo LiveRecordInfo;
 
     /**
-    * TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
+    * TRTC companion recording information. This parameter is valid only when the file source is TrtcRecord.
     */
     @SerializedName("TrtcRecordInfo")
     @Expose
     private TrtcRecordInfo TrtcRecordInfo;
 
     /**
-    * Panoramic recording information. Valid when the file source is WebPageRecord.
+    * Panoramic recording information. This parameter is valid only when the file source is WebPageRecord.
     */
     @SerializedName("WebPageRecordInfo")
     @Expose
     private WebPageRecordInfo WebPageRecordInfo;
 
     /**
-     * Get Media file source category:
-<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
-<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
-<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
-<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
-<li>WebPageRecord: comes from panoramic recording.</li>
+     * Get Source type of the media file:
+<li>Record: From recording, such as live recording and live time-shift recording.</li>
+<li>Upload: From upload, such as pull-based upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: From video processing, such as video concatenation and video clipping.</li>
+<li>TrtcRecord: From TRTC companion recording.</li>
+<li>WebPageRecord: From panoramic recording.</li>
 <li>Unknown: Unknown source.</li> 
-     * @return SourceType Media file source category:
-<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
-<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
-<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
-<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
-<li>WebPageRecord: comes from panoramic recording.</li>
+     * @return SourceType Source type of the media file:
+<li>Record: From recording, such as live recording and live time-shift recording.</li>
+<li>Upload: From upload, such as pull-based upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: From video processing, such as video concatenation and video clipping.</li>
+<li>TrtcRecord: From TRTC companion recording.</li>
+<li>WebPageRecord: From panoramic recording.</li>
 <li>Unknown: Unknown source.</li>
      */
     public String getSourceType() {
@@ -85,19 +85,19 @@ public class MediaSourceData extends AbstractModel {
     }
 
     /**
-     * Set Media file source category:
-<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
-<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
-<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
-<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
-<li>WebPageRecord: comes from panoramic recording.</li>
+     * Set Source type of the media file:
+<li>Record: From recording, such as live recording and live time-shift recording.</li>
+<li>Upload: From upload, such as pull-based upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: From video processing, such as video concatenation and video clipping.</li>
+<li>TrtcRecord: From TRTC companion recording.</li>
+<li>WebPageRecord: From panoramic recording.</li>
 <li>Unknown: Unknown source.</li>
-     * @param SourceType Media file source category:
-<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
-<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
-<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
-<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
-<li>WebPageRecord: comes from panoramic recording.</li>
+     * @param SourceType Source type of the media file:
+<li>Record: From recording, such as live recording and live time-shift recording.</li>
+<li>Upload: From upload, such as pull-based upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: From video processing, such as video concatenation and video clipping.</li>
+<li>TrtcRecord: From TRTC companion recording.</li>
+<li>WebPageRecord: From panoramic recording.</li>
 <li>Unknown: Unknown source.</li>
      */
     public void setSourceType(String SourceType) {
@@ -105,64 +105,64 @@ public class MediaSourceData extends AbstractModel {
     }
 
     /**
-     * Get Field passed through when the user creates a file. 
-     * @return SourceContext Field passed through when the user creates a file.
+     * Get Field passed through when the user creates the file. 
+     * @return SourceContext Field passed through when the user creates the file.
      */
     public String getSourceContext() {
         return this.SourceContext;
     }
 
     /**
-     * Set Field passed through when the user creates a file.
-     * @param SourceContext Field passed through when the user creates a file.
+     * Set Field passed through when the user creates the file.
+     * @param SourceContext Field passed through when the user creates the file.
      */
     public void setSourceContext(String SourceContext) {
         this.SourceContext = SourceContext;
     }
 
     /**
-     * Get Live recording information is valid when the file source is Record. 
-     * @return LiveRecordInfo Live recording information is valid when the file source is Record.
+     * Get Live recording information. This parameter is valid only when the file source is Record. 
+     * @return LiveRecordInfo Live recording information. This parameter is valid only when the file source is Record.
      */
     public LiveRecordInfo getLiveRecordInfo() {
         return this.LiveRecordInfo;
     }
 
     /**
-     * Set Live recording information is valid when the file source is Record.
-     * @param LiveRecordInfo Live recording information is valid when the file source is Record.
+     * Set Live recording information. This parameter is valid only when the file source is Record.
+     * @param LiveRecordInfo Live recording information. This parameter is valid only when the file source is Record.
      */
     public void setLiveRecordInfo(LiveRecordInfo LiveRecordInfo) {
         this.LiveRecordInfo = LiveRecordInfo;
     }
 
     /**
-     * Get TRTC Companion Recording Information. Valid when the file source is TrtcRecord. 
-     * @return TrtcRecordInfo TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
+     * Get TRTC companion recording information. This parameter is valid only when the file source is TrtcRecord. 
+     * @return TrtcRecordInfo TRTC companion recording information. This parameter is valid only when the file source is TrtcRecord.
      */
     public TrtcRecordInfo getTrtcRecordInfo() {
         return this.TrtcRecordInfo;
     }
 
     /**
-     * Set TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
-     * @param TrtcRecordInfo TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
+     * Set TRTC companion recording information. This parameter is valid only when the file source is TrtcRecord.
+     * @param TrtcRecordInfo TRTC companion recording information. This parameter is valid only when the file source is TrtcRecord.
      */
     public void setTrtcRecordInfo(TrtcRecordInfo TrtcRecordInfo) {
         this.TrtcRecordInfo = TrtcRecordInfo;
     }
 
     /**
-     * Get Panoramic recording information. Valid when the file source is WebPageRecord. 
-     * @return WebPageRecordInfo Panoramic recording information. Valid when the file source is WebPageRecord.
+     * Get Panoramic recording information. This parameter is valid only when the file source is WebPageRecord. 
+     * @return WebPageRecordInfo Panoramic recording information. This parameter is valid only when the file source is WebPageRecord.
      */
     public WebPageRecordInfo getWebPageRecordInfo() {
         return this.WebPageRecordInfo;
     }
 
     /**
-     * Set Panoramic recording information. Valid when the file source is WebPageRecord.
-     * @param WebPageRecordInfo Panoramic recording information. Valid when the file source is WebPageRecord.
+     * Set Panoramic recording information. This parameter is valid only when the file source is WebPageRecord.
+     * @param WebPageRecordInfo Panoramic recording information. This parameter is valid only when the file source is WebPageRecord.
      */
     public void setWebPageRecordInfo(WebPageRecordInfo WebPageRecordInfo) {
         this.WebPageRecordInfo = WebPageRecordInfo;

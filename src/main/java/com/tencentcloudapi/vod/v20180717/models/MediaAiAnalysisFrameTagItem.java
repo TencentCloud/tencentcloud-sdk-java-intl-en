@@ -24,74 +24,74 @@ import java.util.HashMap;
 public class MediaAiAnalysisFrameTagItem extends AbstractModel {
 
     /**
-    * By frame tag name.
+    * Frame-by-frame label name.
     */
     @SerializedName("Tag")
     @Expose
     private String Tag;
 
     /**
-    * Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
+    * List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
     */
     @SerializedName("CategorySet")
     @Expose
     private String [] CategorySet;
 
     /**
-    * Confidence of the frame tagging, with a value range from 0 to 100.
+    * Confidence score of the frame-by-frame label. Valid values: 0–100.
     */
     @SerializedName("Confidence")
     @Expose
     private Float Confidence;
 
     /**
-     * Get By frame tag name. 
-     * @return Tag By frame tag name.
+     * Get Frame-by-frame label name. 
+     * @return Tag Frame-by-frame label name.
      */
     public String getTag() {
         return this.Tag;
     }
 
     /**
-     * Set By frame tag name.
-     * @param Tag By frame tag name.
+     * Set Frame-by-frame label name.
+     * @param Tag Frame-by-frame label name.
      */
     public void setTag(String Tag) {
         this.Tag = Tag;
     }
 
     /**
-     * Get Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category. 
-     * @return CategorySet Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
+     * Get List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building". 
+     * @return CategorySet List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
      */
     public String [] getCategorySet() {
         return this.CategorySet;
     }
 
     /**
-     * Set Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
-     * @param CategorySet Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
+     * Set List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
+     * @param CategorySet List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
      */
     public void setCategorySet(String [] CategorySet) {
         this.CategorySet = CategorySet;
     }
 
     /**
-     * Get Confidence of the frame tagging, with a value range from 0 to 100. 
-     * @return Confidence Confidence of the frame tagging, with a value range from 0 to 100.
+     * Get Confidence score of the frame-by-frame label. Valid values: 0–100. 
+     * @return Confidence Confidence score of the frame-by-frame label. Valid values: 0–100.
      */
     public Float getConfidence() {
         return this.Confidence;
     }
 
     /**
-     * Set Confidence of the frame tagging, with a value range from 0 to 100.
-     * @param Confidence Confidence of the frame tagging, with a value range from 0 to 100.
+     * Set Confidence score of the frame-by-frame label. Valid values: 0–100.
+     * @param Confidence Confidence score of the frame-by-frame label. Valid values: 0–100.
      */
     public void setConfidence(Float Confidence) {
         this.Confidence = Confidence;

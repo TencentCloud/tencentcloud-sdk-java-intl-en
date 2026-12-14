@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class TextToSpeechSyncOutputOption extends AbstractModel {
 
     /**
-    * <p>Output type of the synthesis result. </p><p>Enumeration values: </p><ul><li>hex: Audio base64 encoding, </li><li>url: Audio URL, valid for 24 hours.</li></ul>
+    * <p>Output type of the synthesis result</p><p>Valid values:</p><ul><li>hex: Base64-encoded audio</li><li>url: Audio url, valid for 24 hours</li></ul>
     */
     @SerializedName("Type")
     @Expose
     private String Type;
 
     /**
-     * Get <p>Output type of the synthesis result. </p><p>Enumeration values: </p><ul><li>hex: Audio base64 encoding, </li><li>url: Audio URL, valid for 24 hours.</li></ul> 
-     * @return Type <p>Output type of the synthesis result. </p><p>Enumeration values: </p><ul><li>hex: Audio base64 encoding, </li><li>url: Audio URL, valid for 24 hours.</li></ul>
+     * Get <p>Output type of the synthesis result</p><p>Valid values:</p><ul><li>hex: Base64-encoded audio</li><li>url: Audio url, valid for 24 hours</li></ul> 
+     * @return Type <p>Output type of the synthesis result</p><p>Valid values:</p><ul><li>hex: Base64-encoded audio</li><li>url: Audio url, valid for 24 hours</li></ul>
      */
     public String getType() {
         return this.Type;
     }
 
     /**
-     * Set <p>Output type of the synthesis result. </p><p>Enumeration values: </p><ul><li>hex: Audio base64 encoding, </li><li>url: Audio URL, valid for 24 hours.</li></ul>
-     * @param Type <p>Output type of the synthesis result. </p><p>Enumeration values: </p><ul><li>hex: Audio base64 encoding, </li><li>url: Audio URL, valid for 24 hours.</li></ul>
+     * Set <p>Output type of the synthesis result</p><p>Valid values:</p><ul><li>hex: Base64-encoded audio</li><li>url: Audio url, valid for 24 hours</li></ul>
+     * @param Type <p>Output type of the synthesis result</p><p>Valid values:</p><ul><li>hex: Base64-encoded audio</li><li>url: Audio url, valid for 24 hours</li></ul>
      */
     public void setType(String Type) {
         this.Type = Type;

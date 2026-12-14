@@ -24,118 +24,141 @@ import java.util.HashMap;
 public class UpdateOIDCConfigRequest extends AbstractModel {
 
     /**
-    * IdP URL.
+    * <p>Identity provider URL</p>
     */
     @SerializedName("IdentityUrl")
     @Expose
     private String IdentityUrl;
 
     /**
-    * Public key for signature, which must be Base64-encoded.
-    */
-    @SerializedName("IdentityKey")
-    @Expose
-    private String IdentityKey;
-
-    /**
-    * Client ID.
+    * <p>Client ID</p>
     */
     @SerializedName("ClientId")
     @Expose
     private String [] ClientId;
 
     /**
-    * Name.
+    * <p>Name.</p>
     */
     @SerializedName("Name")
     @Expose
     private String Name;
 
     /**
-    * Description.
+    * <p>Signature public key, base64 required</p>
+    */
+    @SerializedName("IdentityKey")
+    @Expose
+    private String IdentityKey;
+
+    /**
+    * <p>Description.</p>
     */
     @SerializedName("Description")
     @Expose
     private String Description;
 
     /**
-     * Get IdP URL. 
-     * @return IdentityUrl IdP URL.
+    * <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
+    */
+    @SerializedName("AutoRotateKey")
+    @Expose
+    private Long AutoRotateKey;
+
+    /**
+     * Get <p>Identity provider URL</p> 
+     * @return IdentityUrl <p>Identity provider URL</p>
      */
     public String getIdentityUrl() {
         return this.IdentityUrl;
     }
 
     /**
-     * Set IdP URL.
-     * @param IdentityUrl IdP URL.
+     * Set <p>Identity provider URL</p>
+     * @param IdentityUrl <p>Identity provider URL</p>
      */
     public void setIdentityUrl(String IdentityUrl) {
         this.IdentityUrl = IdentityUrl;
     }
 
     /**
-     * Get Public key for signature, which must be Base64-encoded. 
-     * @return IdentityKey Public key for signature, which must be Base64-encoded.
-     */
-    public String getIdentityKey() {
-        return this.IdentityKey;
-    }
-
-    /**
-     * Set Public key for signature, which must be Base64-encoded.
-     * @param IdentityKey Public key for signature, which must be Base64-encoded.
-     */
-    public void setIdentityKey(String IdentityKey) {
-        this.IdentityKey = IdentityKey;
-    }
-
-    /**
-     * Get Client ID. 
-     * @return ClientId Client ID.
+     * Get <p>Client ID</p> 
+     * @return ClientId <p>Client ID</p>
      */
     public String [] getClientId() {
         return this.ClientId;
     }
 
     /**
-     * Set Client ID.
-     * @param ClientId Client ID.
+     * Set <p>Client ID</p>
+     * @param ClientId <p>Client ID</p>
      */
     public void setClientId(String [] ClientId) {
         this.ClientId = ClientId;
     }
 
     /**
-     * Get Name. 
-     * @return Name Name.
+     * Get <p>Name.</p> 
+     * @return Name <p>Name.</p>
      */
     public String getName() {
         return this.Name;
     }
 
     /**
-     * Set Name.
-     * @param Name Name.
+     * Set <p>Name.</p>
+     * @param Name <p>Name.</p>
      */
     public void setName(String Name) {
         this.Name = Name;
     }
 
     /**
-     * Get Description. 
-     * @return Description Description.
+     * Get <p>Signature public key, base64 required</p> 
+     * @return IdentityKey <p>Signature public key, base64 required</p>
+     */
+    public String getIdentityKey() {
+        return this.IdentityKey;
+    }
+
+    /**
+     * Set <p>Signature public key, base64 required</p>
+     * @param IdentityKey <p>Signature public key, base64 required</p>
+     */
+    public void setIdentityKey(String IdentityKey) {
+        this.IdentityKey = IdentityKey;
+    }
+
+    /**
+     * Get <p>Description.</p> 
+     * @return Description <p>Description.</p>
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set Description.
-     * @param Description Description.
+     * Set <p>Description.</p>
+     * @param Description <p>Description.</p>
      */
     public void setDescription(String Description) {
         this.Description = Description;
+    }
+
+    /**
+     * Get <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p> 
+     * @return AutoRotateKey <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
+     */
+    public Long getAutoRotateKey() {
+        return this.AutoRotateKey;
+    }
+
+    /**
+     * Set <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
+     * @param AutoRotateKey <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
+     */
+    public void setAutoRotateKey(Long AutoRotateKey) {
+        this.AutoRotateKey = AutoRotateKey;
     }
 
     public UpdateOIDCConfigRequest() {
@@ -149,9 +172,6 @@ public class UpdateOIDCConfigRequest extends AbstractModel {
         if (source.IdentityUrl != null) {
             this.IdentityUrl = new String(source.IdentityUrl);
         }
-        if (source.IdentityKey != null) {
-            this.IdentityKey = new String(source.IdentityKey);
-        }
         if (source.ClientId != null) {
             this.ClientId = new String[source.ClientId.length];
             for (int i = 0; i < source.ClientId.length; i++) {
@@ -161,8 +181,14 @@ public class UpdateOIDCConfigRequest extends AbstractModel {
         if (source.Name != null) {
             this.Name = new String(source.Name);
         }
+        if (source.IdentityKey != null) {
+            this.IdentityKey = new String(source.IdentityKey);
+        }
         if (source.Description != null) {
             this.Description = new String(source.Description);
+        }
+        if (source.AutoRotateKey != null) {
+            this.AutoRotateKey = new Long(source.AutoRotateKey);
         }
     }
 
@@ -172,10 +198,11 @@ public class UpdateOIDCConfigRequest extends AbstractModel {
      */
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "IdentityUrl", this.IdentityUrl);
-        this.setParamSimple(map, prefix + "IdentityKey", this.IdentityKey);
         this.setParamArraySimple(map, prefix + "ClientId.", this.ClientId);
         this.setParamSimple(map, prefix + "Name", this.Name);
+        this.setParamSimple(map, prefix + "IdentityKey", this.IdentityKey);
         this.setParamSimple(map, prefix + "Description", this.Description);
+        this.setParamSimple(map, prefix + "AutoRotateKey", this.AutoRotateKey);
 
     }
 }

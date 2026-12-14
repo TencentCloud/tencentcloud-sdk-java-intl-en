@@ -24,18 +24,18 @@ import java.util.HashMap;
 public class VideoDenoiseInfo extends AbstractModel {
 
     /**
-    * Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
+    * Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
     */
     @SerializedName("Switch")
     @Expose
     private String Switch;
 
     /**
-    * Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+    * Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
     */
     @SerializedName("Type")
@@ -43,37 +43,37 @@ Default value: weak.
     private String Type;
 
     /**
-     * Get Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li> 
-     * @return Switch Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
+     * Get Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li> 
+     * @return Switch Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
      */
     public String getSwitch() {
         return this.Switch;
     }
 
     /**
-     * Set Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
-     * @param Switch Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
+     * Set Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
+     * @param Switch Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
      */
     public void setSwitch(String Switch) {
         this.Switch = Switch;
     }
 
     /**
-     * Get Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+     * Get Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak. 
-     * @return Type Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+     * @return Type Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
      */
     public String getType() {
@@ -81,13 +81,13 @@ Default value: weak.
     }
 
     /**
-     * Set Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+     * Set Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
-     * @param Type Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+     * @param Type Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
      */
     public void setType(String Type) {

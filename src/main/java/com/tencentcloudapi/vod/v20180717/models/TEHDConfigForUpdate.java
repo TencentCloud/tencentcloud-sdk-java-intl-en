@@ -31,7 +31,7 @@ public class TEHDConfigForUpdate extends AbstractModel {
     private String Type;
 
     /**
-    * Maximum video bitrate. If this parameter is not specified, no modification is made.
+    * <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
     */
     @SerializedName("MaxVideoBitrate")
     @Expose
@@ -54,16 +54,16 @@ public class TEHDConfigForUpdate extends AbstractModel {
     }
 
     /**
-     * Get Maximum video bitrate. If this parameter is not specified, no modification is made. 
-     * @return MaxVideoBitrate Maximum video bitrate. If this parameter is not specified, no modification is made.
+     * Get <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p> 
+     * @return MaxVideoBitrate <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
      */
     public Long getMaxVideoBitrate() {
         return this.MaxVideoBitrate;
     }
 
     /**
-     * Set Maximum video bitrate. If this parameter is not specified, no modification is made.
-     * @param MaxVideoBitrate Maximum video bitrate. If this parameter is not specified, no modification is made.
+     * Set <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
+     * @param MaxVideoBitrate <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
      */
     public void setMaxVideoBitrate(Long MaxVideoBitrate) {
         this.MaxVideoBitrate = MaxVideoBitrate;

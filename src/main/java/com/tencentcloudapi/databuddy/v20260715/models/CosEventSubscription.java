@@ -24,92 +24,92 @@ import java.util.HashMap;
 public class CosEventSubscription extends AbstractModel {
 
     /**
-    * CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
+    * CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
     */
     @SerializedName("InstanceId")
     @Expose
     private String InstanceId;
 
     /**
-    * CKafka topic name (required for subscription)
+    * CKafka topic name (required when subscribing)
     */
     @SerializedName("TopicName")
     @Expose
     private String TopicName;
 
     /**
-    * Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
+    * Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
     */
     @SerializedName("RoleArn")
     @Expose
     private String RoleArn;
 
     /**
-    * Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
+    * Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
     */
     @SerializedName("Region")
     @Expose
     private String Region;
 
     /**
-     * Get CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription) 
-     * @return InstanceId CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
+     * Get CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing) 
+     * @return InstanceId CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
      */
     public String getInstanceId() {
         return this.InstanceId;
     }
 
     /**
-     * Set CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
-     * @param InstanceId CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
+     * Set CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
+     * @param InstanceId CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
      */
     public void setInstanceId(String InstanceId) {
         this.InstanceId = InstanceId;
     }
 
     /**
-     * Get CKafka topic name (required for subscription) 
-     * @return TopicName CKafka topic name (required for subscription)
+     * Get CKafka topic name (required when subscribing) 
+     * @return TopicName CKafka topic name (required when subscribing)
      */
     public String getTopicName() {
         return this.TopicName;
     }
 
     /**
-     * Set CKafka topic name (required for subscription)
-     * @param TopicName CKafka topic name (required for subscription)
+     * Set CKafka topic name (required when subscribing)
+     * @param TopicName CKafka topic name (required when subscribing)
      */
     public void setTopicName(String TopicName) {
         this.TopicName = TopicName;
     }
 
     /**
-     * Get Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant) 
-     * @return RoleArn Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
+     * Get Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant) 
+     * @return RoleArn Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
      */
     public String getRoleArn() {
         return this.RoleArn;
     }
 
     /**
-     * Set Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
-     * @param RoleArn Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
+     * Set Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
+     * @param RoleArn Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
      */
     public void setRoleArn(String RoleArn) {
         this.RoleArn = RoleArn;
     }
 
     /**
-     * Get Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future) 
-     * @return Region Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
+     * Get Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later) 
+     * @return Region Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
      */
     public String getRegion() {
         return this.Region;
     }
 
     /**
-     * Set Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
-     * @param Region Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
+     * Set Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
+     * @param Region Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
      */
     public void setRegion(String Region) {
         this.Region = Region;

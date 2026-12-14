@@ -31,21 +31,21 @@ public class AigcVideoTaskOutput extends AbstractModel {
     private AigcVideoTaskOutputFileInfo [] FileInfos;
 
     /**
-    * <p>Task ID of the task whose task type is Procedure. If a task flow template (Procedure) is specified when initiating an <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">AIGC video generation task</a>, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
+    * <p>Task ID of the task whose type is Procedure. This task is initiated if a task flow template (Procedure) is specified when initiating <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">Create AIGC Video Generation Task</a>, and the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
     */
     @SerializedName("ProcedureTaskIds")
     @Expose
     private String [] ProcedureTaskIds;
 
     /**
-    * <p>Input video duration.</p>
+    * <p>Duration of the input video, in seconds.</p>
     */
     @SerializedName("TotalInputVideoDuration")
     @Expose
     private Long TotalInputVideoDuration;
 
     /**
-    * <p>Usage information of AIGC video tasks.</p>
+    * <p>Usage information of the AIGC video generation task.</p>
     */
     @SerializedName("Usage")
     @Expose
@@ -68,48 +68,48 @@ public class AigcVideoTaskOutput extends AbstractModel {
     }
 
     /**
-     * Get <p>Task ID of the task whose task type is Procedure. If a task flow template (Procedure) is specified when initiating an <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">AIGC video generation task</a>, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p> 
-     * @return ProcedureTaskIds <p>Task ID of the task whose task type is Procedure. If a task flow template (Procedure) is specified when initiating an <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">AIGC video generation task</a>, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
+     * Get <p>Task ID of the task whose type is Procedure. This task is initiated if a task flow template (Procedure) is specified when initiating <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">Create AIGC Video Generation Task</a>, and the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p> 
+     * @return ProcedureTaskIds <p>Task ID of the task whose type is Procedure. This task is initiated if a task flow template (Procedure) is specified when initiating <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">Create AIGC Video Generation Task</a>, and the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
      */
     public String [] getProcedureTaskIds() {
         return this.ProcedureTaskIds;
     }
 
     /**
-     * Set <p>Task ID of the task whose task type is Procedure. If a task flow template (Procedure) is specified when initiating an <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">AIGC video generation task</a>, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
-     * @param ProcedureTaskIds <p>Task ID of the task whose task type is Procedure. If a task flow template (Procedure) is specified when initiating an <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">AIGC video generation task</a>, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
+     * Set <p>Task ID of the task whose type is Procedure. This task is initiated if a task flow template (Procedure) is specified when initiating <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">Create AIGC Video Generation Task</a>, and the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
+     * @param ProcedureTaskIds <p>Task ID of the task whose type is Procedure. This task is initiated if a task flow template (Procedure) is specified when initiating <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">Create AIGC Video Generation Task</a>, and the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
      */
     public void setProcedureTaskIds(String [] ProcedureTaskIds) {
         this.ProcedureTaskIds = ProcedureTaskIds;
     }
 
     /**
-     * Get <p>Input video duration.</p> 
-     * @return TotalInputVideoDuration <p>Input video duration.</p>
+     * Get <p>Duration of the input video, in seconds.</p> 
+     * @return TotalInputVideoDuration <p>Duration of the input video, in seconds.</p>
      */
     public Long getTotalInputVideoDuration() {
         return this.TotalInputVideoDuration;
     }
 
     /**
-     * Set <p>Input video duration.</p>
-     * @param TotalInputVideoDuration <p>Input video duration.</p>
+     * Set <p>Duration of the input video, in seconds.</p>
+     * @param TotalInputVideoDuration <p>Duration of the input video, in seconds.</p>
      */
     public void setTotalInputVideoDuration(Long TotalInputVideoDuration) {
         this.TotalInputVideoDuration = TotalInputVideoDuration;
     }
 
     /**
-     * Get <p>Usage information of AIGC video tasks.</p> 
-     * @return Usage <p>Usage information of AIGC video tasks.</p>
+     * Get <p>Usage information of the AIGC video generation task.</p> 
+     * @return Usage <p>Usage information of the AIGC video generation task.</p>
      */
     public AigcVideoTaskUsage getUsage() {
         return this.Usage;
     }
 
     /**
-     * Set <p>Usage information of AIGC video tasks.</p>
-     * @param Usage <p>Usage information of AIGC video tasks.</p>
+     * Set <p>Usage information of the AIGC video generation task.</p>
+     * @param Usage <p>Usage information of the AIGC video generation task.</p>
      */
     public void setUsage(AigcVideoTaskUsage Usage) {
         this.Usage = Usage;

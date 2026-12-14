@@ -94,6 +94,28 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to create a custom environment (`Custom` type) for a project. You can specify the environment identifier `Slug`, the associated Git branch, the auto-deployment switch, and environment-specific environment variables. The number of custom environments is limited by the site plan, and the free plan does not support them. Branch rules cannot overlap with those of other environments in the project.
+     * @param req CreateEnvironmentRequest
+     * @return CreateEnvironmentResponse
+     * @throws TencentCloudSDKException
+     */
+    public CreateEnvironmentResponse CreateEnvironment(CreateEnvironmentRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "CreateEnvironment", CreateEnvironmentResponse.class);
+    }
+
+    /**
+     *This API is used to create an event subscription under a site. Notifications are pushed through the specified notification method when events such as project deployment, project changes, and domain changes occur. Only one subscription can be created for each notification method per site. For the Webhook method, a push URL is required. During push, the WebhookToken is used by the receiver to verify the source, and it is automatically generated if not specified.
+     * @param req CreateEventSubscriptionsRequest
+     * @return CreateEventSubscriptionsResponse
+     * @throws TencentCloudSDKException
+     */
+    public CreateEventSubscriptionsResponse CreateEventSubscriptions(CreateEventSubscriptionsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "CreateEventSubscriptions", CreateEventSubscriptionsResponse.class);
+    }
+
+    /**
      *This API is used to create a project. When uploading artifacts, pass `Upload` for `Provider` and `Custom` for `Channel`.
      * @param req CreateProjectRequest
      * @return CreateProjectResponse
@@ -135,6 +157,28 @@ public class MakersClient extends AbstractClient{
     public DeleteDatabaseResponse DeleteDatabase(DeleteDatabaseRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DeleteDatabase", DeleteDatabaseResponse.class);
+    }
+
+    /**
+     *This API is used to delete a custom environment of a project. Built-in environments (`Production` and `Preview`) cannot be deleted. After deletion, the deployment records under the environment are moved to the `Preview` environment. Environment variables that apply only to the environment are deleted, and for variables shared by multiple environments, only the scope of the environment is removed.
+     * @param req DeleteEnvironmentRequest
+     * @return DeleteEnvironmentResponse
+     * @throws TencentCloudSDKException
+     */
+    public DeleteEnvironmentResponse DeleteEnvironment(DeleteEnvironmentRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DeleteEnvironment", DeleteEnvironmentResponse.class);
+    }
+
+    /**
+     *This API is used to delete event subscriptions under a site in batches, with a maximum of 100 per request. Duplicate IDs are automatically deduplicated. If any subscription does not exist or does not belong to the site, the entire batch is not deleted and an error is returned.
+     * @param req DeleteEventSubscriptionsRequest
+     * @return DeleteEventSubscriptionsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DeleteEventSubscriptionsResponse DeleteEventSubscriptions(DeleteEventSubscriptionsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DeleteEventSubscriptions", DeleteEventSubscriptionsResponse.class);
     }
 
     /**
@@ -325,6 +369,17 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to query event subscriptions under a site with pagination. It supports filtering by project, event type, notification method, and enablement status, and returns results in ascending order by subscription ID.
+     * @param req DescribeEventSubscriptionsRequest
+     * @return DescribeEventSubscriptionsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeEventSubscriptionsResponse DescribeEventSubscriptions(DescribeEventSubscriptionsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeEventSubscriptions", DescribeEventSubscriptionsResponse.class);
+    }
+
+    /**
      *This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
      * @param req DescribeProjectDatabasesRequest
      * @return DescribeProjectDatabasesResponse
@@ -432,6 +487,28 @@ public class MakersClient extends AbstractClient{
     public ModifyDatabaseBindingResponse ModifyDatabaseBinding(ModifyDatabaseBindingRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifyDatabaseBinding", ModifyDatabaseBindingResponse.class);
+    }
+
+    /**
+     *This API is used to modify the name, associated branch, auto-deployment switch, or environment-specific environment variables of a project environment. The environment is located by `ProjectId` + `Slug`, and `Slug` cannot be modified. The name of built-in environments (`Production` and `Preview`) cannot be modified. `Production` is always auto-deployed, and `AutoDeploy` does not take effect for it. When `EnvVars` is passed in, all environment variables visible under the environment are replaced.
+     * @param req ModifyEnvironmentRequest
+     * @return ModifyEnvironmentResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyEnvironmentResponse ModifyEnvironment(ModifyEnvironmentRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyEnvironment", ModifyEnvironmentResponse.class);
+    }
+
+    /**
+     *This API is used to modify the project scope, event types, push URL, authentication Token, or enablement status of an existing event subscription under a site. The subscription is located by `SubscriptionId`, and the notification method cannot be modified. Fields that are not passed in remain unchanged. If `ProjectIds` or `EventTypes` is passed in, it is replaced as a whole. At least one modifiable field must be passed in.
+     * @param req ModifyEventSubscriptionsRequest
+     * @return ModifyEventSubscriptionsResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyEventSubscriptionsResponse ModifyEventSubscriptions(ModifyEventSubscriptionsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyEventSubscriptions", ModifyEventSubscriptionsResponse.class);
     }
 
     /**

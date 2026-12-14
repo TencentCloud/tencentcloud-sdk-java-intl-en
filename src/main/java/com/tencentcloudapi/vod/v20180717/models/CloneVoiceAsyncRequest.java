@@ -31,6 +31,13 @@ public class CloneVoiceAsyncRequest extends AbstractModel {
     private String SubAppId;
 
     /**
+    * <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li>MiniMax</li><li>ElevenLabs</li></ul>
+    */
+    @SerializedName("ModelName")
+    @Expose
+    private String ModelName;
+
+    /**
     * <p>Base64-encoded audio for cloning.</p>
     */
     @SerializedName("AudioData")
@@ -93,6 +100,22 @@ public class CloneVoiceAsyncRequest extends AbstractModel {
      */
     public void setSubAppId(String SubAppId) {
         this.SubAppId = SubAppId;
+    }
+
+    /**
+     * Get <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li>MiniMax</li><li>ElevenLabs</li></ul> 
+     * @return ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li>MiniMax</li><li>ElevenLabs</li></ul>
+     */
+    public String getModelName() {
+        return this.ModelName;
+    }
+
+    /**
+     * Set <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li>MiniMax</li><li>ElevenLabs</li></ul>
+     * @param ModelName <p>Model name. If not specified, the MiniMax model is used by default.</p> Valid values: <ul><li>MiniMax</li><li>ElevenLabs</li></ul>
+     */
+    public void setModelName(String ModelName) {
+        this.ModelName = ModelName;
     }
 
     /**
@@ -218,6 +241,9 @@ public class CloneVoiceAsyncRequest extends AbstractModel {
         if (source.SubAppId != null) {
             this.SubAppId = new String(source.SubAppId);
         }
+        if (source.ModelName != null) {
+            this.ModelName = new String(source.ModelName);
+        }
         if (source.AudioData != null) {
             this.AudioData = new String(source.AudioData);
         }
@@ -247,6 +273,7 @@ public class CloneVoiceAsyncRequest extends AbstractModel {
      */
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "SubAppId", this.SubAppId);
+        this.setParamSimple(map, prefix + "ModelName", this.ModelName);
         this.setParamSimple(map, prefix + "AudioData", this.AudioData);
         this.setParamSimple(map, prefix + "AudioUrl", this.AudioUrl);
         this.setParamSimple(map, prefix + "AudioFileId", this.AudioFileId);

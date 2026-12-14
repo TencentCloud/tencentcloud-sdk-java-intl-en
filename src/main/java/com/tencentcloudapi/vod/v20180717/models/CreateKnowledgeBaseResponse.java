@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateKnowledgeBaseResponse extends AbstractModel {
 
     /**
-    * <p>ID of the knowledge base after successful creation.</p>
+    * <p>ID of the created knowledge base.</p>
     */
     @SerializedName("KnowledgeBaseId")
     @Expose
@@ -38,16 +38,16 @@ public class CreateKnowledgeBaseResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>ID of the knowledge base after successful creation.</p> 
-     * @return KnowledgeBaseId <p>ID of the knowledge base after successful creation.</p>
+     * Get <p>ID of the created knowledge base.</p> 
+     * @return KnowledgeBaseId <p>ID of the created knowledge base.</p>
      */
     public String getKnowledgeBaseId() {
         return this.KnowledgeBaseId;
     }
 
     /**
-     * Set <p>ID of the knowledge base after successful creation.</p>
-     * @param KnowledgeBaseId <p>ID of the knowledge base after successful creation.</p>
+     * Set <p>ID of the created knowledge base.</p>
+     * @param KnowledgeBaseId <p>ID of the created knowledge base.</p>
      */
     public void setKnowledgeBaseId(String KnowledgeBaseId) {
         this.KnowledgeBaseId = KnowledgeBaseId;

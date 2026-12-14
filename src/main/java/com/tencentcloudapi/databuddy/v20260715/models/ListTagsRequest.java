@@ -31,7 +31,7 @@ public class ListTagsRequest extends AbstractModel {
     private String WorkspaceId;
 
     /**
-    * <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)</p><p>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
+    * <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)<br>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
     */
     @SerializedName("TagIds")
     @Expose
@@ -52,28 +52,28 @@ public class ListTagsRequest extends AbstractModel {
     private Long Control;
 
     /**
-    * <p>List of tag types (optional, multiple selections, defaults to types 1 and 2 if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
+    * <p>List of tag types (optional, multiple selection, types 1 and 2 are queried by default if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
     */
     @SerializedName("Types")
     @Expose
     private Long [] Types;
 
     /**
-    * <p>Keyword (optional, fuzzy query on tag names, takes precedence over TagNames)</p>
+    * <p>Deprecated. Use Keyword instead. Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
     */
     @SerializedName("KeyWord")
     @Expose
     private String KeyWord;
 
     /**
-    * <p>List of sorting methods (optional), defaults to descending order by ID if not passed; Each item is in the format of "field name direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending), desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
+    * <p>List of sorting methods (optional). By default, sorted by ID in descending order. Each item is in the format of "FieldName Direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending) and desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
     */
     @SerializedName("OrderBy")
     @Expose
     private String [] OrderBy;
 
     /**
-    * <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected by system initialization)</li><li>2: Custom tag (created by users)</li></ul>
+    * <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected during system initialization)</li><li>2: Custom tag (created by users)</li></ul>
     */
     @SerializedName("SourceTypes")
     @Expose
@@ -94,25 +94,32 @@ public class ListTagsRequest extends AbstractModel {
     private Long PolicyBindStatus;
 
     /**
-    * <p>Whether to query tenant shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
+    * <p>Whether to query tenant-shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
     */
     @SerializedName("Shared")
     @Expose
     private Boolean Shared;
 
     /**
-    * <p>Page number (optional), starting from 1, defaults to 1</p>
+    * <p>Page number (optional), starting from 1. Default value: 1</p>
     */
     @SerializedName("PageNumber")
     @Expose
     private Long PageNumber;
 
     /**
-    * <p>Number of items returned per page (optional), defaults to 10, minimum 10, maximum 200</p>
+    * <p>Number of returned items per page (optional). Default value: 10. Minimum value: 10. Maximum value: 200</p>
     */
     @SerializedName("PageSize")
     @Expose
     private Long PageSize;
+
+    /**
+    * <p>Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
+    */
+    @SerializedName("Keyword")
+    @Expose
+    private String Keyword;
 
     /**
      * Get <p>Workspace ID (required)</p> 
@@ -131,16 +138,16 @@ public class ListTagsRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)</p><p>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p> 
-     * @return TagIds <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)</p><p>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
+     * Get <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)<br>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p> 
+     * @return TagIds <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)<br>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
      */
     public String [] getTagIds() {
         return this.TagIds;
     }
 
     /**
-     * Set <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)</p><p>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
-     * @param TagIds <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)</p><p>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
+     * Set <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)<br>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
+     * @param TagIds <p>List of tag IDs (optional, exact filter, pass multiple IDs in an array)<br>Source: Items[].TagId returned by ListTags or TagIds[] returned by CreateTags</p>
      */
     public void setTagIds(String [] TagIds) {
         this.TagIds = TagIds;
@@ -179,64 +186,64 @@ public class ListTagsRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>List of tag types (optional, multiple selections, defaults to types 1 and 2 if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul> 
-     * @return Types <p>List of tag types (optional, multiple selections, defaults to types 1 and 2 if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
+     * Get <p>List of tag types (optional, multiple selection, types 1 and 2 are queried by default if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul> 
+     * @return Types <p>List of tag types (optional, multiple selection, types 1 and 2 are queried by default if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
      */
     public Long [] getTypes() {
         return this.Types;
     }
 
     /**
-     * Set <p>List of tag types (optional, multiple selections, defaults to types 1 and 2 if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
-     * @param Types <p>List of tag types (optional, multiple selections, defaults to types 1 and 2 if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
+     * Set <p>List of tag types (optional, multiple selection, types 1 and 2 are queried by default if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
+     * @param Types <p>List of tag types (optional, multiple selection, types 1 and 2 are queried by default if not passed)</p><p>Enum values:</p><ul><li>1: GOVERNANCE_LABEL: Governance tag</li><li>2: CUSTOM_LABEL: Custom tag</li><li>3: PROPERTY_LABEL: Property tag</li><li>4: DESENSITIZATION_LABEL: Desensitization tag</li></ul>
      */
     public void setTypes(Long [] Types) {
         this.Types = Types;
     }
 
     /**
-     * Get <p>Keyword (optional, fuzzy query on tag names, takes precedence over TagNames)</p> 
-     * @return KeyWord <p>Keyword (optional, fuzzy query on tag names, takes precedence over TagNames)</p>
+     * Get <p>Deprecated. Use Keyword instead. Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p> 
+     * @return KeyWord <p>Deprecated. Use Keyword instead. Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
      */
     public String getKeyWord() {
         return this.KeyWord;
     }
 
     /**
-     * Set <p>Keyword (optional, fuzzy query on tag names, takes precedence over TagNames)</p>
-     * @param KeyWord <p>Keyword (optional, fuzzy query on tag names, takes precedence over TagNames)</p>
+     * Set <p>Deprecated. Use Keyword instead. Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
+     * @param KeyWord <p>Deprecated. Use Keyword instead. Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
      */
     public void setKeyWord(String KeyWord) {
         this.KeyWord = KeyWord;
     }
 
     /**
-     * Get <p>List of sorting methods (optional), defaults to descending order by ID if not passed; Each item is in the format of "field name direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending), desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p> 
-     * @return OrderBy <p>List of sorting methods (optional), defaults to descending order by ID if not passed; Each item is in the format of "field name direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending), desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
+     * Get <p>List of sorting methods (optional). By default, sorted by ID in descending order. Each item is in the format of "FieldName Direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending) and desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p> 
+     * @return OrderBy <p>List of sorting methods (optional). By default, sorted by ID in descending order. Each item is in the format of "FieldName Direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending) and desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
      */
     public String [] getOrderBy() {
         return this.OrderBy;
     }
 
     /**
-     * Set <p>List of sorting methods (optional), defaults to descending order by ID if not passed; Each item is in the format of "field name direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending), desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
-     * @param OrderBy <p>List of sorting methods (optional), defaults to descending order by ID if not passed; Each item is in the format of "field name direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending), desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
+     * Set <p>List of sorting methods (optional). By default, sorted by ID in descending order. Each item is in the format of "FieldName Direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending) and desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
+     * @param OrderBy <p>List of sorting methods (optional). By default, sorted by ID in descending order. Each item is in the format of "FieldName Direction"</p><p>Supported fields:</p><ul><li>CreateTime: Creation time</li><li>Id: Tag ID</li></ul><p>Supported directions: asc (ascending) and desc (descending), case-insensitive</p><p>⚠️ A parameter error is returned if the field name or direction is invalid</p>
      */
     public void setOrderBy(String [] OrderBy) {
         this.OrderBy = OrderBy;
     }
 
     /**
-     * Get <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected by system initialization)</li><li>2: Custom tag (created by users)</li></ul> 
-     * @return SourceTypes <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected by system initialization)</li><li>2: Custom tag (created by users)</li></ul>
+     * Get <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected during system initialization)</li><li>2: Custom tag (created by users)</li></ul> 
+     * @return SourceTypes <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected during system initialization)</li><li>2: Custom tag (created by users)</li></ul>
      */
     public Long [] getSourceTypes() {
         return this.SourceTypes;
     }
 
     /**
-     * Set <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected by system initialization)</li><li>2: Custom tag (created by users)</li></ul>
-     * @param SourceTypes <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected by system initialization)</li><li>2: Custom tag (created by users)</li></ul>
+     * Set <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected during system initialization)</li><li>2: Custom tag (created by users)</li></ul>
+     * @param SourceTypes <p>Source type filter (optional, no filtering if not passed)</p><p>Enum values:</p><ul><li>1: System tag (injected during system initialization)</li><li>2: Custom tag (created by users)</li></ul>
      */
     public void setSourceTypes(Long [] SourceTypes) {
         this.SourceTypes = SourceTypes;
@@ -275,51 +282,67 @@ public class ListTagsRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Whether to query tenant shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p> 
-     * @return Shared <p>Whether to query tenant shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
+     * Get <p>Whether to query tenant-shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p> 
+     * @return Shared <p>Whether to query tenant-shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
      */
     public Boolean getShared() {
         return this.Shared;
     }
 
     /**
-     * Set <p>Whether to query tenant shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
-     * @param Shared <p>Whether to query tenant shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
+     * Set <p>Whether to query tenant-shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
+     * @param Shared <p>Whether to query tenant-shared tags (optional): true - tags shared across workspaces, false - tags in the current workspace</p>
      */
     public void setShared(Boolean Shared) {
         this.Shared = Shared;
     }
 
     /**
-     * Get <p>Page number (optional), starting from 1, defaults to 1</p> 
-     * @return PageNumber <p>Page number (optional), starting from 1, defaults to 1</p>
+     * Get <p>Page number (optional), starting from 1. Default value: 1</p> 
+     * @return PageNumber <p>Page number (optional), starting from 1. Default value: 1</p>
      */
     public Long getPageNumber() {
         return this.PageNumber;
     }
 
     /**
-     * Set <p>Page number (optional), starting from 1, defaults to 1</p>
-     * @param PageNumber <p>Page number (optional), starting from 1, defaults to 1</p>
+     * Set <p>Page number (optional), starting from 1. Default value: 1</p>
+     * @param PageNumber <p>Page number (optional), starting from 1. Default value: 1</p>
      */
     public void setPageNumber(Long PageNumber) {
         this.PageNumber = PageNumber;
     }
 
     /**
-     * Get <p>Number of items returned per page (optional), defaults to 10, minimum 10, maximum 200</p> 
-     * @return PageSize <p>Number of items returned per page (optional), defaults to 10, minimum 10, maximum 200</p>
+     * Get <p>Number of returned items per page (optional). Default value: 10. Minimum value: 10. Maximum value: 200</p> 
+     * @return PageSize <p>Number of returned items per page (optional). Default value: 10. Minimum value: 10. Maximum value: 200</p>
      */
     public Long getPageSize() {
         return this.PageSize;
     }
 
     /**
-     * Set <p>Number of items returned per page (optional), defaults to 10, minimum 10, maximum 200</p>
-     * @param PageSize <p>Number of items returned per page (optional), defaults to 10, minimum 10, maximum 200</p>
+     * Set <p>Number of returned items per page (optional). Default value: 10. Minimum value: 10. Maximum value: 200</p>
+     * @param PageSize <p>Number of returned items per page (optional). Default value: 10. Minimum value: 10. Maximum value: 200</p>
      */
     public void setPageSize(Long PageSize) {
         this.PageSize = PageSize;
+    }
+
+    /**
+     * Get <p>Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p> 
+     * @return Keyword <p>Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
+     */
+    public String getKeyword() {
+        return this.Keyword;
+    }
+
+    /**
+     * Set <p>Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
+     * @param Keyword <p>Keyword (optional, fuzzy query by tag name, takes precedence over TagNames)</p>
+     */
+    public void setKeyword(String Keyword) {
+        this.Keyword = Keyword;
     }
 
     public ListTagsRequest() {
@@ -387,6 +410,9 @@ public class ListTagsRequest extends AbstractModel {
         if (source.PageSize != null) {
             this.PageSize = new Long(source.PageSize);
         }
+        if (source.Keyword != null) {
+            this.Keyword = new String(source.Keyword);
+        }
     }
 
 
@@ -407,6 +433,7 @@ public class ListTagsRequest extends AbstractModel {
         this.setParamSimple(map, prefix + "Shared", this.Shared);
         this.setParamSimple(map, prefix + "PageNumber", this.PageNumber);
         this.setParamSimple(map, prefix + "PageSize", this.PageSize);
+        this.setParamSimple(map, prefix + "Keyword", this.Keyword);
 
     }
 }
