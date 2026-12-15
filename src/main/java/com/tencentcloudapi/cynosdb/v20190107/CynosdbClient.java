@@ -226,7 +226,7 @@ public class CynosdbClient extends AbstractClient{
     }
 
     /**
-     *Disable SSL encryption
+     *This API is used to disable SSL encryption.
      * @param req CloseSSLRequest
      * @return CloseSSLResponse
      * @throws TencentCloudSDKException
@@ -1348,6 +1348,17 @@ public class CynosdbClient extends AbstractClient{
     }
 
     /**
+     *This API is used to query the SSL status of an instance.
+     * @param req DescribeSSLStatusRequest
+     * @return DescribeSSLStatusResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeSSLStatusResponse DescribeSSLStatus(DescribeSSLStatusRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeSSLStatus", DescribeSSLStatusResponse.class);
+    }
+
+    /**
      *This API is used to query legacy backup cluster information.
      * @param req DescribeSaveBackupClustersRequest
      * @return DescribeSaveBackupClustersResponse
@@ -2030,6 +2041,17 @@ public class CynosdbClient extends AbstractClient{
     }
 
     /**
+     *This API is used to replace an SSL certificate.
+     * @param req ModifySSLRequest
+     * @return ModifySSLResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifySSLResponse ModifySSL(ModifySSLRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifySSL", ModifySSLResponse.class);
+    }
+
+    /**
      *Modify a serverless policy
      * @param req ModifyServerlessStrategyRequest
      * @return ModifyServerlessStrategyResponse
@@ -2181,6 +2203,17 @@ public class CynosdbClient extends AbstractClient{
     public OpenReadOnlyInstanceExclusiveAccessResponse OpenReadOnlyInstanceExclusiveAccess(OpenReadOnlyInstanceExclusiveAccessRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "OpenReadOnlyInstanceExclusiveAccess", OpenReadOnlyInstanceExclusiveAccessResponse.class);
+    }
+
+    /**
+     *This API is used to enable SSL encryption.
+     * @param req OpenSSLRequest
+     * @return OpenSSLResponse
+     * @throws TencentCloudSDKException
+     */
+    public OpenSSLResponse OpenSSL(OpenSSLRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "OpenSSL", OpenSSLResponse.class);
     }
 
     /**
