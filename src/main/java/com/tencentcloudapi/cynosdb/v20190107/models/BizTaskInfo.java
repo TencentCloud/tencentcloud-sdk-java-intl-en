@@ -136,7 +136,7 @@ public class BizTaskInfo extends AbstractModel {
     private String Output;
 
     /**
-    * <p>Task status.</p>
+    * <p>Task status</p><p>Valid values:</p><ul><li>waiting: Waiting for execution</li><li>processing: In progress</li><li>success: Succeeded</li><li>fail: Failed</li><li>paused: Paused (existing task status)</li><li>undoing: Rolling back</li><li>undoed: Rolled back</li></ul>
     */
     @SerializedName("Status")
     @Expose
@@ -571,16 +571,16 @@ public class BizTaskInfo extends AbstractModel {
     }
 
     /**
-     * Get <p>Task status.</p> 
-     * @return Status <p>Task status.</p>
+     * Get <p>Task status</p><p>Valid values:</p><ul><li>waiting: Waiting for execution</li><li>processing: In progress</li><li>success: Succeeded</li><li>fail: Failed</li><li>paused: Paused (existing task status)</li><li>undoing: Rolling back</li><li>undoed: Rolled back</li></ul> 
+     * @return Status <p>Task status</p><p>Valid values:</p><ul><li>waiting: Waiting for execution</li><li>processing: In progress</li><li>success: Succeeded</li><li>fail: Failed</li><li>paused: Paused (existing task status)</li><li>undoing: Rolling back</li><li>undoed: Rolled back</li></ul>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>Task status.</p>
-     * @param Status <p>Task status.</p>
+     * Set <p>Task status</p><p>Valid values:</p><ul><li>waiting: Waiting for execution</li><li>processing: In progress</li><li>success: Succeeded</li><li>fail: Failed</li><li>paused: Paused (existing task status)</li><li>undoing: Rolling back</li><li>undoed: Rolled back</li></ul>
+     * @param Status <p>Task status</p><p>Valid values:</p><ul><li>waiting: Waiting for execution</li><li>processing: In progress</li><li>success: Succeeded</li><li>fail: Failed</li><li>paused: Paused (existing task status)</li><li>undoing: Rolling back</li><li>undoed: Rolled back</li></ul>
      */
     public void setStatus(String Status) {
         this.Status = Status;

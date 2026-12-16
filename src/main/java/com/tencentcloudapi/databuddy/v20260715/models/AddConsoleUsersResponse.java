@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class AddConsoleUsersResponse extends AbstractModel {
 
     /**
-    * <p>Returned result.</p>
+    * <p>Response result</p>
     */
     @SerializedName("Data")
     @Expose
@@ -38,16 +38,16 @@ public class AddConsoleUsersResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Returned result.</p> 
-     * @return Data <p>Returned result.</p>
+     * Get <p>Response result</p> 
+     * @return Data <p>Response result</p>
      */
     public AddConsoleUsersRsp getData() {
         return this.Data;
     }
 
     /**
-     * Set <p>Returned result.</p>
-     * @param Data <p>Returned result.</p>
+     * Set <p>Response result</p>
+     * @param Data <p>Response result</p>
      */
     public void setData(AddConsoleUsersRsp Data) {
         this.Data = Data;

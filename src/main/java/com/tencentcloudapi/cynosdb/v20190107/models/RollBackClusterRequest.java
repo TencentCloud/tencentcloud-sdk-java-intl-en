@@ -24,217 +24,207 @@ import java.util.HashMap;
 public class RollBackClusterRequest extends AbstractModel {
 
     /**
-    * Cluster ID
+    * <p>Cluster ID.</p>
     */
     @SerializedName("ClusterId")
     @Expose
     private String ClusterId;
 
     /**
-    * Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
+    * <p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
     */
     @SerializedName("RollbackStrategy")
     @Expose
     private String RollbackStrategy;
 
     /**
-    * Backup file ID.
-Required when the rollback policy is rollback by backup file.
+    * <p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
     */
     @SerializedName("RollbackId")
     @Expose
     private Long RollbackId;
 
     /**
-    * Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
+    * <p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
     */
     @SerializedName("ExpectTime")
     @Expose
     private String ExpectTime;
 
     /**
-    * Expected threshold (abandoned)
+    * <p>Expected threshold (deprecated).</p>
     */
     @SerializedName("ExpectTimeThresh")
     @Expose
     private Long ExpectTimeThresh;
 
     /**
-    * Database list for rollback
+    * <p>List of databases to roll back</p>
     */
     @SerializedName("RollbackDatabases")
     @Expose
     private RollbackDatabase [] RollbackDatabases;
 
     /**
-    * List of rollback database tables
+    * <p>List of database tables to roll back</p>
     */
     @SerializedName("RollbackTables")
     @Expose
     private RollbackTable [] RollbackTables;
 
     /**
-    * Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
+    * <p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
     */
     @SerializedName("RollbackMode")
     @Expose
     private String RollbackMode;
 
     /**
-    * Safe id
+    * <p>Vault id</p>
     */
     @SerializedName("VaultId")
     @Expose
     private String VaultId;
 
     /**
-     * Get Cluster ID 
-     * @return ClusterId Cluster ID
+     * Get <p>Cluster ID.</p> 
+     * @return ClusterId <p>Cluster ID.</p>
      */
     public String getClusterId() {
         return this.ClusterId;
     }
 
     /**
-     * Set Cluster ID
-     * @param ClusterId Cluster ID
+     * Set <p>Cluster ID.</p>
+     * @param ClusterId <p>Cluster ID.</p>
      */
     public void setClusterId(String ClusterId) {
         this.ClusterId = ClusterId;
     }
 
     /**
-     * Get Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file. 
-     * @return RollbackStrategy Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
+     * Get <p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p> 
+     * @return RollbackStrategy <p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
      */
     public String getRollbackStrategy() {
         return this.RollbackStrategy;
     }
 
     /**
-     * Set Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
-     * @param RollbackStrategy Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
+     * Set <p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
+     * @param RollbackStrategy <p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
      */
     public void setRollbackStrategy(String RollbackStrategy) {
         this.RollbackStrategy = RollbackStrategy;
     }
 
     /**
-     * Get Backup file ID.
-Required when the rollback policy is rollback by backup file. 
-     * @return RollbackId Backup file ID.
-Required when the rollback policy is rollback by backup file.
+     * Get <p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p> 
+     * @return RollbackId <p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
      */
     public Long getRollbackId() {
         return this.RollbackId;
     }
 
     /**
-     * Set Backup file ID.
-Required when the rollback policy is rollback by backup file.
-     * @param RollbackId Backup file ID.
-Required when the rollback policy is rollback by backup file.
+     * Set <p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
+     * @param RollbackId <p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
      */
     public void setRollbackId(Long RollbackId) {
         this.RollbackId = RollbackId;
     }
 
     /**
-     * Get Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point. 
-     * @return ExpectTime Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
+     * Get <p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p> 
+     * @return ExpectTime <p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
      */
     public String getExpectTime() {
         return this.ExpectTime;
     }
 
     /**
-     * Set Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
-     * @param ExpectTime Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
+     * Set <p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
+     * @param ExpectTime <p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
      */
     public void setExpectTime(String ExpectTime) {
         this.ExpectTime = ExpectTime;
     }
 
     /**
-     * Get Expected threshold (abandoned) 
-     * @return ExpectTimeThresh Expected threshold (abandoned)
+     * Get <p>Expected threshold (deprecated).</p> 
+     * @return ExpectTimeThresh <p>Expected threshold (deprecated).</p>
      */
     public Long getExpectTimeThresh() {
         return this.ExpectTimeThresh;
     }
 
     /**
-     * Set Expected threshold (abandoned)
-     * @param ExpectTimeThresh Expected threshold (abandoned)
+     * Set <p>Expected threshold (deprecated).</p>
+     * @param ExpectTimeThresh <p>Expected threshold (deprecated).</p>
      */
     public void setExpectTimeThresh(Long ExpectTimeThresh) {
         this.ExpectTimeThresh = ExpectTimeThresh;
     }
 
     /**
-     * Get Database list for rollback 
-     * @return RollbackDatabases Database list for rollback
+     * Get <p>List of databases to roll back</p> 
+     * @return RollbackDatabases <p>List of databases to roll back</p>
      */
     public RollbackDatabase [] getRollbackDatabases() {
         return this.RollbackDatabases;
     }
 
     /**
-     * Set Database list for rollback
-     * @param RollbackDatabases Database list for rollback
+     * Set <p>List of databases to roll back</p>
+     * @param RollbackDatabases <p>List of databases to roll back</p>
      */
     public void setRollbackDatabases(RollbackDatabase [] RollbackDatabases) {
         this.RollbackDatabases = RollbackDatabases;
     }
 
     /**
-     * Get List of rollback database tables 
-     * @return RollbackTables List of rollback database tables
+     * Get <p>List of database tables to roll back</p> 
+     * @return RollbackTables <p>List of database tables to roll back</p>
      */
     public RollbackTable [] getRollbackTables() {
         return this.RollbackTables;
     }
 
     /**
-     * Set List of rollback database tables
-     * @param RollbackTables List of rollback database tables
+     * Set <p>List of database tables to roll back</p>
+     * @param RollbackTables <p>List of database tables to roll back</p>
      */
     public void setRollbackTables(RollbackTable [] RollbackTables) {
         this.RollbackTables = RollbackTables;
     }
 
     /**
-     * Get Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default) 
-     * @return RollbackMode Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
+     * Get <p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p> 
+     * @return RollbackMode <p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
      */
     public String getRollbackMode() {
         return this.RollbackMode;
     }
 
     /**
-     * Set Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
-     * @param RollbackMode Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
+     * Set <p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
+     * @param RollbackMode <p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
      */
     public void setRollbackMode(String RollbackMode) {
         this.RollbackMode = RollbackMode;
     }
 
     /**
-     * Get Safe id 
-     * @return VaultId Safe id
+     * Get <p>Vault id</p> 
+     * @return VaultId <p>Vault id</p>
      */
     public String getVaultId() {
         return this.VaultId;
     }
 
     /**
-     * Set Safe id
-     * @param VaultId Safe id
+     * Set <p>Vault id</p>
+     * @param VaultId <p>Vault id</p>
      */
     public void setVaultId(String VaultId) {
         this.VaultId = VaultId;

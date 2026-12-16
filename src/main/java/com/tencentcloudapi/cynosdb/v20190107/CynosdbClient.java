@@ -402,6 +402,17 @@ public class CynosdbClient extends AbstractClient{
     }
 
     /**
+     *This API is used to create database proxy connection points in batches.
+     * @param req CreateProxyEndPointsRequest
+     * @return CreateProxyEndPointsResponse
+     * @throws TencentCloudSDKException
+     */
+    public CreateProxyEndPointsResponse CreateProxyEndPoints(CreateProxyEndPointsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "CreateProxyEndPoints", CreateProxyEndPointsResponse.class);
+    }
+
+    /**
      *This API is used to create a resource package.
      * @param req CreateResourcePackageRequest
      * @return CreateResourcePackageResponse
@@ -949,6 +960,17 @@ public class CynosdbClient extends AbstractClient{
     public DescribeInstanceParamsResponse DescribeInstanceParams(DescribeInstanceParamsRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeInstanceParams", DescribeInstanceParamsResponse.class);
+    }
+
+    /**
+     *This API is used to query the serverless elastic configuration of a cluster.
+     * @param req DescribeInstanceServerlessQuotaRequest
+     * @return DescribeInstanceServerlessQuotaResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeInstanceServerlessQuotaResponse DescribeInstanceServerlessQuota(DescribeInstanceServerlessQuotaRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeInstanceServerlessQuota", DescribeInstanceServerlessQuotaResponse.class);
     }
 
     /**
@@ -2401,6 +2423,17 @@ public class CynosdbClient extends AbstractClient{
     public SearchClusterTablesResponse SearchClusterTables(SearchClusterTablesRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "SearchClusterTables", SearchClusterTablesResponse.class);
+    }
+
+    /**
+     *This API is used to convert a standard cluster into a Serverless cluster.
+     * @param req SetInstanceServerlessQuotaRequest
+     * @return SetInstanceServerlessQuotaResponse
+     * @throws TencentCloudSDKException
+     */
+    public SetInstanceServerlessQuotaResponse SetInstanceServerlessQuota(SetInstanceServerlessQuotaRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "SetInstanceServerlessQuota", SetInstanceServerlessQuotaResponse.class);
     }
 
     /**

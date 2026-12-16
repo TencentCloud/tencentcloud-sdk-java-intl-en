@@ -24,141 +24,164 @@ import java.util.HashMap;
 public class IsolateInstanceRequest extends AbstractModel {
 
     /**
-    * Cluster ID
+    * <p>Cluster ID.</p>
     */
     @SerializedName("ClusterId")
     @Expose
     private String ClusterId;
 
     /**
-    * Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
+    * <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
     */
     @SerializedName("InstanceIdList")
     @Expose
     private String [] InstanceIdList;
 
     /**
-    * This parameter has been deprecated.
+    * <p>This parameter is deprecated.</p>
     */
     @SerializedName("DbType")
     @Expose
     private String DbType;
 
     /**
-    * Refund reason type of the instance
+    * <p>Reason type for instance return</p>
     */
     @SerializedName("IsolateReasonTypes")
     @Expose
     private Long [] IsolateReasonTypes;
 
     /**
-    * Supplementary reason for instance return
+    * <p>Additional information about the instance return reason</p>
     */
     @SerializedName("IsolateReason")
     @Expose
     private String IsolateReason;
 
     /**
-    * Retain backups
+    * <p>Retain backups</p>
     */
     @SerializedName("SaveBackup")
     @Expose
     private Boolean SaveBackup;
 
     /**
-     * Get Cluster ID 
-     * @return ClusterId Cluster ID
+    * <p>Immediately and permanently delete the read-only instance</p>
+    */
+    @SerializedName("ImmediateRecycleRo")
+    @Expose
+    private Boolean ImmediateRecycleRo;
+
+    /**
+     * Get <p>Cluster ID.</p> 
+     * @return ClusterId <p>Cluster ID.</p>
      */
     public String getClusterId() {
         return this.ClusterId;
     }
 
     /**
-     * Set Cluster ID
-     * @param ClusterId Cluster ID
+     * Set <p>Cluster ID.</p>
+     * @param ClusterId <p>Cluster ID.</p>
      */
     public void setClusterId(String ClusterId) {
         this.ClusterId = ClusterId;
     }
 
     /**
-     * Get Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"] 
-     * @return InstanceIdList Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
+     * Get <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p> 
+     * @return InstanceIdList <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
      */
     public String [] getInstanceIdList() {
         return this.InstanceIdList;
     }
 
     /**
-     * Set Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
-     * @param InstanceIdList Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
+     * Set <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
+     * @param InstanceIdList <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
      */
     public void setInstanceIdList(String [] InstanceIdList) {
         this.InstanceIdList = InstanceIdList;
     }
 
     /**
-     * Get This parameter has been deprecated. 
-     * @return DbType This parameter has been deprecated.
+     * Get <p>This parameter is deprecated.</p> 
+     * @return DbType <p>This parameter is deprecated.</p>
      */
     public String getDbType() {
         return this.DbType;
     }
 
     /**
-     * Set This parameter has been deprecated.
-     * @param DbType This parameter has been deprecated.
+     * Set <p>This parameter is deprecated.</p>
+     * @param DbType <p>This parameter is deprecated.</p>
      */
     public void setDbType(String DbType) {
         this.DbType = DbType;
     }
 
     /**
-     * Get Refund reason type of the instance 
-     * @return IsolateReasonTypes Refund reason type of the instance
+     * Get <p>Reason type for instance return</p> 
+     * @return IsolateReasonTypes <p>Reason type for instance return</p>
      */
     public Long [] getIsolateReasonTypes() {
         return this.IsolateReasonTypes;
     }
 
     /**
-     * Set Refund reason type of the instance
-     * @param IsolateReasonTypes Refund reason type of the instance
+     * Set <p>Reason type for instance return</p>
+     * @param IsolateReasonTypes <p>Reason type for instance return</p>
      */
     public void setIsolateReasonTypes(Long [] IsolateReasonTypes) {
         this.IsolateReasonTypes = IsolateReasonTypes;
     }
 
     /**
-     * Get Supplementary reason for instance return 
-     * @return IsolateReason Supplementary reason for instance return
+     * Get <p>Additional information about the instance return reason</p> 
+     * @return IsolateReason <p>Additional information about the instance return reason</p>
      */
     public String getIsolateReason() {
         return this.IsolateReason;
     }
 
     /**
-     * Set Supplementary reason for instance return
-     * @param IsolateReason Supplementary reason for instance return
+     * Set <p>Additional information about the instance return reason</p>
+     * @param IsolateReason <p>Additional information about the instance return reason</p>
      */
     public void setIsolateReason(String IsolateReason) {
         this.IsolateReason = IsolateReason;
     }
 
     /**
-     * Get Retain backups 
-     * @return SaveBackup Retain backups
+     * Get <p>Retain backups</p> 
+     * @return SaveBackup <p>Retain backups</p>
      */
     public Boolean getSaveBackup() {
         return this.SaveBackup;
     }
 
     /**
-     * Set Retain backups
-     * @param SaveBackup Retain backups
+     * Set <p>Retain backups</p>
+     * @param SaveBackup <p>Retain backups</p>
      */
     public void setSaveBackup(Boolean SaveBackup) {
         this.SaveBackup = SaveBackup;
+    }
+
+    /**
+     * Get <p>Immediately and permanently delete the read-only instance</p> 
+     * @return ImmediateRecycleRo <p>Immediately and permanently delete the read-only instance</p>
+     */
+    public Boolean getImmediateRecycleRo() {
+        return this.ImmediateRecycleRo;
+    }
+
+    /**
+     * Set <p>Immediately and permanently delete the read-only instance</p>
+     * @param ImmediateRecycleRo <p>Immediately and permanently delete the read-only instance</p>
+     */
+    public void setImmediateRecycleRo(Boolean ImmediateRecycleRo) {
+        this.ImmediateRecycleRo = ImmediateRecycleRo;
     }
 
     public IsolateInstanceRequest() {
@@ -193,6 +216,9 @@ public class IsolateInstanceRequest extends AbstractModel {
         if (source.SaveBackup != null) {
             this.SaveBackup = new Boolean(source.SaveBackup);
         }
+        if (source.ImmediateRecycleRo != null) {
+            this.ImmediateRecycleRo = new Boolean(source.ImmediateRecycleRo);
+        }
     }
 
 
@@ -206,6 +232,7 @@ public class IsolateInstanceRequest extends AbstractModel {
         this.setParamArraySimple(map, prefix + "IsolateReasonTypes.", this.IsolateReasonTypes);
         this.setParamSimple(map, prefix + "IsolateReason", this.IsolateReason);
         this.setParamSimple(map, prefix + "SaveBackup", this.SaveBackup);
+        this.setParamSimple(map, prefix + "ImmediateRecycleRo", this.ImmediateRecycleRo);
 
     }
 }

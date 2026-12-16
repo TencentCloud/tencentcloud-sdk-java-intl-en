@@ -24,69 +24,92 @@ import java.util.HashMap;
 public class DescribeClusterDatabasesRequest extends AbstractModel {
 
     /**
-    * Cluster ID.
+    * <p>Cluster ID.</p>
     */
     @SerializedName("ClusterId")
     @Expose
     private String ClusterId;
 
     /**
-    * Pagination Offset
+    * <p>DB name (fuzzy match supported).</p>
+    */
+    @SerializedName("FuzzyDBNames")
+    @Expose
+    private String [] FuzzyDBNames;
+
+    /**
+    * <p>Pagination offset.</p>
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * Page limit
+    * <p>Pagination limit.</p>
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-     * Get Cluster ID. 
-     * @return ClusterId Cluster ID.
+     * Get <p>Cluster ID.</p> 
+     * @return ClusterId <p>Cluster ID.</p>
      */
     public String getClusterId() {
         return this.ClusterId;
     }
 
     /**
-     * Set Cluster ID.
-     * @param ClusterId Cluster ID.
+     * Set <p>Cluster ID.</p>
+     * @param ClusterId <p>Cluster ID.</p>
      */
     public void setClusterId(String ClusterId) {
         this.ClusterId = ClusterId;
     }
 
     /**
-     * Get Pagination Offset 
-     * @return Offset Pagination Offset
+     * Get <p>DB name (fuzzy match supported).</p> 
+     * @return FuzzyDBNames <p>DB name (fuzzy match supported).</p>
+     */
+    public String [] getFuzzyDBNames() {
+        return this.FuzzyDBNames;
+    }
+
+    /**
+     * Set <p>DB name (fuzzy match supported).</p>
+     * @param FuzzyDBNames <p>DB name (fuzzy match supported).</p>
+     */
+    public void setFuzzyDBNames(String [] FuzzyDBNames) {
+        this.FuzzyDBNames = FuzzyDBNames;
+    }
+
+    /**
+     * Get <p>Pagination offset.</p> 
+     * @return Offset <p>Pagination offset.</p>
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set Pagination Offset
-     * @param Offset Pagination Offset
+     * Set <p>Pagination offset.</p>
+     * @param Offset <p>Pagination offset.</p>
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get Page limit 
-     * @return Limit Page limit
+     * Get <p>Pagination limit.</p> 
+     * @return Limit <p>Pagination limit.</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set Page limit
-     * @param Limit Page limit
+     * Set <p>Pagination limit.</p>
+     * @param Limit <p>Pagination limit.</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
@@ -103,6 +126,12 @@ public class DescribeClusterDatabasesRequest extends AbstractModel {
         if (source.ClusterId != null) {
             this.ClusterId = new String(source.ClusterId);
         }
+        if (source.FuzzyDBNames != null) {
+            this.FuzzyDBNames = new String[source.FuzzyDBNames.length];
+            for (int i = 0; i < source.FuzzyDBNames.length; i++) {
+                this.FuzzyDBNames[i] = new String(source.FuzzyDBNames[i]);
+            }
+        }
         if (source.Offset != null) {
             this.Offset = new Long(source.Offset);
         }
@@ -117,6 +146,7 @@ public class DescribeClusterDatabasesRequest extends AbstractModel {
      */
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "ClusterId", this.ClusterId);
+        this.setParamArraySimple(map, prefix + "FuzzyDBNames.", this.FuzzyDBNames);
         this.setParamSimple(map, prefix + "Offset", this.Offset);
         this.setParamSimple(map, prefix + "Limit", this.Limit);
 

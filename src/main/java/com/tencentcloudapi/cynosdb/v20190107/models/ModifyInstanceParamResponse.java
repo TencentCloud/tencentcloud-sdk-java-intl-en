@@ -24,7 +24,14 @@ import java.util.HashMap;
 public class ModifyInstanceParamResponse extends AbstractModel {
 
     /**
-    * Task ID.
+    * <p>Task ID</p>
+    */
+    @SerializedName("TaskId")
+    @Expose
+    private Long TaskId;
+
+    /**
+    * <p>Async task flow ID</p>
     */
     @SerializedName("FlowId")
     @Expose
@@ -38,16 +45,32 @@ public class ModifyInstanceParamResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Task ID. 
-     * @return FlowId Task ID.
+     * Get <p>Task ID</p> 
+     * @return TaskId <p>Task ID</p>
+     */
+    public Long getTaskId() {
+        return this.TaskId;
+    }
+
+    /**
+     * Set <p>Task ID</p>
+     * @param TaskId <p>Task ID</p>
+     */
+    public void setTaskId(Long TaskId) {
+        this.TaskId = TaskId;
+    }
+
+    /**
+     * Get <p>Async task flow ID</p> 
+     * @return FlowId <p>Async task flow ID</p>
      */
     public Long getFlowId() {
         return this.FlowId;
     }
 
     /**
-     * Set Task ID.
-     * @param FlowId Task ID.
+     * Set <p>Async task flow ID</p>
+     * @param FlowId <p>Async task flow ID</p>
      */
     public void setFlowId(Long FlowId) {
         this.FlowId = FlowId;
@@ -77,6 +100,9 @@ public class ModifyInstanceParamResponse extends AbstractModel {
      *       and any explicit key, i.e Foo, set via .setFoo("value") will be a deep copy.
      */
     public ModifyInstanceParamResponse(ModifyInstanceParamResponse source) {
+        if (source.TaskId != null) {
+            this.TaskId = new Long(source.TaskId);
+        }
         if (source.FlowId != null) {
             this.FlowId = new Long(source.FlowId);
         }
@@ -90,6 +116,7 @@ public class ModifyInstanceParamResponse extends AbstractModel {
      * Internal implementation, normal users should not use it.
      */
     public void toMap(HashMap<String, String> map, String prefix) {
+        this.setParamSimple(map, prefix + "TaskId", this.TaskId);
         this.setParamSimple(map, prefix + "FlowId", this.FlowId);
         this.setParamSimple(map, prefix + "RequestId", this.RequestId);
 

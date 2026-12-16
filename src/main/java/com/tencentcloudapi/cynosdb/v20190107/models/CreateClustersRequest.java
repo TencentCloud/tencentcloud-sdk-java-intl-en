@@ -339,6 +339,13 @@ public class CreateClustersRequest extends AbstractModel {
     private Long AutoArchiveDelayHours;
 
     /**
+    * <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
+    */
+    @SerializedName("StorageVersion")
+    @Expose
+    private String StorageVersion;
+
+    /**
     * <p>Cluster level, nullable. For example, P0, P1. (This field can be ignored.)</p>
     */
     @SerializedName("ClusterLevel")
@@ -365,6 +372,13 @@ public class CreateClustersRequest extends AbstractModel {
     @SerializedName("SemiSyncTimeout")
     @Expose
     private Long SemiSyncTimeout;
+
+    /**
+    * <p>Serverless elastic configuration of the cluster instance.</p>
+    */
+    @SerializedName("ServerlessQuotaConfigs")
+    @Expose
+    private ServerlessQuotaConfig [] ServerlessQuotaConfigs;
 
     /**
      * Get <p>AZ.</p> 
@@ -1087,6 +1101,22 @@ public class CreateClustersRequest extends AbstractModel {
     }
 
     /**
+     * Get <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul> 
+     * @return StorageVersion <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
+     */
+    public String getStorageVersion() {
+        return this.StorageVersion;
+    }
+
+    /**
+     * Set <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
+     * @param StorageVersion <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
+     */
+    public void setStorageVersion(String StorageVersion) {
+        this.StorageVersion = StorageVersion;
+    }
+
+    /**
      * Get <p>Cluster level, nullable. For example, P0, P1. (This field can be ignored.)</p> 
      * @return ClusterLevel <p>Cluster level, nullable. For example, P0, P1. (This field can be ignored.)</p>
      */
@@ -1148,6 +1178,22 @@ public class CreateClustersRequest extends AbstractModel {
      */
     public void setSemiSyncTimeout(Long SemiSyncTimeout) {
         this.SemiSyncTimeout = SemiSyncTimeout;
+    }
+
+    /**
+     * Get <p>Serverless elastic configuration of the cluster instance.</p> 
+     * @return ServerlessQuotaConfigs <p>Serverless elastic configuration of the cluster instance.</p>
+     */
+    public ServerlessQuotaConfig [] getServerlessQuotaConfigs() {
+        return this.ServerlessQuotaConfigs;
+    }
+
+    /**
+     * Set <p>Serverless elastic configuration of the cluster instance.</p>
+     * @param ServerlessQuotaConfigs <p>Serverless elastic configuration of the cluster instance.</p>
+     */
+    public void setServerlessQuotaConfigs(ServerlessQuotaConfig [] ServerlessQuotaConfigs) {
+        this.ServerlessQuotaConfigs = ServerlessQuotaConfigs;
     }
 
     public CreateClustersRequest() {
@@ -1308,6 +1354,9 @@ public class CreateClustersRequest extends AbstractModel {
         if (source.AutoArchiveDelayHours != null) {
             this.AutoArchiveDelayHours = new Long(source.AutoArchiveDelayHours);
         }
+        if (source.StorageVersion != null) {
+            this.StorageVersion = new String(source.StorageVersion);
+        }
         if (source.ClusterLevel != null) {
             this.ClusterLevel = new String(source.ClusterLevel);
         }
@@ -1319,6 +1368,12 @@ public class CreateClustersRequest extends AbstractModel {
         }
         if (source.SemiSyncTimeout != null) {
             this.SemiSyncTimeout = new Long(source.SemiSyncTimeout);
+        }
+        if (source.ServerlessQuotaConfigs != null) {
+            this.ServerlessQuotaConfigs = new ServerlessQuotaConfig[source.ServerlessQuotaConfigs.length];
+            for (int i = 0; i < source.ServerlessQuotaConfigs.length; i++) {
+                this.ServerlessQuotaConfigs[i] = new ServerlessQuotaConfig(source.ServerlessQuotaConfigs[i]);
+            }
         }
     }
 
@@ -1372,10 +1427,12 @@ public class CreateClustersRequest extends AbstractModel {
         this.setParamObj(map, prefix + "ProxyConfig.", this.ProxyConfig);
         this.setParamSimple(map, prefix + "AutoArchive", this.AutoArchive);
         this.setParamSimple(map, prefix + "AutoArchiveDelayHours", this.AutoArchiveDelayHours);
+        this.setParamSimple(map, prefix + "StorageVersion", this.StorageVersion);
         this.setParamSimple(map, prefix + "ClusterLevel", this.ClusterLevel);
         this.setParamSimple(map, prefix + "CynosVersion", this.CynosVersion);
         this.setParamSimple(map, prefix + "SyncWay", this.SyncWay);
         this.setParamSimple(map, prefix + "SemiSyncTimeout", this.SemiSyncTimeout);
+        this.setParamArrayObj(map, prefix + "ServerlessQuotaConfigs.", this.ServerlessQuotaConfigs);
 
     }
 }

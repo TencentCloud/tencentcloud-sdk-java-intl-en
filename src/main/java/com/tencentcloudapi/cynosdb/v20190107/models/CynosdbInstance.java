@@ -444,6 +444,13 @@ public class CynosdbInstance extends AbstractModel {
     private String RealZone;
 
     /**
+    * <p>Serverless elastic information of the instance.</p>
+    */
+    @SerializedName("ServerlessQuotaInfo")
+    @Expose
+    private InstanceServerlessQuotaInfo ServerlessQuotaInfo;
+
+    /**
      * Get <p>User Uin.</p> 
      * @return Uin <p>User Uin.</p>
      */
@@ -1403,6 +1410,22 @@ public class CynosdbInstance extends AbstractModel {
         this.RealZone = RealZone;
     }
 
+    /**
+     * Get <p>Serverless elastic information of the instance.</p> 
+     * @return ServerlessQuotaInfo <p>Serverless elastic information of the instance.</p>
+     */
+    public InstanceServerlessQuotaInfo getServerlessQuotaInfo() {
+        return this.ServerlessQuotaInfo;
+    }
+
+    /**
+     * Set <p>Serverless elastic information of the instance.</p>
+     * @param ServerlessQuotaInfo <p>Serverless elastic information of the instance.</p>
+     */
+    public void setServerlessQuotaInfo(InstanceServerlessQuotaInfo ServerlessQuotaInfo) {
+        this.ServerlessQuotaInfo = ServerlessQuotaInfo;
+    }
+
     public CynosdbInstance() {
     }
 
@@ -1609,6 +1632,9 @@ public class CynosdbInstance extends AbstractModel {
         if (source.RealZone != null) {
             this.RealZone = new String(source.RealZone);
         }
+        if (source.ServerlessQuotaInfo != null) {
+            this.ServerlessQuotaInfo = new InstanceServerlessQuotaInfo(source.ServerlessQuotaInfo);
+        }
     }
 
 
@@ -1676,6 +1702,7 @@ public class CynosdbInstance extends AbstractModel {
         this.setParamArraySimple(map, prefix + "NodeList.", this.NodeList);
         this.setParamSimple(map, prefix + "GdnId", this.GdnId);
         this.setParamSimple(map, prefix + "RealZone", this.RealZone);
+        this.setParamObj(map, prefix + "ServerlessQuotaInfo.", this.ServerlessQuotaInfo);
 
     }
 }

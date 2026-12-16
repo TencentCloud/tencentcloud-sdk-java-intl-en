@@ -227,6 +227,13 @@ public class ClusterInstanceDetail extends AbstractModel {
     private String ServerlessStatus;
 
     /**
+    * <p>Serverless elastic configuration information of the instance.</p>
+    */
+    @SerializedName("ServerlessQuotaInfo")
+    @Expose
+    private InstanceServerlessQuotaInfo ServerlessQuotaInfo;
+
+    /**
     * <p>AI optimizer status</p>
     */
     @SerializedName("AIOptimizerStatus")
@@ -949,6 +956,22 @@ public class ClusterInstanceDetail extends AbstractModel {
     }
 
     /**
+     * Get <p>Serverless elastic configuration information of the instance.</p> 
+     * @return ServerlessQuotaInfo <p>Serverless elastic configuration information of the instance.</p>
+     */
+    public InstanceServerlessQuotaInfo getServerlessQuotaInfo() {
+        return this.ServerlessQuotaInfo;
+    }
+
+    /**
+     * Set <p>Serverless elastic configuration information of the instance.</p>
+     * @param ServerlessQuotaInfo <p>Serverless elastic configuration information of the instance.</p>
+     */
+    public void setServerlessQuotaInfo(InstanceServerlessQuotaInfo ServerlessQuotaInfo) {
+        this.ServerlessQuotaInfo = ServerlessQuotaInfo;
+    }
+
+    /**
      * Get <p>AI optimizer status</p> 
      * @return AIOptimizerStatus <p>AI optimizer status</p>
      */
@@ -1596,6 +1619,9 @@ public class ClusterInstanceDetail extends AbstractModel {
         if (source.ServerlessStatus != null) {
             this.ServerlessStatus = new String(source.ServerlessStatus);
         }
+        if (source.ServerlessQuotaInfo != null) {
+            this.ServerlessQuotaInfo = new InstanceServerlessQuotaInfo(source.ServerlessQuotaInfo);
+        }
         if (source.AIOptimizerStatus != null) {
             this.AIOptimizerStatus = new AIOptimizerStatus(source.AIOptimizerStatus);
         }
@@ -1743,6 +1769,7 @@ public class ClusterInstanceDetail extends AbstractModel {
         this.setParamSimple(map, prefix + "DbMode", this.DbMode);
         this.setParamArraySimple(map, prefix + "NodeList.", this.NodeList);
         this.setParamSimple(map, prefix + "ServerlessStatus", this.ServerlessStatus);
+        this.setParamObj(map, prefix + "ServerlessQuotaInfo.", this.ServerlessQuotaInfo);
         this.setParamObj(map, prefix + "AIOptimizerStatus.", this.AIOptimizerStatus);
         this.setParamSimple(map, prefix + "ProjectId", this.ProjectId);
         this.setParamSimple(map, prefix + "Region", this.Region);

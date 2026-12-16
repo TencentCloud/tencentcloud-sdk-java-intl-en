@@ -297,6 +297,13 @@ public class CynosdbInstanceDetail extends AbstractModel {
     private String StorageVersion;
 
     /**
+    * <p>Serverless elastic information of the instance.</p>
+    */
+    @SerializedName("ServerlessQuotaInfo")
+    @Expose
+    private InstanceServerlessQuotaInfo ServerlessQuotaInfo;
+
+    /**
      * Get <p>User Uin.</p> 
      * @return Uin <p>User Uin.</p>
      */
@@ -920,6 +927,22 @@ public class CynosdbInstanceDetail extends AbstractModel {
         this.StorageVersion = StorageVersion;
     }
 
+    /**
+     * Get <p>Serverless elastic information of the instance.</p> 
+     * @return ServerlessQuotaInfo <p>Serverless elastic information of the instance.</p>
+     */
+    public InstanceServerlessQuotaInfo getServerlessQuotaInfo() {
+        return this.ServerlessQuotaInfo;
+    }
+
+    /**
+     * Set <p>Serverless elastic information of the instance.</p>
+     * @param ServerlessQuotaInfo <p>Serverless elastic information of the instance.</p>
+     */
+    public void setServerlessQuotaInfo(InstanceServerlessQuotaInfo ServerlessQuotaInfo) {
+        this.ServerlessQuotaInfo = ServerlessQuotaInfo;
+    }
+
     public CynosdbInstanceDetail() {
     }
 
@@ -1048,6 +1071,9 @@ public class CynosdbInstanceDetail extends AbstractModel {
         if (source.StorageVersion != null) {
             this.StorageVersion = new String(source.StorageVersion);
         }
+        if (source.ServerlessQuotaInfo != null) {
+            this.ServerlessQuotaInfo = new InstanceServerlessQuotaInfo(source.ServerlessQuotaInfo);
+        }
     }
 
 
@@ -1094,6 +1120,7 @@ public class CynosdbInstanceDetail extends AbstractModel {
         this.setParamSimple(map, prefix + "RealZone", this.RealZone);
         this.setParamArraySimple(map, prefix + "SlaveZones.", this.SlaveZones);
         this.setParamSimple(map, prefix + "StorageVersion", this.StorageVersion);
+        this.setParamObj(map, prefix + "ServerlessQuotaInfo.", this.ServerlessQuotaInfo);
 
     }
 }

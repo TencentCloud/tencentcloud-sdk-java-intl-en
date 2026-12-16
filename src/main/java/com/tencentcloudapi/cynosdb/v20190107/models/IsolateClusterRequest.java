@@ -24,118 +24,141 @@ import java.util.HashMap;
 public class IsolateClusterRequest extends AbstractModel {
 
     /**
-    * Cluster ID
+    * <p>Cluster ID.</p>
     */
     @SerializedName("ClusterId")
     @Expose
     private String ClusterId;
 
     /**
-    * This parameter has been deprecated.
+    * <p>This parameter is deprecated.</p>
     */
     @SerializedName("DbType")
     @Expose
     private String DbType;
 
     /**
-    * Reason type for instance return
+    * <p>Reason type for instance return.</p>
     */
     @SerializedName("IsolateReasonTypes")
     @Expose
     private Long [] IsolateReasonTypes;
 
     /**
-    * Supplementary reason for instance return
+    * <p>Additional reasons for instance return.</p>
     */
     @SerializedName("IsolateReason")
     @Expose
     private String IsolateReason;
 
     /**
-    * Retain backup. true: retain (fees will be incurred)
+    * <p>Whether to retain backups. true: retain (fees will be incurred).</p>
     */
     @SerializedName("SaveBackup")
     @Expose
     private Boolean SaveBackup;
 
     /**
-     * Get Cluster ID 
-     * @return ClusterId Cluster ID
+    * <p>Immediately and permanently deletes the read-only instance.</p>
+    */
+    @SerializedName("ImmediateRecycleRo")
+    @Expose
+    private Boolean ImmediateRecycleRo;
+
+    /**
+     * Get <p>Cluster ID.</p> 
+     * @return ClusterId <p>Cluster ID.</p>
      */
     public String getClusterId() {
         return this.ClusterId;
     }
 
     /**
-     * Set Cluster ID
-     * @param ClusterId Cluster ID
+     * Set <p>Cluster ID.</p>
+     * @param ClusterId <p>Cluster ID.</p>
      */
     public void setClusterId(String ClusterId) {
         this.ClusterId = ClusterId;
     }
 
     /**
-     * Get This parameter has been deprecated. 
-     * @return DbType This parameter has been deprecated.
+     * Get <p>This parameter is deprecated.</p> 
+     * @return DbType <p>This parameter is deprecated.</p>
      */
     public String getDbType() {
         return this.DbType;
     }
 
     /**
-     * Set This parameter has been deprecated.
-     * @param DbType This parameter has been deprecated.
+     * Set <p>This parameter is deprecated.</p>
+     * @param DbType <p>This parameter is deprecated.</p>
      */
     public void setDbType(String DbType) {
         this.DbType = DbType;
     }
 
     /**
-     * Get Reason type for instance return 
-     * @return IsolateReasonTypes Reason type for instance return
+     * Get <p>Reason type for instance return.</p> 
+     * @return IsolateReasonTypes <p>Reason type for instance return.</p>
      */
     public Long [] getIsolateReasonTypes() {
         return this.IsolateReasonTypes;
     }
 
     /**
-     * Set Reason type for instance return
-     * @param IsolateReasonTypes Reason type for instance return
+     * Set <p>Reason type for instance return.</p>
+     * @param IsolateReasonTypes <p>Reason type for instance return.</p>
      */
     public void setIsolateReasonTypes(Long [] IsolateReasonTypes) {
         this.IsolateReasonTypes = IsolateReasonTypes;
     }
 
     /**
-     * Get Supplementary reason for instance return 
-     * @return IsolateReason Supplementary reason for instance return
+     * Get <p>Additional reasons for instance return.</p> 
+     * @return IsolateReason <p>Additional reasons for instance return.</p>
      */
     public String getIsolateReason() {
         return this.IsolateReason;
     }
 
     /**
-     * Set Supplementary reason for instance return
-     * @param IsolateReason Supplementary reason for instance return
+     * Set <p>Additional reasons for instance return.</p>
+     * @param IsolateReason <p>Additional reasons for instance return.</p>
      */
     public void setIsolateReason(String IsolateReason) {
         this.IsolateReason = IsolateReason;
     }
 
     /**
-     * Get Retain backup. true: retain (fees will be incurred) 
-     * @return SaveBackup Retain backup. true: retain (fees will be incurred)
+     * Get <p>Whether to retain backups. true: retain (fees will be incurred).</p> 
+     * @return SaveBackup <p>Whether to retain backups. true: retain (fees will be incurred).</p>
      */
     public Boolean getSaveBackup() {
         return this.SaveBackup;
     }
 
     /**
-     * Set Retain backup. true: retain (fees will be incurred)
-     * @param SaveBackup Retain backup. true: retain (fees will be incurred)
+     * Set <p>Whether to retain backups. true: retain (fees will be incurred).</p>
+     * @param SaveBackup <p>Whether to retain backups. true: retain (fees will be incurred).</p>
      */
     public void setSaveBackup(Boolean SaveBackup) {
         this.SaveBackup = SaveBackup;
+    }
+
+    /**
+     * Get <p>Immediately and permanently deletes the read-only instance.</p> 
+     * @return ImmediateRecycleRo <p>Immediately and permanently deletes the read-only instance.</p>
+     */
+    public Boolean getImmediateRecycleRo() {
+        return this.ImmediateRecycleRo;
+    }
+
+    /**
+     * Set <p>Immediately and permanently deletes the read-only instance.</p>
+     * @param ImmediateRecycleRo <p>Immediately and permanently deletes the read-only instance.</p>
+     */
+    public void setImmediateRecycleRo(Boolean ImmediateRecycleRo) {
+        this.ImmediateRecycleRo = ImmediateRecycleRo;
     }
 
     public IsolateClusterRequest() {
@@ -164,6 +187,9 @@ public class IsolateClusterRequest extends AbstractModel {
         if (source.SaveBackup != null) {
             this.SaveBackup = new Boolean(source.SaveBackup);
         }
+        if (source.ImmediateRecycleRo != null) {
+            this.ImmediateRecycleRo = new Boolean(source.ImmediateRecycleRo);
+        }
     }
 
 
@@ -176,6 +202,7 @@ public class IsolateClusterRequest extends AbstractModel {
         this.setParamArraySimple(map, prefix + "IsolateReasonTypes.", this.IsolateReasonTypes);
         this.setParamSimple(map, prefix + "IsolateReason", this.IsolateReason);
         this.setParamSimple(map, prefix + "SaveBackup", this.SaveBackup);
+        this.setParamSimple(map, prefix + "ImmediateRecycleRo", this.ImmediateRecycleRo);
 
     }
 }

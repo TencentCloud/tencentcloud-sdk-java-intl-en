@@ -24,21 +24,21 @@ import java.util.HashMap;
 public class CreateProxyResponse extends AbstractModel {
 
     /**
-    * Async process ID
+    * <p>Async process ID.</p>
     */
     @SerializedName("FlowId")
     @Expose
     private Long FlowId;
 
     /**
-    * Asynchronous Task ID
+    * <p>Async task ID.</p>
     */
     @SerializedName("TaskId")
     @Expose
     private Long TaskId;
 
     /**
-    * Database Proxy Group ID
+    * <p>Database proxy group ID.</p>
     */
     @SerializedName("ProxyGroupId")
     @Expose
@@ -52,48 +52,48 @@ public class CreateProxyResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Async process ID 
-     * @return FlowId Async process ID
+     * Get <p>Async process ID.</p> 
+     * @return FlowId <p>Async process ID.</p>
      */
     public Long getFlowId() {
         return this.FlowId;
     }
 
     /**
-     * Set Async process ID
-     * @param FlowId Async process ID
+     * Set <p>Async process ID.</p>
+     * @param FlowId <p>Async process ID.</p>
      */
     public void setFlowId(Long FlowId) {
         this.FlowId = FlowId;
     }
 
     /**
-     * Get Asynchronous Task ID 
-     * @return TaskId Asynchronous Task ID
+     * Get <p>Async task ID.</p> 
+     * @return TaskId <p>Async task ID.</p>
      */
     public Long getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set Asynchronous Task ID
-     * @param TaskId Asynchronous Task ID
+     * Set <p>Async task ID.</p>
+     * @param TaskId <p>Async task ID.</p>
      */
     public void setTaskId(Long TaskId) {
         this.TaskId = TaskId;
     }
 
     /**
-     * Get Database Proxy Group ID 
-     * @return ProxyGroupId Database Proxy Group ID
+     * Get <p>Database proxy group ID.</p> 
+     * @return ProxyGroupId <p>Database proxy group ID.</p>
      */
     public String getProxyGroupId() {
         return this.ProxyGroupId;
     }
 
     /**
-     * Set Database Proxy Group ID
-     * @param ProxyGroupId Database Proxy Group ID
+     * Set <p>Database proxy group ID.</p>
+     * @param ProxyGroupId <p>Database proxy group ID.</p>
      */
     public void setProxyGroupId(String ProxyGroupId) {
         this.ProxyGroupId = ProxyGroupId;

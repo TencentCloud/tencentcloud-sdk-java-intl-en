@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class IsolateInstanceResponse extends AbstractModel {
 
     /**
-    * Task flow id.
+    * <p>Task flow id.</p>
     */
     @SerializedName("FlowId")
     @Expose
     private Long FlowId;
 
     /**
-    * Order ID of the isolated instance (prepaid instance)
+    * <p>Order id of the isolated instance (prepaid instance).</p>
     */
     @SerializedName("DealNames")
     @Expose
@@ -45,32 +45,32 @@ public class IsolateInstanceResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Task flow id. 
-     * @return FlowId Task flow id.
+     * Get <p>Task flow id.</p> 
+     * @return FlowId <p>Task flow id.</p>
      */
     public Long getFlowId() {
         return this.FlowId;
     }
 
     /**
-     * Set Task flow id.
-     * @param FlowId Task flow id.
+     * Set <p>Task flow id.</p>
+     * @param FlowId <p>Task flow id.</p>
      */
     public void setFlowId(Long FlowId) {
         this.FlowId = FlowId;
     }
 
     /**
-     * Get Order ID of the isolated instance (prepaid instance) 
-     * @return DealNames Order ID of the isolated instance (prepaid instance)
+     * Get <p>Order id of the isolated instance (prepaid instance).</p> 
+     * @return DealNames <p>Order id of the isolated instance (prepaid instance).</p>
      */
     public String [] getDealNames() {
         return this.DealNames;
     }
 
     /**
-     * Set Order ID of the isolated instance (prepaid instance)
-     * @param DealNames Order ID of the isolated instance (prepaid instance)
+     * Set <p>Order id of the isolated instance (prepaid instance).</p>
+     * @param DealNames <p>Order id of the isolated instance (prepaid instance).</p>
      */
     public void setDealNames(String [] DealNames) {
         this.DealNames = DealNames;

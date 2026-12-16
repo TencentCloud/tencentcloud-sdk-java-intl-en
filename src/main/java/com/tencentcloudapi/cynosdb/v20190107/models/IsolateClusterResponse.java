@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class IsolateClusterResponse extends AbstractModel {
 
     /**
-    * Task flow ID (returned for postpaid or serverless resources; to sync task status if necessary, please use the DescribeFlow API)
+    * <p>Task flow ID (returned for postpaid or serverless resources. To synchronize the task status, use the DescribeFlow API).</p>
     */
     @SerializedName("FlowId")
     @Expose
     private Long FlowId;
 
     /**
-    * Refund order number (returned for prepaid resources. If you need to synchronize the order status, please use the billing product's DescribeDealsByCond to synchronize the order status.)
+    * <p>Refund order number (returned for prepaid resources. To synchronize the order status, use the DescribeDealsByCond API of the billing service).</p>
     */
     @SerializedName("DealNames")
     @Expose
@@ -45,32 +45,32 @@ public class IsolateClusterResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Task flow ID (returned for postpaid or serverless resources; to sync task status if necessary, please use the DescribeFlow API) 
-     * @return FlowId Task flow ID (returned for postpaid or serverless resources; to sync task status if necessary, please use the DescribeFlow API)
+     * Get <p>Task flow ID (returned for postpaid or serverless resources. To synchronize the task status, use the DescribeFlow API).</p> 
+     * @return FlowId <p>Task flow ID (returned for postpaid or serverless resources. To synchronize the task status, use the DescribeFlow API).</p>
      */
     public Long getFlowId() {
         return this.FlowId;
     }
 
     /**
-     * Set Task flow ID (returned for postpaid or serverless resources; to sync task status if necessary, please use the DescribeFlow API)
-     * @param FlowId Task flow ID (returned for postpaid or serverless resources; to sync task status if necessary, please use the DescribeFlow API)
+     * Set <p>Task flow ID (returned for postpaid or serverless resources. To synchronize the task status, use the DescribeFlow API).</p>
+     * @param FlowId <p>Task flow ID (returned for postpaid or serverless resources. To synchronize the task status, use the DescribeFlow API).</p>
      */
     public void setFlowId(Long FlowId) {
         this.FlowId = FlowId;
     }
 
     /**
-     * Get Refund order number (returned for prepaid resources. If you need to synchronize the order status, please use the billing product's DescribeDealsByCond to synchronize the order status.) 
-     * @return DealNames Refund order number (returned for prepaid resources. If you need to synchronize the order status, please use the billing product's DescribeDealsByCond to synchronize the order status.)
+     * Get <p>Refund order number (returned for prepaid resources. To synchronize the order status, use the DescribeDealsByCond API of the billing service).</p> 
+     * @return DealNames <p>Refund order number (returned for prepaid resources. To synchronize the order status, use the DescribeDealsByCond API of the billing service).</p>
      */
     public String [] getDealNames() {
         return this.DealNames;
     }
 
     /**
-     * Set Refund order number (returned for prepaid resources. If you need to synchronize the order status, please use the billing product's DescribeDealsByCond to synchronize the order status.)
-     * @param DealNames Refund order number (returned for prepaid resources. If you need to synchronize the order status, please use the billing product's DescribeDealsByCond to synchronize the order status.)
+     * Set <p>Refund order number (returned for prepaid resources. To synchronize the order status, use the DescribeDealsByCond API of the billing service).</p>
+     * @param DealNames <p>Refund order number (returned for prepaid resources. To synchronize the order status, use the DescribeDealsByCond API of the billing service).</p>
      */
     public void setDealNames(String [] DealNames) {
         this.DealNames = DealNames;

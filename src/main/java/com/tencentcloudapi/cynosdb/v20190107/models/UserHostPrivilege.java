@@ -24,72 +24,95 @@ import java.util.HashMap;
 public class UserHostPrivilege extends AbstractModel {
 
     /**
-    * Authorized user
+    * <p>Authorized user.</p>
     */
     @SerializedName("DbUserName")
     @Expose
     private String DbUserName;
 
     /**
-    * Client IP
+    * <p>Client ip.</p>
     */
     @SerializedName("DbHost")
     @Expose
     private String DbHost;
 
     /**
-    * User permission
+    * <p>User permission.</p>
     */
     @SerializedName("DbPrivilege")
     @Expose
     private String DbPrivilege;
 
     /**
-     * Get Authorized user 
-     * @return DbUserName Authorized user
+    * <p>List of permission details.</p>
+    */
+    @SerializedName("PrivilegeList")
+    @Expose
+    private String [] PrivilegeList;
+
+    /**
+     * Get <p>Authorized user.</p> 
+     * @return DbUserName <p>Authorized user.</p>
      */
     public String getDbUserName() {
         return this.DbUserName;
     }
 
     /**
-     * Set Authorized user
-     * @param DbUserName Authorized user
+     * Set <p>Authorized user.</p>
+     * @param DbUserName <p>Authorized user.</p>
      */
     public void setDbUserName(String DbUserName) {
         this.DbUserName = DbUserName;
     }
 
     /**
-     * Get Client IP 
-     * @return DbHost Client IP
+     * Get <p>Client ip.</p> 
+     * @return DbHost <p>Client ip.</p>
      */
     public String getDbHost() {
         return this.DbHost;
     }
 
     /**
-     * Set Client IP
-     * @param DbHost Client IP
+     * Set <p>Client ip.</p>
+     * @param DbHost <p>Client ip.</p>
      */
     public void setDbHost(String DbHost) {
         this.DbHost = DbHost;
     }
 
     /**
-     * Get User permission 
-     * @return DbPrivilege User permission
+     * Get <p>User permission.</p> 
+     * @return DbPrivilege <p>User permission.</p>
      */
     public String getDbPrivilege() {
         return this.DbPrivilege;
     }
 
     /**
-     * Set User permission
-     * @param DbPrivilege User permission
+     * Set <p>User permission.</p>
+     * @param DbPrivilege <p>User permission.</p>
      */
     public void setDbPrivilege(String DbPrivilege) {
         this.DbPrivilege = DbPrivilege;
+    }
+
+    /**
+     * Get <p>List of permission details.</p> 
+     * @return PrivilegeList <p>List of permission details.</p>
+     */
+    public String [] getPrivilegeList() {
+        return this.PrivilegeList;
+    }
+
+    /**
+     * Set <p>List of permission details.</p>
+     * @param PrivilegeList <p>List of permission details.</p>
+     */
+    public void setPrivilegeList(String [] PrivilegeList) {
+        this.PrivilegeList = PrivilegeList;
     }
 
     public UserHostPrivilege() {
@@ -109,6 +132,12 @@ public class UserHostPrivilege extends AbstractModel {
         if (source.DbPrivilege != null) {
             this.DbPrivilege = new String(source.DbPrivilege);
         }
+        if (source.PrivilegeList != null) {
+            this.PrivilegeList = new String[source.PrivilegeList.length];
+            for (int i = 0; i < source.PrivilegeList.length; i++) {
+                this.PrivilegeList[i] = new String(source.PrivilegeList[i]);
+            }
+        }
     }
 
 
@@ -119,6 +148,7 @@ public class UserHostPrivilege extends AbstractModel {
         this.setParamSimple(map, prefix + "DbUserName", this.DbUserName);
         this.setParamSimple(map, prefix + "DbHost", this.DbHost);
         this.setParamSimple(map, prefix + "DbPrivilege", this.DbPrivilege);
+        this.setParamArraySimple(map, prefix + "PrivilegeList.", this.PrivilegeList);
 
     }
 }

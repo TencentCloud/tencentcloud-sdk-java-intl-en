@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class OpenClusterReadOnlyInstanceGroupAccessRequest extends AbstractModel {
 
     /**
-    * Cluster ID
+    * <p>Cluster ID.</p>
     */
     @SerializedName("ClusterId")
     @Expose
     private String ClusterId;
 
     /**
-    * Port.
+    * <p>Port.</p>
     */
     @SerializedName("Port")
     @Expose
     private String Port;
 
     /**
-    * Security group ID
+    * <p>Security group ID.</p>
     */
     @SerializedName("SecurityGroupIds")
     @Expose
     private String [] SecurityGroupIds;
 
     /**
-     * Get Cluster ID 
-     * @return ClusterId Cluster ID
+     * Get <p>Cluster ID.</p> 
+     * @return ClusterId <p>Cluster ID.</p>
      */
     public String getClusterId() {
         return this.ClusterId;
     }
 
     /**
-     * Set Cluster ID
-     * @param ClusterId Cluster ID
+     * Set <p>Cluster ID.</p>
+     * @param ClusterId <p>Cluster ID.</p>
      */
     public void setClusterId(String ClusterId) {
         this.ClusterId = ClusterId;
     }
 
     /**
-     * Get Port. 
-     * @return Port Port.
+     * Get <p>Port.</p> 
+     * @return Port <p>Port.</p>
      */
     public String getPort() {
         return this.Port;
     }
 
     /**
-     * Set Port.
-     * @param Port Port.
+     * Set <p>Port.</p>
+     * @param Port <p>Port.</p>
      */
     public void setPort(String Port) {
         this.Port = Port;
     }
 
     /**
-     * Get Security group ID 
-     * @return SecurityGroupIds Security group ID
+     * Get <p>Security group ID.</p> 
+     * @return SecurityGroupIds <p>Security group ID.</p>
      */
     public String [] getSecurityGroupIds() {
         return this.SecurityGroupIds;
     }
 
     /**
-     * Set Security group ID
-     * @param SecurityGroupIds Security group ID
+     * Set <p>Security group ID.</p>
+     * @param SecurityGroupIds <p>Security group ID.</p>
      */
     public void setSecurityGroupIds(String [] SecurityGroupIds) {
         this.SecurityGroupIds = SecurityGroupIds;

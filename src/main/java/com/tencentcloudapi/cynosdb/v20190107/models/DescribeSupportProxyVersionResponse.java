@@ -24,21 +24,21 @@ import java.util.HashMap;
 public class DescribeSupportProxyVersionResponse extends AbstractModel {
 
     /**
-    * Collection of supported database proxy versions
+    * <p>Supported database proxy versions</p>
     */
     @SerializedName("SupportProxyVersions")
     @Expose
     private String [] SupportProxyVersions;
 
     /**
-    * Current proxy version number
+    * <p>Current proxy version</p>
     */
     @SerializedName("CurrentProxyVersion")
     @Expose
     private String CurrentProxyVersion;
 
     /**
-    * Proxy version details
+    * <p>Proxy version details</p>
     */
     @SerializedName("SupportProxyVersionDetail")
     @Expose
@@ -52,48 +52,48 @@ public class DescribeSupportProxyVersionResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Collection of supported database proxy versions 
-     * @return SupportProxyVersions Collection of supported database proxy versions
+     * Get <p>Supported database proxy versions</p> 
+     * @return SupportProxyVersions <p>Supported database proxy versions</p>
      */
     public String [] getSupportProxyVersions() {
         return this.SupportProxyVersions;
     }
 
     /**
-     * Set Collection of supported database proxy versions
-     * @param SupportProxyVersions Collection of supported database proxy versions
+     * Set <p>Supported database proxy versions</p>
+     * @param SupportProxyVersions <p>Supported database proxy versions</p>
      */
     public void setSupportProxyVersions(String [] SupportProxyVersions) {
         this.SupportProxyVersions = SupportProxyVersions;
     }
 
     /**
-     * Get Current proxy version number 
-     * @return CurrentProxyVersion Current proxy version number
+     * Get <p>Current proxy version</p> 
+     * @return CurrentProxyVersion <p>Current proxy version</p>
      */
     public String getCurrentProxyVersion() {
         return this.CurrentProxyVersion;
     }
 
     /**
-     * Set Current proxy version number
-     * @param CurrentProxyVersion Current proxy version number
+     * Set <p>Current proxy version</p>
+     * @param CurrentProxyVersion <p>Current proxy version</p>
      */
     public void setCurrentProxyVersion(String CurrentProxyVersion) {
         this.CurrentProxyVersion = CurrentProxyVersion;
     }
 
     /**
-     * Get Proxy version details 
-     * @return SupportProxyVersionDetail Proxy version details
+     * Get <p>Proxy version details</p> 
+     * @return SupportProxyVersionDetail <p>Proxy version details</p>
      */
     public ProxyVersionInfo [] getSupportProxyVersionDetail() {
         return this.SupportProxyVersionDetail;
     }
 
     /**
-     * Set Proxy version details
-     * @param SupportProxyVersionDetail Proxy version details
+     * Set <p>Proxy version details</p>
+     * @param SupportProxyVersionDetail <p>Proxy version details</p>
      */
     public void setSupportProxyVersionDetail(ProxyVersionInfo [] SupportProxyVersionDetail) {
         this.SupportProxyVersionDetail = SupportProxyVersionDetail;

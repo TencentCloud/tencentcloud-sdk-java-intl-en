@@ -24,28 +24,28 @@ import java.util.HashMap;
 public class DescribeClusterDatabasesResponse extends AbstractModel {
 
     /**
-    * Total number of entries.
+    * <p>Total quantity.</p>
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * Pagination Offset
+    * <p>Pagination offset.</p>
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * Database list.
+    * <p>Database list.</p>
     */
     @SerializedName("Databases")
     @Expose
     private String [] Databases;
 
     /**
-    * Pagination limit
+    * <p>Pagination limit.</p>
     */
     @SerializedName("Limit")
     @Expose
@@ -59,64 +59,64 @@ public class DescribeClusterDatabasesResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Total number of entries. 
-     * @return TotalCount Total number of entries.
+     * Get <p>Total quantity.</p> 
+     * @return TotalCount <p>Total quantity.</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Total number of entries.
-     * @param TotalCount Total number of entries.
+     * Set <p>Total quantity.</p>
+     * @param TotalCount <p>Total quantity.</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get Pagination Offset 
-     * @return Offset Pagination Offset
+     * Get <p>Pagination offset.</p> 
+     * @return Offset <p>Pagination offset.</p>
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set Pagination Offset
-     * @param Offset Pagination Offset
+     * Set <p>Pagination offset.</p>
+     * @param Offset <p>Pagination offset.</p>
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get Database list. 
-     * @return Databases Database list.
+     * Get <p>Database list.</p> 
+     * @return Databases <p>Database list.</p>
      */
     public String [] getDatabases() {
         return this.Databases;
     }
 
     /**
-     * Set Database list.
-     * @param Databases Database list.
+     * Set <p>Database list.</p>
+     * @param Databases <p>Database list.</p>
      */
     public void setDatabases(String [] Databases) {
         this.Databases = Databases;
     }
 
     /**
-     * Get Pagination limit 
-     * @return Limit Pagination limit
+     * Get <p>Pagination limit.</p> 
+     * @return Limit <p>Pagination limit.</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set Pagination limit
-     * @param Limit Pagination limit
+     * Set <p>Pagination limit.</p>
+     * @param Limit <p>Pagination limit.</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;

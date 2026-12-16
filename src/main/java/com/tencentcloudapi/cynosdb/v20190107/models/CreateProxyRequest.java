@@ -24,276 +24,299 @@ import java.util.HashMap;
 public class CreateProxyRequest extends AbstractModel {
 
     /**
-    * Cluster ID
+    * <p>Cluster ID.</p>
     */
     @SerializedName("ClusterId")
     @Expose
     private String ClusterId;
 
     /**
-    * Number of CPU cores
+    * <p>Number of cpu cores</p>
     */
     @SerializedName("Cpu")
     @Expose
     private Long Cpu;
 
     /**
-    * memory
+    * <p>Memory</p>
     */
     @SerializedName("Mem")
     @Expose
     private Long Mem;
 
     /**
-    * VPC ID. Default value: the VPC ID of the cluster.
+    * <p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+    */
+    @SerializedName("ProxyVersion")
+    @Expose
+    private String ProxyVersion;
+
+    /**
+    * <p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
     */
     @SerializedName("UniqueVpcId")
     @Expose
     private String UniqueVpcId;
 
     /**
-    * VPC subnet ID. Default value: the cluster subnet ID.
+    * <p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
     */
     @SerializedName("UniqueSubnetId")
     @Expose
     private String UniqueSubnetId;
 
     /**
-    * Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
+    * <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
     */
     @SerializedName("ProxyCount")
     @Expose
     private Long ProxyCount;
 
     /**
-    * Connection pool type: SessionConnectionPool (session-level connection pool)
+    * <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
     */
     @SerializedName("ConnectionPoolType")
     @Expose
     private String ConnectionPoolType;
 
     /**
-    * Whether connection pool is enabled. yes: enabled; no: not enabled
+    * <p>Whether to enable the connection pool. yes: enable; no: disable.</p>
     */
     @SerializedName("OpenConnectionPool")
     @Expose
     private String OpenConnectionPool;
 
     /**
-    * Connection pool threshold. Unit: second
+    * <p>Connection pool threshold, in seconds.</p>
     */
     @SerializedName("ConnectionPoolTimeOut")
     @Expose
     private Long ConnectionPoolTimeOut;
 
     /**
-    * Security group ID array
+    * <p>Array of security group IDs.</p>
     */
     @SerializedName("SecurityGroupIds")
     @Expose
     private String [] SecurityGroupIds;
 
     /**
-    * Description.
+    * <p>Description.</p>
     */
     @SerializedName("Description")
     @Expose
     private String Description;
 
     /**
-    * Database node information (either this parameter or ProxyCount is required)
+    * <p>Database node information. Either this parameter or ProxyCount must be specified.</p>
     */
     @SerializedName("ProxyZones")
     @Expose
     private ProxyZone [] ProxyZones;
 
     /**
-     * Get Cluster ID 
-     * @return ClusterId Cluster ID
+     * Get <p>Cluster ID.</p> 
+     * @return ClusterId <p>Cluster ID.</p>
      */
     public String getClusterId() {
         return this.ClusterId;
     }
 
     /**
-     * Set Cluster ID
-     * @param ClusterId Cluster ID
+     * Set <p>Cluster ID.</p>
+     * @param ClusterId <p>Cluster ID.</p>
      */
     public void setClusterId(String ClusterId) {
         this.ClusterId = ClusterId;
     }
 
     /**
-     * Get Number of CPU cores 
-     * @return Cpu Number of CPU cores
+     * Get <p>Number of cpu cores</p> 
+     * @return Cpu <p>Number of cpu cores</p>
      */
     public Long getCpu() {
         return this.Cpu;
     }
 
     /**
-     * Set Number of CPU cores
-     * @param Cpu Number of CPU cores
+     * Set <p>Number of cpu cores</p>
+     * @param Cpu <p>Number of cpu cores</p>
      */
     public void setCpu(Long Cpu) {
         this.Cpu = Cpu;
     }
 
     /**
-     * Get memory 
-     * @return Mem memory
+     * Get <p>Memory</p> 
+     * @return Mem <p>Memory</p>
      */
     public Long getMem() {
         return this.Mem;
     }
 
     /**
-     * Set memory
-     * @param Mem memory
+     * Set <p>Memory</p>
+     * @param Mem <p>Memory</p>
      */
     public void setMem(Long Mem) {
         this.Mem = Mem;
     }
 
     /**
-     * Get VPC ID. Default value: the VPC ID of the cluster. 
-     * @return UniqueVpcId VPC ID. Default value: the VPC ID of the cluster.
+     * Get <p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p> 
+     * @return ProxyVersion <p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+     */
+    public String getProxyVersion() {
+        return this.ProxyVersion;
+    }
+
+    /**
+     * Set <p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+     * @param ProxyVersion <p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+     */
+    public void setProxyVersion(String ProxyVersion) {
+        this.ProxyVersion = ProxyVersion;
+    }
+
+    /**
+     * Get <p>VPC ID. By default, it is the same as the cluster VPC ID.</p> 
+     * @return UniqueVpcId <p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
      */
     public String getUniqueVpcId() {
         return this.UniqueVpcId;
     }
 
     /**
-     * Set VPC ID. Default value: the VPC ID of the cluster.
-     * @param UniqueVpcId VPC ID. Default value: the VPC ID of the cluster.
+     * Set <p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
+     * @param UniqueVpcId <p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
      */
     public void setUniqueVpcId(String UniqueVpcId) {
         this.UniqueVpcId = UniqueVpcId;
     }
 
     /**
-     * Get VPC subnet ID. Default value: the cluster subnet ID. 
-     * @return UniqueSubnetId VPC subnet ID. Default value: the cluster subnet ID.
+     * Get <p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p> 
+     * @return UniqueSubnetId <p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
      */
     public String getUniqueSubnetId() {
         return this.UniqueSubnetId;
     }
 
     /**
-     * Set VPC subnet ID. Default value: the cluster subnet ID.
-     * @param UniqueSubnetId VPC subnet ID. Default value: the cluster subnet ID.
+     * Set <p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
+     * @param UniqueSubnetId <p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
      */
     public void setUniqueSubnetId(String UniqueSubnetId) {
         this.UniqueSubnetId = UniqueSubnetId;
     }
 
     /**
-     * Get Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead) 
-     * @return ProxyCount Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
+     * Get <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p> 
+     * @return ProxyCount <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
      */
     public Long getProxyCount() {
         return this.ProxyCount;
     }
 
     /**
-     * Set Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
-     * @param ProxyCount Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
+     * Set <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
+     * @param ProxyCount <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
      */
     public void setProxyCount(Long ProxyCount) {
         this.ProxyCount = ProxyCount;
     }
 
     /**
-     * Get Connection pool type: SessionConnectionPool (session-level connection pool) 
-     * @return ConnectionPoolType Connection pool type: SessionConnectionPool (session-level connection pool)
+     * Get <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p> 
+     * @return ConnectionPoolType <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
      */
     public String getConnectionPoolType() {
         return this.ConnectionPoolType;
     }
 
     /**
-     * Set Connection pool type: SessionConnectionPool (session-level connection pool)
-     * @param ConnectionPoolType Connection pool type: SessionConnectionPool (session-level connection pool)
+     * Set <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
+     * @param ConnectionPoolType <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
      */
     public void setConnectionPoolType(String ConnectionPoolType) {
         this.ConnectionPoolType = ConnectionPoolType;
     }
 
     /**
-     * Get Whether connection pool is enabled. yes: enabled; no: not enabled 
-     * @return OpenConnectionPool Whether connection pool is enabled. yes: enabled; no: not enabled
+     * Get <p>Whether to enable the connection pool. yes: enable; no: disable.</p> 
+     * @return OpenConnectionPool <p>Whether to enable the connection pool. yes: enable; no: disable.</p>
      */
     public String getOpenConnectionPool() {
         return this.OpenConnectionPool;
     }
 
     /**
-     * Set Whether connection pool is enabled. yes: enabled; no: not enabled
-     * @param OpenConnectionPool Whether connection pool is enabled. yes: enabled; no: not enabled
+     * Set <p>Whether to enable the connection pool. yes: enable; no: disable.</p>
+     * @param OpenConnectionPool <p>Whether to enable the connection pool. yes: enable; no: disable.</p>
      */
     public void setOpenConnectionPool(String OpenConnectionPool) {
         this.OpenConnectionPool = OpenConnectionPool;
     }
 
     /**
-     * Get Connection pool threshold. Unit: second 
-     * @return ConnectionPoolTimeOut Connection pool threshold. Unit: second
+     * Get <p>Connection pool threshold, in seconds.</p> 
+     * @return ConnectionPoolTimeOut <p>Connection pool threshold, in seconds.</p>
      */
     public Long getConnectionPoolTimeOut() {
         return this.ConnectionPoolTimeOut;
     }
 
     /**
-     * Set Connection pool threshold. Unit: second
-     * @param ConnectionPoolTimeOut Connection pool threshold. Unit: second
+     * Set <p>Connection pool threshold, in seconds.</p>
+     * @param ConnectionPoolTimeOut <p>Connection pool threshold, in seconds.</p>
      */
     public void setConnectionPoolTimeOut(Long ConnectionPoolTimeOut) {
         this.ConnectionPoolTimeOut = ConnectionPoolTimeOut;
     }
 
     /**
-     * Get Security group ID array 
-     * @return SecurityGroupIds Security group ID array
+     * Get <p>Array of security group IDs.</p> 
+     * @return SecurityGroupIds <p>Array of security group IDs.</p>
      */
     public String [] getSecurityGroupIds() {
         return this.SecurityGroupIds;
     }
 
     /**
-     * Set Security group ID array
-     * @param SecurityGroupIds Security group ID array
+     * Set <p>Array of security group IDs.</p>
+     * @param SecurityGroupIds <p>Array of security group IDs.</p>
      */
     public void setSecurityGroupIds(String [] SecurityGroupIds) {
         this.SecurityGroupIds = SecurityGroupIds;
     }
 
     /**
-     * Get Description. 
-     * @return Description Description.
+     * Get <p>Description.</p> 
+     * @return Description <p>Description.</p>
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set Description.
-     * @param Description Description.
+     * Set <p>Description.</p>
+     * @param Description <p>Description.</p>
      */
     public void setDescription(String Description) {
         this.Description = Description;
     }
 
     /**
-     * Get Database node information (either this parameter or ProxyCount is required) 
-     * @return ProxyZones Database node information (either this parameter or ProxyCount is required)
+     * Get <p>Database node information. Either this parameter or ProxyCount must be specified.</p> 
+     * @return ProxyZones <p>Database node information. Either this parameter or ProxyCount must be specified.</p>
      */
     public ProxyZone [] getProxyZones() {
         return this.ProxyZones;
     }
 
     /**
-     * Set Database node information (either this parameter or ProxyCount is required)
-     * @param ProxyZones Database node information (either this parameter or ProxyCount is required)
+     * Set <p>Database node information. Either this parameter or ProxyCount must be specified.</p>
+     * @param ProxyZones <p>Database node information. Either this parameter or ProxyCount must be specified.</p>
      */
     public void setProxyZones(ProxyZone [] ProxyZones) {
         this.ProxyZones = ProxyZones;
@@ -315,6 +338,9 @@ public class CreateProxyRequest extends AbstractModel {
         }
         if (source.Mem != null) {
             this.Mem = new Long(source.Mem);
+        }
+        if (source.ProxyVersion != null) {
+            this.ProxyVersion = new String(source.ProxyVersion);
         }
         if (source.UniqueVpcId != null) {
             this.UniqueVpcId = new String(source.UniqueVpcId);
@@ -359,6 +385,7 @@ public class CreateProxyRequest extends AbstractModel {
         this.setParamSimple(map, prefix + "ClusterId", this.ClusterId);
         this.setParamSimple(map, prefix + "Cpu", this.Cpu);
         this.setParamSimple(map, prefix + "Mem", this.Mem);
+        this.setParamSimple(map, prefix + "ProxyVersion", this.ProxyVersion);
         this.setParamSimple(map, prefix + "UniqueVpcId", this.UniqueVpcId);
         this.setParamSimple(map, prefix + "UniqueSubnetId", this.UniqueSubnetId);
         this.setParamSimple(map, prefix + "ProxyCount", this.ProxyCount);

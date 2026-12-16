@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class OpenClusterReadOnlyInstanceGroupAccessResponse extends AbstractModel {
 
     /**
-    * Process ID for initiation
+    * <p>Enablement process ID.</p>
     */
     @SerializedName("FlowId")
     @Expose
@@ -38,16 +38,16 @@ public class OpenClusterReadOnlyInstanceGroupAccessResponse extends AbstractMode
     private String RequestId;
 
     /**
-     * Get Process ID for initiation 
-     * @return FlowId Process ID for initiation
+     * Get <p>Enablement process ID.</p> 
+     * @return FlowId <p>Enablement process ID.</p>
      */
     public Long getFlowId() {
         return this.FlowId;
     }
 
     /**
-     * Set Process ID for initiation
-     * @param FlowId Process ID for initiation
+     * Set <p>Enablement process ID.</p>
+     * @param FlowId <p>Enablement process ID.</p>
      */
     public void setFlowId(Long FlowId) {
         this.FlowId = FlowId;
