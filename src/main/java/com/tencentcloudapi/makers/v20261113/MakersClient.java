@@ -50,6 +50,17 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to bind the new KV namespaces under the current account and site to live projects in the same site by variable name. Old KV namespaces are not accepted. No business fields are returned upon success.
+     * @param req BindKVNamespaceToProjectRequest
+     * @return BindKVNamespaceToProjectResponse
+     * @throws TencentCloudSDKException
+     */
+    public BindKVNamespaceToProjectResponse BindKVNamespaceToProject(BindKVNamespaceToProjectRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "BindKVNamespaceToProject", BindKVNamespaceToProjectResponse.class);
+    }
+
+    /**
      *This API is used to ban or unban projects and domains under the specified site of the current account. Status supports Ban or Normal.
      * @param req BlockProjectRequest
      * @return BlockProjectResponse
@@ -116,6 +127,17 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to create a new KV namespace in an explicitly specified site and return its NamespaceId. NamespaceId cannot be passed in during creation.
+     * @param req CreateKVNamespaceRequest
+     * @return CreateKVNamespaceResponse
+     * @throws TencentCloudSDKException
+     */
+    public CreateKVNamespaceResponse CreateKVNamespace(CreateKVNamespaceRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "CreateKVNamespace", CreateKVNamespaceResponse.class);
+    }
+
+    /**
      *This API is used to create a project. When uploading artifacts, pass `Upload` for `Provider` and `Custom` for `Channel`.
      * @param req CreateProjectRequest
      * @return CreateProjectResponse
@@ -179,6 +201,28 @@ public class MakersClient extends AbstractClient{
     public DeleteEventSubscriptionsResponse DeleteEventSubscriptions(DeleteEventSubscriptionsRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DeleteEventSubscriptions", DeleteEventSubscriptionsResponse.class);
+    }
+
+    /**
+     *This API is used to delete a new KV namespace that is not bound to any project in the specified site. If the namespace is still bound to any project, `ResourceInUse.KVNamespaceBound` is returned, and all bindings must be removed first. The `Force` parameter is not supported, and cascading unbinding is not performed. If the namespace does not exist, an error is returned instead of treating the deletion as successful. No business fields are returned upon success.
+     * @param req DeleteKVNamespaceRequest
+     * @return DeleteKVNamespaceResponse
+     * @throws TencentCloudSDKException
+     */
+    public DeleteKVNamespaceResponse DeleteKVNamespace(DeleteKVNamespaceRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DeleteKVNamespace", DeleteKVNamespaceResponse.class);
+    }
+
+    /**
+     *This API is used to delete a single record by its full key name. No business fields are returned upon success. If the key is confirmed to not exist, the deletion is also considered successful. If the namespace does not exist, you do not have the required permissions, or a service error occurs, the deletion is not considered successful.
+     * @param req DeleteKVRecordRequest
+     * @return DeleteKVRecordResponse
+     * @throws TencentCloudSDKException
+     */
+    public DeleteKVRecordResponse DeleteKVRecord(DeleteKVRecordRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DeleteKVRecord", DeleteKVRecordResponse.class);
     }
 
     /**
@@ -380,6 +424,50 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to query the new KV project bindings of the current account in the specified site. If all filter conditions are omitted, all new KV bindings in the site are listed. If both `NamespaceId` and `ProjectId` are specified, the intersection is returned. When querying by `ProjectId`, project validation may return `ResourceNotFound`.
+     * @param req DescribeKVBindingsRequest
+     * @return DescribeKVBindingsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeKVBindingsResponse DescribeKVBindings(DescribeKVBindingsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeKVBindings", DescribeKVBindingsResponse.class);
+    }
+
+    /**
+     *This API is used to list key names by page in a specified namespace, with optional prefix filtering. Values are not returned. Stop paging when `NextCursor` is an empty string.
+     * @param req DescribeKVKeysRequest
+     * @return DescribeKVKeysResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeKVKeysResponse DescribeKVKeys(DescribeKVKeysRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeKVKeys", DescribeKVKeysResponse.class);
+    }
+
+    /**
+     *This API is used to query the new KV namespaces of the current account in the specified site. If all filter conditions are omitted, all new KV namespaces in the site are listed. If both NamespaceId and Name are specified, the intersection is returned. Name is matched exactly, and fuzzy matching with LIKE is not supported.
+     * @param req DescribeKVNamespacesRequest
+     * @return DescribeKVNamespacesResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeKVNamespacesResponse DescribeKVNamespaces(DescribeKVNamespacesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeKVNamespaces", DescribeKVNamespacesResponse.class);
+    }
+
+    /**
+     *This API is used to read a single record by its full key name. Found=false and Value=null are returned only when the key is confirmed to not exist. Lack of permissions, a nonexistent namespace, or a service error are not considered as a missing key.
+     * @param req DescribeKVRecordRequest
+     * @return DescribeKVRecordResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeKVRecordResponse DescribeKVRecord(DescribeKVRecordRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeKVRecord", DescribeKVRecordResponse.class);
+    }
+
+    /**
      *This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
      * @param req DescribeProjectDatabasesRequest
      * @return DescribeProjectDatabasesResponse
@@ -545,6 +633,17 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to write a single text record. If the key already exists, its value is overwritten. Setting an expiration time is not supported. Storage capacity limits only prevent writes. If the write operation quota is also reached, LimitExceeded.CreateKvStorageQuotaExceeded is returned first. No business fields are returned upon success.
+     * @param req PutKVRecordRequest
+     * @return PutKVRecordResponse
+     * @throws TencentCloudSDKException
+     */
+    public PutKVRecordResponse PutKVRecord(PutKVRecordRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "PutKVRecord", PutKVRecordResponse.class);
+    }
+
+    /**
      *This API is used to deliver the pk_, sk_, and address of the Data API. The database must be READY. Scope only accepts authenticator. The database password is not returned.
      * @param req RevealDatabaseCredentialRequest
      * @return RevealDatabaseCredentialResponse
@@ -586,6 +685,17 @@ public class MakersClient extends AbstractClient{
     public UnbindDatabaseResponse UnbindDatabase(UnbindDatabaseRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "UnbindDatabase", UnbindDatabaseResponse.class);
+    }
+
+    /**
+     *This API is used to unbind a new KV namespace from a project in the specified site. If both the namespace and the project are still valid, repeated unbinding succeeds even if the binding no longer exists. Project validation may return `ResourceNotFound`. Unbinding only modifies the management plane configuration and does not revoke access rights of deployed versions in real time. The change takes effect only after the original deployment is redeployed or the related configuration is refreshed. No business fields are returned upon success.
+     * @param req UnbindKVNamespaceFromProjectRequest
+     * @return UnbindKVNamespaceFromProjectResponse
+     * @throws TencentCloudSDKException
+     */
+    public UnbindKVNamespaceFromProjectResponse UnbindKVNamespaceFromProject(UnbindKVNamespaceFromProjectRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "UnbindKVNamespaceFromProject", UnbindKVNamespaceFromProjectResponse.class);
     }
 
 }
