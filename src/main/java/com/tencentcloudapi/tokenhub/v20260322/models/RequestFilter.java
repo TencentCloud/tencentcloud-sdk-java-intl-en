@@ -38,7 +38,7 @@ public class RequestFilter extends AbstractModel {
     private String Op;
 
     /**
-    * Filter value list. Supports up to 10.
+    * Filter value list. A maximum of 10 supported.
     */
     @SerializedName("Values")
     @Expose
@@ -77,16 +77,16 @@ public class RequestFilter extends AbstractModel {
     }
 
     /**
-     * Get Filter value list. Supports up to 10. 
-     * @return Values Filter value list. Supports up to 10.
+     * Get Filter value list. A maximum of 10 supported. 
+     * @return Values Filter value list. A maximum of 10 supported.
      */
     public String [] getValues() {
         return this.Values;
     }
 
     /**
-     * Set Filter value list. Supports up to 10.
-     * @param Values Filter value list. Supports up to 10.
+     * Set Filter value list. A maximum of 10 supported.
+     * @param Values Filter value list. A maximum of 10 supported.
      */
     public void setValues(String [] Values) {
         this.Values = Values;

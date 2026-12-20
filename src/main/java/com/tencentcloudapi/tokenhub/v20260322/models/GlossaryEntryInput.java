@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class GlossaryEntryInput extends AbstractModel {
 
     /**
-    * Source language terminology. Maximum 1000 characters.
+    * Terminology of the source language. Maximum length: 1000 characters.
     */
     @SerializedName("SourceTerm")
     @Expose
     private String SourceTerm;
 
     /**
-    * Target language terminology. Maximum 1000 characters.
+    * Terminology of the target language. Maximum length: 1000 characters.
     */
     @SerializedName("TargetTerm")
     @Expose
     private String TargetTerm;
 
     /**
-     * Get Source language terminology. Maximum 1000 characters. 
-     * @return SourceTerm Source language terminology. Maximum 1000 characters.
+     * Get Terminology of the source language. Maximum length: 1000 characters. 
+     * @return SourceTerm Terminology of the source language. Maximum length: 1000 characters.
      */
     public String getSourceTerm() {
         return this.SourceTerm;
     }
 
     /**
-     * Set Source language terminology. Maximum 1000 characters.
-     * @param SourceTerm Source language terminology. Maximum 1000 characters.
+     * Set Terminology of the source language. Maximum length: 1000 characters.
+     * @param SourceTerm Terminology of the source language. Maximum length: 1000 characters.
      */
     public void setSourceTerm(String SourceTerm) {
         this.SourceTerm = SourceTerm;
     }
 
     /**
-     * Get Target language terminology. Maximum 1000 characters. 
-     * @return TargetTerm Target language terminology. Maximum 1000 characters.
+     * Get Terminology of the target language. Maximum length: 1000 characters. 
+     * @return TargetTerm Terminology of the target language. Maximum length: 1000 characters.
      */
     public String getTargetTerm() {
         return this.TargetTerm;
     }
 
     /**
-     * Set Target language terminology. Maximum 1000 characters.
-     * @param TargetTerm Target language terminology. Maximum 1000 characters.
+     * Set Terminology of the target language. Maximum length: 1000 characters.
+     * @param TargetTerm Terminology of the target language. Maximum length: 1000 characters.
      */
     public void setTargetTerm(String TargetTerm) {
         this.TargetTerm = TargetTerm;

@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class RenewTokenPlanTeamOrderRequest extends AbstractModel {
 
     /**
-    * Package ID, which can be obtained through the DescribeTokenPlanList API.
+    * Package ID. You can obtain it through the DescribeTokenPlanList API.
     */
     @SerializedName("TeamId")
     @Expose
@@ -38,16 +38,16 @@ public class RenewTokenPlanTeamOrderRequest extends AbstractModel {
     private Long TimeSpan;
 
     /**
-     * Get Package ID, which can be obtained through the DescribeTokenPlanList API. 
-     * @return TeamId Package ID, which can be obtained through the DescribeTokenPlanList API.
+     * Get Package ID. You can obtain it through the DescribeTokenPlanList API. 
+     * @return TeamId Package ID. You can obtain it through the DescribeTokenPlanList API.
      */
     public String getTeamId() {
         return this.TeamId;
     }
 
     /**
-     * Set Package ID, which can be obtained through the DescribeTokenPlanList API.
-     * @param TeamId Package ID, which can be obtained through the DescribeTokenPlanList API.
+     * Set Package ID. You can obtain it through the DescribeTokenPlanList API.
+     * @param TeamId Package ID. You can obtain it through the DescribeTokenPlanList API.
      */
     public void setTeamId(String TeamId) {
         this.TeamId = TeamId;

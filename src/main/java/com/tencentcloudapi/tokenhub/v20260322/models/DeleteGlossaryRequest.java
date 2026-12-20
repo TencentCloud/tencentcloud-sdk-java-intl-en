@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class DeleteGlossaryRequest extends AbstractModel {
 
     /**
-    * Termbase ID. Obtain through the API DescribeGlossaries.
+    * Termbase ID. You can obtain it through the DescribeGlossaries API.
     */
     @SerializedName("GlossaryId")
     @Expose
     private String GlossaryId;
 
     /**
-     * Get Termbase ID. Obtain through the API DescribeGlossaries. 
-     * @return GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+     * Get Termbase ID. You can obtain it through the DescribeGlossaries API. 
+     * @return GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
      */
     public String getGlossaryId() {
         return this.GlossaryId;
     }
 
     /**
-     * Set Termbase ID. Obtain through the API DescribeGlossaries.
-     * @param GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+     * Set Termbase ID. You can obtain it through the DescribeGlossaries API.
+     * @param GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
      */
     public void setGlossaryId(String GlossaryId) {
         this.GlossaryId = GlossaryId;

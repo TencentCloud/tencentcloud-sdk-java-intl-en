@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class TokenPlanPackageInfo extends AbstractModel {
 
     /**
-    * Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+    * Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
     */
     @SerializedName("TotalQuota")
     @Expose
@@ -94,7 +94,7 @@ public class TokenPlanPackageInfo extends AbstractModel {
     private String SharedUsed;
 
     /**
-    * Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+    * Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
     */
     @SerializedName("CycleQuota")
     @Expose
@@ -115,16 +115,16 @@ public class TokenPlanPackageInfo extends AbstractModel {
     private Long RemainCycles;
 
     /**
-     * Get Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package. 
-     * @return TotalQuota Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+     * Get Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto). 
+     * @return TotalQuota Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
      */
     public String getTotalQuota() {
         return this.TotalQuota;
     }
 
     /**
-     * Set Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
-     * @param TotalQuota Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+     * Set Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+     * @param TotalQuota Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
      */
     public void setTotalQuota(String TotalQuota) {
         this.TotalQuota = TotalQuota;
@@ -275,16 +275,16 @@ public class TokenPlanPackageInfo extends AbstractModel {
     }
 
     /**
-     * Get Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto). 
-     * @return CycleQuota Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+     * Get Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package. 
+     * @return CycleQuota Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
      */
     public String getCycleQuota() {
         return this.CycleQuota;
     }
 
     /**
-     * Set Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
-     * @param CycleQuota Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+     * Set Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+     * @param CycleQuota Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
      */
     public void setCycleQuota(String CycleQuota) {
         this.CycleQuota = CycleQuota;

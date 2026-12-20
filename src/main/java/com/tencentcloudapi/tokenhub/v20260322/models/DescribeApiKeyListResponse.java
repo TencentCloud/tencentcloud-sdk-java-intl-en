@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeApiKeyListResponse extends AbstractModel {
 
     /**
-    * API Key List.
+    * API key list.
     */
     @SerializedName("ApiKeySet")
     @Expose
@@ -45,16 +45,16 @@ public class DescribeApiKeyListResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get API Key List. 
-     * @return ApiKeySet API Key List.
+     * Get API key list. 
+     * @return ApiKeySet API key list.
      */
     public ApiKeyDetail [] getApiKeySet() {
         return this.ApiKeySet;
     }
 
     /**
-     * Set API Key List.
-     * @param ApiKeySet API Key List.
+     * Set API key list.
+     * @param ApiKeySet API key list.
      */
     public void setApiKeySet(ApiKeyDetail [] ApiKeySet) {
         this.ApiKeySet = ApiKeySet;

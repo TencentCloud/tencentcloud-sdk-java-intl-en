@@ -31,7 +31,7 @@ public class Header extends AbstractModel {
     private String Name;
 
     /**
-    * HTTP header value
+    * HTTP header value.
     */
     @SerializedName("Value")
     @Expose
@@ -54,16 +54,16 @@ public class Header extends AbstractModel {
     }
 
     /**
-     * Get HTTP header value 
-     * @return Value HTTP header value
+     * Get HTTP header value. 
+     * @return Value HTTP header value.
      */
     public String getValue() {
         return this.Value;
     }
 
     /**
-     * Set HTTP header value
-     * @param Value HTTP header value
+     * Set HTTP header value.
+     * @param Value HTTP header value.
      */
     public void setValue(String Value) {
         this.Value = Value;

@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class CLSTopic extends AbstractModel {
 
     /**
-    * Tencent Cloud CLS log set ID.	
+    * ID of the Tencent Cloud CLS logset.	
     */
     @SerializedName("LogSetId")
     @Expose
     private String LogSetId;
 
     /**
-    * Tencent Cloud CLS log topic ID.
+    * ID of the Tencent Cloud CLS log topic.
     */
     @SerializedName("TopicId")
     @Expose
     private String TopicId;
 
     /**
-    * Region of the Tencent Cloud CLS log set.
+    * Region where the Tencent Cloud CLS logset resides.
     */
     @SerializedName("LogSetRegion")
     @Expose
     private String LogSetRegion;
 
     /**
-     * Get Tencent Cloud CLS log set ID.	 
-     * @return LogSetId Tencent Cloud CLS log set ID.	
+     * Get ID of the Tencent Cloud CLS logset.	 
+     * @return LogSetId ID of the Tencent Cloud CLS logset.	
      */
     public String getLogSetId() {
         return this.LogSetId;
     }
 
     /**
-     * Set Tencent Cloud CLS log set ID.	
-     * @param LogSetId Tencent Cloud CLS log set ID.	
+     * Set ID of the Tencent Cloud CLS logset.	
+     * @param LogSetId ID of the Tencent Cloud CLS logset.	
      */
     public void setLogSetId(String LogSetId) {
         this.LogSetId = LogSetId;
     }
 
     /**
-     * Get Tencent Cloud CLS log topic ID. 
-     * @return TopicId Tencent Cloud CLS log topic ID.
+     * Get ID of the Tencent Cloud CLS log topic. 
+     * @return TopicId ID of the Tencent Cloud CLS log topic.
      */
     public String getTopicId() {
         return this.TopicId;
     }
 
     /**
-     * Set Tencent Cloud CLS log topic ID.
-     * @param TopicId Tencent Cloud CLS log topic ID.
+     * Set ID of the Tencent Cloud CLS log topic.
+     * @param TopicId ID of the Tencent Cloud CLS log topic.
      */
     public void setTopicId(String TopicId) {
         this.TopicId = TopicId;
     }
 
     /**
-     * Get Region of the Tencent Cloud CLS log set. 
-     * @return LogSetRegion Region of the Tencent Cloud CLS log set.
+     * Get Region where the Tencent Cloud CLS logset resides. 
+     * @return LogSetRegion Region where the Tencent Cloud CLS logset resides.
      */
     public String getLogSetRegion() {
         return this.LogSetRegion;
     }
 
     /**
-     * Set Region of the Tencent Cloud CLS log set.
-     * @param LogSetRegion Region of the Tencent Cloud CLS log set.
+     * Set Region where the Tencent Cloud CLS logset resides.
+     * @param LogSetRegion Region where the Tencent Cloud CLS logset resides.
      */
     public void setLogSetRegion(String LogSetRegion) {
         this.LogSetRegion = LogSetRegion;

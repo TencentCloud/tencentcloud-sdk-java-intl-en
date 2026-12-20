@@ -31,14 +31,14 @@ public class GlossaryItem extends AbstractModel {
     private String GlossaryId;
 
     /**
-    * Terminology repository name.
+    * Termbase name.
     */
     @SerializedName("Name")
     @Expose
     private String Name;
 
     /**
-    * Repository description.
+    * Terminology repository description.
     */
     @SerializedName("Description")
     @Expose
@@ -89,32 +89,32 @@ public class GlossaryItem extends AbstractModel {
     }
 
     /**
-     * Get Terminology repository name. 
-     * @return Name Terminology repository name.
+     * Get Termbase name. 
+     * @return Name Termbase name.
      */
     public String getName() {
         return this.Name;
     }
 
     /**
-     * Set Terminology repository name.
-     * @param Name Terminology repository name.
+     * Set Termbase name.
+     * @param Name Termbase name.
      */
     public void setName(String Name) {
         this.Name = Name;
     }
 
     /**
-     * Get Repository description. 
-     * @return Description Repository description.
+     * Get Terminology repository description. 
+     * @return Description Terminology repository description.
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set Repository description.
-     * @param Description Repository description.
+     * Set Terminology repository description.
+     * @param Description Terminology repository description.
      */
     public void setDescription(String Description) {
         this.Description = Description;

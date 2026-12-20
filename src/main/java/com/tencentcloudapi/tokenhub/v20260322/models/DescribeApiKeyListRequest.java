@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DescribeApiKeyListRequest extends AbstractModel {
 
     /**
-    * Platform type. Currently supported values: maas.
+    * Platform type. Currently supported value: maas.
     */
     @SerializedName("Platform")
     @Expose
     private String Platform;
 
     /**
-    * Number of returned results, defaults to 20, maximum value 100.
+    * Number of returned results. Default value: 20. Maximum value: 100.
     */
     @SerializedName("Limit")
     @Expose
@@ -45,46 +45,46 @@ public class DescribeApiKeyListRequest extends AbstractModel {
     private Long Offset;
 
     /**
-    * Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+    * Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
     */
     @SerializedName("Filters")
     @Expose
     private RequestFilter [] Filters;
 
     /**
-    * Sorting condition list. Supported sorting field: apiKeyName
+    * List of sorting conditions. Supported sorting fields: apiKeyName.
     */
     @SerializedName("Sorts")
     @Expose
     private RequestSort [] Sorts;
 
     /**
-     * Get Platform type. Currently supported values: maas. 
-     * @return Platform Platform type. Currently supported values: maas.
+     * Get Platform type. Currently supported value: maas. 
+     * @return Platform Platform type. Currently supported value: maas.
      */
     public String getPlatform() {
         return this.Platform;
     }
 
     /**
-     * Set Platform type. Currently supported values: maas.
-     * @param Platform Platform type. Currently supported values: maas.
+     * Set Platform type. Currently supported value: maas.
+     * @param Platform Platform type. Currently supported value: maas.
      */
     public void setPlatform(String Platform) {
         this.Platform = Platform;
     }
 
     /**
-     * Get Number of returned results, defaults to 20, maximum value 100. 
-     * @return Limit Number of returned results, defaults to 20, maximum value 100.
+     * Get Number of returned results. Default value: 20. Maximum value: 100. 
+     * @return Limit Number of returned results. Default value: 20. Maximum value: 100.
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set Number of returned results, defaults to 20, maximum value 100.
-     * @param Limit Number of returned results, defaults to 20, maximum value 100.
+     * Set Number of returned results. Default value: 20. Maximum value: 100.
+     * @param Limit Number of returned results. Default value: 20. Maximum value: 100.
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
@@ -107,32 +107,32 @@ public class DescribeApiKeyListRequest extends AbstractModel {
     }
 
     /**
-     * Get Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type). 
-     * @return Filters Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+     * Get Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type). 
+     * @return Filters Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
      */
     public RequestFilter [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
-     * @param Filters Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+     * Set Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+     * @param Filters Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
      */
     public void setFilters(RequestFilter [] Filters) {
         this.Filters = Filters;
     }
 
     /**
-     * Get Sorting condition list. Supported sorting field: apiKeyName 
-     * @return Sorts Sorting condition list. Supported sorting field: apiKeyName
+     * Get List of sorting conditions. Supported sorting fields: apiKeyName. 
+     * @return Sorts List of sorting conditions. Supported sorting fields: apiKeyName.
      */
     public RequestSort [] getSorts() {
         return this.Sorts;
     }
 
     /**
-     * Set Sorting condition list. Supported sorting field: apiKeyName
-     * @param Sorts Sorting condition list. Supported sorting field: apiKeyName
+     * Set List of sorting conditions. Supported sorting fields: apiKeyName.
+     * @param Sorts List of sorting conditions. Supported sorting fields: apiKeyName.
      */
     public void setSorts(RequestSort [] Sorts) {
         this.Sorts = Sorts;

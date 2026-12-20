@@ -24,221 +24,184 @@ import java.util.HashMap;
 public class SubPackageBalance extends AbstractModel {
 
     /**
-    * Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+    * <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
     */
     @SerializedName("ExclusiveQuota")
     @Expose
     private String ExclusiveQuota;
 
     /**
-    * Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+    * <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
     */
     @SerializedName("ExclusiveUsed")
     @Expose
     private String ExclusiveUsed;
 
     /**
-    * Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
+    * <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
     */
     @SerializedName("ExclusiveRemain")
     @Expose
     private String ExclusiveRemain;
 
     /**
-    * Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+    * <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
     */
     @SerializedName("SharedQuota")
     @Expose
     private String SharedQuota;
 
     /**
-    * Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+    * <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
     */
     @SerializedName("SharedUsed")
     @Expose
     private String SharedUsed;
 
     /**
-    * Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+    * <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
     */
     @SerializedName("SharedRemain")
     @Expose
     private String SharedRemain;
 
     /**
-    * API Key package status. Valid values: 0 (normal), 1 (exhausted).
+    * <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+    */
+    @SerializedName("TotalUsed")
+    @Expose
+    private String TotalUsed;
+
+    /**
+    * <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
     */
     @SerializedName("Status")
     @Expose
     private Long Status;
 
     /**
-     * Get Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token. 
-     * @return ExclusiveQuota Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+     * Get <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul> 
+     * @return ExclusiveQuota <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
      */
     public String getExclusiveQuota() {
         return this.ExclusiveQuota;
     }
 
     /**
-     * Set Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
-     * @param ExclusiveQuota Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+     * Set <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
+     * @param ExclusiveQuota <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
      */
     public void setExclusiveQuota(String ExclusiveQuota) {
         this.ExclusiveQuota = ExclusiveQuota;
     }
 
     /**
-     * Get Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token. 
-     * @return ExclusiveUsed Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+     * Get <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul> 
+     * @return ExclusiveUsed <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
      */
     public String getExclusiveUsed() {
         return this.ExclusiveUsed;
     }
 
     /**
-     * Set Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
-     * @param ExclusiveUsed Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+     * Set <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
+     * @param ExclusiveUsed <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
      */
     public void setExclusiveUsed(String ExclusiveUsed) {
         this.ExclusiveUsed = ExclusiveUsed;
     }
 
     /**
-     * Get Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token. 
-     * @return ExclusiveRemain Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
+     * Get <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul> 
+     * @return ExclusiveRemain <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
      */
     public String getExclusiveRemain() {
         return this.ExclusiveRemain;
     }
 
     /**
-     * Set Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
-     * @param ExclusiveRemain Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
+     * Set <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
+     * @param ExclusiveRemain <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
      */
     public void setExclusiveRemain(String ExclusiveRemain) {
         this.ExclusiveRemain = ExclusiveRemain;
     }
 
     /**
-     * Get Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token. 
-     * @return SharedQuota Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+     * Get <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul> 
+     * @return SharedQuota <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
      */
     public String getSharedQuota() {
         return this.SharedQuota;
     }
 
     /**
-     * Set Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
-     * @param SharedQuota Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+     * Set <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
+     * @param SharedQuota <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
      */
     public void setSharedQuota(String SharedQuota) {
         this.SharedQuota = SharedQuota;
     }
 
     /**
-     * Get Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token. 
-     * @return SharedUsed Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+     * Get <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul> 
+     * @return SharedUsed <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
      */
     public String getSharedUsed() {
         return this.SharedUsed;
     }
 
     /**
-     * Set Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
-     * @param SharedUsed Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+     * Set <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
+     * @param SharedUsed <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
      */
     public void setSharedUsed(String SharedUsed) {
         this.SharedUsed = SharedUsed;
     }
 
     /**
-     * Get Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token. 
-     * @return SharedRemain Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+     * Get <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul> 
+     * @return SharedRemain <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
      */
     public String getSharedRemain() {
         return this.SharedRemain;
     }
 
     /**
-     * Set Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
-     * @param SharedRemain Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+     * Set <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
+     * @param SharedRemain <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
      */
     public void setSharedRemain(String SharedRemain) {
         this.SharedRemain = SharedRemain;
     }
 
     /**
-     * Get API Key package status. Valid values: 0 (normal), 1 (exhausted). 
-     * @return Status API Key package status. Valid values: 0 (normal), 1 (exhausted).
+     * Get <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p> 
+     * @return TotalUsed <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+     */
+    public String getTotalUsed() {
+        return this.TotalUsed;
+    }
+
+    /**
+     * Set <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+     * @param TotalUsed <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+     */
+    public void setTotalUsed(String TotalUsed) {
+        this.TotalUsed = TotalUsed;
+    }
+
+    /**
+     * Get <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p> 
+     * @return Status <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
      */
     public Long getStatus() {
         return this.Status;
     }
 
     /**
-     * Set API Key package status. Valid values: 0 (normal), 1 (exhausted).
-     * @param Status API Key package status. Valid values: 0 (normal), 1 (exhausted).
+     * Set <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
+     * @param Status <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
      */
     public void setStatus(Long Status) {
         this.Status = Status;
@@ -270,6 +233,9 @@ public class SubPackageBalance extends AbstractModel {
         if (source.SharedRemain != null) {
             this.SharedRemain = new String(source.SharedRemain);
         }
+        if (source.TotalUsed != null) {
+            this.TotalUsed = new String(source.TotalUsed);
+        }
         if (source.Status != null) {
             this.Status = new Long(source.Status);
         }
@@ -286,6 +252,7 @@ public class SubPackageBalance extends AbstractModel {
         this.setParamSimple(map, prefix + "SharedQuota", this.SharedQuota);
         this.setParamSimple(map, prefix + "SharedUsed", this.SharedUsed);
         this.setParamSimple(map, prefix + "SharedRemain", this.SharedRemain);
+        this.setParamSimple(map, prefix + "TotalUsed", this.TotalUsed);
         this.setParamSimple(map, prefix + "Status", this.Status);
 
     }

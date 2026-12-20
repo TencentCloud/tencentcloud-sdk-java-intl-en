@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class BindingItem extends AbstractModel {
 
     /**
-    * Resource ID (model ID or service ID).
+    * <p>Resource ID (model ID or service ID).</p>
     */
     @SerializedName("ResourceId")
     @Expose
     private String ResourceId;
 
     /**
-    * Resource type. Value: endpoint (service), model (model).
+    * <p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
     */
     @SerializedName("ResourceType")
     @Expose
     private String ResourceType;
 
     /**
-    * Resource status
+    * <p>Resource status</p>
     */
     @SerializedName("Status")
     @Expose
     private String Status;
 
     /**
-     * Get Resource ID (model ID or service ID). 
-     * @return ResourceId Resource ID (model ID or service ID).
+     * Get <p>Resource ID (model ID or service ID).</p> 
+     * @return ResourceId <p>Resource ID (model ID or service ID).</p>
      */
     public String getResourceId() {
         return this.ResourceId;
     }
 
     /**
-     * Set Resource ID (model ID or service ID).
-     * @param ResourceId Resource ID (model ID or service ID).
+     * Set <p>Resource ID (model ID or service ID).</p>
+     * @param ResourceId <p>Resource ID (model ID or service ID).</p>
      */
     public void setResourceId(String ResourceId) {
         this.ResourceId = ResourceId;
     }
 
     /**
-     * Get Resource type. Value: endpoint (service), model (model). 
-     * @return ResourceType Resource type. Value: endpoint (service), model (model).
+     * Get <p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul> 
+     * @return ResourceType <p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
      */
     public String getResourceType() {
         return this.ResourceType;
     }
 
     /**
-     * Set Resource type. Value: endpoint (service), model (model).
-     * @param ResourceType Resource type. Value: endpoint (service), model (model).
+     * Set <p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
+     * @param ResourceType <p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
      */
     public void setResourceType(String ResourceType) {
         this.ResourceType = ResourceType;
     }
 
     /**
-     * Get Resource status 
-     * @return Status Resource status
+     * Get <p>Resource status</p> 
+     * @return Status <p>Resource status</p>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Resource status
-     * @param Status Resource status
+     * Set <p>Resource status</p>
+     * @param Status <p>Resource status</p>
      */
     public void setStatus(String Status) {
         this.Status = Status;

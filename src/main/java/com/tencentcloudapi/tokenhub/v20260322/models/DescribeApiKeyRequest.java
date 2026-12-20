@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class DescribeApiKeyRequest extends AbstractModel {
 
     /**
-    * Platform type. Currently supported values: maas.
+    * Platform type. Currently supported value: maas
     */
     @SerializedName("Platform")
     @Expose
     private String Platform;
 
     /**
-    * API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
+    * API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
     */
     @SerializedName("ApiKeyId")
     @Expose
     private String ApiKeyId;
 
     /**
-    * API key plaintext. At least one of it and ApiKeyId must be imported.
+    * API key plaintext. Either this parameter or ApiKeyId must be passed in.
     */
     @SerializedName("ApiKey")
     @Expose
     private String ApiKey;
 
     /**
-     * Get Platform type. Currently supported values: maas. 
-     * @return Platform Platform type. Currently supported values: maas.
+     * Get Platform type. Currently supported value: maas 
+     * @return Platform Platform type. Currently supported value: maas
      */
     public String getPlatform() {
         return this.Platform;
     }
 
     /**
-     * Set Platform type. Currently supported values: maas.
-     * @param Platform Platform type. Currently supported values: maas.
+     * Set Platform type. Currently supported value: maas
+     * @param Platform Platform type. Currently supported value: maas
      */
     public void setPlatform(String Platform) {
         this.Platform = Platform;
     }
 
     /**
-     * Get API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId. 
-     * @return ApiKeyId API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
+     * Get API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized. 
+     * @return ApiKeyId API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
      */
     public String getApiKeyId() {
         return this.ApiKeyId;
     }
 
     /**
-     * Set API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
-     * @param ApiKeyId API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
+     * Set API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
+     * @param ApiKeyId API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
      */
     public void setApiKeyId(String ApiKeyId) {
         this.ApiKeyId = ApiKeyId;
     }
 
     /**
-     * Get API key plaintext. At least one of it and ApiKeyId must be imported. 
-     * @return ApiKey API key plaintext. At least one of it and ApiKeyId must be imported.
+     * Get API key plaintext. Either this parameter or ApiKeyId must be passed in. 
+     * @return ApiKey API key plaintext. Either this parameter or ApiKeyId must be passed in.
      */
     public String getApiKey() {
         return this.ApiKey;
     }
 
     /**
-     * Set API key plaintext. At least one of it and ApiKeyId must be imported.
-     * @param ApiKey API key plaintext. At least one of it and ApiKeyId must be imported.
+     * Set API key plaintext. Either this parameter or ApiKeyId must be passed in.
+     * @param ApiKey API key plaintext. Either this parameter or ApiKeyId must be passed in.
      */
     public void setApiKey(String ApiKey) {
         this.ApiKey = ApiKey;

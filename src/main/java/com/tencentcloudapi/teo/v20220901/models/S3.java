@@ -24,138 +24,138 @@ import java.util.HashMap;
 public class S3 extends AbstractModel {
 
     /**
-    * The URL without bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, and `https://cos.ap-nanjing.myqcloud.com`.
+    * URL that does not include the bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, `https://cos.ap-nanjing.myqcloud.com`.
     */
     @SerializedName("Endpoint")
     @Expose
     private String Endpoint;
 
     /**
-    * The region where the bucket is located, for example: `ap-northeast-2`.
+    * Region where the bucket resides, for example: `ap-northeast-2`.
     */
     @SerializedName("Region")
     @Expose
     private String Region;
 
     /**
-    * The bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
+    * Bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
     */
     @SerializedName("Bucket")
     @Expose
     private String Bucket;
 
     /**
-    * The Access Key ID used to access the bucket.
+    * Access Key ID used to access the bucket.
     */
     @SerializedName("AccessId")
     @Expose
     private String AccessId;
 
     /**
-    * The secret key used to access the bucket.
+    * secret key used to access the bucket.
     */
     @SerializedName("AccessKey")
     @Expose
     private String AccessKey;
 
     /**
-    * The data compress type. Valid values:<li>gzip: gzip compression.</li>If this field is not filled in, compression is disabled.
+    * Data compression type. Valid values: <li> gzip: gzip compression.</li>If this parameter is not specified, compression is not enabled.
     */
     @SerializedName("CompressType")
     @Expose
     private String CompressType;
 
     /**
-     * Get The URL without bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, and `https://cos.ap-nanjing.myqcloud.com`. 
-     * @return Endpoint The URL without bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, and `https://cos.ap-nanjing.myqcloud.com`.
+     * Get URL that does not include the bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, `https://cos.ap-nanjing.myqcloud.com`. 
+     * @return Endpoint URL that does not include the bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, `https://cos.ap-nanjing.myqcloud.com`.
      */
     public String getEndpoint() {
         return this.Endpoint;
     }
 
     /**
-     * Set The URL without bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, and `https://cos.ap-nanjing.myqcloud.com`.
-     * @param Endpoint The URL without bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, and `https://cos.ap-nanjing.myqcloud.com`.
+     * Set URL that does not include the bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, `https://cos.ap-nanjing.myqcloud.com`.
+     * @param Endpoint URL that does not include the bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, `https://cos.ap-nanjing.myqcloud.com`.
      */
     public void setEndpoint(String Endpoint) {
         this.Endpoint = Endpoint;
     }
 
     /**
-     * Get The region where the bucket is located, for example: `ap-northeast-2`. 
-     * @return Region The region where the bucket is located, for example: `ap-northeast-2`.
+     * Get Region where the bucket resides, for example: `ap-northeast-2`. 
+     * @return Region Region where the bucket resides, for example: `ap-northeast-2`.
      */
     public String getRegion() {
         return this.Region;
     }
 
     /**
-     * Set The region where the bucket is located, for example: `ap-northeast-2`.
-     * @param Region The region where the bucket is located, for example: `ap-northeast-2`.
+     * Set Region where the bucket resides, for example: `ap-northeast-2`.
+     * @param Region Region where the bucket resides, for example: `ap-northeast-2`.
      */
     public void setRegion(String Region) {
         this.Region = Region;
     }
 
     /**
-     * Get The bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically. 
-     * @return Bucket The bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
+     * Get Bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically. 
+     * @return Bucket Bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
      */
     public String getBucket() {
         return this.Bucket;
     }
 
     /**
-     * Set The bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
-     * @param Bucket The bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
+     * Set Bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
+     * @param Bucket Bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
      */
     public void setBucket(String Bucket) {
         this.Bucket = Bucket;
     }
 
     /**
-     * Get The Access Key ID used to access the bucket. 
-     * @return AccessId The Access Key ID used to access the bucket.
+     * Get Access Key ID used to access the bucket. 
+     * @return AccessId Access Key ID used to access the bucket.
      */
     public String getAccessId() {
         return this.AccessId;
     }
 
     /**
-     * Set The Access Key ID used to access the bucket.
-     * @param AccessId The Access Key ID used to access the bucket.
+     * Set Access Key ID used to access the bucket.
+     * @param AccessId Access Key ID used to access the bucket.
      */
     public void setAccessId(String AccessId) {
         this.AccessId = AccessId;
     }
 
     /**
-     * Get The secret key used to access the bucket. 
-     * @return AccessKey The secret key used to access the bucket.
+     * Get secret key used to access the bucket. 
+     * @return AccessKey secret key used to access the bucket.
      */
     public String getAccessKey() {
         return this.AccessKey;
     }
 
     /**
-     * Set The secret key used to access the bucket.
-     * @param AccessKey The secret key used to access the bucket.
+     * Set secret key used to access the bucket.
+     * @param AccessKey secret key used to access the bucket.
      */
     public void setAccessKey(String AccessKey) {
         this.AccessKey = AccessKey;
     }
 
     /**
-     * Get The data compress type. Valid values:<li>gzip: gzip compression.</li>If this field is not filled in, compression is disabled. 
-     * @return CompressType The data compress type. Valid values:<li>gzip: gzip compression.</li>If this field is not filled in, compression is disabled.
+     * Get Data compression type. Valid values: <li> gzip: gzip compression.</li>If this parameter is not specified, compression is not enabled. 
+     * @return CompressType Data compression type. Valid values: <li> gzip: gzip compression.</li>If this parameter is not specified, compression is not enabled.
      */
     public String getCompressType() {
         return this.CompressType;
     }
 
     /**
-     * Set The data compress type. Valid values:<li>gzip: gzip compression.</li>If this field is not filled in, compression is disabled.
-     * @param CompressType The data compress type. Valid values:<li>gzip: gzip compression.</li>If this field is not filled in, compression is disabled.
+     * Set Data compression type. Valid values: <li> gzip: gzip compression.</li>If this parameter is not specified, compression is not enabled.
+     * @param CompressType Data compression type. Valid values: <li> gzip: gzip compression.</li>If this parameter is not specified, compression is not enabled.
      */
     public void setCompressType(String CompressType) {
         this.CompressType = CompressType;

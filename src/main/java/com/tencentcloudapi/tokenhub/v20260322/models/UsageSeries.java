@@ -24,28 +24,28 @@ import java.util.HashMap;
 public class UsageSeries extends AbstractModel {
 
     /**
-    * <p>Amount of total tokens used within a time period in JSON string form, for example, <code>&quot;[12,null,15]&quot;</code>.</p>
+    * <p>[tokens / apikey_usage family] Total token amount within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
     */
     @SerializedName("TotalToken")
     @Expose
     private String TotalToken;
 
     /**
-    * <p>Amount of input tokens used within a time period in JSON string form, for example, <code>&quot;[7,null,9]&quot;</code>.</p>
+    * <p>[tokens / apikey_usage family] Token input amount within a time period in JSON string form, for example <code>&quot;[7,null,9]&quot;</code>.</p>
     */
     @SerializedName("InputTotalToken")
     @Expose
     private String InputTotalToken;
 
     /**
-    * <p>Amount of output tokens used within a time period in JSON string form, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+    * <p>[tokens / apikey_usage family] Output token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
     */
     @SerializedName("OutputTotalToken")
     @Expose
     private String OutputTotalToken;
 
     /**
-    * <p>Read cache token count usage of the tokens family in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+    * <p>[tokens / apikey_usage family] Read cache token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
     */
     @SerializedName("CacheTotalToken")
     @Expose
@@ -66,64 +66,78 @@ public class UsageSeries extends AbstractModel {
     private String SearchCount;
 
     /**
-     * Get <p>Amount of total tokens used within a time period in JSON string form, for example, <code>&quot;[12,null,15]&quot;</code>.</p> 
-     * @return TotalToken <p>Amount of total tokens used within a time period in JSON string form, for example, <code>&quot;[12,null,15]&quot;</code>.</p>
+    * <p>[apikey_usage family] Request count within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+    */
+    @SerializedName("RequestCount")
+    @Expose
+    private String RequestCount;
+
+    /**
+    * <p>[apikey_usage family] Failed requests within a time period in JSON string form, for example &quot;[12,null,15]&quot;.</p>
+    */
+    @SerializedName("RequestFailCount")
+    @Expose
+    private String RequestFailCount;
+
+    /**
+     * Get <p>[tokens / apikey_usage family] Total token amount within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p> 
+     * @return TotalToken <p>[tokens / apikey_usage family] Total token amount within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
      */
     public String getTotalToken() {
         return this.TotalToken;
     }
 
     /**
-     * Set <p>Amount of total tokens used within a time period in JSON string form, for example, <code>&quot;[12,null,15]&quot;</code>.</p>
-     * @param TotalToken <p>Amount of total tokens used within a time period in JSON string form, for example, <code>&quot;[12,null,15]&quot;</code>.</p>
+     * Set <p>[tokens / apikey_usage family] Total token amount within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+     * @param TotalToken <p>[tokens / apikey_usage family] Total token amount within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
      */
     public void setTotalToken(String TotalToken) {
         this.TotalToken = TotalToken;
     }
 
     /**
-     * Get <p>Amount of input tokens used within a time period in JSON string form, for example, <code>&quot;[7,null,9]&quot;</code>.</p> 
-     * @return InputTotalToken <p>Amount of input tokens used within a time period in JSON string form, for example, <code>&quot;[7,null,9]&quot;</code>.</p>
+     * Get <p>[tokens / apikey_usage family] Token input amount within a time period in JSON string form, for example <code>&quot;[7,null,9]&quot;</code>.</p> 
+     * @return InputTotalToken <p>[tokens / apikey_usage family] Token input amount within a time period in JSON string form, for example <code>&quot;[7,null,9]&quot;</code>.</p>
      */
     public String getInputTotalToken() {
         return this.InputTotalToken;
     }
 
     /**
-     * Set <p>Amount of input tokens used within a time period in JSON string form, for example, <code>&quot;[7,null,9]&quot;</code>.</p>
-     * @param InputTotalToken <p>Amount of input tokens used within a time period in JSON string form, for example, <code>&quot;[7,null,9]&quot;</code>.</p>
+     * Set <p>[tokens / apikey_usage family] Token input amount within a time period in JSON string form, for example <code>&quot;[7,null,9]&quot;</code>.</p>
+     * @param InputTotalToken <p>[tokens / apikey_usage family] Token input amount within a time period in JSON string form, for example <code>&quot;[7,null,9]&quot;</code>.</p>
      */
     public void setInputTotalToken(String InputTotalToken) {
         this.InputTotalToken = InputTotalToken;
     }
 
     /**
-     * Get <p>Amount of output tokens used within a time period in JSON string form, for example, <code>&quot;[5,null,6]&quot;</code>.</p> 
-     * @return OutputTotalToken <p>Amount of output tokens used within a time period in JSON string form, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+     * Get <p>[tokens / apikey_usage family] Output token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p> 
+     * @return OutputTotalToken <p>[tokens / apikey_usage family] Output token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
      */
     public String getOutputTotalToken() {
         return this.OutputTotalToken;
     }
 
     /**
-     * Set <p>Amount of output tokens used within a time period in JSON string form, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
-     * @param OutputTotalToken <p>Amount of output tokens used within a time period in JSON string form, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+     * Set <p>[tokens / apikey_usage family] Output token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
+     * @param OutputTotalToken <p>[tokens / apikey_usage family] Output token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
      */
     public void setOutputTotalToken(String OutputTotalToken) {
         this.OutputTotalToken = OutputTotalToken;
     }
 
     /**
-     * Get <p>Read cache token count usage of the tokens family in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p> 
-     * @return CacheTotalToken <p>Read cache token count usage of the tokens family in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+     * Get <p>[tokens / apikey_usage family] Read cache token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p> 
+     * @return CacheTotalToken <p>[tokens / apikey_usage family] Read cache token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
      */
     public String getCacheTotalToken() {
         return this.CacheTotalToken;
     }
 
     /**
-     * Set <p>Read cache token count usage of the tokens family in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
-     * @param CacheTotalToken <p>Read cache token count usage of the tokens family in JSON string form within a time period, for example, <code>&quot;[5,null,6]&quot;</code>.</p>
+     * Set <p>[tokens / apikey_usage family] Read cache token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
+     * @param CacheTotalToken <p>[tokens / apikey_usage family] Read cache token amount within a time period in JSON string form, for example <code>&quot;[5,null,6]&quot;</code>.</p>
      */
     public void setCacheTotalToken(String CacheTotalToken) {
         this.CacheTotalToken = CacheTotalToken;
@@ -161,6 +175,38 @@ public class UsageSeries extends AbstractModel {
         this.SearchCount = SearchCount;
     }
 
+    /**
+     * Get <p>[apikey_usage family] Request count within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p> 
+     * @return RequestCount <p>[apikey_usage family] Request count within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+     */
+    public String getRequestCount() {
+        return this.RequestCount;
+    }
+
+    /**
+     * Set <p>[apikey_usage family] Request count within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+     * @param RequestCount <p>[apikey_usage family] Request count within a time period in JSON string form, for example <code>&quot;[12,null,15]&quot;</code>.</p>
+     */
+    public void setRequestCount(String RequestCount) {
+        this.RequestCount = RequestCount;
+    }
+
+    /**
+     * Get <p>[apikey_usage family] Failed requests within a time period in JSON string form, for example &quot;[12,null,15]&quot;.</p> 
+     * @return RequestFailCount <p>[apikey_usage family] Failed requests within a time period in JSON string form, for example &quot;[12,null,15]&quot;.</p>
+     */
+    public String getRequestFailCount() {
+        return this.RequestFailCount;
+    }
+
+    /**
+     * Set <p>[apikey_usage family] Failed requests within a time period in JSON string form, for example &quot;[12,null,15]&quot;.</p>
+     * @param RequestFailCount <p>[apikey_usage family] Failed requests within a time period in JSON string form, for example &quot;[12,null,15]&quot;.</p>
+     */
+    public void setRequestFailCount(String RequestFailCount) {
+        this.RequestFailCount = RequestFailCount;
+    }
+
     public UsageSeries() {
     }
 
@@ -187,6 +233,12 @@ public class UsageSeries extends AbstractModel {
         if (source.SearchCount != null) {
             this.SearchCount = new String(source.SearchCount);
         }
+        if (source.RequestCount != null) {
+            this.RequestCount = new String(source.RequestCount);
+        }
+        if (source.RequestFailCount != null) {
+            this.RequestFailCount = new String(source.RequestFailCount);
+        }
     }
 
 
@@ -200,6 +252,8 @@ public class UsageSeries extends AbstractModel {
         this.setParamSimple(map, prefix + "CacheTotalToken", this.CacheTotalToken);
         this.setParamSimple(map, prefix + "SearchRequestCount", this.SearchRequestCount);
         this.setParamSimple(map, prefix + "SearchCount", this.SearchCount);
+        this.setParamSimple(map, prefix + "RequestCount", this.RequestCount);
+        this.setParamSimple(map, prefix + "RequestFailCount", this.RequestFailCount);
 
     }
 }

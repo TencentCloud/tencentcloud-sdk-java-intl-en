@@ -31,21 +31,21 @@ public class GlossaryEntryItem extends AbstractModel {
     private String EntryId;
 
     /**
-    * Source language terminology.
+    * Terminology in the source language.
     */
     @SerializedName("SourceTerm")
     @Expose
     private String SourceTerm;
 
     /**
-    * Target language terminology.
+    * Terminology in the target language.
     */
     @SerializedName("TargetTerm")
     @Expose
     private String TargetTerm;
 
     /**
-    * Last update time. Unix timestamp (ms).
+    * Update time. Unix timestamp (ms).
     */
     @SerializedName("UpdatedAt")
     @Expose
@@ -68,48 +68,48 @@ public class GlossaryEntryItem extends AbstractModel {
     }
 
     /**
-     * Get Source language terminology. 
-     * @return SourceTerm Source language terminology.
+     * Get Terminology in the source language. 
+     * @return SourceTerm Terminology in the source language.
      */
     public String getSourceTerm() {
         return this.SourceTerm;
     }
 
     /**
-     * Set Source language terminology.
-     * @param SourceTerm Source language terminology.
+     * Set Terminology in the source language.
+     * @param SourceTerm Terminology in the source language.
      */
     public void setSourceTerm(String SourceTerm) {
         this.SourceTerm = SourceTerm;
     }
 
     /**
-     * Get Target language terminology. 
-     * @return TargetTerm Target language terminology.
+     * Get Terminology in the target language. 
+     * @return TargetTerm Terminology in the target language.
      */
     public String getTargetTerm() {
         return this.TargetTerm;
     }
 
     /**
-     * Set Target language terminology.
-     * @param TargetTerm Target language terminology.
+     * Set Terminology in the target language.
+     * @param TargetTerm Terminology in the target language.
      */
     public void setTargetTerm(String TargetTerm) {
         this.TargetTerm = TargetTerm;
     }
 
     /**
-     * Get Last update time. Unix timestamp (ms). 
-     * @return UpdatedAt Last update time. Unix timestamp (ms).
+     * Get Update time. Unix timestamp (ms). 
+     * @return UpdatedAt Update time. Unix timestamp (ms).
      */
     public Long getUpdatedAt() {
         return this.UpdatedAt;
     }
 
     /**
-     * Set Last update time. Unix timestamp (ms).
-     * @param UpdatedAt Last update time. Unix timestamp (ms).
+     * Set Update time. Unix timestamp (ms).
+     * @param UpdatedAt Update time. Unix timestamp (ms).
      */
     public void setUpdatedAt(Long UpdatedAt) {
         this.UpdatedAt = UpdatedAt;

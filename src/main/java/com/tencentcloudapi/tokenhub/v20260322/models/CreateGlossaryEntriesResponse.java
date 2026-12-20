@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateGlossaryEntriesResponse extends AbstractModel {
 
     /**
-    * List of successfully created terminology entries.
+    * Entry list of successfully created terminology.
     */
     @SerializedName("Entries")
     @Expose
@@ -38,16 +38,16 @@ public class CreateGlossaryEntriesResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get List of successfully created terminology entries. 
-     * @return Entries List of successfully created terminology entries.
+     * Get Entry list of successfully created terminology. 
+     * @return Entries Entry list of successfully created terminology.
      */
     public GlossaryEntryItem [] getEntries() {
         return this.Entries;
     }
 
     /**
-     * Set List of successfully created terminology entries.
-     * @param Entries List of successfully created terminology entries.
+     * Set Entry list of successfully created terminology.
+     * @param Entries Entry list of successfully created terminology.
      */
     public void setEntries(GlossaryEntryItem [] Entries) {
         this.Entries = Entries;

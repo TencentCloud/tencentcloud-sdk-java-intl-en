@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class ModifyGlossaryEntriesResponse extends AbstractModel {
 
     /**
-    * Terminology entry list after modification.
+    * List of terminology entries after modification.
     */
     @SerializedName("Entries")
     @Expose
@@ -38,16 +38,16 @@ public class ModifyGlossaryEntriesResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Terminology entry list after modification. 
-     * @return Entries Terminology entry list after modification.
+     * Get List of terminology entries after modification. 
+     * @return Entries List of terminology entries after modification.
      */
     public GlossaryEntryItem [] getEntries() {
         return this.Entries;
     }
 
     /**
-     * Set Terminology entry list after modification.
-     * @param Entries Terminology entry list after modification.
+     * Set List of terminology entries after modification.
+     * @param Entries List of terminology entries after modification.
      */
     public void setEntries(GlossaryEntryItem [] Entries) {
         this.Entries = Entries;

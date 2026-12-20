@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class CreateTokenPlanApiKeysResponse extends AbstractModel {
 
     /**
-    * Item list of successful creation.
+    * <p>List of successfully created items.</p>
     */
     @SerializedName("Items")
     @Expose
     private CreateApiKeysResultItem [] Items;
 
     /**
-    * Item list that failed to be created.
+    * <p>Item list that failed to be created.</p>
     */
     @SerializedName("FailedItems")
     @Expose
@@ -45,32 +45,32 @@ public class CreateTokenPlanApiKeysResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Item list of successful creation. 
-     * @return Items Item list of successful creation.
+     * Get <p>List of successfully created items.</p> 
+     * @return Items <p>List of successfully created items.</p>
      */
     public CreateApiKeysResultItem [] getItems() {
         return this.Items;
     }
 
     /**
-     * Set Item list of successful creation.
-     * @param Items Item list of successful creation.
+     * Set <p>List of successfully created items.</p>
+     * @param Items <p>List of successfully created items.</p>
      */
     public void setItems(CreateApiKeysResultItem [] Items) {
         this.Items = Items;
     }
 
     /**
-     * Get Item list that failed to be created. 
-     * @return FailedItems Item list that failed to be created.
+     * Get <p>Item list that failed to be created.</p> 
+     * @return FailedItems <p>Item list that failed to be created.</p>
      */
     public BatchCreateFailedItem [] getFailedItems() {
         return this.FailedItems;
     }
 
     /**
-     * Set Item list that failed to be created.
-     * @param FailedItems Item list that failed to be created.
+     * Set <p>Item list that failed to be created.</p>
+     * @param FailedItems <p>Item list that failed to be created.</p>
      */
     public void setFailedItems(BatchCreateFailedItem [] FailedItems) {
         this.FailedItems = FailedItems;

@@ -31,7 +31,7 @@ public class CreateGlossaryResponse extends AbstractModel {
     private String GlossaryId;
 
     /**
-    * Terminology repository name.
+    * Termbase name.
     */
     @SerializedName("Name")
     @Expose
@@ -68,16 +68,16 @@ public class CreateGlossaryResponse extends AbstractModel {
     }
 
     /**
-     * Get Terminology repository name. 
-     * @return Name Terminology repository name.
+     * Get Termbase name. 
+     * @return Name Termbase name.
      */
     public String getName() {
         return this.Name;
     }
 
     /**
-     * Set Terminology repository name.
-     * @param Name Terminology repository name.
+     * Set Termbase name.
+     * @param Name Termbase name.
      */
     public void setName(String Name) {
         this.Name = Name;

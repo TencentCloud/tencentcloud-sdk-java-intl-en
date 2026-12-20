@@ -24,109 +24,69 @@ import java.util.HashMap;
 public class QueryCondition extends AbstractModel {
 
     /**
-    * The key of QueryCondition.
+    * <p>key of the filter condition.</p>
     */
     @SerializedName("Key")
     @Expose
     private String Key;
 
     /**
-    * The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
+    * <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
     */
     @SerializedName("Operator")
     @Expose
     private String Operator;
 
     /**
-    * The value of QueryCondition.
+    * <p>Value of the filter condition.</p>
     */
     @SerializedName("Value")
     @Expose
     private String [] Value;
 
     /**
-     * Get The key of QueryCondition. 
-     * @return Key The key of QueryCondition.
+     * Get <p>key of the filter condition.</p> 
+     * @return Key <p>key of the filter condition.</p>
      */
     public String getKey() {
         return this.Key;
     }
 
     /**
-     * Set The key of QueryCondition.
-     * @param Key The key of QueryCondition.
+     * Set <p>key of the filter condition.</p>
+     * @param Key <p>key of the filter condition.</p>
      */
     public void setKey(String Key) {
         this.Key = Key;
     }
 
     /**
-     * Get The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li> 
-     * @return Operator The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
+     * Get <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li> 
+     * @return Operator <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
      */
     public String getOperator() {
         return this.Operator;
     }
 
     /**
-     * Set The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
-     * @param Operator The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
+     * Set <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
+     * @param Operator <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
      */
     public void setOperator(String Operator) {
         this.Operator = Operator;
     }
 
     /**
-     * Get The value of QueryCondition. 
-     * @return Value The value of QueryCondition.
+     * Get <p>Value of the filter condition.</p> 
+     * @return Value <p>Value of the filter condition.</p>
      */
     public String [] getValue() {
         return this.Value;
     }
 
     /**
-     * Set The value of QueryCondition.
-     * @param Value The value of QueryCondition.
+     * Set <p>Value of the filter condition.</p>
+     * @param Value <p>Value of the filter condition.</p>
      */
     public void setValue(String [] Value) {
         this.Value = Value;

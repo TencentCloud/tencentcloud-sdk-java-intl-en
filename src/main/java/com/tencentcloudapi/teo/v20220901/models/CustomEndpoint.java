@@ -52,9 +52,9 @@ public class CustomEndpoint extends AbstractModel {
     private String CompressType;
 
     /**
-    * Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
+    * Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
     */
     @SerializedName("Protocol")
     @Expose
@@ -132,24 +132,24 @@ public class CustomEndpoint extends AbstractModel {
     }
 
     /**
-     * Get Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	 
-     * @return Protocol Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
+     * Get Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	 
+     * @return Protocol Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
      */
     public String getProtocol() {
         return this.Protocol;
     }
 
     /**
-     * Set Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
-     * @param Protocol Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
+     * Set Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
+     * @param Protocol Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
      */
     public void setProtocol(String Protocol) {
         this.Protocol = Protocol;

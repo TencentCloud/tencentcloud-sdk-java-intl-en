@@ -9,6 +9,9 @@ public enum TokenhubErrorCode {
      /* InvalidParameter.InvalidParameter */
      INVALIDPARAMETER_INVALIDPARAMETER("InvalidParameter.InvalidParameter"),
      
+     /* InvalidParameter.Limit */
+     INVALIDPARAMETER_LIMIT("InvalidParameter.Limit"),
+     
      /* InvalidParameter.PeriodExceedsSpan */
      INVALIDPARAMETER_PERIODEXCEEDSSPAN("InvalidParameter.PeriodExceedsSpan"),
      
@@ -33,8 +36,14 @@ public enum TokenhubErrorCode {
      /* The resource does not exist. */
      RESOURCENOTFOUND("ResourceNotFound"),
      
+     /* ResourceNotFound.EndpointNotFound */
+     RESOURCENOTFOUND_ENDPOINTNOTFOUND("ResourceNotFound.EndpointNotFound"),
+     
      /* ResourceNotFound.GlossaryNotFound */
      RESOURCENOTFOUND_GLOSSARYNOTFOUND("ResourceNotFound.GlossaryNotFound"),
+     
+     /* ResourceNotFound.ModelNotFound */
+     RESOURCENOTFOUND_MODELNOTFOUND("ResourceNotFound.ModelNotFound"),
      
      /* ResourceNotFound.ResourceNotFound */
      RESOURCENOTFOUND_RESOURCENOTFOUND("ResourceNotFound.ResourceNotFound"),

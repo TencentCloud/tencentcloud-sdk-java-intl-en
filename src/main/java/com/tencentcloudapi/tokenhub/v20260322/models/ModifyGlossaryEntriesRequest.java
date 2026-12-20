@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class ModifyGlossaryEntriesRequest extends AbstractModel {
 
     /**
-    * Termbase ID. Obtain through the API DescribeGlossaries.
+    * Termbase ID. You can obtain it through the DescribeGlossaries API.
     */
     @SerializedName("GlossaryId")
     @Expose
     private String GlossaryId;
 
     /**
-    * Terminology entry list. At a time 200.
+    * Terminology entry list. Up to 200 at a time.
     */
     @SerializedName("Entries")
     @Expose
     private ModifyGlossaryEntryInput [] Entries;
 
     /**
-     * Get Termbase ID. Obtain through the API DescribeGlossaries. 
-     * @return GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+     * Get Termbase ID. You can obtain it through the DescribeGlossaries API. 
+     * @return GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
      */
     public String getGlossaryId() {
         return this.GlossaryId;
     }
 
     /**
-     * Set Termbase ID. Obtain through the API DescribeGlossaries.
-     * @param GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+     * Set Termbase ID. You can obtain it through the DescribeGlossaries API.
+     * @param GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
      */
     public void setGlossaryId(String GlossaryId) {
         this.GlossaryId = GlossaryId;
     }
 
     /**
-     * Get Terminology entry list. At a time 200. 
-     * @return Entries Terminology entry list. At a time 200.
+     * Get Terminology entry list. Up to 200 at a time. 
+     * @return Entries Terminology entry list. Up to 200 at a time.
      */
     public ModifyGlossaryEntryInput [] getEntries() {
         return this.Entries;
     }
 
     /**
-     * Set Terminology entry list. At a time 200.
-     * @param Entries Terminology entry list. At a time 200.
+     * Set Terminology entry list. Up to 200 at a time.
+     * @param Entries Terminology entry list. Up to 200 at a time.
      */
     public void setEntries(ModifyGlossaryEntryInput [] Entries) {
         this.Entries = Entries;

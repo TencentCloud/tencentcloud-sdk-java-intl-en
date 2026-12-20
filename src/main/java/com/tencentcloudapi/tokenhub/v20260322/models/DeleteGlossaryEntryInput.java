@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class DeleteGlossaryEntryInput extends AbstractModel {
 
     /**
-    * Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+    * Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
     */
     @SerializedName("EntryId")
     @Expose
     private String EntryId;
 
     /**
-     * Get Terminology entry ID. Obtain through the API DescribeGlossaryEntries. 
-     * @return EntryId Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+     * Get Term entry ID. You can obtain it through the DescribeGlossaryEntries API. 
+     * @return EntryId Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
      */
     public String getEntryId() {
         return this.EntryId;
     }
 
     /**
-     * Set Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
-     * @param EntryId Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+     * Set Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
+     * @param EntryId Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
      */
     public void setEntryId(String EntryId) {
         this.EntryId = EntryId;

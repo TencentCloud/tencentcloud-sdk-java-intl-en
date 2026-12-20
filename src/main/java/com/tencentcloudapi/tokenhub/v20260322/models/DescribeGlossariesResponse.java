@@ -31,7 +31,7 @@ public class DescribeGlossariesResponse extends AbstractModel {
     private GlossaryItem [] Items;
 
     /**
-    * Total number of eligible terminology repositories.
+    * Total number of eligible terminology databases.
     */
     @SerializedName("TotalCount")
     @Expose
@@ -45,7 +45,7 @@ public class DescribeGlossariesResponse extends AbstractModel {
     private Long Current;
 
     /**
-    * Size per page
+    * Size per page.
     */
     @SerializedName("PageSize")
     @Expose
@@ -75,16 +75,16 @@ public class DescribeGlossariesResponse extends AbstractModel {
     }
 
     /**
-     * Get Total number of eligible terminology repositories. 
-     * @return TotalCount Total number of eligible terminology repositories.
+     * Get Total number of eligible terminology databases. 
+     * @return TotalCount Total number of eligible terminology databases.
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Total number of eligible terminology repositories.
-     * @param TotalCount Total number of eligible terminology repositories.
+     * Set Total number of eligible terminology databases.
+     * @param TotalCount Total number of eligible terminology databases.
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
@@ -107,16 +107,16 @@ public class DescribeGlossariesResponse extends AbstractModel {
     }
 
     /**
-     * Get Size per page 
-     * @return PageSize Size per page
+     * Get Size per page. 
+     * @return PageSize Size per page.
      */
     public Long getPageSize() {
         return this.PageSize;
     }
 
     /**
-     * Set Size per page
-     * @param PageSize Size per page
+     * Set Size per page.
+     * @param PageSize Size per page.
      */
     public void setPageSize(Long PageSize) {
         this.PageSize = PageSize;

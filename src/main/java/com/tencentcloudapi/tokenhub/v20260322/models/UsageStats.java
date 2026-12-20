@@ -24,141 +24,187 @@ import java.util.HashMap;
 public class UsageStats extends AbstractModel {
 
     /**
-    * <p>Total tokens accumulated within a time period.</p>
+    * <p>[tokens / apikey_usage family] Total tokens within a time period.</p>
     */
     @SerializedName("TotalToken")
     @Expose
     private Long TotalToken;
 
     /**
-    * <p>[tokens family] Total input tokens within a time period.</p>
+    * <p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
     */
     @SerializedName("InputTotalToken")
     @Expose
     private Long InputTotalToken;
 
     /**
-    * <p>[tokens family] Total output tokens within a time period.</p>
+    * <p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
     */
     @SerializedName("OutputTotalToken")
     @Expose
     private Long OutputTotalToken;
 
     /**
-    * <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
+    * <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
     */
     @SerializedName("CacheTotalToken")
     @Expose
     private Long CacheTotalToken;
 
     /**
-    * <p>Total online search requests in the [search group]</p>
+    * <p>Cumulative online search requests within a time period [search family]</p>
     */
     @SerializedName("SearchRequestCount")
     @Expose
     private Long SearchRequestCount;
 
     /**
-    * <p>[search family] Total search engine calls</p>
+    * <p>Cumulative search engine call count within a time period</p>
     */
     @SerializedName("SearchCount")
     @Expose
     private Long SearchCount;
 
     /**
-     * Get <p>Total tokens accumulated within a time period.</p> 
-     * @return TotalToken <p>Total tokens accumulated within a time period.</p>
+    * <p>Cumulative request count within a time period [apikey_usage family]</p>
+    */
+    @SerializedName("RequestCount")
+    @Expose
+    private Long RequestCount;
+
+    /**
+    * <p>Cumulative failed requests within a time period [apikey_usage family]</p>
+    */
+    @SerializedName("RequestFailCount")
+    @Expose
+    private Long RequestFailCount;
+
+    /**
+     * Get <p>[tokens / apikey_usage family] Total tokens within a time period.</p> 
+     * @return TotalToken <p>[tokens / apikey_usage family] Total tokens within a time period.</p>
      */
     public Long getTotalToken() {
         return this.TotalToken;
     }
 
     /**
-     * Set <p>Total tokens accumulated within a time period.</p>
-     * @param TotalToken <p>Total tokens accumulated within a time period.</p>
+     * Set <p>[tokens / apikey_usage family] Total tokens within a time period.</p>
+     * @param TotalToken <p>[tokens / apikey_usage family] Total tokens within a time period.</p>
      */
     public void setTotalToken(Long TotalToken) {
         this.TotalToken = TotalToken;
     }
 
     /**
-     * Get <p>[tokens family] Total input tokens within a time period.</p> 
-     * @return InputTotalToken <p>[tokens family] Total input tokens within a time period.</p>
+     * Get <p>[tokens / apikey_usage family] Total input tokens within a time period.</p> 
+     * @return InputTotalToken <p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
      */
     public Long getInputTotalToken() {
         return this.InputTotalToken;
     }
 
     /**
-     * Set <p>[tokens family] Total input tokens within a time period.</p>
-     * @param InputTotalToken <p>[tokens family] Total input tokens within a time period.</p>
+     * Set <p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
+     * @param InputTotalToken <p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
      */
     public void setInputTotalToken(Long InputTotalToken) {
         this.InputTotalToken = InputTotalToken;
     }
 
     /**
-     * Get <p>[tokens family] Total output tokens within a time period.</p> 
-     * @return OutputTotalToken <p>[tokens family] Total output tokens within a time period.</p>
+     * Get <p>[tokens / apikey_usage family] Total output tokens within a time period.</p> 
+     * @return OutputTotalToken <p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
      */
     public Long getOutputTotalToken() {
         return this.OutputTotalToken;
     }
 
     /**
-     * Set <p>[tokens family] Total output tokens within a time period.</p>
-     * @param OutputTotalToken <p>[tokens family] Total output tokens within a time period.</p>
+     * Set <p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
+     * @param OutputTotalToken <p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
      */
     public void setOutputTotalToken(Long OutputTotalToken) {
         this.OutputTotalToken = OutputTotalToken;
     }
 
     /**
-     * Get <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p> 
-     * @return CacheTotalToken <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
+     * Get <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p> 
+     * @return CacheTotalToken <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
      */
     public Long getCacheTotalToken() {
         return this.CacheTotalToken;
     }
 
     /**
-     * Set <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
-     * @param CacheTotalToken <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
+     * Set <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
+     * @param CacheTotalToken <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
      */
     public void setCacheTotalToken(Long CacheTotalToken) {
         this.CacheTotalToken = CacheTotalToken;
     }
 
     /**
-     * Get <p>Total online search requests in the [search group]</p> 
-     * @return SearchRequestCount <p>Total online search requests in the [search group]</p>
+     * Get <p>Cumulative online search requests within a time period [search family]</p> 
+     * @return SearchRequestCount <p>Cumulative online search requests within a time period [search family]</p>
      */
     public Long getSearchRequestCount() {
         return this.SearchRequestCount;
     }
 
     /**
-     * Set <p>Total online search requests in the [search group]</p>
-     * @param SearchRequestCount <p>Total online search requests in the [search group]</p>
+     * Set <p>Cumulative online search requests within a time period [search family]</p>
+     * @param SearchRequestCount <p>Cumulative online search requests within a time period [search family]</p>
      */
     public void setSearchRequestCount(Long SearchRequestCount) {
         this.SearchRequestCount = SearchRequestCount;
     }
 
     /**
-     * Get <p>[search family] Total search engine calls</p> 
-     * @return SearchCount <p>[search family] Total search engine calls</p>
+     * Get <p>Cumulative search engine call count within a time period</p> 
+     * @return SearchCount <p>Cumulative search engine call count within a time period</p>
      */
     public Long getSearchCount() {
         return this.SearchCount;
     }
 
     /**
-     * Set <p>[search family] Total search engine calls</p>
-     * @param SearchCount <p>[search family] Total search engine calls</p>
+     * Set <p>Cumulative search engine call count within a time period</p>
+     * @param SearchCount <p>Cumulative search engine call count within a time period</p>
      */
     public void setSearchCount(Long SearchCount) {
         this.SearchCount = SearchCount;
+    }
+
+    /**
+     * Get <p>Cumulative request count within a time period [apikey_usage family]</p> 
+     * @return RequestCount <p>Cumulative request count within a time period [apikey_usage family]</p>
+     */
+    public Long getRequestCount() {
+        return this.RequestCount;
+    }
+
+    /**
+     * Set <p>Cumulative request count within a time period [apikey_usage family]</p>
+     * @param RequestCount <p>Cumulative request count within a time period [apikey_usage family]</p>
+     */
+    public void setRequestCount(Long RequestCount) {
+        this.RequestCount = RequestCount;
+    }
+
+    /**
+     * Get <p>Cumulative failed requests within a time period [apikey_usage family]</p> 
+     * @return RequestFailCount <p>Cumulative failed requests within a time period [apikey_usage family]</p>
+     */
+    public Long getRequestFailCount() {
+        return this.RequestFailCount;
+    }
+
+    /**
+     * Set <p>Cumulative failed requests within a time period [apikey_usage family]</p>
+     * @param RequestFailCount <p>Cumulative failed requests within a time period [apikey_usage family]</p>
+     */
+    public void setRequestFailCount(Long RequestFailCount) {
+        this.RequestFailCount = RequestFailCount;
     }
 
     public UsageStats() {
@@ -187,6 +233,12 @@ public class UsageStats extends AbstractModel {
         if (source.SearchCount != null) {
             this.SearchCount = new Long(source.SearchCount);
         }
+        if (source.RequestCount != null) {
+            this.RequestCount = new Long(source.RequestCount);
+        }
+        if (source.RequestFailCount != null) {
+            this.RequestFailCount = new Long(source.RequestFailCount);
+        }
     }
 
 
@@ -200,6 +252,8 @@ public class UsageStats extends AbstractModel {
         this.setParamSimple(map, prefix + "CacheTotalToken", this.CacheTotalToken);
         this.setParamSimple(map, prefix + "SearchRequestCount", this.SearchRequestCount);
         this.setParamSimple(map, prefix + "SearchCount", this.SearchCount);
+        this.setParamSimple(map, prefix + "RequestCount", this.RequestCount);
+        this.setParamSimple(map, prefix + "RequestFailCount", this.RequestFailCount);
 
     }
 }

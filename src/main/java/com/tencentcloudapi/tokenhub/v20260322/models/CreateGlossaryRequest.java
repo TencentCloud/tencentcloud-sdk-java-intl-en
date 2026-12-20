@@ -31,21 +31,21 @@ public class CreateGlossaryRequest extends AbstractModel {
     private String Name;
 
     /**
-    * Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
+    * Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
     */
     @SerializedName("Source")
     @Expose
     private String Source;
 
     /**
-    * Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
+    * Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
     */
     @SerializedName("Target")
     @Expose
     private String Target;
 
     /**
-    * Termbase description. Maximum 255 characters.
+    * Terminology repository description. Maximum length: 255 characters.
     */
     @SerializedName("Description")
     @Expose
@@ -68,48 +68,48 @@ public class CreateGlossaryRequest extends AbstractModel {
     }
 
     /**
-     * Get Source language code. Maximum 16 characters, such as zh (Chinese), en (English). 
-     * @return Source Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
+     * Get Source language code. Maximum 16 characters. For example: zh (Chinese), en (English). 
+     * @return Source Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
      */
     public String getSource() {
         return this.Source;
     }
 
     /**
-     * Set Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
-     * @param Source Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
+     * Set Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
+     * @param Source Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
      */
     public void setSource(String Source) {
         this.Source = Source;
     }
 
     /**
-     * Get Target language code. Maximum 16 characters, such as zh (Chinese), en (English). 
-     * @return Target Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
+     * Get Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English). 
+     * @return Target Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
      */
     public String getTarget() {
         return this.Target;
     }
 
     /**
-     * Set Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
-     * @param Target Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
+     * Set Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
+     * @param Target Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
      */
     public void setTarget(String Target) {
         this.Target = Target;
     }
 
     /**
-     * Get Termbase description. Maximum 255 characters. 
-     * @return Description Termbase description. Maximum 255 characters.
+     * Get Terminology repository description. Maximum length: 255 characters. 
+     * @return Description Terminology repository description. Maximum length: 255 characters.
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set Termbase description. Maximum 255 characters.
-     * @param Description Termbase description. Maximum 255 characters.
+     * Set Terminology repository description. Maximum length: 255 characters.
+     * @param Description Terminology repository description. Maximum length: 255 characters.
      */
     public void setDescription(String Description) {
         this.Description = Description;

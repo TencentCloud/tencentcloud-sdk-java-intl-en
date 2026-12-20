@@ -38,7 +38,7 @@ public class ApiKeyDetail extends AbstractModel {
     private String Name;
 
     /**
-    * API key value. The API response contains the masking value.
+    * API key value. The API returns a masked value.
     */
     @SerializedName("ApiKey")
     @Expose
@@ -52,7 +52,7 @@ public class ApiKeyDetail extends AbstractModel {
     private String Remark;
 
     /**
-    * Platform type. Currently supported values: maas.
+    * Platform type. Currently supported value: maas
     */
     @SerializedName("Platform")
     @Expose
@@ -80,7 +80,7 @@ public class ApiKeyDetail extends AbstractModel {
     private String Status;
 
     /**
-    * Binding type. Value: all (all models and services), model_all_endpoint_custom (all models + custom service), model_custom_endpoint_all (custom model + all services), model_custom_endpoint_custom (custom model + custom service).
+    * Binding type. Valid values: all (all models and services), model_all_endpoint_custom (all models + custom services), model_custom_endpoint_all (custom models + all services), model_custom_endpoint_custom (custom models + custom services).
     */
     @SerializedName("BindType")
     @Expose
@@ -94,14 +94,14 @@ public class ApiKeyDetail extends AbstractModel {
     private String CreateTime;
 
     /**
-    * Last update time. Format: YYYY-MM-DD HH:mm:ss.
+    * Update time. Format: YYYY-MM-DD HH:mm:ss.
     */
     @SerializedName("UpdateTime")
     @Expose
     private String UpdateTime;
 
     /**
-    * App ID.
+    * Application ID.
     */
     @SerializedName("AppId")
     @Expose
@@ -115,35 +115,35 @@ public class ApiKeyDetail extends AbstractModel {
     private Boolean Editable;
 
     /**
-    * List of bound resources, case-sensitive for endpoint and model kind.
+    * List of bound resources. Distinguishes between endpoint and model types.
     */
     @SerializedName("BindingItems")
     @Expose
     private BindingItem [] BindingItems;
 
     /**
-    * IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
+    * IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
     */
     @SerializedName("IpWhitelist")
     @Expose
     private String [] IpWhitelist;
 
     /**
-    * This field is empty when Platform is maas.
+    * When Platform is maas, this field is empty.
     */
     @SerializedName("Creator")
     @Expose
     private String Creator;
 
     /**
-    * Multi-dimensional list of Token quota information. This field is not returned when unconfigured.
+    * Token quota information in multiple dimensions. This field is not returned if no quota is configured.
     */
     @SerializedName("QuotaSet")
     @Expose
     private QuotaInfo [] QuotaSet;
 
     /**
-    * Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
+    * Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
     */
     @SerializedName("QuotaStatus")
     @Expose
@@ -182,16 +182,16 @@ public class ApiKeyDetail extends AbstractModel {
     }
 
     /**
-     * Get API key value. The API response contains the masking value. 
-     * @return ApiKey API key value. The API response contains the masking value.
+     * Get API key value. The API returns a masked value. 
+     * @return ApiKey API key value. The API returns a masked value.
      */
     public String getApiKey() {
         return this.ApiKey;
     }
 
     /**
-     * Set API key value. The API response contains the masking value.
-     * @param ApiKey API key value. The API response contains the masking value.
+     * Set API key value. The API returns a masked value.
+     * @param ApiKey API key value. The API returns a masked value.
      */
     public void setApiKey(String ApiKey) {
         this.ApiKey = ApiKey;
@@ -214,16 +214,16 @@ public class ApiKeyDetail extends AbstractModel {
     }
 
     /**
-     * Get Platform type. Currently supported values: maas. 
-     * @return Platform Platform type. Currently supported values: maas.
+     * Get Platform type. Currently supported value: maas 
+     * @return Platform Platform type. Currently supported value: maas
      */
     public String getPlatform() {
         return this.Platform;
     }
 
     /**
-     * Set Platform type. Currently supported values: maas.
-     * @param Platform Platform type. Currently supported values: maas.
+     * Set Platform type. Currently supported value: maas
+     * @param Platform Platform type. Currently supported value: maas
      */
     public void setPlatform(String Platform) {
         this.Platform = Platform;
@@ -278,16 +278,16 @@ public class ApiKeyDetail extends AbstractModel {
     }
 
     /**
-     * Get Binding type. Value: all (all models and services), model_all_endpoint_custom (all models + custom service), model_custom_endpoint_all (custom model + all services), model_custom_endpoint_custom (custom model + custom service). 
-     * @return BindType Binding type. Value: all (all models and services), model_all_endpoint_custom (all models + custom service), model_custom_endpoint_all (custom model + all services), model_custom_endpoint_custom (custom model + custom service).
+     * Get Binding type. Valid values: all (all models and services), model_all_endpoint_custom (all models + custom services), model_custom_endpoint_all (custom models + all services), model_custom_endpoint_custom (custom models + custom services). 
+     * @return BindType Binding type. Valid values: all (all models and services), model_all_endpoint_custom (all models + custom services), model_custom_endpoint_all (custom models + all services), model_custom_endpoint_custom (custom models + custom services).
      */
     public String getBindType() {
         return this.BindType;
     }
 
     /**
-     * Set Binding type. Value: all (all models and services), model_all_endpoint_custom (all models + custom service), model_custom_endpoint_all (custom model + all services), model_custom_endpoint_custom (custom model + custom service).
-     * @param BindType Binding type. Value: all (all models and services), model_all_endpoint_custom (all models + custom service), model_custom_endpoint_all (custom model + all services), model_custom_endpoint_custom (custom model + custom service).
+     * Set Binding type. Valid values: all (all models and services), model_all_endpoint_custom (all models + custom services), model_custom_endpoint_all (custom models + all services), model_custom_endpoint_custom (custom models + custom services).
+     * @param BindType Binding type. Valid values: all (all models and services), model_all_endpoint_custom (all models + custom services), model_custom_endpoint_all (custom models + all services), model_custom_endpoint_custom (custom models + custom services).
      */
     public void setBindType(String BindType) {
         this.BindType = BindType;
@@ -310,32 +310,32 @@ public class ApiKeyDetail extends AbstractModel {
     }
 
     /**
-     * Get Last update time. Format: YYYY-MM-DD HH:mm:ss. 
-     * @return UpdateTime Last update time. Format: YYYY-MM-DD HH:mm:ss.
+     * Get Update time. Format: YYYY-MM-DD HH:mm:ss. 
+     * @return UpdateTime Update time. Format: YYYY-MM-DD HH:mm:ss.
      */
     public String getUpdateTime() {
         return this.UpdateTime;
     }
 
     /**
-     * Set Last update time. Format: YYYY-MM-DD HH:mm:ss.
-     * @param UpdateTime Last update time. Format: YYYY-MM-DD HH:mm:ss.
+     * Set Update time. Format: YYYY-MM-DD HH:mm:ss.
+     * @param UpdateTime Update time. Format: YYYY-MM-DD HH:mm:ss.
      */
     public void setUpdateTime(String UpdateTime) {
         this.UpdateTime = UpdateTime;
     }
 
     /**
-     * Get App ID. 
-     * @return AppId App ID.
+     * Get Application ID. 
+     * @return AppId Application ID.
      */
     public String getAppId() {
         return this.AppId;
     }
 
     /**
-     * Set App ID.
-     * @param AppId App ID.
+     * Set Application ID.
+     * @param AppId Application ID.
      */
     public void setAppId(String AppId) {
         this.AppId = AppId;
@@ -358,80 +358,80 @@ public class ApiKeyDetail extends AbstractModel {
     }
 
     /**
-     * Get List of bound resources, case-sensitive for endpoint and model kind. 
-     * @return BindingItems List of bound resources, case-sensitive for endpoint and model kind.
+     * Get List of bound resources. Distinguishes between endpoint and model types. 
+     * @return BindingItems List of bound resources. Distinguishes between endpoint and model types.
      */
     public BindingItem [] getBindingItems() {
         return this.BindingItems;
     }
 
     /**
-     * Set List of bound resources, case-sensitive for endpoint and model kind.
-     * @param BindingItems List of bound resources, case-sensitive for endpoint and model kind.
+     * Set List of bound resources. Distinguishes between endpoint and model types.
+     * @param BindingItems List of bound resources. Distinguishes between endpoint and model types.
      */
     public void setBindingItems(BindingItem [] BindingItems) {
         this.BindingItems = BindingItems;
     }
 
     /**
-     * Get IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction. 
-     * @return IpWhitelist IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
+     * Get IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction. 
+     * @return IpWhitelist IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
      */
     public String [] getIpWhitelist() {
         return this.IpWhitelist;
     }
 
     /**
-     * Set IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
-     * @param IpWhitelist IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
+     * Set IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
+     * @param IpWhitelist IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
      */
     public void setIpWhitelist(String [] IpWhitelist) {
         this.IpWhitelist = IpWhitelist;
     }
 
     /**
-     * Get This field is empty when Platform is maas. 
-     * @return Creator This field is empty when Platform is maas.
+     * Get When Platform is maas, this field is empty. 
+     * @return Creator When Platform is maas, this field is empty.
      */
     public String getCreator() {
         return this.Creator;
     }
 
     /**
-     * Set This field is empty when Platform is maas.
-     * @param Creator This field is empty when Platform is maas.
+     * Set When Platform is maas, this field is empty.
+     * @param Creator When Platform is maas, this field is empty.
      */
     public void setCreator(String Creator) {
         this.Creator = Creator;
     }
 
     /**
-     * Get Multi-dimensional list of Token quota information. This field is not returned when unconfigured. 
-     * @return QuotaSet Multi-dimensional list of Token quota information. This field is not returned when unconfigured.
+     * Get Token quota information in multiple dimensions. This field is not returned if no quota is configured. 
+     * @return QuotaSet Token quota information in multiple dimensions. This field is not returned if no quota is configured.
      */
     public QuotaInfo [] getQuotaSet() {
         return this.QuotaSet;
     }
 
     /**
-     * Set Multi-dimensional list of Token quota information. This field is not returned when unconfigured.
-     * @param QuotaSet Multi-dimensional list of Token quota information. This field is not returned when unconfigured.
+     * Set Token quota information in multiple dimensions. This field is not returned if no quota is configured.
+     * @param QuotaSet Token quota information in multiple dimensions. This field is not returned if no quota is configured.
      */
     public void setQuotaSet(QuotaInfo [] QuotaSet) {
         this.QuotaSet = QuotaSet;
     }
 
     /**
-     * Get Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted. 
-     * @return QuotaStatus Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
+     * Get Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted. 
+     * @return QuotaStatus Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
      */
     public String getQuotaStatus() {
         return this.QuotaStatus;
     }
 
     /**
-     * Set Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
-     * @param QuotaStatus Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
+     * Set Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
+     * @param QuotaStatus Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
      */
     public void setQuotaStatus(String QuotaStatus) {
         this.QuotaStatus = QuotaStatus;

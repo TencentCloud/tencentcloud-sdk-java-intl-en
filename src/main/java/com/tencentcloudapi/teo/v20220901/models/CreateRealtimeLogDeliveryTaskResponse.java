@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CreateRealtimeLogDeliveryTaskResponse extends AbstractModel {
 
     /**
-    * <p>ID of the successfully created task.</p>
+    * <p>ID of the created task.</p>
     */
     @SerializedName("TaskId")
     @Expose
@@ -38,16 +38,16 @@ public class CreateRealtimeLogDeliveryTaskResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>ID of the successfully created task.</p> 
-     * @return TaskId <p>ID of the successfully created task.</p>
+     * Get <p>ID of the created task.</p> 
+     * @return TaskId <p>ID of the created task.</p>
      */
     public String getTaskId() {
         return this.TaskId;
     }
 
     /**
-     * Set <p>ID of the successfully created task.</p>
-     * @param TaskId <p>ID of the successfully created task.</p>
+     * Set <p>ID of the created task.</p>
+     * @param TaskId <p>ID of the created task.</p>
      */
     public void setTaskId(String TaskId) {
         this.TaskId = TaskId;

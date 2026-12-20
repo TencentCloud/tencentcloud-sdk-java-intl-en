@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class DescribeGlossaryEntriesRequest extends AbstractModel {
 
     /**
-    * Termbase ID. Obtain through the API DescribeGlossaries.
+    * Termbase ID. You can obtain it through the DescribeGlossaries API.
     */
     @SerializedName("GlossaryId")
     @Expose
     private String GlossaryId;
 
     /**
-    * Page number. Default is 1.
+    * Page number. Default value: 1.
     */
     @SerializedName("Page")
     @Expose
     private Long Page;
 
     /**
-    * Size per page. The default value is 20, and the maximum value is 200.
+    * Size per page. Default value: 20. Maximum value: 200.
     */
     @SerializedName("PageSize")
     @Expose
     private Long PageSize;
 
     /**
-     * Get Termbase ID. Obtain through the API DescribeGlossaries. 
-     * @return GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+     * Get Termbase ID. You can obtain it through the DescribeGlossaries API. 
+     * @return GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
      */
     public String getGlossaryId() {
         return this.GlossaryId;
     }
 
     /**
-     * Set Termbase ID. Obtain through the API DescribeGlossaries.
-     * @param GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+     * Set Termbase ID. You can obtain it through the DescribeGlossaries API.
+     * @param GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
      */
     public void setGlossaryId(String GlossaryId) {
         this.GlossaryId = GlossaryId;
     }
 
     /**
-     * Get Page number. Default is 1. 
-     * @return Page Page number. Default is 1.
+     * Get Page number. Default value: 1. 
+     * @return Page Page number. Default value: 1.
      */
     public Long getPage() {
         return this.Page;
     }
 
     /**
-     * Set Page number. Default is 1.
-     * @param Page Page number. Default is 1.
+     * Set Page number. Default value: 1.
+     * @param Page Page number. Default value: 1.
      */
     public void setPage(Long Page) {
         this.Page = Page;
     }
 
     /**
-     * Get Size per page. The default value is 20, and the maximum value is 200. 
-     * @return PageSize Size per page. The default value is 20, and the maximum value is 200.
+     * Get Size per page. Default value: 20. Maximum value: 200. 
+     * @return PageSize Size per page. Default value: 20. Maximum value: 200.
      */
     public Long getPageSize() {
         return this.PageSize;
     }
 
     /**
-     * Set Size per page. The default value is 20, and the maximum value is 200.
-     * @param PageSize Size per page. The default value is 20, and the maximum value is 200.
+     * Set Size per page. Default value: 20. Maximum value: 200.
+     * @param PageSize Size per page. Default value: 20. Maximum value: 200.
      */
     public void setPageSize(Long PageSize) {
         this.PageSize = PageSize;

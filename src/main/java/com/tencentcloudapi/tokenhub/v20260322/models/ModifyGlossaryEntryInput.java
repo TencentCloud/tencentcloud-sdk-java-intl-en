@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class ModifyGlossaryEntryInput extends AbstractModel {
 
     /**
-    * Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+    * Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
     */
     @SerializedName("EntryId")
     @Expose
     private String EntryId;
 
     /**
-    * Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
+    * Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
     */
     @SerializedName("SourceTerm")
     @Expose
     private String SourceTerm;
 
     /**
-    * Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
+    * Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
     */
     @SerializedName("TargetTerm")
     @Expose
     private String TargetTerm;
 
     /**
-     * Get Terminology entry ID. Obtain through the API DescribeGlossaryEntries. 
-     * @return EntryId Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+     * Get Term entry ID. You can obtain it through the DescribeGlossaryEntries API. 
+     * @return EntryId Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
      */
     public String getEntryId() {
         return this.EntryId;
     }
 
     /**
-     * Set Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
-     * @param EntryId Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+     * Set Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
+     * @param EntryId Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
      */
     public void setEntryId(String EntryId) {
         this.EntryId = EntryId;
     }
 
     /**
-     * Get Source language terminology. Maximum 1000 characters. If not passed, remain unchanged. 
-     * @return SourceTerm Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
+     * Get Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged. 
+     * @return SourceTerm Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
      */
     public String getSourceTerm() {
         return this.SourceTerm;
     }
 
     /**
-     * Set Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
-     * @param SourceTerm Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
+     * Set Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
+     * @param SourceTerm Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
      */
     public void setSourceTerm(String SourceTerm) {
         this.SourceTerm = SourceTerm;
     }
 
     /**
-     * Get Target language terminology. Maximum 1000 characters. Remain unchanged if not passed. 
-     * @return TargetTerm Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
+     * Get Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged. 
+     * @return TargetTerm Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
      */
     public String getTargetTerm() {
         return this.TargetTerm;
     }
 
     /**
-     * Set Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
-     * @param TargetTerm Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
+     * Set Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
+     * @param TargetTerm Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
      */
     public void setTargetTerm(String TargetTerm) {
         this.TargetTerm = TargetTerm;

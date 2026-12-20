@@ -31,7 +31,7 @@ public class RequestSort extends AbstractModel {
     private String Name;
 
     /**
-    * Sorting order. Value: ASC (ascending), DESC (descending).
+    * Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
     */
     @SerializedName("Order")
     @Expose
@@ -54,16 +54,16 @@ public class RequestSort extends AbstractModel {
     }
 
     /**
-     * Get Sorting order. Value: ASC (ascending), DESC (descending). 
-     * @return Order Sorting order. Value: ASC (ascending), DESC (descending).
+     * Get Sorting order. Value: `ASC` (ascending) or `DESC` (descending). 
+     * @return Order Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
      */
     public String getOrder() {
         return this.Order;
     }
 
     /**
-     * Set Sorting order. Value: ASC (ascending), DESC (descending).
-     * @param Order Sorting order. Value: ASC (ascending), DESC (descending).
+     * Set Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
+     * @param Order Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
      */
     public void setOrder(String Order) {
         this.Order = Order;

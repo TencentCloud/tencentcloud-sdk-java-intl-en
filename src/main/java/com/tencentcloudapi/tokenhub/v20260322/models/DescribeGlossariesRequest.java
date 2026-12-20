@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeGlossariesRequest extends AbstractModel {
 
     /**
-    * Number of returned results. Defaults to 20, maximum value is 100.
+    * Number of returned results. Default value: 20. Maximum value: 100.
     */
     @SerializedName("Limit")
     @Expose
@@ -38,30 +38,30 @@ public class DescribeGlossariesRequest extends AbstractModel {
     private Long Offset;
 
     /**
-    * Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
+    * Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
     */
     @SerializedName("Filters")
     @Expose
     private RequestFilter [] Filters;
 
     /**
-    * Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
+    * List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
     */
     @SerializedName("Sorts")
     @Expose
     private RequestSort [] Sorts;
 
     /**
-     * Get Number of returned results. Defaults to 20, maximum value is 100. 
-     * @return Limit Number of returned results. Defaults to 20, maximum value is 100.
+     * Get Number of returned results. Default value: 20. Maximum value: 100. 
+     * @return Limit Number of returned results. Default value: 20. Maximum value: 100.
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set Number of returned results. Defaults to 20, maximum value is 100.
-     * @param Limit Number of returned results. Defaults to 20, maximum value is 100.
+     * Set Number of returned results. Default value: 20. Maximum value: 100.
+     * @param Limit Number of returned results. Default value: 20. Maximum value: 100.
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
@@ -84,32 +84,32 @@ public class DescribeGlossariesRequest extends AbstractModel {
     }
 
     /**
-     * Get Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code). 
-     * @return Filters Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
+     * Get Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code). 
+     * @return Filters Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
      */
     public RequestFilter [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
-     * @param Filters Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
+     * Set Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
+     * @param Filters Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
      */
     public void setFilters(RequestFilter [] Filters) {
         this.Filters = Filters;
     }
 
     /**
-     * Get Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time). 
-     * @return Sorts Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
+     * Get List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time). 
+     * @return Sorts List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
      */
     public RequestSort [] getSorts() {
         return this.Sorts;
     }
 
     /**
-     * Set Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
-     * @param Sorts Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
+     * Set List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
+     * @param Sorts List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
      */
     public void setSorts(RequestSort [] Sorts) {
         this.Sorts = Sorts;

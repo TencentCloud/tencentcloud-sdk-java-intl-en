@@ -45,7 +45,7 @@ public class DescribeGlossaryEntriesResponse extends AbstractModel {
     private Long Page;
 
     /**
-    * Size per page
+    * Size per page.
     */
     @SerializedName("PageSize")
     @Expose
@@ -107,16 +107,16 @@ public class DescribeGlossaryEntriesResponse extends AbstractModel {
     }
 
     /**
-     * Get Size per page 
-     * @return PageSize Size per page
+     * Get Size per page. 
+     * @return PageSize Size per page.
      */
     public Long getPageSize() {
         return this.PageSize;
     }
 
     /**
-     * Set Size per page
-     * @param PageSize Size per page
+     * Set Size per page.
+     * @param PageSize Size per page.
      */
     public void setPageSize(Long PageSize) {
         this.PageSize = PageSize;

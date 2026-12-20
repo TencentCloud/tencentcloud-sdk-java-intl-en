@@ -31,28 +31,28 @@ public class QuotaInfo extends AbstractModel {
     private String PkgId;
 
     /**
-    * Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+    * Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
     */
     @SerializedName("Status")
     @Expose
     private Long Status;
 
     /**
-    * Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
+    * Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
     */
     @SerializedName("CycleUnit")
     @Expose
     private String CycleUnit;
 
     /**
-    * Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
+    * Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
     */
     @SerializedName("CycleCredits")
     @Expose
     private String CycleCredits;
 
     /**
-    * Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
+    * Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
     */
     @SerializedName("CycleUsed")
     @Expose
@@ -89,64 +89,64 @@ public class QuotaInfo extends AbstractModel {
     }
 
     /**
-     * Get Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated). 
-     * @return Status Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+     * Get Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated). 
+     * @return Status Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
      */
     public Long getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
-     * @param Status Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+     * Set Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+     * @param Status Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
      */
     public void setStatus(Long Status) {
         this.Status = Status;
     }
 
     /**
-     * Get Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset). 
-     * @return CycleUnit Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
+     * Get Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset). 
+     * @return CycleUnit Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
      */
     public String getCycleUnit() {
         return this.CycleUnit;
     }
 
     /**
-     * Set Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
-     * @param CycleUnit Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
+     * Set Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
+     * @param CycleUnit Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
      */
     public void setCycleUnit(String CycleUnit) {
         this.CycleUnit = CycleUnit;
     }
 
     /**
-     * Get Dimensional quota total amount (number of tokens). Use string to avoid precision loss. 
-     * @return CycleCredits Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
+     * Get Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers. 
+     * @return CycleCredits Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
      */
     public String getCycleCredits() {
         return this.CycleCredits;
     }
 
     /**
-     * Set Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
-     * @param CycleCredits Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
+     * Set Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
+     * @param CycleCredits Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
      */
     public void setCycleCredits(String CycleCredits) {
         this.CycleCredits = CycleCredits;
     }
 
     /**
-     * Get Dimensional used amount (number of tokens). Use string literal to avoid precision loss. 
-     * @return CycleUsed Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
+     * Get Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers. 
+     * @return CycleUsed Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
      */
     public String getCycleUsed() {
         return this.CycleUsed;
     }
 
     /**
-     * Set Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
-     * @param CycleUsed Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
+     * Set Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
+     * @param CycleUsed Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
      */
     public void setCycleUsed(String CycleUsed) {
         this.CycleUsed = CycleUsed;

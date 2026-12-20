@@ -24,184 +24,184 @@ import java.util.HashMap;
 public class LogFormat extends AbstractModel {
 
     /**
-    * <p>Log output format. Valid values:</p><ul><li>`json`: uses the preset JSON Lines format, where the fields in each log entry are presented as key-value pairs;</li><li>`csv`: uses the preset CSV format, where each log entry presents only field values and not field names;</li><li>`template`: uses a user-defined output template, which allows you to customize the layout and concatenation of each log entry. It must be used together with the `RecordTemplate` parameter.</li></ul>
+    * <p>Log output format. Valid values:</p><ul><li>json: Use the preset log output format JSON Lines, where fields in a single log are presented as key-value pairs.</li><li>csv: Use the preset log output format csv, where only field values are presented in a single log, without field names.</li><li>template: Use a custom output template, which supports custom layout and concatenation in a single log according to the custom template. This must be used together with the RecordTemplate field.</li></ul>
     */
     @SerializedName("FormatType")
     @Expose
     private String FormatType;
 
     /**
-    * <p>A string added before each log delivery batch. Each log delivery batch may contain multiple log records.</p>
+    * <p>String added before each log shipping batch. Each log shipping batch may contain multiple log records.</p>
     */
     @SerializedName("BatchPrefix")
     @Expose
     private String BatchPrefix;
 
     /**
-    * <p>A string appended after each log delivery batch.</p>
+    * <p>String appended after each log shipping batch.</p>
     */
     @SerializedName("BatchSuffix")
     @Expose
     private String BatchSuffix;
 
     /**
-    * <p>Prefix of a single log entry. String added before each log record.</p>
+    * <p>Log prefix, a string added before each log record.</p>
     */
     @SerializedName("RecordPrefix")
     @Expose
     private String RecordPrefix;
 
     /**
-    * <p>Suffix of a single log entry. String appended after each log record.</p>
+    * <p>Log suffix, a string appended after each log record.</p>
     */
     @SerializedName("RecordSuffix")
     @Expose
     private String RecordSuffix;
 
     /**
-    * <p>Log delimiter. String inserted between log records as a separator. Valid values:</p><ul><li>`\n`: line feed;</li><li>`\t`: tab;</li><li>`,`: half-width comma.</li></ul>
+    * <p>Log delimiter, a string inserted between log records as a separator. Valid values:</p><ul><li>\n: Line break</li><li>\t: Tab</li><li>,: Halfwidth comma</li></ul>
     */
     @SerializedName("RecordDelimiter")
     @Expose
     private String RecordDelimiter;
 
     /**
-    * <p>Log template. Output template of a single log entry, with a length limit of 4 KB. It takes effect only when `FormatType` = `template`. It allows you to customize the layout and concatenation of the configured delivery fields according to the template.</p>
+    * <p>Log template, the output template for a single log, with a length limit of 4 KB. It takes effect only when FormatType = template. It supports custom layout and concatenation of configured push fields according to the template.</p>
     */
     @SerializedName("RecordTemplate")
     @Expose
     private String RecordTemplate;
 
     /**
-    * <p>Field delimiter. String inserted between fields within a single log record as a separator. It takes effect only when `FormatType` = `csv`. Valid values:</p><ul><li>`\t`: tab;</li><li>`,`: half-width comma;</li><li>`;`: half-width semicolon.</li></ul>
+    * <p>Field delimiter, a string inserted between fields within a single log record as a separator. It takes effect only when FormatType = csv. Valid values:<ul><li>\t: Tab</li><li>,: Halfwidth comma</li><li>;: Halfwidth semicolon</li></ul></p>
     */
     @SerializedName("FieldDelimiter")
     @Expose
     private String FieldDelimiter;
 
     /**
-     * Get <p>Log output format. Valid values:</p><ul><li>`json`: uses the preset JSON Lines format, where the fields in each log entry are presented as key-value pairs;</li><li>`csv`: uses the preset CSV format, where each log entry presents only field values and not field names;</li><li>`template`: uses a user-defined output template, which allows you to customize the layout and concatenation of each log entry. It must be used together with the `RecordTemplate` parameter.</li></ul> 
-     * @return FormatType <p>Log output format. Valid values:</p><ul><li>`json`: uses the preset JSON Lines format, where the fields in each log entry are presented as key-value pairs;</li><li>`csv`: uses the preset CSV format, where each log entry presents only field values and not field names;</li><li>`template`: uses a user-defined output template, which allows you to customize the layout and concatenation of each log entry. It must be used together with the `RecordTemplate` parameter.</li></ul>
+     * Get <p>Log output format. Valid values:</p><ul><li>json: Use the preset log output format JSON Lines, where fields in a single log are presented as key-value pairs.</li><li>csv: Use the preset log output format csv, where only field values are presented in a single log, without field names.</li><li>template: Use a custom output template, which supports custom layout and concatenation in a single log according to the custom template. This must be used together with the RecordTemplate field.</li></ul> 
+     * @return FormatType <p>Log output format. Valid values:</p><ul><li>json: Use the preset log output format JSON Lines, where fields in a single log are presented as key-value pairs.</li><li>csv: Use the preset log output format csv, where only field values are presented in a single log, without field names.</li><li>template: Use a custom output template, which supports custom layout and concatenation in a single log according to the custom template. This must be used together with the RecordTemplate field.</li></ul>
      */
     public String getFormatType() {
         return this.FormatType;
     }
 
     /**
-     * Set <p>Log output format. Valid values:</p><ul><li>`json`: uses the preset JSON Lines format, where the fields in each log entry are presented as key-value pairs;</li><li>`csv`: uses the preset CSV format, where each log entry presents only field values and not field names;</li><li>`template`: uses a user-defined output template, which allows you to customize the layout and concatenation of each log entry. It must be used together with the `RecordTemplate` parameter.</li></ul>
-     * @param FormatType <p>Log output format. Valid values:</p><ul><li>`json`: uses the preset JSON Lines format, where the fields in each log entry are presented as key-value pairs;</li><li>`csv`: uses the preset CSV format, where each log entry presents only field values and not field names;</li><li>`template`: uses a user-defined output template, which allows you to customize the layout and concatenation of each log entry. It must be used together with the `RecordTemplate` parameter.</li></ul>
+     * Set <p>Log output format. Valid values:</p><ul><li>json: Use the preset log output format JSON Lines, where fields in a single log are presented as key-value pairs.</li><li>csv: Use the preset log output format csv, where only field values are presented in a single log, without field names.</li><li>template: Use a custom output template, which supports custom layout and concatenation in a single log according to the custom template. This must be used together with the RecordTemplate field.</li></ul>
+     * @param FormatType <p>Log output format. Valid values:</p><ul><li>json: Use the preset log output format JSON Lines, where fields in a single log are presented as key-value pairs.</li><li>csv: Use the preset log output format csv, where only field values are presented in a single log, without field names.</li><li>template: Use a custom output template, which supports custom layout and concatenation in a single log according to the custom template. This must be used together with the RecordTemplate field.</li></ul>
      */
     public void setFormatType(String FormatType) {
         this.FormatType = FormatType;
     }
 
     /**
-     * Get <p>A string added before each log delivery batch. Each log delivery batch may contain multiple log records.</p> 
-     * @return BatchPrefix <p>A string added before each log delivery batch. Each log delivery batch may contain multiple log records.</p>
+     * Get <p>String added before each log shipping batch. Each log shipping batch may contain multiple log records.</p> 
+     * @return BatchPrefix <p>String added before each log shipping batch. Each log shipping batch may contain multiple log records.</p>
      */
     public String getBatchPrefix() {
         return this.BatchPrefix;
     }
 
     /**
-     * Set <p>A string added before each log delivery batch. Each log delivery batch may contain multiple log records.</p>
-     * @param BatchPrefix <p>A string added before each log delivery batch. Each log delivery batch may contain multiple log records.</p>
+     * Set <p>String added before each log shipping batch. Each log shipping batch may contain multiple log records.</p>
+     * @param BatchPrefix <p>String added before each log shipping batch. Each log shipping batch may contain multiple log records.</p>
      */
     public void setBatchPrefix(String BatchPrefix) {
         this.BatchPrefix = BatchPrefix;
     }
 
     /**
-     * Get <p>A string appended after each log delivery batch.</p> 
-     * @return BatchSuffix <p>A string appended after each log delivery batch.</p>
+     * Get <p>String appended after each log shipping batch.</p> 
+     * @return BatchSuffix <p>String appended after each log shipping batch.</p>
      */
     public String getBatchSuffix() {
         return this.BatchSuffix;
     }
 
     /**
-     * Set <p>A string appended after each log delivery batch.</p>
-     * @param BatchSuffix <p>A string appended after each log delivery batch.</p>
+     * Set <p>String appended after each log shipping batch.</p>
+     * @param BatchSuffix <p>String appended after each log shipping batch.</p>
      */
     public void setBatchSuffix(String BatchSuffix) {
         this.BatchSuffix = BatchSuffix;
     }
 
     /**
-     * Get <p>Prefix of a single log entry. String added before each log record.</p> 
-     * @return RecordPrefix <p>Prefix of a single log entry. String added before each log record.</p>
+     * Get <p>Log prefix, a string added before each log record.</p> 
+     * @return RecordPrefix <p>Log prefix, a string added before each log record.</p>
      */
     public String getRecordPrefix() {
         return this.RecordPrefix;
     }
 
     /**
-     * Set <p>Prefix of a single log entry. String added before each log record.</p>
-     * @param RecordPrefix <p>Prefix of a single log entry. String added before each log record.</p>
+     * Set <p>Log prefix, a string added before each log record.</p>
+     * @param RecordPrefix <p>Log prefix, a string added before each log record.</p>
      */
     public void setRecordPrefix(String RecordPrefix) {
         this.RecordPrefix = RecordPrefix;
     }
 
     /**
-     * Get <p>Suffix of a single log entry. String appended after each log record.</p> 
-     * @return RecordSuffix <p>Suffix of a single log entry. String appended after each log record.</p>
+     * Get <p>Log suffix, a string appended after each log record.</p> 
+     * @return RecordSuffix <p>Log suffix, a string appended after each log record.</p>
      */
     public String getRecordSuffix() {
         return this.RecordSuffix;
     }
 
     /**
-     * Set <p>Suffix of a single log entry. String appended after each log record.</p>
-     * @param RecordSuffix <p>Suffix of a single log entry. String appended after each log record.</p>
+     * Set <p>Log suffix, a string appended after each log record.</p>
+     * @param RecordSuffix <p>Log suffix, a string appended after each log record.</p>
      */
     public void setRecordSuffix(String RecordSuffix) {
         this.RecordSuffix = RecordSuffix;
     }
 
     /**
-     * Get <p>Log delimiter. String inserted between log records as a separator. Valid values:</p><ul><li>`\n`: line feed;</li><li>`\t`: tab;</li><li>`,`: half-width comma.</li></ul> 
-     * @return RecordDelimiter <p>Log delimiter. String inserted between log records as a separator. Valid values:</p><ul><li>`\n`: line feed;</li><li>`\t`: tab;</li><li>`,`: half-width comma.</li></ul>
+     * Get <p>Log delimiter, a string inserted between log records as a separator. Valid values:</p><ul><li>\n: Line break</li><li>\t: Tab</li><li>,: Halfwidth comma</li></ul> 
+     * @return RecordDelimiter <p>Log delimiter, a string inserted between log records as a separator. Valid values:</p><ul><li>\n: Line break</li><li>\t: Tab</li><li>,: Halfwidth comma</li></ul>
      */
     public String getRecordDelimiter() {
         return this.RecordDelimiter;
     }
 
     /**
-     * Set <p>Log delimiter. String inserted between log records as a separator. Valid values:</p><ul><li>`\n`: line feed;</li><li>`\t`: tab;</li><li>`,`: half-width comma.</li></ul>
-     * @param RecordDelimiter <p>Log delimiter. String inserted between log records as a separator. Valid values:</p><ul><li>`\n`: line feed;</li><li>`\t`: tab;</li><li>`,`: half-width comma.</li></ul>
+     * Set <p>Log delimiter, a string inserted between log records as a separator. Valid values:</p><ul><li>\n: Line break</li><li>\t: Tab</li><li>,: Halfwidth comma</li></ul>
+     * @param RecordDelimiter <p>Log delimiter, a string inserted between log records as a separator. Valid values:</p><ul><li>\n: Line break</li><li>\t: Tab</li><li>,: Halfwidth comma</li></ul>
      */
     public void setRecordDelimiter(String RecordDelimiter) {
         this.RecordDelimiter = RecordDelimiter;
     }
 
     /**
-     * Get <p>Log template. Output template of a single log entry, with a length limit of 4 KB. It takes effect only when `FormatType` = `template`. It allows you to customize the layout and concatenation of the configured delivery fields according to the template.</p> 
-     * @return RecordTemplate <p>Log template. Output template of a single log entry, with a length limit of 4 KB. It takes effect only when `FormatType` = `template`. It allows you to customize the layout and concatenation of the configured delivery fields according to the template.</p>
+     * Get <p>Log template, the output template for a single log, with a length limit of 4 KB. It takes effect only when FormatType = template. It supports custom layout and concatenation of configured push fields according to the template.</p> 
+     * @return RecordTemplate <p>Log template, the output template for a single log, with a length limit of 4 KB. It takes effect only when FormatType = template. It supports custom layout and concatenation of configured push fields according to the template.</p>
      */
     public String getRecordTemplate() {
         return this.RecordTemplate;
     }
 
     /**
-     * Set <p>Log template. Output template of a single log entry, with a length limit of 4 KB. It takes effect only when `FormatType` = `template`. It allows you to customize the layout and concatenation of the configured delivery fields according to the template.</p>
-     * @param RecordTemplate <p>Log template. Output template of a single log entry, with a length limit of 4 KB. It takes effect only when `FormatType` = `template`. It allows you to customize the layout and concatenation of the configured delivery fields according to the template.</p>
+     * Set <p>Log template, the output template for a single log, with a length limit of 4 KB. It takes effect only when FormatType = template. It supports custom layout and concatenation of configured push fields according to the template.</p>
+     * @param RecordTemplate <p>Log template, the output template for a single log, with a length limit of 4 KB. It takes effect only when FormatType = template. It supports custom layout and concatenation of configured push fields according to the template.</p>
      */
     public void setRecordTemplate(String RecordTemplate) {
         this.RecordTemplate = RecordTemplate;
     }
 
     /**
-     * Get <p>Field delimiter. String inserted between fields within a single log record as a separator. It takes effect only when `FormatType` = `csv`. Valid values:</p><ul><li>`\t`: tab;</li><li>`,`: half-width comma;</li><li>`;`: half-width semicolon.</li></ul> 
-     * @return FieldDelimiter <p>Field delimiter. String inserted between fields within a single log record as a separator. It takes effect only when `FormatType` = `csv`. Valid values:</p><ul><li>`\t`: tab;</li><li>`,`: half-width comma;</li><li>`;`: half-width semicolon.</li></ul>
+     * Get <p>Field delimiter, a string inserted between fields within a single log record as a separator. It takes effect only when FormatType = csv. Valid values:<ul><li>\t: Tab</li><li>,: Halfwidth comma</li><li>;: Halfwidth semicolon</li></ul></p> 
+     * @return FieldDelimiter <p>Field delimiter, a string inserted between fields within a single log record as a separator. It takes effect only when FormatType = csv. Valid values:<ul><li>\t: Tab</li><li>,: Halfwidth comma</li><li>;: Halfwidth semicolon</li></ul></p>
      */
     public String getFieldDelimiter() {
         return this.FieldDelimiter;
     }
 
     /**
-     * Set <p>Field delimiter. String inserted between fields within a single log record as a separator. It takes effect only when `FormatType` = `csv`. Valid values:</p><ul><li>`\t`: tab;</li><li>`,`: half-width comma;</li><li>`;`: half-width semicolon.</li></ul>
-     * @param FieldDelimiter <p>Field delimiter. String inserted between fields within a single log record as a separator. It takes effect only when `FormatType` = `csv`. Valid values:</p><ul><li>`\t`: tab;</li><li>`,`: half-width comma;</li><li>`;`: half-width semicolon.</li></ul>
+     * Set <p>Field delimiter, a string inserted between fields within a single log record as a separator. It takes effect only when FormatType = csv. Valid values:<ul><li>\t: Tab</li><li>,: Halfwidth comma</li><li>;: Halfwidth semicolon</li></ul></p>
+     * @param FieldDelimiter <p>Field delimiter, a string inserted between fields within a single log record as a separator. It takes effect only when FormatType = csv. Valid values:<ul><li>\t: Tab</li><li>,: Halfwidth comma</li><li>;: Halfwidth semicolon</li></ul></p>
      */
     public void setFieldDelimiter(String FieldDelimiter) {
         this.FieldDelimiter = FieldDelimiter;

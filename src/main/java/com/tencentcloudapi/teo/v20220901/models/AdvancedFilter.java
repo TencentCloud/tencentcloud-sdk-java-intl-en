@@ -38,7 +38,7 @@ public class AdvancedFilter extends AbstractModel {
     private String [] Values;
 
     /**
-    * Whether to enable fuzzy query.
+    * Indicates whether fuzzy query is enabled.
     */
     @SerializedName("Fuzzy")
     @Expose
@@ -77,16 +77,16 @@ public class AdvancedFilter extends AbstractModel {
     }
 
     /**
-     * Get Whether to enable fuzzy query. 
-     * @return Fuzzy Whether to enable fuzzy query.
+     * Get Indicates whether fuzzy query is enabled. 
+     * @return Fuzzy Indicates whether fuzzy query is enabled.
      */
     public Boolean getFuzzy() {
         return this.Fuzzy;
     }
 
     /**
-     * Set Whether to enable fuzzy query.
-     * @param Fuzzy Whether to enable fuzzy query.
+     * Set Indicates whether fuzzy query is enabled.
+     * @param Fuzzy Indicates whether fuzzy query is enabled.
      */
     public void setFuzzy(Boolean Fuzzy) {
         this.Fuzzy = Fuzzy;
