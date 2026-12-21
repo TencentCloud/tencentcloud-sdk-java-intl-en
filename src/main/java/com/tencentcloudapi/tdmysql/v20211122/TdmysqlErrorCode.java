@@ -45,7 +45,7 @@ public enum TdmysqlErrorCode {
      /* Failed to add instance data. */
      FAILEDOPERATION_DBCREATEINSTANCEERROR("FailedOperation.DBCreateInstanceError"),
      
-     /* Failed to query the instance data. */
+     /* Failed to query instance data. */
      FAILEDOPERATION_DBQUERYINSTANCEERROR("FailedOperation.DBQueryInstanceError"),
      
      /* Query user permission error. */
@@ -60,7 +60,7 @@ public enum TdmysqlErrorCode {
      /* Query Available Sale Zones failed. */
      FAILEDOPERATION_DBQUERYZONEERROR("FailedOperation.DBQueryZoneError"),
      
-     /* Failed to update the new instance name. */
+     /* Failed to update the instance name data. */
      FAILEDOPERATION_DBUPDATEINSTANCEERROR("FailedOperation.DBUpdateInstanceError"),
      
      /* Failed to update and maintain window configuration */
@@ -81,6 +81,9 @@ public enum TdmysqlErrorCode {
      /* FailedOperation.GetSecurityGroupDetailFailed */
      FAILEDOPERATION_GETSECURITYGROUPDETAILFAILED("FailedOperation.GetSecurityGroupDetailFailed"),
      
+     /* The instance cannot query this information temporarily. Try again later. */
+     FAILEDOPERATION_HYBRIDQUERYUNAVAILABLEERROR("FailedOperation.HybridQueryUnavailableError"),
+     
      /* Instance isolation failed. */
      FAILEDOPERATION_ISOLATEINSTANCEERROR("FailedOperation.IsolateInstanceError"),
      
@@ -98,6 +101,9 @@ public enum TdmysqlErrorCode {
      
      /* oss parameter modification error. */
      FAILEDOPERATION_OSSMODIFYVARIABLESERROR("FailedOperation.OssModifyVariablesError"),
+     
+     /* Failed to update the password complexity configuration. */
+     FAILEDOPERATION_PASSWORDCOMPLEXITYPERSISTERROR("FailedOperation.PasswordComplexityPersistError"),
      
      /* Database query error. */
      FAILEDOPERATION_QUERYDBERROR("FailedOperation.QueryDBError"),
@@ -201,6 +207,9 @@ public enum TdmysqlErrorCode {
      /* Parameter verification failed. */
      INVALIDPARAMETER_INVALIDPARAMETERERROR("InvalidParameter.InvalidParameterError"),
      
+     /* Failed to validate the password complexity parameter. */
+     INVALIDPARAMETER_PASSWORDCOMPLEXITYPARAMERROR("InvalidParameter.PasswordComplexityParamError"),
+     
      /* InvalidParameter.PermissionDenied */
      INVALIDPARAMETER_PERMISSIONDENIED("InvalidParameter.PermissionDenied"),
      
@@ -252,6 +261,9 @@ public enum TdmysqlErrorCode {
      /* The number of instance replicas created does not meet specifications. */
      INVALIDPARAMETERVALUE_NODEREPLICASINVALIDERROR("InvalidParameterValue.NodeReplicasInvalidError"),
      
+     /* Invalid password complexity parameter. */
+     INVALIDPARAMETERVALUE_PASSWORDCOMPLEXITYPARAMERROR("InvalidParameterValue.PasswordComplexityParamError"),
+     
      /* Vport range error. */
      INVALIDPARAMETERVALUE_VPORTRANGEERROR("InvalidParameterValue.VportRangeError"),
      
@@ -302,6 +314,9 @@ public enum TdmysqlErrorCode {
      
      /* The number of backups exceeds the quota. backups cannot be created again. */
      OPERATIONDENIED_MANUALBACKUPSETQUOTAEXCEEDEDERR("OperationDenied.ManualBackupSetQuotaExceededErr"),
+     
+     /* The password complexity configuration is being updated. Try again later. */
+     OPERATIONDENIED_PASSWORDCOMPLEXITYUPDATINGERROR("OperationDenied.PasswordComplexityUpdatingError"),
      
      /* Instance resource not found. */
      RESOURCENOTFOUND_BIZRESOURCENOTFOUNDERROR("ResourceNotFound.BizResourceNotFoundError"),

@@ -30,7 +30,7 @@ public enum CsipErrorCode {
      /* Internal error. */
      INTERNALERROR("InternalError"),
      
-     /* Invalid Filter */
+     /* Invalid filter */
      INVALIDFILTER("InvalidFilter"),
      
      /* Parameter error. */
@@ -87,7 +87,7 @@ public enum CsipErrorCode {
      /* Parameter value error. */
      INVALIDPARAMETERVALUE("InvalidParameterValue"),
      
-     /* SQL query failed */
+     /* SQL query failed. */
      INVALIDPARAMETERVALUE_SQLQUERYFAILED("InvalidParameterValue.SQLQueryFailed"),
      
      /* The quota limit is exceeded. */
@@ -96,7 +96,7 @@ public enum CsipErrorCode {
      /* LimitExceeded.AreaQuota */
      LIMITEXCEEDED_AREAQUOTA("LimitExceeded.AreaQuota"),
      
-     /* Parameters are missing. */
+     /* Missing parameter error. */
      MISSINGPARAMETER("MissingParameter"),
      
      /* Operation denied. */
@@ -114,7 +114,7 @@ public enum CsipErrorCode {
      /* Insufficient resources. */
      RESOURCEINSUFFICIENT("ResourceInsufficient"),
      
-     /* Insufficient log analysis capacity */
+     /* Insufficient log analysis volume. */
      RESOURCEINSUFFICIENT_LOGANALYSISQUANTITYINSUFFICIENT("ResourceInsufficient.LogAnalysisQuantityInsufficient"),
      
      /* Resources do not exist. */
@@ -123,16 +123,16 @@ public enum CsipErrorCode {
      /* The resource is unavailable. */
      RESOURCEUNAVAILABLE("ResourceUnavailable"),
      
-     /* Resources are sold out. */
+     /* Resources have been sold out. */
      RESOURCESSOLDOUT("ResourcesSoldOut"),
      
      /* Unauthorized operation. */
      UNAUTHORIZEDOPERATION("UnauthorizedOperation"),
      
-     /* Unauthorized operation on the "Operation Audit" product. */
+     /* Unauthorized operation for the CloudAudit product. */
      UNAUTHORIZEDOPERATION_CLOUDAUDIT("UnauthorizedOperation.CloudAudit"),
      
-     /* Unauthorized operation on the "COS" product. */
+     /* Unauthorized operation for the COS product. */
      UNAUTHORIZEDOPERATION_COS("UnauthorizedOperation.Cos"),
      
      /* UnauthorizedOperation.NoPermission */

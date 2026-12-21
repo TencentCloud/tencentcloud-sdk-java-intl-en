@@ -589,6 +589,17 @@ public class TdmysqlClient extends AbstractClient{
     }
 
     /**
+     *This API is used to modify password complexity.
+     * @param req ModifyPasswordComplexityRequest
+     * @return ModifyPasswordComplexityResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyPasswordComplexityResponse ModifyPasswordComplexity(ModifyPasswordComplexityRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyPasswordComplexity", ModifyPasswordComplexityResponse.class);
+    }
+
+    /**
      *This API is used to modify user permissions.
      * @param req ModifyUserPrivilegesRequest
      * @return ModifyUserPrivilegesResponse

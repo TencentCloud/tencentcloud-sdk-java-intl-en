@@ -5402,6 +5402,17 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
+     *This API is used to query the list of log ingestion overview information. It returns the current version configuration, the V1 column on the search page, and the list of configurable products used on the storage and delivery pages.
+     * @param req DescribeLogAnalysisAccessConfigRequest
+     * @return DescribeLogAnalysisAccessConfigResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisAccessConfigResponse DescribeLogAnalysisAccessConfig(DescribeLogAnalysisAccessConfigRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisAccessConfig", DescribeLogAnalysisAccessConfigResponse.class);
+    }
+
+    /**
      *This API is used to obtain the global configuration for anti-uninstallation.
      * @param req DescribeLoginTypeGlobalConfRequest
      * @return DescribeLoginTypeGlobalConfResponse
@@ -7834,6 +7845,17 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     }
 
     /**
+     *This API is used to modify the log ingestion overview information.
+     * @param req ModifyLogAnalysisAccessConfigRequest
+     * @return ModifyLogAnalysisAccessConfigResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyLogAnalysisAccessConfigResponse ModifyLogAnalysisAccessConfig(ModifyLogAnalysisAccessConfigRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyLogAnalysisAccessConfig", ModifyLogAnalysisAccessConfigResponse.class);
+    }
+
+    /**
      *This API is used to save a CLS shipping rule.
      * @param req ModifyLogAnalysisCLSDeliveryDetailRequest
      * @return ModifyLogAnalysisCLSDeliveryDetailResponse
@@ -7842,6 +7864,17 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     public ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetail(ModifyLogAnalysisCLSDeliveryDetailRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifyLogAnalysisCLSDeliveryDetail", ModifyLogAnalysisCLSDeliveryDetailResponse.class);
+    }
+
+    /**
+     *This API is used to save the user storage region.
+     * @param req ModifyLogAnalysisStoreRegionRequest
+     * @return ModifyLogAnalysisStoreRegionResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyLogAnalysisStoreRegionResponse ModifyLogAnalysisStoreRegion(ModifyLogAnalysisStoreRegionRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyLogAnalysisStoreRegion", ModifyLogAnalysisStoreRegionResponse.class);
     }
 
     /**
