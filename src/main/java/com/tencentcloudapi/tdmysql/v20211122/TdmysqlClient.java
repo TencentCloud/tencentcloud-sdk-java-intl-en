@@ -358,6 +358,17 @@ public class TdmysqlClient extends AbstractClient{
     }
 
     /**
+     *This API is used to query the password complexity of an instance.
+     * @param req DescribePasswordComplexityRequest
+     * @return DescribePasswordComplexityResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribePasswordComplexityResponse DescribePasswordComplexity(DescribePasswordComplexityRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribePasswordComplexity", DescribePasswordComplexityResponse.class);
+    }
+
+    /**
      *This API is used to query available regions.
      * @param req DescribeSaleInfoRequest
      * @return DescribeSaleInfoResponse

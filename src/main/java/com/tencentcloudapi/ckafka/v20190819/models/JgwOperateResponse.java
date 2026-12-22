@@ -38,8 +38,7 @@ public class JgwOperateResponse extends AbstractModel {
     private String ReturnMessage;
 
     /**
-    * <p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
+    * <p>Data returned by the operation, which may contain flowId and other fields</p>
     */
     @SerializedName("Data")
     @Expose
@@ -78,20 +77,16 @@ Note: This field may return null, indicating that no valid values can be obtaine
     }
 
     /**
-     * Get <p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained. 
-     * @return Data <p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Get <p>Data returned by the operation, which may contain flowId and other fields</p> 
+     * @return Data <p>Data returned by the operation, which may contain flowId and other fields</p>
      */
     public OperateResponseData getData() {
         return this.Data;
     }
 
     /**
-     * Set <p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
-     * @param Data <p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
+     * Set <p>Data returned by the operation, which may contain flowId and other fields</p>
+     * @param Data <p>Data returned by the operation, which may contain flowId and other fields</p>
      */
     public void setData(OperateResponseData Data) {
         this.Data = Data;

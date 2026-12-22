@@ -160,6 +160,17 @@ public class CkafkaClient extends AbstractClient{
     }
 
     /**
+     *This API is used to create or change the system maintenance window.
+     * @param req CreateSystemMaintenanceTimeRequest
+     * @return CreateSystemMaintenanceTimeResponse
+     * @throws TencentCloudSDKException
+     */
+    public CreateSystemMaintenanceTimeResponse CreateSystemMaintenanceTime(CreateSystemMaintenanceTimeRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "CreateSystemMaintenanceTime", CreateSystemMaintenanceTimeResponse.class);
+    }
+
+    /**
      *This API is used to create a CKafka topic.
      * @param req CreateTopicRequest
      * @return CreateTopicResponse
