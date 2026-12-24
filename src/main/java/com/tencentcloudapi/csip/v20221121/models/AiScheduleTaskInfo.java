@@ -31,21 +31,21 @@ public class AiScheduleTaskInfo extends AbstractModel {
     private String TaskId;
 
     /**
-    * <p>ID of the AI scheduled task it belongs to.</p>
+    * <p>ID of the associated AI scheduled task.</p>
     */
     @SerializedName("ScheduleId")
     @Expose
     private String ScheduleId;
 
     /**
-    * <p>ID of the trigger that triggers the task.</p>
+    * <p>ID of the trigger that triggered this task.</p>
     */
     @SerializedName("TriggerId")
     @Expose
     private String TriggerId;
 
     /**
-    * <p>Unique conversation ID of the Agent call.</p>
+    * <p>Unique session ID for the Agent call.</p>
     */
     @SerializedName("SessionId")
     @Expose
@@ -59,42 +59,42 @@ public class AiScheduleTaskInfo extends AbstractModel {
     private Long Status;
 
     /**
-    * <p>Agent output result or error detail.</p>
+    * <p>Agent output or error details.</p>
     */
     @SerializedName("Result")
     @Expose
     private String Result;
 
     /**
-    * <p>Planned trigger time, Unix millisecond timestamp.</p>
+    * <p>Scheduled trigger time, Unix timestamp in milliseconds.</p>
     */
     @SerializedName("ScheduledTime")
     @Expose
     private Long ScheduledTime;
 
     /**
-    * <p>Actual start execution time, Unix millisecond timestamp.</p>
+    * <p>Actual start time, Unix timestamp in milliseconds.</p>
     */
     @SerializedName("StartTime")
     @Expose
     private Long StartTime;
 
     /**
-    * <p>Execution completion time, Unix millisecond timestamp.</p>
+    * <p>Completion time, Unix timestamp in milliseconds.</p>
     */
     @SerializedName("EndTime")
     @Expose
     private Long EndTime;
 
     /**
-    * <p>Creation time, Unix millisecond timestamp.</p>
+    * <p>Creation time, Unix timestamp in milliseconds.</p>
     */
     @SerializedName("CreateTime")
     @Expose
     private Long CreateTime;
 
     /**
-    * <p>Update time, Unix millisecond timestamp.</p>
+    * <p>Update time, Unix timestamp in milliseconds.</p>
     */
     @SerializedName("UpdateTime")
     @Expose
@@ -115,6 +115,13 @@ public class AiScheduleTaskInfo extends AbstractModel {
     private String Prompts;
 
     /**
+    * <p>Task type</p><p>Enum values:</p><ul><li>HUNT: Hunting analysis scheduled task</li><li>SELFDEF: Custom scheduled task</li></ul>
+    */
+    @SerializedName("ScheduleType")
+    @Expose
+    private String ScheduleType;
+
+    /**
      * Get <p>Task ID.</p> 
      * @return TaskId <p>Task ID.</p>
      */
@@ -131,48 +138,48 @@ public class AiScheduleTaskInfo extends AbstractModel {
     }
 
     /**
-     * Get <p>ID of the AI scheduled task it belongs to.</p> 
-     * @return ScheduleId <p>ID of the AI scheduled task it belongs to.</p>
+     * Get <p>ID of the associated AI scheduled task.</p> 
+     * @return ScheduleId <p>ID of the associated AI scheduled task.</p>
      */
     public String getScheduleId() {
         return this.ScheduleId;
     }
 
     /**
-     * Set <p>ID of the AI scheduled task it belongs to.</p>
-     * @param ScheduleId <p>ID of the AI scheduled task it belongs to.</p>
+     * Set <p>ID of the associated AI scheduled task.</p>
+     * @param ScheduleId <p>ID of the associated AI scheduled task.</p>
      */
     public void setScheduleId(String ScheduleId) {
         this.ScheduleId = ScheduleId;
     }
 
     /**
-     * Get <p>ID of the trigger that triggers the task.</p> 
-     * @return TriggerId <p>ID of the trigger that triggers the task.</p>
+     * Get <p>ID of the trigger that triggered this task.</p> 
+     * @return TriggerId <p>ID of the trigger that triggered this task.</p>
      */
     public String getTriggerId() {
         return this.TriggerId;
     }
 
     /**
-     * Set <p>ID of the trigger that triggers the task.</p>
-     * @param TriggerId <p>ID of the trigger that triggers the task.</p>
+     * Set <p>ID of the trigger that triggered this task.</p>
+     * @param TriggerId <p>ID of the trigger that triggered this task.</p>
      */
     public void setTriggerId(String TriggerId) {
         this.TriggerId = TriggerId;
     }
 
     /**
-     * Get <p>Unique conversation ID of the Agent call.</p> 
-     * @return SessionId <p>Unique conversation ID of the Agent call.</p>
+     * Get <p>Unique session ID for the Agent call.</p> 
+     * @return SessionId <p>Unique session ID for the Agent call.</p>
      */
     public String getSessionId() {
         return this.SessionId;
     }
 
     /**
-     * Set <p>Unique conversation ID of the Agent call.</p>
-     * @param SessionId <p>Unique conversation ID of the Agent call.</p>
+     * Set <p>Unique session ID for the Agent call.</p>
+     * @param SessionId <p>Unique session ID for the Agent call.</p>
      */
     public void setSessionId(String SessionId) {
         this.SessionId = SessionId;
@@ -195,96 +202,96 @@ public class AiScheduleTaskInfo extends AbstractModel {
     }
 
     /**
-     * Get <p>Agent output result or error detail.</p> 
-     * @return Result <p>Agent output result or error detail.</p>
+     * Get <p>Agent output or error details.</p> 
+     * @return Result <p>Agent output or error details.</p>
      */
     public String getResult() {
         return this.Result;
     }
 
     /**
-     * Set <p>Agent output result or error detail.</p>
-     * @param Result <p>Agent output result or error detail.</p>
+     * Set <p>Agent output or error details.</p>
+     * @param Result <p>Agent output or error details.</p>
      */
     public void setResult(String Result) {
         this.Result = Result;
     }
 
     /**
-     * Get <p>Planned trigger time, Unix millisecond timestamp.</p> 
-     * @return ScheduledTime <p>Planned trigger time, Unix millisecond timestamp.</p>
+     * Get <p>Scheduled trigger time, Unix timestamp in milliseconds.</p> 
+     * @return ScheduledTime <p>Scheduled trigger time, Unix timestamp in milliseconds.</p>
      */
     public Long getScheduledTime() {
         return this.ScheduledTime;
     }
 
     /**
-     * Set <p>Planned trigger time, Unix millisecond timestamp.</p>
-     * @param ScheduledTime <p>Planned trigger time, Unix millisecond timestamp.</p>
+     * Set <p>Scheduled trigger time, Unix timestamp in milliseconds.</p>
+     * @param ScheduledTime <p>Scheduled trigger time, Unix timestamp in milliseconds.</p>
      */
     public void setScheduledTime(Long ScheduledTime) {
         this.ScheduledTime = ScheduledTime;
     }
 
     /**
-     * Get <p>Actual start execution time, Unix millisecond timestamp.</p> 
-     * @return StartTime <p>Actual start execution time, Unix millisecond timestamp.</p>
+     * Get <p>Actual start time, Unix timestamp in milliseconds.</p> 
+     * @return StartTime <p>Actual start time, Unix timestamp in milliseconds.</p>
      */
     public Long getStartTime() {
         return this.StartTime;
     }
 
     /**
-     * Set <p>Actual start execution time, Unix millisecond timestamp.</p>
-     * @param StartTime <p>Actual start execution time, Unix millisecond timestamp.</p>
+     * Set <p>Actual start time, Unix timestamp in milliseconds.</p>
+     * @param StartTime <p>Actual start time, Unix timestamp in milliseconds.</p>
      */
     public void setStartTime(Long StartTime) {
         this.StartTime = StartTime;
     }
 
     /**
-     * Get <p>Execution completion time, Unix millisecond timestamp.</p> 
-     * @return EndTime <p>Execution completion time, Unix millisecond timestamp.</p>
+     * Get <p>Completion time, Unix timestamp in milliseconds.</p> 
+     * @return EndTime <p>Completion time, Unix timestamp in milliseconds.</p>
      */
     public Long getEndTime() {
         return this.EndTime;
     }
 
     /**
-     * Set <p>Execution completion time, Unix millisecond timestamp.</p>
-     * @param EndTime <p>Execution completion time, Unix millisecond timestamp.</p>
+     * Set <p>Completion time, Unix timestamp in milliseconds.</p>
+     * @param EndTime <p>Completion time, Unix timestamp in milliseconds.</p>
      */
     public void setEndTime(Long EndTime) {
         this.EndTime = EndTime;
     }
 
     /**
-     * Get <p>Creation time, Unix millisecond timestamp.</p> 
-     * @return CreateTime <p>Creation time, Unix millisecond timestamp.</p>
+     * Get <p>Creation time, Unix timestamp in milliseconds.</p> 
+     * @return CreateTime <p>Creation time, Unix timestamp in milliseconds.</p>
      */
     public Long getCreateTime() {
         return this.CreateTime;
     }
 
     /**
-     * Set <p>Creation time, Unix millisecond timestamp.</p>
-     * @param CreateTime <p>Creation time, Unix millisecond timestamp.</p>
+     * Set <p>Creation time, Unix timestamp in milliseconds.</p>
+     * @param CreateTime <p>Creation time, Unix timestamp in milliseconds.</p>
      */
     public void setCreateTime(Long CreateTime) {
         this.CreateTime = CreateTime;
     }
 
     /**
-     * Get <p>Update time, Unix millisecond timestamp.</p> 
-     * @return UpdateTime <p>Update time, Unix millisecond timestamp.</p>
+     * Get <p>Update time, Unix timestamp in milliseconds.</p> 
+     * @return UpdateTime <p>Update time, Unix timestamp in milliseconds.</p>
      */
     public Long getUpdateTime() {
         return this.UpdateTime;
     }
 
     /**
-     * Set <p>Update time, Unix millisecond timestamp.</p>
-     * @param UpdateTime <p>Update time, Unix millisecond timestamp.</p>
+     * Set <p>Update time, Unix timestamp in milliseconds.</p>
+     * @param UpdateTime <p>Update time, Unix timestamp in milliseconds.</p>
      */
     public void setUpdateTime(Long UpdateTime) {
         this.UpdateTime = UpdateTime;
@@ -320,6 +327,22 @@ public class AiScheduleTaskInfo extends AbstractModel {
      */
     public void setPrompts(String Prompts) {
         this.Prompts = Prompts;
+    }
+
+    /**
+     * Get <p>Task type</p><p>Enum values:</p><ul><li>HUNT: Hunting analysis scheduled task</li><li>SELFDEF: Custom scheduled task</li></ul> 
+     * @return ScheduleType <p>Task type</p><p>Enum values:</p><ul><li>HUNT: Hunting analysis scheduled task</li><li>SELFDEF: Custom scheduled task</li></ul>
+     */
+    public String getScheduleType() {
+        return this.ScheduleType;
+    }
+
+    /**
+     * Set <p>Task type</p><p>Enum values:</p><ul><li>HUNT: Hunting analysis scheduled task</li><li>SELFDEF: Custom scheduled task</li></ul>
+     * @param ScheduleType <p>Task type</p><p>Enum values:</p><ul><li>HUNT: Hunting analysis scheduled task</li><li>SELFDEF: Custom scheduled task</li></ul>
+     */
+    public void setScheduleType(String ScheduleType) {
+        this.ScheduleType = ScheduleType;
     }
 
     public AiScheduleTaskInfo() {
@@ -369,6 +392,9 @@ public class AiScheduleTaskInfo extends AbstractModel {
         if (source.Prompts != null) {
             this.Prompts = new String(source.Prompts);
         }
+        if (source.ScheduleType != null) {
+            this.ScheduleType = new String(source.ScheduleType);
+        }
     }
 
 
@@ -389,6 +415,7 @@ public class AiScheduleTaskInfo extends AbstractModel {
         this.setParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
         this.setParamSimple(map, prefix + "TaskName", this.TaskName);
         this.setParamSimple(map, prefix + "Prompts", this.Prompts);
+        this.setParamSimple(map, prefix + "ScheduleType", this.ScheduleType);
 
     }
 }

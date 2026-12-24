@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CheckRiskResponse extends AbstractModel {
 
     /**
-    * Risk operation return information
+    * <p>Risk operation response information.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
     */
     @SerializedName("Message")
     @Expose
@@ -38,16 +38,16 @@ public class CheckRiskResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Risk operation return information 
-     * @return Message Risk operation return information
+     * Get <p>Risk operation response information.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul> 
+     * @return Message <p>Risk operation response information.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
      */
     public String getMessage() {
         return this.Message;
     }
 
     /**
-     * Set Risk operation return information
-     * @param Message Risk operation return information
+     * Set <p>Risk operation response information.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
+     * @param Message <p>Risk operation response information.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
      */
     public void setMessage(String Message) {
         this.Message = Message;

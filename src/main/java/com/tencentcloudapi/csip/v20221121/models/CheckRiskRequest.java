@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class CheckRiskRequest extends AbstractModel {
 
     /**
-    * Risk ID
+    * <p>Risk ID</p>
     */
     @SerializedName("RiskDetailId")
     @Expose
@@ -38,16 +38,16 @@ public class CheckRiskRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-     * Get Risk ID 
-     * @return RiskDetailId Risk ID
+     * Get <p>Risk ID</p> 
+     * @return RiskDetailId <p>Risk ID</p>
      */
     public Long getRiskDetailId() {
         return this.RiskDetailId;
     }
 
     /**
-     * Set Risk ID
-     * @param RiskDetailId Risk ID
+     * Set <p>Risk ID</p>
+     * @param RiskDetailId <p>Risk ID</p>
      */
     public void setRiskDetailId(Long RiskDetailId) {
         this.RiskDetailId = RiskDetailId;

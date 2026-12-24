@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class VoiceConversationConfig extends AbstractModel {
 
     /**
-    * [UserId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#userid) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
+    * [UserId](https://trtc.io/document/69909#342f509c-6ccc-4052-b051-39e96ff26974) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
     */
     @SerializedName("UserId")
     @Expose
     private String UserId;
 
     /**
-    * [UserSig](https://www.tencentcloud.com/document/product/647/45910?from_cn_redirect=1#UserSig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
+    * [UserSig](https://trtc.io/document/69909#usersig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
     */
     @SerializedName("UserSig")
     @Expose
@@ -93,32 +93,32 @@ Valid values:
     private String TurnDetectionMode;
 
     /**
-     * Get [UserId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#userid) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId. 
-     * @return UserId [UserId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#userid) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
+     * Get [UserId](https://trtc.io/document/69909#342f509c-6ccc-4052-b051-39e96ff26974) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId. 
+     * @return UserId [UserId](https://trtc.io/document/69909#342f509c-6ccc-4052-b051-39e96ff26974) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
      */
     public String getUserId() {
         return this.UserId;
     }
 
     /**
-     * Set [UserId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#userid) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
-     * @param UserId [UserId](https://www.tencentcloud.com/document/product/647/46351?from_cn_redirect=1#userid) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
+     * Set [UserId](https://trtc.io/document/69909#342f509c-6ccc-4052-b051-39e96ff26974) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
+     * @param UserId [UserId](https://trtc.io/document/69909#342f509c-6ccc-4052-b051-39e96ff26974) used by the conversation service in the TRTC room. It must not match a UserId already used by another TRTC user or by the conversation service. Include the room ID in the UserId.
      */
     public void setUserId(String UserId) {
         this.UserId = UserId;
     }
 
     /**
-     * Get [UserSig](https://www.tencentcloud.com/document/product/647/45910?from_cn_redirect=1#UserSig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic. 
-     * @return UserSig [UserSig](https://www.tencentcloud.com/document/product/647/45910?from_cn_redirect=1#UserSig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
+     * Get [UserSig](https://trtc.io/document/69909#usersig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic. 
+     * @return UserSig [UserSig](https://trtc.io/document/69909#usersig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
      */
     public String getUserSig() {
         return this.UserSig;
     }
 
     /**
-     * Set [UserSig](https://www.tencentcloud.com/document/product/647/45910?from_cn_redirect=1#UserSig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
-     * @param UserSig [UserSig](https://www.tencentcloud.com/document/product/647/45910?from_cn_redirect=1#UserSig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
+     * Set [UserSig](https://trtc.io/document/69909#usersig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
+     * @param UserSig [UserSig](https://trtc.io/document/69909#usersig) for the conversation service to join the TRTC room. It is the authentication signature of this UserId and works like a login password. For how to calculate UserSig, see the linked topic.
      */
     public void setUserSig(String UserSig) {
         this.UserSig = UserSig;

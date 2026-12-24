@@ -24,95 +24,141 @@ import java.util.HashMap;
 public class TaskInfo extends AbstractModel {
 
     /**
-    * Scan time
+    * <p>Detection time</p>
     */
     @SerializedName("ScanTime")
     @Expose
     private String ScanTime;
 
     /**
-    * Task ID.
+    * <p>Task ID</p>
     */
     @SerializedName("TaskID")
     @Expose
     private String TaskID;
 
     /**
-    * Task status.
+    * <p>Task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
     */
     @SerializedName("Status")
     @Expose
     private String Status;
 
     /**
-    * Task progress
+    * <p>Task progress</p>
     */
     @SerializedName("Progress")
     @Expose
     private Long Progress;
 
     /**
-     * Get Scan time 
-     * @return ScanTime Scan time
+    * <p>Total number of subtasks</p>
+    */
+    @SerializedName("SubTaskTotal")
+    @Expose
+    private Long SubTaskTotal;
+
+    /**
+    * <p>Number of completed subtasks</p>
+    */
+    @SerializedName("SubTaskFinished")
+    @Expose
+    private Long SubTaskFinished;
+
+    /**
+     * Get <p>Detection time</p> 
+     * @return ScanTime <p>Detection time</p>
      */
     public String getScanTime() {
         return this.ScanTime;
     }
 
     /**
-     * Set Scan time
-     * @param ScanTime Scan time
+     * Set <p>Detection time</p>
+     * @param ScanTime <p>Detection time</p>
      */
     public void setScanTime(String ScanTime) {
         this.ScanTime = ScanTime;
     }
 
     /**
-     * Get Task ID. 
-     * @return TaskID Task ID.
+     * Get <p>Task ID</p> 
+     * @return TaskID <p>Task ID</p>
      */
     public String getTaskID() {
         return this.TaskID;
     }
 
     /**
-     * Set Task ID.
-     * @param TaskID Task ID.
+     * Set <p>Task ID</p>
+     * @param TaskID <p>Task ID</p>
      */
     public void setTaskID(String TaskID) {
         this.TaskID = TaskID;
     }
 
     /**
-     * Get Task status. 
-     * @return Status Task status.
+     * Get <p>Task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul> 
+     * @return Status <p>Task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Task status.
-     * @param Status Task status.
+     * Set <p>Task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
+     * @param Status <p>Task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
      */
     public void setStatus(String Status) {
         this.Status = Status;
     }
 
     /**
-     * Get Task progress 
-     * @return Progress Task progress
+     * Get <p>Task progress</p> 
+     * @return Progress <p>Task progress</p>
      */
     public Long getProgress() {
         return this.Progress;
     }
 
     /**
-     * Set Task progress
-     * @param Progress Task progress
+     * Set <p>Task progress</p>
+     * @param Progress <p>Task progress</p>
      */
     public void setProgress(Long Progress) {
         this.Progress = Progress;
+    }
+
+    /**
+     * Get <p>Total number of subtasks</p> 
+     * @return SubTaskTotal <p>Total number of subtasks</p>
+     */
+    public Long getSubTaskTotal() {
+        return this.SubTaskTotal;
+    }
+
+    /**
+     * Set <p>Total number of subtasks</p>
+     * @param SubTaskTotal <p>Total number of subtasks</p>
+     */
+    public void setSubTaskTotal(Long SubTaskTotal) {
+        this.SubTaskTotal = SubTaskTotal;
+    }
+
+    /**
+     * Get <p>Number of completed subtasks</p> 
+     * @return SubTaskFinished <p>Number of completed subtasks</p>
+     */
+    public Long getSubTaskFinished() {
+        return this.SubTaskFinished;
+    }
+
+    /**
+     * Set <p>Number of completed subtasks</p>
+     * @param SubTaskFinished <p>Number of completed subtasks</p>
+     */
+    public void setSubTaskFinished(Long SubTaskFinished) {
+        this.SubTaskFinished = SubTaskFinished;
     }
 
     public TaskInfo() {
@@ -135,6 +181,12 @@ public class TaskInfo extends AbstractModel {
         if (source.Progress != null) {
             this.Progress = new Long(source.Progress);
         }
+        if (source.SubTaskTotal != null) {
+            this.SubTaskTotal = new Long(source.SubTaskTotal);
+        }
+        if (source.SubTaskFinished != null) {
+            this.SubTaskFinished = new Long(source.SubTaskFinished);
+        }
     }
 
 
@@ -146,6 +198,8 @@ public class TaskInfo extends AbstractModel {
         this.setParamSimple(map, prefix + "TaskID", this.TaskID);
         this.setParamSimple(map, prefix + "Status", this.Status);
         this.setParamSimple(map, prefix + "Progress", this.Progress);
+        this.setParamSimple(map, prefix + "SubTaskTotal", this.SubTaskTotal);
+        this.setParamSimple(map, prefix + "SubTaskFinished", this.SubTaskFinished);
 
     }
 }

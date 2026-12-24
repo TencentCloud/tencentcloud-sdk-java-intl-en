@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class AccountBriefInfo extends AbstractModel {
 
     /**
-    * <p>Account AppID</p>
+    * <p>Account AppID.</p>
     */
     @SerializedName("AppID")
     @Expose
     private Long AppID;
 
     /**
-    * <p>Account nickname</p>
+    * <p>Account nickname.</p>
     */
     @SerializedName("Nick")
     @Expose
     private String Nick;
 
     /**
-    * <p>Account Uin</p>
+    * <p>Account Uin.</p>
     */
     @SerializedName("Uin")
     @Expose
     private String Uin;
 
     /**
-     * Get <p>Account AppID</p> 
-     * @return AppID <p>Account AppID</p>
+     * Get <p>Account AppID.</p> 
+     * @return AppID <p>Account AppID.</p>
      */
     public Long getAppID() {
         return this.AppID;
     }
 
     /**
-     * Set <p>Account AppID</p>
-     * @param AppID <p>Account AppID</p>
+     * Set <p>Account AppID.</p>
+     * @param AppID <p>Account AppID.</p>
      */
     public void setAppID(Long AppID) {
         this.AppID = AppID;
     }
 
     /**
-     * Get <p>Account nickname</p> 
-     * @return Nick <p>Account nickname</p>
+     * Get <p>Account nickname.</p> 
+     * @return Nick <p>Account nickname.</p>
      */
     public String getNick() {
         return this.Nick;
     }
 
     /**
-     * Set <p>Account nickname</p>
-     * @param Nick <p>Account nickname</p>
+     * Set <p>Account nickname.</p>
+     * @param Nick <p>Account nickname.</p>
      */
     public void setNick(String Nick) {
         this.Nick = Nick;
     }
 
     /**
-     * Get <p>Account Uin</p> 
-     * @return Uin <p>Account Uin</p>
+     * Get <p>Account Uin.</p> 
+     * @return Uin <p>Account Uin.</p>
      */
     public String getUin() {
         return this.Uin;
     }
 
     /**
-     * Set <p>Account Uin</p>
-     * @param Uin <p>Account Uin</p>
+     * Set <p>Account Uin.</p>
+     * @param Uin <p>Account Uin.</p>
      */
     public void setUin(String Uin) {
         this.Uin = Uin;

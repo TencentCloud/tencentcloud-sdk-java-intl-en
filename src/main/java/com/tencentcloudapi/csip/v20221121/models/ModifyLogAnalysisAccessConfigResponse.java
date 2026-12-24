@@ -24,7 +24,14 @@ import java.util.HashMap;
 public class ModifyLogAnalysisAccessConfigResponse extends AbstractModel {
 
     /**
-    * <p>Modification result information</p>
+    * <p>Modification result code.</p>
+    */
+    @SerializedName("ReturnCode")
+    @Expose
+    private Long ReturnCode;
+
+    /**
+    * <p>Modification result information.</p>
     */
     @SerializedName("ReturnMessage")
     @Expose
@@ -38,16 +45,32 @@ public class ModifyLogAnalysisAccessConfigResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Modification result information</p> 
-     * @return ReturnMessage <p>Modification result information</p>
+     * Get <p>Modification result code.</p> 
+     * @return ReturnCode <p>Modification result code.</p>
+     */
+    public Long getReturnCode() {
+        return this.ReturnCode;
+    }
+
+    /**
+     * Set <p>Modification result code.</p>
+     * @param ReturnCode <p>Modification result code.</p>
+     */
+    public void setReturnCode(Long ReturnCode) {
+        this.ReturnCode = ReturnCode;
+    }
+
+    /**
+     * Get <p>Modification result information.</p> 
+     * @return ReturnMessage <p>Modification result information.</p>
      */
     public String getReturnMessage() {
         return this.ReturnMessage;
     }
 
     /**
-     * Set <p>Modification result information</p>
-     * @param ReturnMessage <p>Modification result information</p>
+     * Set <p>Modification result information.</p>
+     * @param ReturnMessage <p>Modification result information.</p>
      */
     public void setReturnMessage(String ReturnMessage) {
         this.ReturnMessage = ReturnMessage;
@@ -77,6 +100,9 @@ public class ModifyLogAnalysisAccessConfigResponse extends AbstractModel {
      *       and any explicit key, i.e Foo, set via .setFoo("value") will be a deep copy.
      */
     public ModifyLogAnalysisAccessConfigResponse(ModifyLogAnalysisAccessConfigResponse source) {
+        if (source.ReturnCode != null) {
+            this.ReturnCode = new Long(source.ReturnCode);
+        }
         if (source.ReturnMessage != null) {
             this.ReturnMessage = new String(source.ReturnMessage);
         }
@@ -90,6 +116,7 @@ public class ModifyLogAnalysisAccessConfigResponse extends AbstractModel {
      * Internal implementation, normal users should not use it.
      */
     public void toMap(HashMap<String, String> map, String prefix) {
+        this.setParamSimple(map, prefix + "ReturnCode", this.ReturnCode);
         this.setParamSimple(map, prefix + "ReturnMessage", this.ReturnMessage);
         this.setParamSimple(map, prefix + "RequestId", this.RequestId);
 

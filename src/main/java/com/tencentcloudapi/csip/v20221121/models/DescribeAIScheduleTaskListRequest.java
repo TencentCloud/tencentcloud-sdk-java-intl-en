@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class DescribeAIScheduleTaskListRequest extends AbstractModel {
 
     /**
-    * <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+    * <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
     */
     @SerializedName("ScheduleId")
     @Expose
     private String ScheduleId;
 
     /**
-    * <p>Pagination offset. Default: 0.</p>
+    * <p>Pagination offset. Default value: 0.</p>
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * <p>Page size. Default: 20. Maximum: 100.</p>
+    * <p>Pagination size. Default value: 20. Maximum value: 100.</p>
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-     * Get <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p> 
-     * @return ScheduleId <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+     * Get <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p> 
+     * @return ScheduleId <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
      */
     public String getScheduleId() {
         return this.ScheduleId;
     }
 
     /**
-     * Set <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
-     * @param ScheduleId <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+     * Set <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+     * @param ScheduleId <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
      */
     public void setScheduleId(String ScheduleId) {
         this.ScheduleId = ScheduleId;
     }
 
     /**
-     * Get <p>Pagination offset. Default: 0.</p> 
-     * @return Offset <p>Pagination offset. Default: 0.</p>
+     * Get <p>Pagination offset. Default value: 0.</p> 
+     * @return Offset <p>Pagination offset. Default value: 0.</p>
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set <p>Pagination offset. Default: 0.</p>
-     * @param Offset <p>Pagination offset. Default: 0.</p>
+     * Set <p>Pagination offset. Default value: 0.</p>
+     * @param Offset <p>Pagination offset. Default value: 0.</p>
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get <p>Page size. Default: 20. Maximum: 100.</p> 
-     * @return Limit <p>Page size. Default: 20. Maximum: 100.</p>
+     * Get <p>Pagination size. Default value: 20. Maximum value: 100.</p> 
+     * @return Limit <p>Pagination size. Default value: 20. Maximum value: 100.</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set <p>Page size. Default: 20. Maximum: 100.</p>
-     * @param Limit <p>Page size. Default: 20. Maximum: 100.</p>
+     * Set <p>Pagination size. Default value: 20. Maximum value: 100.</p>
+     * @param Limit <p>Pagination size. Default value: 20. Maximum value: 100.</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;

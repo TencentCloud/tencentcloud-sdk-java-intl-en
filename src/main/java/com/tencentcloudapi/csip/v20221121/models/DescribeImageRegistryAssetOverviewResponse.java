@@ -24,35 +24,35 @@ import java.util.HashMap;
 public class DescribeImageRegistryAssetOverviewResponse extends AbstractModel {
 
     /**
-    * <p>Total number of images</p>
+    * <p>Total number of images.</p>
     */
     @SerializedName("ImageCnt")
     @Expose
     private Long ImageCnt;
 
     /**
-    * <p>Scanned image count</p>
+    * <p>Number of scanned images.</p>
     */
     @SerializedName("ImageScannedCnt")
     @Expose
     private Long ImageScannedCnt;
 
     /**
-    * <p>Number of components</p>
+    * <p>Number of components.</p>
     */
     @SerializedName("ComponentCnt")
     @Expose
     private Long ComponentCnt;
 
     /**
-    * <p>Number of vulnerabilities</p>
+    * <p>Number of vulnerabilities.</p>
     */
     @SerializedName("VulCnt")
     @Expose
     private Long VulCnt;
 
     /**
-    * <p>Number of trojans</p>
+    * <p>Number of trojans.</p>
     */
     @SerializedName("VirusCnt")
     @Expose
@@ -66,77 +66,77 @@ public class DescribeImageRegistryAssetOverviewResponse extends AbstractModel {
     private Long SensitiveCnt;
 
     /**
-    * <p>Number of scheduled scan configurations</p>
+    * <p>Number of scheduled scan configurations.</p>
     */
     @SerializedName("TimedScanTaskConfigCnt")
     @Expose
     private Long TimedScanTaskConfigCnt;
 
     /**
-    * <p>Total quota</p>
+    * <p>Total quota.</p>
     */
     @SerializedName("TotalQuota")
     @Expose
     private Long TotalQuota;
 
     /**
-    * <p>Used quota</p>
+    * <p>Used quota.</p>
     */
     @SerializedName("UsedQuota")
     @Expose
     private Long UsedQuota;
 
     /**
-    * <p>Remaining quota</p>
+    * <p>Remaining quota.</p>
     */
     @SerializedName("RemainingQuota")
     @Expose
     private Long RemainingQuota;
 
     /**
-    * <p>Trial use quota</p>
+    * <p>Trial quota.</p>
     */
     @SerializedName("TrialQuota")
     @Expose
     private Long TrialQuota;
 
     /**
-    * <p>Number of risky images</p>
+    * <p>Number of images at risk.</p>
     */
     @SerializedName("RiskImageCnt")
     @Expose
     private Long RiskImageCnt;
 
     /**
-    * <p>Number of CICD images</p>
+    * <p>Number of CICD images.</p>
     */
     @SerializedName("CICDImageCnt")
     @Expose
     private Long CICDImageCnt;
 
     /**
-    * <p>Number of scanned CICD images</p>
+    * <p>Number of scanned CICD images.</p>
     */
     @SerializedName("CICDImageScannedCnt")
     @Expose
     private Long CICDImageScannedCnt;
 
     /**
-    * <p>Number of risky CICD images</p>
+    * <p>Number of CICD images at risk.</p>
     */
     @SerializedName("RiskCICDImageCnt")
     @Expose
     private Long RiskCICDImageCnt;
 
     /**
-    * <p>Number of sensitive files</p>
+    * <p>Number of sensitive files.</p>
     */
     @SerializedName("SecretFileCnt")
     @Expose
     private Long SecretFileCnt;
 
     /**
-    * <p>Number of build risks</p>
+    * <p>Number of build risks.</p>
     */
     @SerializedName("BuildRiskCnt")
     @Expose
@@ -150,80 +150,80 @@ public class DescribeImageRegistryAssetOverviewResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Total number of images</p> 
-     * @return ImageCnt <p>Total number of images</p>
+     * Get <p>Total number of images.</p> 
+     * @return ImageCnt <p>Total number of images.</p>
      */
     public Long getImageCnt() {
         return this.ImageCnt;
     }
 
     /**
-     * Set <p>Total number of images</p>
-     * @param ImageCnt <p>Total number of images</p>
+     * Set <p>Total number of images.</p>
+     * @param ImageCnt <p>Total number of images.</p>
      */
     public void setImageCnt(Long ImageCnt) {
         this.ImageCnt = ImageCnt;
     }
 
     /**
-     * Get <p>Scanned image count</p> 
-     * @return ImageScannedCnt <p>Scanned image count</p>
+     * Get <p>Number of scanned images.</p> 
+     * @return ImageScannedCnt <p>Number of scanned images.</p>
      */
     public Long getImageScannedCnt() {
         return this.ImageScannedCnt;
     }
 
     /**
-     * Set <p>Scanned image count</p>
-     * @param ImageScannedCnt <p>Scanned image count</p>
+     * Set <p>Number of scanned images.</p>
+     * @param ImageScannedCnt <p>Number of scanned images.</p>
      */
     public void setImageScannedCnt(Long ImageScannedCnt) {
         this.ImageScannedCnt = ImageScannedCnt;
     }
 
     /**
-     * Get <p>Number of components</p> 
-     * @return ComponentCnt <p>Number of components</p>
+     * Get <p>Number of components.</p> 
+     * @return ComponentCnt <p>Number of components.</p>
      */
     public Long getComponentCnt() {
         return this.ComponentCnt;
     }
 
     /**
-     * Set <p>Number of components</p>
-     * @param ComponentCnt <p>Number of components</p>
+     * Set <p>Number of components.</p>
+     * @param ComponentCnt <p>Number of components.</p>
      */
     public void setComponentCnt(Long ComponentCnt) {
         this.ComponentCnt = ComponentCnt;
     }
 
     /**
-     * Get <p>Number of vulnerabilities</p> 
-     * @return VulCnt <p>Number of vulnerabilities</p>
+     * Get <p>Number of vulnerabilities.</p> 
+     * @return VulCnt <p>Number of vulnerabilities.</p>
      */
     public Long getVulCnt() {
         return this.VulCnt;
     }
 
     /**
-     * Set <p>Number of vulnerabilities</p>
-     * @param VulCnt <p>Number of vulnerabilities</p>
+     * Set <p>Number of vulnerabilities.</p>
+     * @param VulCnt <p>Number of vulnerabilities.</p>
      */
     public void setVulCnt(Long VulCnt) {
         this.VulCnt = VulCnt;
     }
 
     /**
-     * Get <p>Number of trojans</p> 
-     * @return VirusCnt <p>Number of trojans</p>
+     * Get <p>Number of trojans.</p> 
+     * @return VirusCnt <p>Number of trojans.</p>
      */
     public Long getVirusCnt() {
         return this.VirusCnt;
     }
 
     /**
-     * Set <p>Number of trojans</p>
-     * @param VirusCnt <p>Number of trojans</p>
+     * Set <p>Number of trojans.</p>
+     * @param VirusCnt <p>Number of trojans.</p>
      */
     public void setVirusCnt(Long VirusCnt) {
         this.VirusCnt = VirusCnt;
@@ -246,176 +246,176 @@ public class DescribeImageRegistryAssetOverviewResponse extends AbstractModel {
     }
 
     /**
-     * Get <p>Number of scheduled scan configurations</p> 
-     * @return TimedScanTaskConfigCnt <p>Number of scheduled scan configurations</p>
+     * Get <p>Number of scheduled scan configurations.</p> 
+     * @return TimedScanTaskConfigCnt <p>Number of scheduled scan configurations.</p>
      */
     public Long getTimedScanTaskConfigCnt() {
         return this.TimedScanTaskConfigCnt;
     }
 
     /**
-     * Set <p>Number of scheduled scan configurations</p>
-     * @param TimedScanTaskConfigCnt <p>Number of scheduled scan configurations</p>
+     * Set <p>Number of scheduled scan configurations.</p>
+     * @param TimedScanTaskConfigCnt <p>Number of scheduled scan configurations.</p>
      */
     public void setTimedScanTaskConfigCnt(Long TimedScanTaskConfigCnt) {
         this.TimedScanTaskConfigCnt = TimedScanTaskConfigCnt;
     }
 
     /**
-     * Get <p>Total quota</p> 
-     * @return TotalQuota <p>Total quota</p>
+     * Get <p>Total quota.</p> 
+     * @return TotalQuota <p>Total quota.</p>
      */
     public Long getTotalQuota() {
         return this.TotalQuota;
     }
 
     /**
-     * Set <p>Total quota</p>
-     * @param TotalQuota <p>Total quota</p>
+     * Set <p>Total quota.</p>
+     * @param TotalQuota <p>Total quota.</p>
      */
     public void setTotalQuota(Long TotalQuota) {
         this.TotalQuota = TotalQuota;
     }
 
     /**
-     * Get <p>Used quota</p> 
-     * @return UsedQuota <p>Used quota</p>
+     * Get <p>Used quota.</p> 
+     * @return UsedQuota <p>Used quota.</p>
      */
     public Long getUsedQuota() {
         return this.UsedQuota;
     }
 
     /**
-     * Set <p>Used quota</p>
-     * @param UsedQuota <p>Used quota</p>
+     * Set <p>Used quota.</p>
+     * @param UsedQuota <p>Used quota.</p>
      */
     public void setUsedQuota(Long UsedQuota) {
         this.UsedQuota = UsedQuota;
     }
 
     /**
-     * Get <p>Remaining quota</p> 
-     * @return RemainingQuota <p>Remaining quota</p>
+     * Get <p>Remaining quota.</p> 
+     * @return RemainingQuota <p>Remaining quota.</p>
      */
     public Long getRemainingQuota() {
         return this.RemainingQuota;
     }
 
     /**
-     * Set <p>Remaining quota</p>
-     * @param RemainingQuota <p>Remaining quota</p>
+     * Set <p>Remaining quota.</p>
+     * @param RemainingQuota <p>Remaining quota.</p>
      */
     public void setRemainingQuota(Long RemainingQuota) {
         this.RemainingQuota = RemainingQuota;
     }
 
     /**
-     * Get <p>Trial use quota</p> 
-     * @return TrialQuota <p>Trial use quota</p>
+     * Get <p>Trial quota.</p> 
+     * @return TrialQuota <p>Trial quota.</p>
      */
     public Long getTrialQuota() {
         return this.TrialQuota;
     }
 
     /**
-     * Set <p>Trial use quota</p>
-     * @param TrialQuota <p>Trial use quota</p>
+     * Set <p>Trial quota.</p>
+     * @param TrialQuota <p>Trial quota.</p>
      */
     public void setTrialQuota(Long TrialQuota) {
         this.TrialQuota = TrialQuota;
     }
 
     /**
-     * Get <p>Number of risky images</p> 
-     * @return RiskImageCnt <p>Number of risky images</p>
+     * Get <p>Number of images at risk.</p> 
+     * @return RiskImageCnt <p>Number of images at risk.</p>
      */
     public Long getRiskImageCnt() {
         return this.RiskImageCnt;
     }
 
     /**
-     * Set <p>Number of risky images</p>
-     * @param RiskImageCnt <p>Number of risky images</p>
+     * Set <p>Number of images at risk.</p>
+     * @param RiskImageCnt <p>Number of images at risk.</p>
      */
     public void setRiskImageCnt(Long RiskImageCnt) {
         this.RiskImageCnt = RiskImageCnt;
     }
 
     /**
-     * Get <p>Number of CICD images</p> 
-     * @return CICDImageCnt <p>Number of CICD images</p>
+     * Get <p>Number of CICD images.</p> 
+     * @return CICDImageCnt <p>Number of CICD images.</p>
      */
     public Long getCICDImageCnt() {
         return this.CICDImageCnt;
     }
 
     /**
-     * Set <p>Number of CICD images</p>
-     * @param CICDImageCnt <p>Number of CICD images</p>
+     * Set <p>Number of CICD images.</p>
+     * @param CICDImageCnt <p>Number of CICD images.</p>
      */
     public void setCICDImageCnt(Long CICDImageCnt) {
         this.CICDImageCnt = CICDImageCnt;
     }
 
     /**
-     * Get <p>Number of scanned CICD images</p> 
-     * @return CICDImageScannedCnt <p>Number of scanned CICD images</p>
+     * Get <p>Number of scanned CICD images.</p> 
+     * @return CICDImageScannedCnt <p>Number of scanned CICD images.</p>
      */
     public Long getCICDImageScannedCnt() {
         return this.CICDImageScannedCnt;
     }
 
     /**
-     * Set <p>Number of scanned CICD images</p>
-     * @param CICDImageScannedCnt <p>Number of scanned CICD images</p>
+     * Set <p>Number of scanned CICD images.</p>
+     * @param CICDImageScannedCnt <p>Number of scanned CICD images.</p>
      */
     public void setCICDImageScannedCnt(Long CICDImageScannedCnt) {
         this.CICDImageScannedCnt = CICDImageScannedCnt;
     }
 
     /**
-     * Get <p>Number of risky CICD images</p> 
-     * @return RiskCICDImageCnt <p>Number of risky CICD images</p>
+     * Get <p>Number of CICD images at risk.</p> 
+     * @return RiskCICDImageCnt <p>Number of CICD images at risk.</p>
      */
     public Long getRiskCICDImageCnt() {
         return this.RiskCICDImageCnt;
     }
 
     /**
-     * Set <p>Number of risky CICD images</p>
-     * @param RiskCICDImageCnt <p>Number of risky CICD images</p>
+     * Set <p>Number of CICD images at risk.</p>
+     * @param RiskCICDImageCnt <p>Number of CICD images at risk.</p>
      */
     public void setRiskCICDImageCnt(Long RiskCICDImageCnt) {
         this.RiskCICDImageCnt = RiskCICDImageCnt;
     }
 
     /**
-     * Get <p>Number of sensitive files</p> 
-     * @return SecretFileCnt <p>Number of sensitive files</p>
+     * Get <p>Number of sensitive files.</p> 
+     * @return SecretFileCnt <p>Number of sensitive files.</p>
      */
     public Long getSecretFileCnt() {
         return this.SecretFileCnt;
     }
 
     /**
-     * Set <p>Number of sensitive files</p>
-     * @param SecretFileCnt <p>Number of sensitive files</p>
+     * Set <p>Number of sensitive files.</p>
+     * @param SecretFileCnt <p>Number of sensitive files.</p>
      */
     public void setSecretFileCnt(Long SecretFileCnt) {
         this.SecretFileCnt = SecretFileCnt;
     }
 
     /**
-     * Get <p>Number of build risks</p> 
-     * @return BuildRiskCnt <p>Number of build risks</p>
+     * Get <p>Number of build risks.</p> 
+     * @return BuildRiskCnt <p>Number of build risks.</p>
      */
     public Long getBuildRiskCnt() {
         return this.BuildRiskCnt;
     }
 
     /**
-     * Set <p>Number of build risks</p>
-     * @param BuildRiskCnt <p>Number of build risks</p>
+     * Set <p>Number of build risks.</p>
+     * @param BuildRiskCnt <p>Number of build risks.</p>
      */
     public void setBuildRiskCnt(Long BuildRiskCnt) {
         this.BuildRiskCnt = BuildRiskCnt;

@@ -38,9 +38,9 @@ public class WhereFilter extends AbstractModel {
     private String [] Values;
 
     /**
-    * Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+    * Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
 
     */
     @SerializedName("OperatorType")
@@ -80,13 +80,13 @@ Enter 7 for exact match and 9 for fuzzy matching.
     }
 
     /**
-     * Get Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+     * Get Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
  
-     * @return OperatorType Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+     * @return OperatorType Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
 
      */
     public Long getOperatorType() {
@@ -94,13 +94,13 @@ Enter 7 for exact match and 9 for fuzzy matching.
     }
 
     /**
-     * Set Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+     * Set Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
 
-     * @param OperatorType Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+     * @param OperatorType Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
 
      */
     public void setOperatorType(Long OperatorType) {

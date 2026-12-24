@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class AttackStageCount extends AbstractModel {
 
     /**
-    * <p>Attack phase</p>
+    * <p>Attack phase.</p>
     */
     @SerializedName("AttackStage")
     @Expose
     private String AttackStage;
 
     /**
-    * <p>Policy count</p>
+    * <p>Number of policies.</p>
     */
     @SerializedName("Count")
     @Expose
     private Long Count;
 
     /**
-     * Get <p>Attack phase</p> 
-     * @return AttackStage <p>Attack phase</p>
+     * Get <p>Attack phase.</p> 
+     * @return AttackStage <p>Attack phase.</p>
      */
     public String getAttackStage() {
         return this.AttackStage;
     }
 
     /**
-     * Set <p>Attack phase</p>
-     * @param AttackStage <p>Attack phase</p>
+     * Set <p>Attack phase.</p>
+     * @param AttackStage <p>Attack phase.</p>
      */
     public void setAttackStage(String AttackStage) {
         this.AttackStage = AttackStage;
     }
 
     /**
-     * Get <p>Policy count</p> 
-     * @return Count <p>Policy count</p>
+     * Get <p>Number of policies.</p> 
+     * @return Count <p>Number of policies.</p>
      */
     public Long getCount() {
         return this.Count;
     }
 
     /**
-     * Set <p>Policy count</p>
-     * @param Count <p>Policy count</p>
+     * Set <p>Number of policies.</p>
+     * @param Count <p>Number of policies.</p>
      */
     public void setCount(Long Count) {
         this.Count = Count;

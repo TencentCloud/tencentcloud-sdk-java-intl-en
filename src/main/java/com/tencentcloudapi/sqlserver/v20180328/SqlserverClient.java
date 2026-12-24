@@ -1439,6 +1439,17 @@ Before you modify a parameter, you can use the `DescribeInstanceParams` API to q
     }
 
     /**
+     *This API is used to pause instances (single/batch combined, pause billing + disconnect traffic + shut down CVM + HA exclusion).
+     * @param req PauseDBInstanceRequest
+     * @return PauseDBInstanceResponse
+     * @throws TencentCloudSDKException
+     */
+    public PauseDBInstanceResponse PauseDBInstance(PauseDBInstanceRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "PauseDBInstance", PauseDBInstanceResponse.class);
+    }
+
+    /**
      *This API is used to query the progress of the migration verification task, inquiry of migration check task progress, applicable to the migration method where the migration source type is TencentDB for SQL Server.
      * @param req QueryMigrationCheckProcessRequest
      * @return QueryMigrationCheckProcessResponse
@@ -1568,6 +1579,17 @@ Before you modify a parameter, you can use the `DescribeInstanceParams` API to q
     public StartBackupMigrationResponse StartBackupMigration(StartBackupMigrationRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "StartBackupMigration", StartBackupMigrationResponse.class);
+    }
+
+    /**
+     *This API is used to start an instance (single instance, resume billing + resume traffic + power on CVM + resume HA probing).
+     * @param req StartDBInstanceRequest
+     * @return StartDBInstanceResponse
+     * @throws TencentCloudSDKException
+     */
+    public StartDBInstanceResponse StartDBInstance(StartDBInstanceRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "StartDBInstance", StartDBInstanceResponse.class);
     }
 
     /**

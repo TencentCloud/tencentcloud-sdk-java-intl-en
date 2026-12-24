@@ -81,7 +81,7 @@ public enum CsipErrorCode {
      /* InvalidParameter.TopicNotExist */
      INVALIDPARAMETER_TOPICNOTEXIST("InvalidParameter.TopicNotExist"),
      
-     /* Invalid parameter combination */
+     /* Invalid parameter combination. */
      INVALIDPARAMETERCOMBINATION("InvalidParameterCombination"),
      
      /* Parameter value error. */
@@ -129,10 +129,10 @@ public enum CsipErrorCode {
      /* Unauthorized operation. */
      UNAUTHORIZEDOPERATION("UnauthorizedOperation"),
      
-     /* Unauthorized operation for the CloudAudit product. */
+     /* Unauthorized operation. The CloudAudit service is not authorized. */
      UNAUTHORIZEDOPERATION_CLOUDAUDIT("UnauthorizedOperation.CloudAudit"),
      
-     /* Unauthorized operation for the COS product. */
+     /* Unauthorized operation. The COS service is not authorized. */
      UNAUTHORIZEDOPERATION_COS("UnauthorizedOperation.Cos"),
      
      /* UnauthorizedOperation.NoPermission */

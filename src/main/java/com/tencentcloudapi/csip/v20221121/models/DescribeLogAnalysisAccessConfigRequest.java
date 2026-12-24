@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class DescribeLogAnalysisAccessConfigRequest extends AbstractModel {
 
     /**
-    * <p>Member id of the group account</p>
+    * <p>Member id of the group account.</p>
     */
     @SerializedName("MemberId")
     @Expose
     private String [] MemberId;
 
     /**
-     * Get <p>Member id of the group account</p> 
-     * @return MemberId <p>Member id of the group account</p>
+     * Get <p>Member id of the group account.</p> 
+     * @return MemberId <p>Member id of the group account.</p>
      */
     public String [] getMemberId() {
         return this.MemberId;
     }
 
     /**
-     * Set <p>Member id of the group account</p>
-     * @param MemberId <p>Member id of the group account</p>
+     * Set <p>Member id of the group account.</p>
+     * @param MemberId <p>Member id of the group account.</p>
      */
     public void setMemberId(String [] MemberId) {
         this.MemberId = MemberId;

@@ -24,69 +24,74 @@ import java.util.HashMap;
 public class VulFixItem extends AbstractModel {
 
     /**
-    * <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
+    * List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
     */
     @SerializedName("InstanceIds")
     @Expose
     private String [] InstanceIds;
 
     /**
-    * <p>Vulnerability ID. Choose either VulId or KBId</p>
+    * Vulnerability ID. Either this parameter or KBId must be specified.
     */
     @SerializedName("VulId")
     @Expose
     private Long VulId;
 
     /**
-    * <p>KB patch ID. Either VulId or KBId is required.</p>
+    * KB patch ID. Either this parameter or VulId must be specified.
     */
     @SerializedName("KBId")
     @Expose
     private Long KBId;
 
     /**
-     * Get <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p> 
-     * @return InstanceIds <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
+     * Get List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item. 
+     * @return InstanceIds List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
      */
     public String [] getInstanceIds() {
         return this.InstanceIds;
     }
 
     /**
-     * Set <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
-     * @param InstanceIds <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
+     * Set List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
+     * @param InstanceIds List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
      */
     public void setInstanceIds(String [] InstanceIds) {
         this.InstanceIds = InstanceIds;
     }
 
     /**
-     * Get <p>Vulnerability ID. Choose either VulId or KBId</p> 
-     * @return VulId <p>Vulnerability ID. Choose either VulId or KBId</p>
+     * Get Vulnerability ID. Either this parameter or KBId must be specified. 
+     * @return VulId Vulnerability ID. Either this parameter or KBId must be specified.
      */
     public Long getVulId() {
         return this.VulId;
     }
 
     /**
-     * Set <p>Vulnerability ID. Choose either VulId or KBId</p>
-     * @param VulId <p>Vulnerability ID. Choose either VulId or KBId</p>
+     * Set Vulnerability ID. Either this parameter or KBId must be specified.
+     * @param VulId Vulnerability ID. Either this parameter or KBId must be specified.
      */
     public void setVulId(Long VulId) {
         this.VulId = VulId;
     }
 
     /**
-     * Get <p>KB patch ID. Either VulId or KBId is required.</p> 
-     * @return KBId <p>KB patch ID. Either VulId or KBId is required.</p>
+     * Get KB patch ID. Either this parameter or VulId must be specified. 
+     * @return KBId KB patch ID. Either this parameter or VulId must be specified.
      */
     public Long getKBId() {
         return this.KBId;
     }
 
     /**
-     * Set <p>KB patch ID. Either VulId or KBId is required.</p>
-     * @param KBId <p>KB patch ID. Either VulId or KBId is required.</p>
+     * Set KB patch ID. Either this parameter or VulId must be specified.
+     * @param KBId KB patch ID. Either this parameter or VulId must be specified.
      */
     public void setKBId(Long KBId) {
         this.KBId = KBId;

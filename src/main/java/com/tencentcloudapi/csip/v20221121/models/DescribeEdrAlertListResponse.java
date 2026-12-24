@@ -31,21 +31,21 @@ public class DescribeEdrAlertListResponse extends AbstractModel {
     private Long TotalCount;
 
     /**
-    * <p>List</p>
+    * <p>List.</p>
     */
     @SerializedName("List")
     @Expose
     private EdrAlertItem [] List;
 
     /**
-    * <p>Number of policies in the attack phase</p>
+    * <p>Number of policies corresponding to the attack phase.</p>
     */
     @SerializedName("AttackStageCounts")
     @Expose
     private AttackStageCount [] AttackStageCounts;
 
     /**
-    * <p>Statistics by major category of alarm (adjust with filter criteria, excluding AlertCategory filter)</p>
+    * <p>Alert category statistics (changes with filters, excluding the AlertCategory filter).</p>
     */
     @SerializedName("AlertCategoryCounts")
     @Expose
@@ -75,48 +75,48 @@ public class DescribeEdrAlertListResponse extends AbstractModel {
     }
 
     /**
-     * Get <p>List</p> 
-     * @return List <p>List</p>
+     * Get <p>List.</p> 
+     * @return List <p>List.</p>
      */
     public EdrAlertItem [] getList() {
         return this.List;
     }
 
     /**
-     * Set <p>List</p>
-     * @param List <p>List</p>
+     * Set <p>List.</p>
+     * @param List <p>List.</p>
      */
     public void setList(EdrAlertItem [] List) {
         this.List = List;
     }
 
     /**
-     * Get <p>Number of policies in the attack phase</p> 
-     * @return AttackStageCounts <p>Number of policies in the attack phase</p>
+     * Get <p>Number of policies corresponding to the attack phase.</p> 
+     * @return AttackStageCounts <p>Number of policies corresponding to the attack phase.</p>
      */
     public AttackStageCount [] getAttackStageCounts() {
         return this.AttackStageCounts;
     }
 
     /**
-     * Set <p>Number of policies in the attack phase</p>
-     * @param AttackStageCounts <p>Number of policies in the attack phase</p>
+     * Set <p>Number of policies corresponding to the attack phase.</p>
+     * @param AttackStageCounts <p>Number of policies corresponding to the attack phase.</p>
      */
     public void setAttackStageCounts(AttackStageCount [] AttackStageCounts) {
         this.AttackStageCounts = AttackStageCounts;
     }
 
     /**
-     * Get <p>Statistics by major category of alarm (adjust with filter criteria, excluding AlertCategory filter)</p> 
-     * @return AlertCategoryCounts <p>Statistics by major category of alarm (adjust with filter criteria, excluding AlertCategory filter)</p>
+     * Get <p>Alert category statistics (changes with filters, excluding the AlertCategory filter).</p> 
+     * @return AlertCategoryCounts <p>Alert category statistics (changes with filters, excluding the AlertCategory filter).</p>
      */
     public EdrAlertCategoryCount [] getAlertCategoryCounts() {
         return this.AlertCategoryCounts;
     }
 
     /**
-     * Set <p>Statistics by major category of alarm (adjust with filter criteria, excluding AlertCategory filter)</p>
-     * @param AlertCategoryCounts <p>Statistics by major category of alarm (adjust with filter criteria, excluding AlertCategory filter)</p>
+     * Set <p>Alert category statistics (changes with filters, excluding the AlertCategory filter).</p>
+     * @param AlertCategoryCounts <p>Alert category statistics (changes with filters, excluding the AlertCategory filter).</p>
      */
     public void setAlertCategoryCounts(EdrAlertCategoryCount [] AlertCategoryCounts) {
         this.AlertCategoryCounts = AlertCategoryCounts;

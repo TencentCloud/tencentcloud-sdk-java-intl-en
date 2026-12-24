@@ -24,256 +24,279 @@ import java.util.HashMap;
 public class UserItem extends AbstractModel {
 
     /**
-    * <p>Login user appid</p>
+    * <p>appid of the logged-in user.</p>
     */
     @SerializedName("AppID")
     @Expose
     private Long AppID;
 
     /**
-    * <p>Type of user</p>
+    * <p>User type.</p>
     */
     @SerializedName("AccountType")
     @Expose
     private Long AccountType;
 
     /**
-    * <p>User payment mode</p>
+    * <p>User payment type.</p>
     */
     @SerializedName("PayType")
     @Expose
     private Long PayType;
 
     /**
-    * <p>Total quota count</p>
+    * <p>Total quota.</p>
     */
     @SerializedName("TotalQuota")
     @Expose
     private Long TotalQuota;
 
     /**
-    * <p>Consumed quota count</p>
+    * <p>Consumed quota.</p>
     */
     @SerializedName("CostQuota")
     @Expose
     private Long CostQuota;
 
     /**
-    * <p>Cloud vendor information</p>
+    * <p>Cloud vendor information.</p>
     */
     @SerializedName("Providers")
     @Expose
     private String [] Providers;
 
     /**
-    * <p>refresh: update next time; expire: no longer update next time</p>
+    * <p>refresh: refreshed next time; expire: not refreshed next time.</p>
     */
     @SerializedName("QuotaFlushType")
     @Expose
     private String QuotaFlushType;
 
     /**
-    * <p>Next quota refresh time</p>
+    * <p>Next quota refresh time.</p>
     */
     @SerializedName("QuotaFlushTime")
     @Expose
     private String QuotaFlushTime;
 
     /**
-    * <p>Purchase type</p>
+    * <p>Purchase type.</p>
     */
     @SerializedName("QuotaSource")
     @Expose
     private Long QuotaSource;
 
     /**
-    * <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
+    * <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
     */
     @SerializedName("ShareFromAppID")
     @Expose
     private Long ShareFromAppID;
 
     /**
-    * <p>Quota sharing party account</p>
+    * <p>Account of the quota sharing party.</p>
     */
     @SerializedName("ShareFromUser")
     @Expose
     private String ShareFromUser;
 
     /**
-     * Get <p>Login user appid</p> 
-     * @return AppID <p>Login user appid</p>
+    * <p>Whether it is a trial order.</p>
+    */
+    @SerializedName("IsTrialOrder")
+    @Expose
+    private Long IsTrialOrder;
+
+    /**
+     * Get <p>appid of the logged-in user.</p> 
+     * @return AppID <p>appid of the logged-in user.</p>
      */
     public Long getAppID() {
         return this.AppID;
     }
 
     /**
-     * Set <p>Login user appid</p>
-     * @param AppID <p>Login user appid</p>
+     * Set <p>appid of the logged-in user.</p>
+     * @param AppID <p>appid of the logged-in user.</p>
      */
     public void setAppID(Long AppID) {
         this.AppID = AppID;
     }
 
     /**
-     * Get <p>Type of user</p> 
-     * @return AccountType <p>Type of user</p>
+     * Get <p>User type.</p> 
+     * @return AccountType <p>User type.</p>
      */
     public Long getAccountType() {
         return this.AccountType;
     }
 
     /**
-     * Set <p>Type of user</p>
-     * @param AccountType <p>Type of user</p>
+     * Set <p>User type.</p>
+     * @param AccountType <p>User type.</p>
      */
     public void setAccountType(Long AccountType) {
         this.AccountType = AccountType;
     }
 
     /**
-     * Get <p>User payment mode</p> 
-     * @return PayType <p>User payment mode</p>
+     * Get <p>User payment type.</p> 
+     * @return PayType <p>User payment type.</p>
      */
     public Long getPayType() {
         return this.PayType;
     }
 
     /**
-     * Set <p>User payment mode</p>
-     * @param PayType <p>User payment mode</p>
+     * Set <p>User payment type.</p>
+     * @param PayType <p>User payment type.</p>
      */
     public void setPayType(Long PayType) {
         this.PayType = PayType;
     }
 
     /**
-     * Get <p>Total quota count</p> 
-     * @return TotalQuota <p>Total quota count</p>
+     * Get <p>Total quota.</p> 
+     * @return TotalQuota <p>Total quota.</p>
      */
     public Long getTotalQuota() {
         return this.TotalQuota;
     }
 
     /**
-     * Set <p>Total quota count</p>
-     * @param TotalQuota <p>Total quota count</p>
+     * Set <p>Total quota.</p>
+     * @param TotalQuota <p>Total quota.</p>
      */
     public void setTotalQuota(Long TotalQuota) {
         this.TotalQuota = TotalQuota;
     }
 
     /**
-     * Get <p>Consumed quota count</p> 
-     * @return CostQuota <p>Consumed quota count</p>
+     * Get <p>Consumed quota.</p> 
+     * @return CostQuota <p>Consumed quota.</p>
      */
     public Long getCostQuota() {
         return this.CostQuota;
     }
 
     /**
-     * Set <p>Consumed quota count</p>
-     * @param CostQuota <p>Consumed quota count</p>
+     * Set <p>Consumed quota.</p>
+     * @param CostQuota <p>Consumed quota.</p>
      */
     public void setCostQuota(Long CostQuota) {
         this.CostQuota = CostQuota;
     }
 
     /**
-     * Get <p>Cloud vendor information</p> 
-     * @return Providers <p>Cloud vendor information</p>
+     * Get <p>Cloud vendor information.</p> 
+     * @return Providers <p>Cloud vendor information.</p>
      */
     public String [] getProviders() {
         return this.Providers;
     }
 
     /**
-     * Set <p>Cloud vendor information</p>
-     * @param Providers <p>Cloud vendor information</p>
+     * Set <p>Cloud vendor information.</p>
+     * @param Providers <p>Cloud vendor information.</p>
      */
     public void setProviders(String [] Providers) {
         this.Providers = Providers;
     }
 
     /**
-     * Get <p>refresh: update next time; expire: no longer update next time</p> 
-     * @return QuotaFlushType <p>refresh: update next time; expire: no longer update next time</p>
+     * Get <p>refresh: refreshed next time; expire: not refreshed next time.</p> 
+     * @return QuotaFlushType <p>refresh: refreshed next time; expire: not refreshed next time.</p>
      */
     public String getQuotaFlushType() {
         return this.QuotaFlushType;
     }
 
     /**
-     * Set <p>refresh: update next time; expire: no longer update next time</p>
-     * @param QuotaFlushType <p>refresh: update next time; expire: no longer update next time</p>
+     * Set <p>refresh: refreshed next time; expire: not refreshed next time.</p>
+     * @param QuotaFlushType <p>refresh: refreshed next time; expire: not refreshed next time.</p>
      */
     public void setQuotaFlushType(String QuotaFlushType) {
         this.QuotaFlushType = QuotaFlushType;
     }
 
     /**
-     * Get <p>Next quota refresh time</p> 
-     * @return QuotaFlushTime <p>Next quota refresh time</p>
+     * Get <p>Next quota refresh time.</p> 
+     * @return QuotaFlushTime <p>Next quota refresh time.</p>
      */
     public String getQuotaFlushTime() {
         return this.QuotaFlushTime;
     }
 
     /**
-     * Set <p>Next quota refresh time</p>
-     * @param QuotaFlushTime <p>Next quota refresh time</p>
+     * Set <p>Next quota refresh time.</p>
+     * @param QuotaFlushTime <p>Next quota refresh time.</p>
      */
     public void setQuotaFlushTime(String QuotaFlushTime) {
         this.QuotaFlushTime = QuotaFlushTime;
     }
 
     /**
-     * Get <p>Purchase type</p> 
-     * @return QuotaSource <p>Purchase type</p>
+     * Get <p>Purchase type.</p> 
+     * @return QuotaSource <p>Purchase type.</p>
      */
     public Long getQuotaSource() {
         return this.QuotaSource;
     }
 
     /**
-     * Set <p>Purchase type</p>
-     * @param QuotaSource <p>Purchase type</p>
+     * Set <p>Purchase type.</p>
+     * @param QuotaSource <p>Purchase type.</p>
      */
     public void setQuotaSource(Long QuotaSource) {
         this.QuotaSource = QuotaSource;
     }
 
     /**
-     * Get <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p> 
-     * @return ShareFromAppID <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
+     * Get <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p> 
+     * @return ShareFromAppID <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
      */
     public Long getShareFromAppID() {
         return this.ShareFromAppID;
     }
 
     /**
-     * Set <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
-     * @param ShareFromAppID <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
+     * Set <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
+     * @param ShareFromAppID <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
      */
     public void setShareFromAppID(Long ShareFromAppID) {
         this.ShareFromAppID = ShareFromAppID;
     }
 
     /**
-     * Get <p>Quota sharing party account</p> 
-     * @return ShareFromUser <p>Quota sharing party account</p>
+     * Get <p>Account of the quota sharing party.</p> 
+     * @return ShareFromUser <p>Account of the quota sharing party.</p>
      */
     public String getShareFromUser() {
         return this.ShareFromUser;
     }
 
     /**
-     * Set <p>Quota sharing party account</p>
-     * @param ShareFromUser <p>Quota sharing party account</p>
+     * Set <p>Account of the quota sharing party.</p>
+     * @param ShareFromUser <p>Account of the quota sharing party.</p>
      */
     public void setShareFromUser(String ShareFromUser) {
         this.ShareFromUser = ShareFromUser;
+    }
+
+    /**
+     * Get <p>Whether it is a trial order.</p> 
+     * @return IsTrialOrder <p>Whether it is a trial order.</p>
+     */
+    public Long getIsTrialOrder() {
+        return this.IsTrialOrder;
+    }
+
+    /**
+     * Set <p>Whether it is a trial order.</p>
+     * @param IsTrialOrder <p>Whether it is a trial order.</p>
+     */
+    public void setIsTrialOrder(Long IsTrialOrder) {
+        this.IsTrialOrder = IsTrialOrder;
     }
 
     public UserItem() {
@@ -320,6 +343,9 @@ public class UserItem extends AbstractModel {
         if (source.ShareFromUser != null) {
             this.ShareFromUser = new String(source.ShareFromUser);
         }
+        if (source.IsTrialOrder != null) {
+            this.IsTrialOrder = new Long(source.IsTrialOrder);
+        }
     }
 
 
@@ -338,6 +364,7 @@ public class UserItem extends AbstractModel {
         this.setParamSimple(map, prefix + "QuotaSource", this.QuotaSource);
         this.setParamSimple(map, prefix + "ShareFromAppID", this.ShareFromAppID);
         this.setParamSimple(map, prefix + "ShareFromUser", this.ShareFromUser);
+        this.setParamSimple(map, prefix + "IsTrialOrder", this.IsTrialOrder);
 
     }
 }

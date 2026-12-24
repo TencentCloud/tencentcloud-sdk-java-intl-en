@@ -24,141 +24,164 @@ import java.util.HashMap;
 public class CreateVulFixTaskRequest extends AbstractModel {
 
     /**
-    * <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
+    * <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
     */
     @SerializedName("FixItems")
     @Expose
     private VulFixItem [] FixItems;
 
     /**
-    * <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
-    */
-    @SerializedName("Timeout")
-    @Expose
-    private Long Timeout;
-
-    /**
-    * <p>Create a disk snapshot before repair<br>Default value: false</p>
-    */
-    @SerializedName("CreateSnapshot")
-    @Expose
-    private Boolean CreateSnapshot;
-
-    /**
-    * <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
-    */
-    @SerializedName("SnapshotName")
-    @Expose
-    private String SnapshotName;
-
-    /**
-    * <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
-    */
-    @SerializedName("SaveDays")
-    @Expose
-    private Long SaveDays;
-
-    /**
-    * Group Account Member ID
+    * <p>Member id of the organization account.</p>
     */
     @SerializedName("MemberId")
     @Expose
     private String [] MemberId;
 
     /**
-     * Get <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p> 
-     * @return FixItems <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
+    * <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
+    */
+    @SerializedName("Timeout")
+    @Expose
+    private Long Timeout;
+
+    /**
+    * <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
+    */
+    @SerializedName("CreateSnapshot")
+    @Expose
+    private Boolean CreateSnapshot;
+
+    /**
+    * <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
+    */
+    @SerializedName("SnapshotName")
+    @Expose
+    private String SnapshotName;
+
+    /**
+    * <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
+    */
+    @SerializedName("SaveDays")
+    @Expose
+    private Long SaveDays;
+
+    /**
+    * <p>ID of the instance for which no snapshot is created.</p>
+    */
+    @SerializedName("SkipSnapshotInstanceIds")
+    @Expose
+    private String [] SkipSnapshotInstanceIds;
+
+    /**
+     * Get <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p> 
+     * @return FixItems <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
      */
     public VulFixItem [] getFixItems() {
         return this.FixItems;
     }
 
     /**
-     * Set <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
-     * @param FixItems <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
+     * Set <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
+     * @param FixItems <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
      */
     public void setFixItems(VulFixItem [] FixItems) {
         this.FixItems = FixItems;
     }
 
     /**
-     * Get <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p> 
-     * @return Timeout <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
-     */
-    public Long getTimeout() {
-        return this.Timeout;
-    }
-
-    /**
-     * Set <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
-     * @param Timeout <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
-     */
-    public void setTimeout(Long Timeout) {
-        this.Timeout = Timeout;
-    }
-
-    /**
-     * Get <p>Create a disk snapshot before repair<br>Default value: false</p> 
-     * @return CreateSnapshot <p>Create a disk snapshot before repair<br>Default value: false</p>
-     */
-    public Boolean getCreateSnapshot() {
-        return this.CreateSnapshot;
-    }
-
-    /**
-     * Set <p>Create a disk snapshot before repair<br>Default value: false</p>
-     * @param CreateSnapshot <p>Create a disk snapshot before repair<br>Default value: false</p>
-     */
-    public void setCreateSnapshot(Boolean CreateSnapshot) {
-        this.CreateSnapshot = CreateSnapshot;
-    }
-
-    /**
-     * Get <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p> 
-     * @return SnapshotName <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
-     */
-    public String getSnapshotName() {
-        return this.SnapshotName;
-    }
-
-    /**
-     * Set <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
-     * @param SnapshotName <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
-     */
-    public void setSnapshotName(String SnapshotName) {
-        this.SnapshotName = SnapshotName;
-    }
-
-    /**
-     * Get <p>Snapshot retention days. Valid when CreateSnapshot is true</p> 
-     * @return SaveDays <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
-     */
-    public Long getSaveDays() {
-        return this.SaveDays;
-    }
-
-    /**
-     * Set <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
-     * @param SaveDays <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
-     */
-    public void setSaveDays(Long SaveDays) {
-        this.SaveDays = SaveDays;
-    }
-
-    /**
-     * Get Group Account Member ID 
-     * @return MemberId Group Account Member ID
+     * Get <p>Member id of the organization account.</p> 
+     * @return MemberId <p>Member id of the organization account.</p>
      */
     public String [] getMemberId() {
         return this.MemberId;
     }
 
     /**
-     * Set Group Account Member ID
-     * @param MemberId Group Account Member ID
+     * Set <p>Member id of the organization account.</p>
+     * @param MemberId <p>Member id of the organization account.</p>
      */
     public void setMemberId(String [] MemberId) {
         this.MemberId = MemberId;
+    }
+
+    /**
+     * Get <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p> 
+     * @return Timeout <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
+     */
+    public Long getTimeout() {
+        return this.Timeout;
+    }
+
+    /**
+     * Set <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
+     * @param Timeout <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
+     */
+    public void setTimeout(Long Timeout) {
+        this.Timeout = Timeout;
+    }
+
+    /**
+     * Get <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p> 
+     * @return CreateSnapshot <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
+     */
+    public Boolean getCreateSnapshot() {
+        return this.CreateSnapshot;
+    }
+
+    /**
+     * Set <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
+     * @param CreateSnapshot <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
+     */
+    public void setCreateSnapshot(Boolean CreateSnapshot) {
+        this.CreateSnapshot = CreateSnapshot;
+    }
+
+    /**
+     * Get <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p> 
+     * @return SnapshotName <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
+     */
+    public String getSnapshotName() {
+        return this.SnapshotName;
+    }
+
+    /**
+     * Set <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
+     * @param SnapshotName <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
+     */
+    public void setSnapshotName(String SnapshotName) {
+        this.SnapshotName = SnapshotName;
+    }
+
+    /**
+     * Get <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p> 
+     * @return SaveDays <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
+     */
+    public Long getSaveDays() {
+        return this.SaveDays;
+    }
+
+    /**
+     * Set <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
+     * @param SaveDays <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
+     */
+    public void setSaveDays(Long SaveDays) {
+        this.SaveDays = SaveDays;
+    }
+
+    /**
+     * Get <p>ID of the instance for which no snapshot is created.</p> 
+     * @return SkipSnapshotInstanceIds <p>ID of the instance for which no snapshot is created.</p>
+     */
+    public String [] getSkipSnapshotInstanceIds() {
+        return this.SkipSnapshotInstanceIds;
+    }
+
+    /**
+     * Set <p>ID of the instance for which no snapshot is created.</p>
+     * @param SkipSnapshotInstanceIds <p>ID of the instance for which no snapshot is created.</p>
+     */
+    public void setSkipSnapshotInstanceIds(String [] SkipSnapshotInstanceIds) {
+        this.SkipSnapshotInstanceIds = SkipSnapshotInstanceIds;
     }
 
     public CreateVulFixTaskRequest() {
@@ -175,6 +198,12 @@ public class CreateVulFixTaskRequest extends AbstractModel {
                 this.FixItems[i] = new VulFixItem(source.FixItems[i]);
             }
         }
+        if (source.MemberId != null) {
+            this.MemberId = new String[source.MemberId.length];
+            for (int i = 0; i < source.MemberId.length; i++) {
+                this.MemberId[i] = new String(source.MemberId[i]);
+            }
+        }
         if (source.Timeout != null) {
             this.Timeout = new Long(source.Timeout);
         }
@@ -187,10 +216,10 @@ public class CreateVulFixTaskRequest extends AbstractModel {
         if (source.SaveDays != null) {
             this.SaveDays = new Long(source.SaveDays);
         }
-        if (source.MemberId != null) {
-            this.MemberId = new String[source.MemberId.length];
-            for (int i = 0; i < source.MemberId.length; i++) {
-                this.MemberId[i] = new String(source.MemberId[i]);
+        if (source.SkipSnapshotInstanceIds != null) {
+            this.SkipSnapshotInstanceIds = new String[source.SkipSnapshotInstanceIds.length];
+            for (int i = 0; i < source.SkipSnapshotInstanceIds.length; i++) {
+                this.SkipSnapshotInstanceIds[i] = new String(source.SkipSnapshotInstanceIds[i]);
             }
         }
     }
@@ -201,11 +230,12 @@ public class CreateVulFixTaskRequest extends AbstractModel {
      */
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamArrayObj(map, prefix + "FixItems.", this.FixItems);
+        this.setParamArraySimple(map, prefix + "MemberId.", this.MemberId);
         this.setParamSimple(map, prefix + "Timeout", this.Timeout);
         this.setParamSimple(map, prefix + "CreateSnapshot", this.CreateSnapshot);
         this.setParamSimple(map, prefix + "SnapshotName", this.SnapshotName);
         this.setParamSimple(map, prefix + "SaveDays", this.SaveDays);
-        this.setParamArraySimple(map, prefix + "MemberId.", this.MemberId);
+        this.setParamArraySimple(map, prefix + "SkipSnapshotInstanceIds.", this.SkipSnapshotInstanceIds);
 
     }
 }

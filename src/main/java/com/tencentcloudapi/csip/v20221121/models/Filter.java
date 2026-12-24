@@ -24,161 +24,161 @@ import java.util.HashMap;
 public class Filter extends AbstractModel {
 
     /**
-    * Query Quantity Limit
+    * <p>Maximum number of results to return.</p>
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-    * Query Offset Position
+    * <p>Query offset.</p>
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * Sort by Ascending or Descending Order. Ascending: asc, Descending: desc.
+    * <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
     */
     @SerializedName("Order")
     @Expose
     private String Order;
 
     /**
-    * Fields to Sort
+    * <p>Field to sort by.</p>
     */
     @SerializedName("By")
     @Expose
     private String By;
 
     /**
-    * Filtered Columns and Content
+    * <p>Columns and content to filter.</p>
     */
     @SerializedName("Filters")
     @Expose
     private WhereFilter [] Filters;
 
     /**
-    * Can be left blank. Log usage query time.
+    * <p>Can be left empty. The log query time is used.</p>
     */
     @SerializedName("StartTime")
     @Expose
     private String StartTime;
 
     /**
-    * Can be left blank. Log usage query time.
+    * <p>Can be left empty. The log query time is used.</p>
     */
     @SerializedName("EndTime")
     @Expose
     private String EndTime;
 
     /**
-     * Get Query Quantity Limit 
-     * @return Limit Query Quantity Limit
+     * Get <p>Maximum number of results to return.</p> 
+     * @return Limit <p>Maximum number of results to return.</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set Query Quantity Limit
-     * @param Limit Query Quantity Limit
+     * Set <p>Maximum number of results to return.</p>
+     * @param Limit <p>Maximum number of results to return.</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
     }
 
     /**
-     * Get Query Offset Position 
-     * @return Offset Query Offset Position
+     * Get <p>Query offset.</p> 
+     * @return Offset <p>Query offset.</p>
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set Query Offset Position
-     * @param Offset Query Offset Position
+     * Set <p>Query offset.</p>
+     * @param Offset <p>Query offset.</p>
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get Sort by Ascending or Descending Order. Ascending: asc, Descending: desc. 
-     * @return Order Sort by Ascending or Descending Order. Ascending: asc, Descending: desc.
+     * Get <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p> 
+     * @return Order <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
      */
     public String getOrder() {
         return this.Order;
     }
 
     /**
-     * Set Sort by Ascending or Descending Order. Ascending: asc, Descending: desc.
-     * @param Order Sort by Ascending or Descending Order. Ascending: asc, Descending: desc.
+     * Set <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
+     * @param Order <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
      */
     public void setOrder(String Order) {
         this.Order = Order;
     }
 
     /**
-     * Get Fields to Sort 
-     * @return By Fields to Sort
+     * Get <p>Field to sort by.</p> 
+     * @return By <p>Field to sort by.</p>
      */
     public String getBy() {
         return this.By;
     }
 
     /**
-     * Set Fields to Sort
-     * @param By Fields to Sort
+     * Set <p>Field to sort by.</p>
+     * @param By <p>Field to sort by.</p>
      */
     public void setBy(String By) {
         this.By = By;
     }
 
     /**
-     * Get Filtered Columns and Content 
-     * @return Filters Filtered Columns and Content
+     * Get <p>Columns and content to filter.</p> 
+     * @return Filters <p>Columns and content to filter.</p>
      */
     public WhereFilter [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set Filtered Columns and Content
-     * @param Filters Filtered Columns and Content
+     * Set <p>Columns and content to filter.</p>
+     * @param Filters <p>Columns and content to filter.</p>
      */
     public void setFilters(WhereFilter [] Filters) {
         this.Filters = Filters;
     }
 
     /**
-     * Get Can be left blank. Log usage query time. 
-     * @return StartTime Can be left blank. Log usage query time.
+     * Get <p>Can be left empty. The log query time is used.</p> 
+     * @return StartTime <p>Can be left empty. The log query time is used.</p>
      */
     public String getStartTime() {
         return this.StartTime;
     }
 
     /**
-     * Set Can be left blank. Log usage query time.
-     * @param StartTime Can be left blank. Log usage query time.
+     * Set <p>Can be left empty. The log query time is used.</p>
+     * @param StartTime <p>Can be left empty. The log query time is used.</p>
      */
     public void setStartTime(String StartTime) {
         this.StartTime = StartTime;
     }
 
     /**
-     * Get Can be left blank. Log usage query time. 
-     * @return EndTime Can be left blank. Log usage query time.
+     * Get <p>Can be left empty. The log query time is used.</p> 
+     * @return EndTime <p>Can be left empty. The log query time is used.</p>
      */
     public String getEndTime() {
         return this.EndTime;
     }
 
     /**
-     * Set Can be left blank. Log usage query time.
-     * @param EndTime Can be left blank. Log usage query time.
+     * Set <p>Can be left empty. The log query time is used.</p>
+     * @param EndTime <p>Can be left empty. The log query time is used.</p>
      */
     public void setEndTime(String EndTime) {
         this.EndTime = EndTime;

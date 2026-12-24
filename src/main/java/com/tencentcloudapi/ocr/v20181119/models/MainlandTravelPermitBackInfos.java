@@ -24,92 +24,92 @@ import java.util.HashMap;
 public class MainlandTravelPermitBackInfos extends AbstractModel {
 
     /**
-    * 
+    * String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
     */
     @SerializedName("Type")
     @Expose
     private String Type;
 
     /**
-    * 
+    * Chinese Name on the back side of the card
     */
     @SerializedName("Name")
     @Expose
     private String Name;
 
     /**
-    * 
+    * ID Number on the back side of the card
     */
     @SerializedName("IDNumber")
     @Expose
     private String IDNumber;
 
     /**
-    * 
+    * Previous Permit Number
     */
     @SerializedName("HistoryNumber")
     @Expose
     private String HistoryNumber;
 
     /**
-     * Get  
-     * @return Type 
+     * Get String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents 
+     * @return Type String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
      */
     public String getType() {
         return this.Type;
     }
 
     /**
-     * Set 
-     * @param Type 
+     * Set String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
+     * @param Type String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
      */
     public void setType(String Type) {
         this.Type = Type;
     }
 
     /**
-     * Get  
-     * @return Name 
+     * Get Chinese Name on the back side of the card 
+     * @return Name Chinese Name on the back side of the card
      */
     public String getName() {
         return this.Name;
     }
 
     /**
-     * Set 
-     * @param Name 
+     * Set Chinese Name on the back side of the card
+     * @param Name Chinese Name on the back side of the card
      */
     public void setName(String Name) {
         this.Name = Name;
     }
 
     /**
-     * Get  
-     * @return IDNumber 
+     * Get ID Number on the back side of the card 
+     * @return IDNumber ID Number on the back side of the card
      */
     public String getIDNumber() {
         return this.IDNumber;
     }
 
     /**
-     * Set 
-     * @param IDNumber 
+     * Set ID Number on the back side of the card
+     * @param IDNumber ID Number on the back side of the card
      */
     public void setIDNumber(String IDNumber) {
         this.IDNumber = IDNumber;
     }
 
     /**
-     * Get  
-     * @return HistoryNumber 
+     * Get Previous Permit Number 
+     * @return HistoryNumber Previous Permit Number
      */
     public String getHistoryNumber() {
         return this.HistoryNumber;
     }
 
     /**
-     * Set 
-     * @param HistoryNumber 
+     * Set Previous Permit Number
+     * @param HistoryNumber Previous Permit Number
      */
     public void setHistoryNumber(String HistoryNumber) {
         this.HistoryNumber = HistoryNumber;

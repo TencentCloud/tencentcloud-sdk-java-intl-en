@@ -24,21 +24,21 @@ import java.util.HashMap;
 public class ExposeTrendItem extends AbstractModel {
 
     /**
-    * Number of fully open ports
+    * Number of fully exposed services.
     */
     @SerializedName("OpenCount")
     @Expose
     private Long OpenCount;
 
     /**
-    * Number of restricted accesses
+    * Number of services with restricted access.
     */
     @SerializedName("AclCount")
     @Expose
     private Long AclCount;
 
     /**
-    * Number of inaccessible instances
+    * Number of inaccessible services.
     */
     @SerializedName("CloseCount")
     @Expose
@@ -52,48 +52,48 @@ public class ExposeTrendItem extends AbstractModel {
     private String Date;
 
     /**
-     * Get Number of fully open ports 
-     * @return OpenCount Number of fully open ports
+     * Get Number of fully exposed services. 
+     * @return OpenCount Number of fully exposed services.
      */
     public Long getOpenCount() {
         return this.OpenCount;
     }
 
     /**
-     * Set Number of fully open ports
-     * @param OpenCount Number of fully open ports
+     * Set Number of fully exposed services.
+     * @param OpenCount Number of fully exposed services.
      */
     public void setOpenCount(Long OpenCount) {
         this.OpenCount = OpenCount;
     }
 
     /**
-     * Get Number of restricted accesses 
-     * @return AclCount Number of restricted accesses
+     * Get Number of services with restricted access. 
+     * @return AclCount Number of services with restricted access.
      */
     public Long getAclCount() {
         return this.AclCount;
     }
 
     /**
-     * Set Number of restricted accesses
-     * @param AclCount Number of restricted accesses
+     * Set Number of services with restricted access.
+     * @param AclCount Number of services with restricted access.
      */
     public void setAclCount(Long AclCount) {
         this.AclCount = AclCount;
     }
 
     /**
-     * Get Number of inaccessible instances 
-     * @return CloseCount Number of inaccessible instances
+     * Get Number of inaccessible services. 
+     * @return CloseCount Number of inaccessible services.
      */
     public Long getCloseCount() {
         return this.CloseCount;
     }
 
     /**
-     * Set Number of inaccessible instances
-     * @param CloseCount Number of inaccessible instances
+     * Set Number of inaccessible services.
+     * @param CloseCount Number of inaccessible services.
      */
     public void setCloseCount(Long CloseCount) {
         this.CloseCount = CloseCount;

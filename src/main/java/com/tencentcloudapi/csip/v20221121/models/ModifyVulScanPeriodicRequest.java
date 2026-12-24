@@ -24,371 +24,394 @@ import java.util.HashMap;
 public class ModifyVulScanPeriodicRequest extends AbstractModel {
 
     /**
-    * <p>Period scanning switch (0-off, 1-on)</p>
+    * <p>Periodic scan switch. Valid values: 0 (off) and 1 (on).</p>
     */
     @SerializedName("Status")
     @Expose
     private Long Status;
 
     /**
-    * <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+    * <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
     */
     @SerializedName("VulCategory")
     @Expose
     private String [] VulCategory;
 
     /**
-    * <p>Vulnerability level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
+    * <p>Vulnerability severity.</p><p>Valid values:</p><ul><li>LOW: Low</li><li>MEDIUM: Medium</li><li>HIGH: High</li><li>CRITICAL: Critical</li></ul>
     */
     @SerializedName("Level")
     @Expose
     private String [] Level;
 
     /**
-    * <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison+POC detection)</p>
+    * <p>Scan mode. Valid values: VersionCompare (version comparison), POC (POC detection), and VersionComparePOC (version comparison + POC detection).</p>
     */
     @SerializedName("Method")
     @Expose
     private String Method;
 
     /**
-    * <p>Start time (09:00:00)</p>
+    * <p>Start time (09:00:00).</p>
     */
     @SerializedName("StartTime")
     @Expose
     private String StartTime;
 
     /**
-    * <p>End time (18:00:00)</p>
+    * <p>End time (18:00:00).</p>
     */
     @SerializedName("EndTime")
     @Expose
     private String EndTime;
 
     /**
-    * <p>Asset scope (0-All assets, 1-Custom assets, 2-Remove asset, 3-Automatic asset match)</p>
+    * <p>Asset scope. Valid values: 0 (all assets), 1 (selected assets), 2 (excluded assets), and 3 (automatic asset matching).</p>
     */
     @SerializedName("AssetRange")
     @Expose
     private Long AssetRange;
 
     /**
-    * <p>Period scanning type</p><p>Enumeration value:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
+    * <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
     */
     @SerializedName("CycleType")
     @Expose
     private Long CycleType;
 
     /**
-    * <p>Scan timeout duration</p><p>Measurement unit: second</p>
+    * <p>Scan timeout period.</p><p>Unit: Seconds.</p>
     */
     @SerializedName("Timeout")
     @Expose
     private Long Timeout;
 
     /**
-    * <p>Cycle value</p><p>Value ranges from 1 to 31</p><p>Measurement unit: day of the week or per month</p>
+    * <p>Periodic value.</p><p>Valid range: [1, 31].</p><p>Unit: Day of the week or day of the month.</p>
     */
     @SerializedName("CycleValue")
     @Expose
     private Long [] CycleValue;
 
     /**
-    * <p>Group account member id</p>
+    * <p>Member id of the organization account.</p>
     */
     @SerializedName("MemberId")
     @Expose
     private String [] MemberId;
 
     /**
-    * <p>Asset list (instance_id list)</p>
+    * <p>Asset list (list of instance_id).</p>
     */
     @SerializedName("AssetList")
     @Expose
     private String [] AssetList;
 
     /**
-    * <p>Whether to run the synchronize configuration 0-not allowed, 1-allowed</p>
+    * <p>Whether to run the synchronized configuration. Valid values: 0 (not allowed) and 1 (allowed).</p>
     */
     @SerializedName("AllowSync")
     @Expose
     private Long AllowSync;
 
     /**
-    * <p>Whether the admin account has enabled the auto sync configuration switch 0-Off, 1-On</p>
+    * <p>Whether the administrator account has enabled automatic configuration synchronization. Valid values: 0 (disabled) and 1 (enabled).</p>
     */
     @SerializedName("EnableSync")
     @Expose
     private Long EnableSync;
 
     /**
-    * <p>Configuration sync to which account appid</p>
+    * <p>AppIDs of the accounts to which the configuration is synchronized.</p>
     */
     @SerializedName("SyncTo")
     @Expose
     private Long [] SyncTo;
 
     /**
-    * <p>Tag ID</p>
+    * <p>Tag ID.</p>
     */
     @SerializedName("TagIds")
     @Expose
     private Long [] TagIds;
 
     /**
-     * Get <p>Period scanning switch (0-off, 1-on)</p> 
-     * @return Status <p>Period scanning switch (0-off, 1-on)</p>
+    * <p>Prioritize the use of Tencent Cloud software sources.</p>
+    */
+    @SerializedName("PreferCloudSource")
+    @Expose
+    private Boolean PreferCloudSource;
+
+    /**
+     * Get <p>Periodic scan switch. Valid values: 0 (off) and 1 (on).</p> 
+     * @return Status <p>Periodic scan switch. Valid values: 0 (off) and 1 (on).</p>
      */
     public Long getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>Period scanning switch (0-off, 1-on)</p>
-     * @param Status <p>Period scanning switch (0-off, 1-on)</p>
+     * Set <p>Periodic scan switch. Valid values: 0 (off) and 1 (on).</p>
+     * @param Status <p>Periodic scan switch. Valid values: 0 (off) and 1 (on).</p>
      */
     public void setStatus(Long Status) {
         this.Status = Status;
     }
 
     /**
-     * Get <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul> 
-     * @return VulCategory <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+     * Get <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul> 
+     * @return VulCategory <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
      */
     public String [] getVulCategory() {
         return this.VulCategory;
     }
 
     /**
-     * Set <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
-     * @param VulCategory <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+     * Set <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+     * @param VulCategory <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
      */
     public void setVulCategory(String [] VulCategory) {
         this.VulCategory = VulCategory;
     }
 
     /**
-     * Get <p>Vulnerability level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul> 
-     * @return Level <p>Vulnerability level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
+     * Get <p>Vulnerability severity.</p><p>Valid values:</p><ul><li>LOW: Low</li><li>MEDIUM: Medium</li><li>HIGH: High</li><li>CRITICAL: Critical</li></ul> 
+     * @return Level <p>Vulnerability severity.</p><p>Valid values:</p><ul><li>LOW: Low</li><li>MEDIUM: Medium</li><li>HIGH: High</li><li>CRITICAL: Critical</li></ul>
      */
     public String [] getLevel() {
         return this.Level;
     }
 
     /**
-     * Set <p>Vulnerability level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
-     * @param Level <p>Vulnerability level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
+     * Set <p>Vulnerability severity.</p><p>Valid values:</p><ul><li>LOW: Low</li><li>MEDIUM: Medium</li><li>HIGH: High</li><li>CRITICAL: Critical</li></ul>
+     * @param Level <p>Vulnerability severity.</p><p>Valid values:</p><ul><li>LOW: Low</li><li>MEDIUM: Medium</li><li>HIGH: High</li><li>CRITICAL: Critical</li></ul>
      */
     public void setLevel(String [] Level) {
         this.Level = Level;
     }
 
     /**
-     * Get <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison+POC detection)</p> 
-     * @return Method <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison+POC detection)</p>
+     * Get <p>Scan mode. Valid values: VersionCompare (version comparison), POC (POC detection), and VersionComparePOC (version comparison + POC detection).</p> 
+     * @return Method <p>Scan mode. Valid values: VersionCompare (version comparison), POC (POC detection), and VersionComparePOC (version comparison + POC detection).</p>
      */
     public String getMethod() {
         return this.Method;
     }
 
     /**
-     * Set <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison+POC detection)</p>
-     * @param Method <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison+POC detection)</p>
+     * Set <p>Scan mode. Valid values: VersionCompare (version comparison), POC (POC detection), and VersionComparePOC (version comparison + POC detection).</p>
+     * @param Method <p>Scan mode. Valid values: VersionCompare (version comparison), POC (POC detection), and VersionComparePOC (version comparison + POC detection).</p>
      */
     public void setMethod(String Method) {
         this.Method = Method;
     }
 
     /**
-     * Get <p>Start time (09:00:00)</p> 
-     * @return StartTime <p>Start time (09:00:00)</p>
+     * Get <p>Start time (09:00:00).</p> 
+     * @return StartTime <p>Start time (09:00:00).</p>
      */
     public String getStartTime() {
         return this.StartTime;
     }
 
     /**
-     * Set <p>Start time (09:00:00)</p>
-     * @param StartTime <p>Start time (09:00:00)</p>
+     * Set <p>Start time (09:00:00).</p>
+     * @param StartTime <p>Start time (09:00:00).</p>
      */
     public void setStartTime(String StartTime) {
         this.StartTime = StartTime;
     }
 
     /**
-     * Get <p>End time (18:00:00)</p> 
-     * @return EndTime <p>End time (18:00:00)</p>
+     * Get <p>End time (18:00:00).</p> 
+     * @return EndTime <p>End time (18:00:00).</p>
      */
     public String getEndTime() {
         return this.EndTime;
     }
 
     /**
-     * Set <p>End time (18:00:00)</p>
-     * @param EndTime <p>End time (18:00:00)</p>
+     * Set <p>End time (18:00:00).</p>
+     * @param EndTime <p>End time (18:00:00).</p>
      */
     public void setEndTime(String EndTime) {
         this.EndTime = EndTime;
     }
 
     /**
-     * Get <p>Asset scope (0-All assets, 1-Custom assets, 2-Remove asset, 3-Automatic asset match)</p> 
-     * @return AssetRange <p>Asset scope (0-All assets, 1-Custom assets, 2-Remove asset, 3-Automatic asset match)</p>
+     * Get <p>Asset scope. Valid values: 0 (all assets), 1 (selected assets), 2 (excluded assets), and 3 (automatic asset matching).</p> 
+     * @return AssetRange <p>Asset scope. Valid values: 0 (all assets), 1 (selected assets), 2 (excluded assets), and 3 (automatic asset matching).</p>
      */
     public Long getAssetRange() {
         return this.AssetRange;
     }
 
     /**
-     * Set <p>Asset scope (0-All assets, 1-Custom assets, 2-Remove asset, 3-Automatic asset match)</p>
-     * @param AssetRange <p>Asset scope (0-All assets, 1-Custom assets, 2-Remove asset, 3-Automatic asset match)</p>
+     * Set <p>Asset scope. Valid values: 0 (all assets), 1 (selected assets), 2 (excluded assets), and 3 (automatic asset matching).</p>
+     * @param AssetRange <p>Asset scope. Valid values: 0 (all assets), 1 (selected assets), 2 (excluded assets), and 3 (automatic asset matching).</p>
      */
     public void setAssetRange(Long AssetRange) {
         this.AssetRange = AssetRange;
     }
 
     /**
-     * Get <p>Period scanning type</p><p>Enumeration value:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul> 
-     * @return CycleType <p>Period scanning type</p><p>Enumeration value:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
+     * Get <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul> 
+     * @return CycleType <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
      */
     public Long getCycleType() {
         return this.CycleType;
     }
 
     /**
-     * Set <p>Period scanning type</p><p>Enumeration value:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
-     * @param CycleType <p>Period scanning type</p><p>Enumeration value:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
+     * Set <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
+     * @param CycleType <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
      */
     public void setCycleType(Long CycleType) {
         this.CycleType = CycleType;
     }
 
     /**
-     * Get <p>Scan timeout duration</p><p>Measurement unit: second</p> 
-     * @return Timeout <p>Scan timeout duration</p><p>Measurement unit: second</p>
+     * Get <p>Scan timeout period.</p><p>Unit: Seconds.</p> 
+     * @return Timeout <p>Scan timeout period.</p><p>Unit: Seconds.</p>
      */
     public Long getTimeout() {
         return this.Timeout;
     }
 
     /**
-     * Set <p>Scan timeout duration</p><p>Measurement unit: second</p>
-     * @param Timeout <p>Scan timeout duration</p><p>Measurement unit: second</p>
+     * Set <p>Scan timeout period.</p><p>Unit: Seconds.</p>
+     * @param Timeout <p>Scan timeout period.</p><p>Unit: Seconds.</p>
      */
     public void setTimeout(Long Timeout) {
         this.Timeout = Timeout;
     }
 
     /**
-     * Get <p>Cycle value</p><p>Value ranges from 1 to 31</p><p>Measurement unit: day of the week or per month</p> 
-     * @return CycleValue <p>Cycle value</p><p>Value ranges from 1 to 31</p><p>Measurement unit: day of the week or per month</p>
+     * Get <p>Periodic value.</p><p>Valid range: [1, 31].</p><p>Unit: Day of the week or day of the month.</p> 
+     * @return CycleValue <p>Periodic value.</p><p>Valid range: [1, 31].</p><p>Unit: Day of the week or day of the month.</p>
      */
     public Long [] getCycleValue() {
         return this.CycleValue;
     }
 
     /**
-     * Set <p>Cycle value</p><p>Value ranges from 1 to 31</p><p>Measurement unit: day of the week or per month</p>
-     * @param CycleValue <p>Cycle value</p><p>Value ranges from 1 to 31</p><p>Measurement unit: day of the week or per month</p>
+     * Set <p>Periodic value.</p><p>Valid range: [1, 31].</p><p>Unit: Day of the week or day of the month.</p>
+     * @param CycleValue <p>Periodic value.</p><p>Valid range: [1, 31].</p><p>Unit: Day of the week or day of the month.</p>
      */
     public void setCycleValue(Long [] CycleValue) {
         this.CycleValue = CycleValue;
     }
 
     /**
-     * Get <p>Group account member id</p> 
-     * @return MemberId <p>Group account member id</p>
+     * Get <p>Member id of the organization account.</p> 
+     * @return MemberId <p>Member id of the organization account.</p>
      */
     public String [] getMemberId() {
         return this.MemberId;
     }
 
     /**
-     * Set <p>Group account member id</p>
-     * @param MemberId <p>Group account member id</p>
+     * Set <p>Member id of the organization account.</p>
+     * @param MemberId <p>Member id of the organization account.</p>
      */
     public void setMemberId(String [] MemberId) {
         this.MemberId = MemberId;
     }
 
     /**
-     * Get <p>Asset list (instance_id list)</p> 
-     * @return AssetList <p>Asset list (instance_id list)</p>
+     * Get <p>Asset list (list of instance_id).</p> 
+     * @return AssetList <p>Asset list (list of instance_id).</p>
      */
     public String [] getAssetList() {
         return this.AssetList;
     }
 
     /**
-     * Set <p>Asset list (instance_id list)</p>
-     * @param AssetList <p>Asset list (instance_id list)</p>
+     * Set <p>Asset list (list of instance_id).</p>
+     * @param AssetList <p>Asset list (list of instance_id).</p>
      */
     public void setAssetList(String [] AssetList) {
         this.AssetList = AssetList;
     }
 
     /**
-     * Get <p>Whether to run the synchronize configuration 0-not allowed, 1-allowed</p> 
-     * @return AllowSync <p>Whether to run the synchronize configuration 0-not allowed, 1-allowed</p>
+     * Get <p>Whether to run the synchronized configuration. Valid values: 0 (not allowed) and 1 (allowed).</p> 
+     * @return AllowSync <p>Whether to run the synchronized configuration. Valid values: 0 (not allowed) and 1 (allowed).</p>
      */
     public Long getAllowSync() {
         return this.AllowSync;
     }
 
     /**
-     * Set <p>Whether to run the synchronize configuration 0-not allowed, 1-allowed</p>
-     * @param AllowSync <p>Whether to run the synchronize configuration 0-not allowed, 1-allowed</p>
+     * Set <p>Whether to run the synchronized configuration. Valid values: 0 (not allowed) and 1 (allowed).</p>
+     * @param AllowSync <p>Whether to run the synchronized configuration. Valid values: 0 (not allowed) and 1 (allowed).</p>
      */
     public void setAllowSync(Long AllowSync) {
         this.AllowSync = AllowSync;
     }
 
     /**
-     * Get <p>Whether the admin account has enabled the auto sync configuration switch 0-Off, 1-On</p> 
-     * @return EnableSync <p>Whether the admin account has enabled the auto sync configuration switch 0-Off, 1-On</p>
+     * Get <p>Whether the administrator account has enabled automatic configuration synchronization. Valid values: 0 (disabled) and 1 (enabled).</p> 
+     * @return EnableSync <p>Whether the administrator account has enabled automatic configuration synchronization. Valid values: 0 (disabled) and 1 (enabled).</p>
      */
     public Long getEnableSync() {
         return this.EnableSync;
     }
 
     /**
-     * Set <p>Whether the admin account has enabled the auto sync configuration switch 0-Off, 1-On</p>
-     * @param EnableSync <p>Whether the admin account has enabled the auto sync configuration switch 0-Off, 1-On</p>
+     * Set <p>Whether the administrator account has enabled automatic configuration synchronization. Valid values: 0 (disabled) and 1 (enabled).</p>
+     * @param EnableSync <p>Whether the administrator account has enabled automatic configuration synchronization. Valid values: 0 (disabled) and 1 (enabled).</p>
      */
     public void setEnableSync(Long EnableSync) {
         this.EnableSync = EnableSync;
     }
 
     /**
-     * Get <p>Configuration sync to which account appid</p> 
-     * @return SyncTo <p>Configuration sync to which account appid</p>
+     * Get <p>AppIDs of the accounts to which the configuration is synchronized.</p> 
+     * @return SyncTo <p>AppIDs of the accounts to which the configuration is synchronized.</p>
      */
     public Long [] getSyncTo() {
         return this.SyncTo;
     }
 
     /**
-     * Set <p>Configuration sync to which account appid</p>
-     * @param SyncTo <p>Configuration sync to which account appid</p>
+     * Set <p>AppIDs of the accounts to which the configuration is synchronized.</p>
+     * @param SyncTo <p>AppIDs of the accounts to which the configuration is synchronized.</p>
      */
     public void setSyncTo(Long [] SyncTo) {
         this.SyncTo = SyncTo;
     }
 
     /**
-     * Get <p>Tag ID</p> 
-     * @return TagIds <p>Tag ID</p>
+     * Get <p>Tag ID.</p> 
+     * @return TagIds <p>Tag ID.</p>
      */
     public Long [] getTagIds() {
         return this.TagIds;
     }
 
     /**
-     * Set <p>Tag ID</p>
-     * @param TagIds <p>Tag ID</p>
+     * Set <p>Tag ID.</p>
+     * @param TagIds <p>Tag ID.</p>
      */
     public void setTagIds(Long [] TagIds) {
         this.TagIds = TagIds;
+    }
+
+    /**
+     * Get <p>Prioritize the use of Tencent Cloud software sources.</p> 
+     * @return PreferCloudSource <p>Prioritize the use of Tencent Cloud software sources.</p>
+     */
+    public Boolean getPreferCloudSource() {
+        return this.PreferCloudSource;
+    }
+
+    /**
+     * Set <p>Prioritize the use of Tencent Cloud software sources.</p>
+     * @param PreferCloudSource <p>Prioritize the use of Tencent Cloud software sources.</p>
+     */
+    public void setPreferCloudSource(Boolean PreferCloudSource) {
+        this.PreferCloudSource = PreferCloudSource;
     }
 
     public ModifyVulScanPeriodicRequest() {
@@ -468,6 +491,9 @@ public class ModifyVulScanPeriodicRequest extends AbstractModel {
                 this.TagIds[i] = new Long(source.TagIds[i]);
             }
         }
+        if (source.PreferCloudSource != null) {
+            this.PreferCloudSource = new Boolean(source.PreferCloudSource);
+        }
     }
 
 
@@ -491,6 +517,7 @@ public class ModifyVulScanPeriodicRequest extends AbstractModel {
         this.setParamSimple(map, prefix + "EnableSync", this.EnableSync);
         this.setParamArraySimple(map, prefix + "SyncTo.", this.SyncTo);
         this.setParamArraySimple(map, prefix + "TagIds.", this.TagIds);
+        this.setParamSimple(map, prefix + "PreferCloudSource", this.PreferCloudSource);
 
     }
 }

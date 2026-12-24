@@ -38,21 +38,21 @@ public class LogAnalysisDeliveryCategory extends AbstractModel {
     private String LogCategory;
 
     /**
-    * <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
+    * <p>Category-level delivery switch. 0: off; 1: on.</p>
     */
     @SerializedName("Switch")
     @Expose
     private Long Switch;
 
     /**
-    * <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
+    * <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
     */
     @SerializedName("DeliveryStatus")
     @Expose
     private Long DeliveryStatus;
 
     /**
-    * <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+    * <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
     */
     @SerializedName("RuleGroups")
     @Expose
@@ -91,48 +91,48 @@ public class LogAnalysisDeliveryCategory extends AbstractModel {
     }
 
     /**
-     * Get <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p> 
-     * @return Switch <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
+     * Get <p>Category-level delivery switch. 0: off; 1: on.</p> 
+     * @return Switch <p>Category-level delivery switch. 0: off; 1: on.</p>
      */
     public Long getSwitch() {
         return this.Switch;
     }
 
     /**
-     * Set <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
-     * @param Switch <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
+     * Set <p>Category-level delivery switch. 0: off; 1: on.</p>
+     * @param Switch <p>Category-level delivery switch. 0: off; 1: on.</p>
      */
     public void setSwitch(Long Switch) {
         this.Switch = Switch;
     }
 
     /**
-     * Get <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p> 
-     * @return DeliveryStatus <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
+     * Get <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p> 
+     * @return DeliveryStatus <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
      */
     public Long getDeliveryStatus() {
         return this.DeliveryStatus;
     }
 
     /**
-     * Set <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
-     * @param DeliveryStatus <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
+     * Set <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
+     * @param DeliveryStatus <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
      */
     public void setDeliveryStatus(Long DeliveryStatus) {
         this.DeliveryStatus = DeliveryStatus;
     }
 
     /**
-     * Get <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p> 
-     * @return RuleGroups <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+     * Get <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p> 
+     * @return RuleGroups <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
      */
     public LogAnalysisDeliveryRuleGroup [] getRuleGroups() {
         return this.RuleGroups;
     }
 
     /**
-     * Set <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
-     * @param RuleGroups <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+     * Set <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+     * @param RuleGroups <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
      */
     public void setRuleGroups(LogAnalysisDeliveryRuleGroup [] RuleGroups) {
         this.RuleGroups = RuleGroups;

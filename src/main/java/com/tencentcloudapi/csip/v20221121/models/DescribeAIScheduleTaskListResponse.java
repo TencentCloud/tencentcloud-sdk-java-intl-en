@@ -31,7 +31,7 @@ public class DescribeAIScheduleTaskListResponse extends AbstractModel {
     private AiScheduleTaskInfo [] TaskSet;
 
     /**
-    * <p>Total quantity.</p>
+    * <p>Total count.</p>
     */
     @SerializedName("TotalCount")
     @Expose
@@ -61,16 +61,16 @@ public class DescribeAIScheduleTaskListResponse extends AbstractModel {
     }
 
     /**
-     * Get <p>Total quantity.</p> 
-     * @return TotalCount <p>Total quantity.</p>
+     * Get <p>Total count.</p> 
+     * @return TotalCount <p>Total count.</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set <p>Total quantity.</p>
-     * @param TotalCount <p>Total quantity.</p>
+     * Set <p>Total count.</p>
+     * @param TotalCount <p>Total count.</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;

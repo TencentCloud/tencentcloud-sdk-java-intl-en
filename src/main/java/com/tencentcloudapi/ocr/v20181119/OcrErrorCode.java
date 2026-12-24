@@ -72,11 +72,17 @@ public enum OcrErrorCode {
      /* Not a passport. */
      FAILEDOPERATION_NOPASSPORT("FailedOperation.NoPassport"),
      
+     /* The card type in the image is not supported. */
+     FAILEDOPERATION_NOSUPPORTEDCARD("FailedOperation.NoSupportedCard"),
+     
      /* Not the specified document. */
      FAILEDOPERATION_NOTAPPOINTCARD("FailedOperation.NotAppointCard"),
      
      /* OCR recognition failed. */
      FAILEDOPERATION_OCRFAILED("FailedOperation.OcrFailed"),
+     
+     /* No content was recognized from the card */
+     FAILEDOPERATION_OCRNORESULT("FailedOperation.OcrNoResult"),
      
      /* Failed to parse the PDF file. The file may be corrupted, encrypted or contains unsupported content. */
      FAILEDOPERATION_PDFPARSEFAILED("FailedOperation.PDFParseFailed"),

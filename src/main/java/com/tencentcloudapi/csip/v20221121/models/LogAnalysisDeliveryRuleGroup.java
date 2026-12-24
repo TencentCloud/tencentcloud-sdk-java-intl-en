@@ -24,35 +24,35 @@ import java.util.HashMap;
 public class LogAnalysisDeliveryRuleGroup extends AbstractModel {
 
     /**
-    * <p>Log subcategories delivered by this group.</p>
+    * <p>Log subcategories delivered by this group</p>
     */
     @SerializedName("LogSubCategory")
     @Expose
     private String [] LogSubCategory;
 
     /**
-    * <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
+    * <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
     */
     @SerializedName("IsAllSubCategory")
     @Expose
     private Long IsAllSubCategory;
 
     /**
-    * <p>Target region.</p>
+    * <p>Target region</p>
     */
     @SerializedName("Region")
     @Expose
     private String Region;
 
     /**
-    * <p>Logset ID.</p>
+    * <p>Logset ID</p>
     */
     @SerializedName("LogsetId")
     @Expose
     private String LogsetId;
 
     /**
-    * <p>Logset name.</p>
+    * <p>Logset name</p>
     */
     @SerializedName("LogsetName")
     @Expose
@@ -73,108 +73,108 @@ public class LogAnalysisDeliveryRuleGroup extends AbstractModel {
     private String TopicName;
 
     /**
-    * <p>CLS delivery task ID. Read-only field, ignored when writing.</p>
+    * <p>CLS delivery task ID. Read-only field, ignored when writing</p>
     */
     @SerializedName("InstanceId")
     @Expose
     private String InstanceId;
 
     /**
-    * <p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
+    * <p>Delivery status of this rule group. Read-only field, ignored when writing</p>
     */
     @SerializedName("DeliveryStatus")
     @Expose
     private Long DeliveryStatus;
 
     /**
-    * <p>Error message of this rule group. Read-only field, ignored when writing.</p>
+    * <p>Error message of this rule group. Read-only field, ignored when writing</p>
     */
     @SerializedName("ErrorInfo")
     @Expose
     private String ErrorInfo;
 
     /**
-    * <p>Last updated time. Read-only field, ignored when writing.</p>
+    * <p>Last updated time. Read-only field, ignored when writing</p>
     */
     @SerializedName("UpdateTime")
     @Expose
     private String UpdateTime;
 
     /**
-     * Get <p>Log subcategories delivered by this group.</p> 
-     * @return LogSubCategory <p>Log subcategories delivered by this group.</p>
+     * Get <p>Log subcategories delivered by this group</p> 
+     * @return LogSubCategory <p>Log subcategories delivered by this group</p>
      */
     public String [] getLogSubCategory() {
         return this.LogSubCategory;
     }
 
     /**
-     * Set <p>Log subcategories delivered by this group.</p>
-     * @param LogSubCategory <p>Log subcategories delivered by this group.</p>
+     * Set <p>Log subcategories delivered by this group</p>
+     * @param LogSubCategory <p>Log subcategories delivered by this group</p>
      */
     public void setLogSubCategory(String [] LogSubCategory) {
         this.LogSubCategory = LogSubCategory;
     }
 
     /**
-     * Get <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p> 
-     * @return IsAllSubCategory <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
+     * Get <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p> 
+     * @return IsAllSubCategory <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
      */
     public Long getIsAllSubCategory() {
         return this.IsAllSubCategory;
     }
 
     /**
-     * Set <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
-     * @param IsAllSubCategory <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
+     * Set <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
+     * @param IsAllSubCategory <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
      */
     public void setIsAllSubCategory(Long IsAllSubCategory) {
         this.IsAllSubCategory = IsAllSubCategory;
     }
 
     /**
-     * Get <p>Target region.</p> 
-     * @return Region <p>Target region.</p>
+     * Get <p>Target region</p> 
+     * @return Region <p>Target region</p>
      */
     public String getRegion() {
         return this.Region;
     }
 
     /**
-     * Set <p>Target region.</p>
-     * @param Region <p>Target region.</p>
+     * Set <p>Target region</p>
+     * @param Region <p>Target region</p>
      */
     public void setRegion(String Region) {
         this.Region = Region;
     }
 
     /**
-     * Get <p>Logset ID.</p> 
-     * @return LogsetId <p>Logset ID.</p>
+     * Get <p>Logset ID</p> 
+     * @return LogsetId <p>Logset ID</p>
      */
     public String getLogsetId() {
         return this.LogsetId;
     }
 
     /**
-     * Set <p>Logset ID.</p>
-     * @param LogsetId <p>Logset ID.</p>
+     * Set <p>Logset ID</p>
+     * @param LogsetId <p>Logset ID</p>
      */
     public void setLogsetId(String LogsetId) {
         this.LogsetId = LogsetId;
     }
 
     /**
-     * Get <p>Logset name.</p> 
-     * @return LogsetName <p>Logset name.</p>
+     * Get <p>Logset name</p> 
+     * @return LogsetName <p>Logset name</p>
      */
     public String getLogsetName() {
         return this.LogsetName;
     }
 
     /**
-     * Set <p>Logset name.</p>
-     * @param LogsetName <p>Logset name.</p>
+     * Set <p>Logset name</p>
+     * @param LogsetName <p>Logset name</p>
      */
     public void setLogsetName(String LogsetName) {
         this.LogsetName = LogsetName;
@@ -213,64 +213,64 @@ public class LogAnalysisDeliveryRuleGroup extends AbstractModel {
     }
 
     /**
-     * Get <p>CLS delivery task ID. Read-only field, ignored when writing.</p> 
-     * @return InstanceId <p>CLS delivery task ID. Read-only field, ignored when writing.</p>
+     * Get <p>CLS delivery task ID. Read-only field, ignored when writing</p> 
+     * @return InstanceId <p>CLS delivery task ID. Read-only field, ignored when writing</p>
      */
     public String getInstanceId() {
         return this.InstanceId;
     }
 
     /**
-     * Set <p>CLS delivery task ID. Read-only field, ignored when writing.</p>
-     * @param InstanceId <p>CLS delivery task ID. Read-only field, ignored when writing.</p>
+     * Set <p>CLS delivery task ID. Read-only field, ignored when writing</p>
+     * @param InstanceId <p>CLS delivery task ID. Read-only field, ignored when writing</p>
      */
     public void setInstanceId(String InstanceId) {
         this.InstanceId = InstanceId;
     }
 
     /**
-     * Get <p>Delivery status of this rule group. Read-only field, ignored when writing.</p> 
-     * @return DeliveryStatus <p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
+     * Get <p>Delivery status of this rule group. Read-only field, ignored when writing</p> 
+     * @return DeliveryStatus <p>Delivery status of this rule group. Read-only field, ignored when writing</p>
      */
     public Long getDeliveryStatus() {
         return this.DeliveryStatus;
     }
 
     /**
-     * Set <p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
-     * @param DeliveryStatus <p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
+     * Set <p>Delivery status of this rule group. Read-only field, ignored when writing</p>
+     * @param DeliveryStatus <p>Delivery status of this rule group. Read-only field, ignored when writing</p>
      */
     public void setDeliveryStatus(Long DeliveryStatus) {
         this.DeliveryStatus = DeliveryStatus;
     }
 
     /**
-     * Get <p>Error message of this rule group. Read-only field, ignored when writing.</p> 
-     * @return ErrorInfo <p>Error message of this rule group. Read-only field, ignored when writing.</p>
+     * Get <p>Error message of this rule group. Read-only field, ignored when writing</p> 
+     * @return ErrorInfo <p>Error message of this rule group. Read-only field, ignored when writing</p>
      */
     public String getErrorInfo() {
         return this.ErrorInfo;
     }
 
     /**
-     * Set <p>Error message of this rule group. Read-only field, ignored when writing.</p>
-     * @param ErrorInfo <p>Error message of this rule group. Read-only field, ignored when writing.</p>
+     * Set <p>Error message of this rule group. Read-only field, ignored when writing</p>
+     * @param ErrorInfo <p>Error message of this rule group. Read-only field, ignored when writing</p>
      */
     public void setErrorInfo(String ErrorInfo) {
         this.ErrorInfo = ErrorInfo;
     }
 
     /**
-     * Get <p>Last updated time. Read-only field, ignored when writing.</p> 
-     * @return UpdateTime <p>Last updated time. Read-only field, ignored when writing.</p>
+     * Get <p>Last updated time. Read-only field, ignored when writing</p> 
+     * @return UpdateTime <p>Last updated time. Read-only field, ignored when writing</p>
      */
     public String getUpdateTime() {
         return this.UpdateTime;
     }
 
     /**
-     * Set <p>Last updated time. Read-only field, ignored when writing.</p>
-     * @param UpdateTime <p>Last updated time. Read-only field, ignored when writing.</p>
+     * Set <p>Last updated time. Read-only field, ignored when writing</p>
+     * @param UpdateTime <p>Last updated time. Read-only field, ignored when writing</p>
      */
     public void setUpdateTime(String UpdateTime) {
         this.UpdateTime = UpdateTime;

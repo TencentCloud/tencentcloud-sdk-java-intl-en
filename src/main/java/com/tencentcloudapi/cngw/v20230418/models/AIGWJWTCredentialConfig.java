@@ -1,0 +1,152 @@
+/*
+ * Copyright (c) 2017-2025 Tencent. All Rights Reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+package com.tencentcloudapi.cngw.v20230418.models;
+
+import com.tencentcloudapi.common.AbstractModel;
+import com.tencentcloudapi.common.SSEResponseModel;
+import com.google.gson.annotations.SerializedName;
+import com.google.gson.annotations.Expose;
+import java.util.HashMap;
+
+public class AIGWJWTCredentialConfig extends AbstractModel {
+
+    /**
+    * <p>Signature algorithm. Valid values: HS256, HS384, HS512, RS256, RS384, RS512, ES256, ES384, and ES512.</p>
+    */
+    @SerializedName("Algorithm")
+    @Expose
+    private String Algorithm;
+
+    /**
+    * <p>JWT consumer identifier, iss claim.</p>
+    */
+    @SerializedName("Key")
+    @Expose
+    private String Key;
+
+    /**
+    * <p>Public key in PEM format for RS/ES. Required only when Algorithm is RS256/RS384/RS512/ES256/ES384/ES512. Leave empty for HS*.</p>
+    */
+    @SerializedName("RSAPublicKey")
+    @Expose
+    private String RSAPublicKey;
+
+    /**
+    * <p>HS symmetric key. Required only when Algorithm is HS256/HS384/HS512. Leave empty for RS/ES*.</p>
+    */
+    @SerializedName("Secret")
+    @Expose
+    private String Secret;
+
+    /**
+     * Get <p>Signature algorithm. Valid values: HS256, HS384, HS512, RS256, RS384, RS512, ES256, ES384, and ES512.</p> 
+     * @return Algorithm <p>Signature algorithm. Valid values: HS256, HS384, HS512, RS256, RS384, RS512, ES256, ES384, and ES512.</p>
+     */
+    public String getAlgorithm() {
+        return this.Algorithm;
+    }
+
+    /**
+     * Set <p>Signature algorithm. Valid values: HS256, HS384, HS512, RS256, RS384, RS512, ES256, ES384, and ES512.</p>
+     * @param Algorithm <p>Signature algorithm. Valid values: HS256, HS384, HS512, RS256, RS384, RS512, ES256, ES384, and ES512.</p>
+     */
+    public void setAlgorithm(String Algorithm) {
+        this.Algorithm = Algorithm;
+    }
+
+    /**
+     * Get <p>JWT consumer identifier, iss claim.</p> 
+     * @return Key <p>JWT consumer identifier, iss claim.</p>
+     */
+    public String getKey() {
+        return this.Key;
+    }
+
+    /**
+     * Set <p>JWT consumer identifier, iss claim.</p>
+     * @param Key <p>JWT consumer identifier, iss claim.</p>
+     */
+    public void setKey(String Key) {
+        this.Key = Key;
+    }
+
+    /**
+     * Get <p>Public key in PEM format for RS/ES. Required only when Algorithm is RS256/RS384/RS512/ES256/ES384/ES512. Leave empty for HS*.</p> 
+     * @return RSAPublicKey <p>Public key in PEM format for RS/ES. Required only when Algorithm is RS256/RS384/RS512/ES256/ES384/ES512. Leave empty for HS*.</p>
+     */
+    public String getRSAPublicKey() {
+        return this.RSAPublicKey;
+    }
+
+    /**
+     * Set <p>Public key in PEM format for RS/ES. Required only when Algorithm is RS256/RS384/RS512/ES256/ES384/ES512. Leave empty for HS*.</p>
+     * @param RSAPublicKey <p>Public key in PEM format for RS/ES. Required only when Algorithm is RS256/RS384/RS512/ES256/ES384/ES512. Leave empty for HS*.</p>
+     */
+    public void setRSAPublicKey(String RSAPublicKey) {
+        this.RSAPublicKey = RSAPublicKey;
+    }
+
+    /**
+     * Get <p>HS symmetric key. Required only when Algorithm is HS256/HS384/HS512. Leave empty for RS/ES*.</p> 
+     * @return Secret <p>HS symmetric key. Required only when Algorithm is HS256/HS384/HS512. Leave empty for RS/ES*.</p>
+     */
+    public String getSecret() {
+        return this.Secret;
+    }
+
+    /**
+     * Set <p>HS symmetric key. Required only when Algorithm is HS256/HS384/HS512. Leave empty for RS/ES*.</p>
+     * @param Secret <p>HS symmetric key. Required only when Algorithm is HS256/HS384/HS512. Leave empty for RS/ES*.</p>
+     */
+    public void setSecret(String Secret) {
+        this.Secret = Secret;
+    }
+
+    public AIGWJWTCredentialConfig() {
+    }
+
+    /**
+     * NOTE: Any ambiguous key set via .set("AnyKey", "value") will be a shallow copy,
+     *       and any explicit key, i.e Foo, set via .setFoo("value") will be a deep copy.
+     */
+    public AIGWJWTCredentialConfig(AIGWJWTCredentialConfig source) {
+        if (source.Algorithm != null) {
+            this.Algorithm = new String(source.Algorithm);
+        }
+        if (source.Key != null) {
+            this.Key = new String(source.Key);
+        }
+        if (source.RSAPublicKey != null) {
+            this.RSAPublicKey = new String(source.RSAPublicKey);
+        }
+        if (source.Secret != null) {
+            this.Secret = new String(source.Secret);
+        }
+    }
+
+
+    /**
+     * Internal implementation, normal users should not use it.
+     */
+    public void toMap(HashMap<String, String> map, String prefix) {
+        this.setParamSimple(map, prefix + "Algorithm", this.Algorithm);
+        this.setParamSimple(map, prefix + "Key", this.Key);
+        this.setParamSimple(map, prefix + "RSAPublicKey", this.RSAPublicKey);
+        this.setParamSimple(map, prefix + "Secret", this.Secret);
+
+    }
+}
+

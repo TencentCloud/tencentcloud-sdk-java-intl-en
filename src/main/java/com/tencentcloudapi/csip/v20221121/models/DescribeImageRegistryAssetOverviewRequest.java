@@ -24,23 +24,23 @@ import java.util.HashMap;
 public class DescribeImageRegistryAssetOverviewRequest extends AbstractModel {
 
     /**
-    * <p>Group account member id</p>
+    * <p>Member id of the organization account</p>
     */
     @SerializedName("MemberId")
     @Expose
     private String [] MemberId;
 
     /**
-     * Get <p>Group account member id</p> 
-     * @return MemberId <p>Group account member id</p>
+     * Get <p>Member id of the organization account</p> 
+     * @return MemberId <p>Member id of the organization account</p>
      */
     public String [] getMemberId() {
         return this.MemberId;
     }
 
     /**
-     * Set <p>Group account member id</p>
-     * @param MemberId <p>Group account member id</p>
+     * Set <p>Member id of the organization account</p>
+     * @param MemberId <p>Member id of the organization account</p>
      */
     public void setMemberId(String [] MemberId) {
         this.MemberId = MemberId;

@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class ClusterIDWithAppIdItem extends AbstractModel {
 
     /**
-    * Cluster ID
+    * Cluster ID.
     */
     @SerializedName("ClusterID")
     @Expose
     private String ClusterID;
 
     /**
-    * AppId of the cluster
+    * AppId of the cluster.
     */
     @SerializedName("AppId")
     @Expose
     private Long AppId;
 
     /**
-     * Get Cluster ID 
-     * @return ClusterID Cluster ID
+     * Get Cluster ID. 
+     * @return ClusterID Cluster ID.
      */
     public String getClusterID() {
         return this.ClusterID;
     }
 
     /**
-     * Set Cluster ID
-     * @param ClusterID Cluster ID
+     * Set Cluster ID.
+     * @param ClusterID Cluster ID.
      */
     public void setClusterID(String ClusterID) {
         this.ClusterID = ClusterID;
     }
 
     /**
-     * Get AppId of the cluster 
-     * @return AppId AppId of the cluster
+     * Get AppId of the cluster. 
+     * @return AppId AppId of the cluster.
      */
     public Long getAppId() {
         return this.AppId;
     }
 
     /**
-     * Set AppId of the cluster
-     * @param AppId AppId of the cluster
+     * Set AppId of the cluster.
+     * @param AppId AppId of the cluster.
      */
     public void setAppId(Long AppId) {
         this.AppId = AppId;

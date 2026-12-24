@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class ModifyLogAnalysisAccessConfigRequest extends AbstractModel {
 
     /**
-    * <p>Member id of the organization account</p>
+    * <p>Member id of the group account</p>
     */
     @SerializedName("MemberId")
     @Expose
@@ -38,16 +38,16 @@ public class ModifyLogAnalysisAccessConfigRequest extends AbstractModel {
     private LogAccessSourceEntry [] LogAccessChangeList;
 
     /**
-     * Get <p>Member id of the organization account</p> 
-     * @return MemberId <p>Member id of the organization account</p>
+     * Get <p>Member id of the group account</p> 
+     * @return MemberId <p>Member id of the group account</p>
      */
     public String [] getMemberId() {
         return this.MemberId;
     }
 
     /**
-     * Set <p>Member id of the organization account</p>
-     * @param MemberId <p>Member id of the organization account</p>
+     * Set <p>Member id of the group account</p>
+     * @param MemberId <p>Member id of the group account</p>
      */
     public void setMemberId(String [] MemberId) {
         this.MemberId = MemberId;

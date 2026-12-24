@@ -52,6 +52,20 @@ Note: This field may return null, indicating that no valid values can be obtaine
     private String [] WarnInfo;
 
     /**
+    * Card Warning Information
+
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate 
+    */
+    @SerializedName("WarnCardInfos")
+    @Expose
+    private Long [] WarnCardInfos;
+
+    /**
     * Country or region of the document.
 Note: This field may return null, indicating that no valid values can be obtained.
     */
@@ -185,6 +199,50 @@ Note: This field may return null, indicating that no valid values can be obtaine
     }
 
     /**
+     * Get Card Warning Information
+
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate  
+     * @return WarnCardInfos Card Warning Information
+
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate 
+     */
+    public Long [] getWarnCardInfos() {
+        return this.WarnCardInfos;
+    }
+
+    /**
+     * Set Card Warning Information
+
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate 
+     * @param WarnCardInfos Card Warning Information
+
+-9101 Alarm for covered certificate
+-9102 Alarm for photocopied certificate
+-9103 Alarm for photographed certificate
+-9104 Alarm for tamper certificate
+-9107 Alarm for reflective certificate
+-9108 Alarm for blurry certificate 
+     */
+    public void setWarnCardInfos(Long [] WarnCardInfos) {
+        this.WarnCardInfos = WarnCardInfos;
+    }
+
+    /**
      * Get Country or region of the document.
 Note: This field may return null, indicating that no valid values can be obtained. 
      * @return Nationality Country or region of the document.
@@ -313,6 +371,12 @@ Note: This field may return null, indicating that no valid values can be obtaine
                 this.WarnInfo[i] = new String(source.WarnInfo[i]);
             }
         }
+        if (source.WarnCardInfos != null) {
+            this.WarnCardInfos = new Long[source.WarnCardInfos.length];
+            for (int i = 0; i < source.WarnCardInfos.length; i++) {
+                this.WarnCardInfos[i] = new Long(source.WarnCardInfos[i]);
+            }
+        }
         if (source.Nationality != null) {
             this.Nationality = new String(source.Nationality);
         }
@@ -340,6 +404,7 @@ Note: This field may return null, indicating that no valid values can be obtaine
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "Status", this.Status);
         this.setParamArraySimple(map, prefix + "WarnInfo.", this.WarnInfo);
+        this.setParamArraySimple(map, prefix + "WarnCardInfos.", this.WarnCardInfos);
         this.setParamSimple(map, prefix + "Nationality", this.Nationality);
         this.setParamObj(map, prefix + "CardInfo.", this.CardInfo);
         this.setParamObj(map, prefix + "BackCardInfo.", this.BackCardInfo);

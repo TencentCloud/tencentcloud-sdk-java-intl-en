@@ -31,6 +31,20 @@ public class DeliverRule extends AbstractModel {
     private Long DataScope;
 
     /**
+    * <p>Start time</p><p>Measurement unit: unix second-level timestamp</p><p>Required when DataScope=2</p>
+    */
+    @SerializedName("StartTime")
+    @Expose
+    private Long StartTime;
+
+    /**
+    * <p>End time. If not specified, continuous delivery applies.</p><p>Unit: unix second-level timestamp</p>
+    */
+    @SerializedName("EndTime")
+    @Expose
+    private Long EndTime;
+
+    /**
      * Get <p>Data delivery range.</p><p>Enumeration values:</p><ul><li>1: History + newly added data</li><li>2: Custom time range</li><li>3: New additions only</li></ul><p>This time, only 3 newly added data is supported. Subsequent support: 2 custom time range and 1 history + newly added data</p> 
      * @return DataScope <p>Data delivery range.</p><p>Enumeration values:</p><ul><li>1: History + newly added data</li><li>2: Custom time range</li><li>3: New additions only</li></ul><p>This time, only 3 newly added data is supported. Subsequent support: 2 custom time range and 1 history + newly added data</p>
      */
@@ -46,6 +60,38 @@ public class DeliverRule extends AbstractModel {
         this.DataScope = DataScope;
     }
 
+    /**
+     * Get <p>Start time</p><p>Measurement unit: unix second-level timestamp</p><p>Required when DataScope=2</p> 
+     * @return StartTime <p>Start time</p><p>Measurement unit: unix second-level timestamp</p><p>Required when DataScope=2</p>
+     */
+    public Long getStartTime() {
+        return this.StartTime;
+    }
+
+    /**
+     * Set <p>Start time</p><p>Measurement unit: unix second-level timestamp</p><p>Required when DataScope=2</p>
+     * @param StartTime <p>Start time</p><p>Measurement unit: unix second-level timestamp</p><p>Required when DataScope=2</p>
+     */
+    public void setStartTime(Long StartTime) {
+        this.StartTime = StartTime;
+    }
+
+    /**
+     * Get <p>End time. If not specified, continuous delivery applies.</p><p>Unit: unix second-level timestamp</p> 
+     * @return EndTime <p>End time. If not specified, continuous delivery applies.</p><p>Unit: unix second-level timestamp</p>
+     */
+    public Long getEndTime() {
+        return this.EndTime;
+    }
+
+    /**
+     * Set <p>End time. If not specified, continuous delivery applies.</p><p>Unit: unix second-level timestamp</p>
+     * @param EndTime <p>End time. If not specified, continuous delivery applies.</p><p>Unit: unix second-level timestamp</p>
+     */
+    public void setEndTime(Long EndTime) {
+        this.EndTime = EndTime;
+    }
+
     public DeliverRule() {
     }
 
@@ -57,6 +103,12 @@ public class DeliverRule extends AbstractModel {
         if (source.DataScope != null) {
             this.DataScope = new Long(source.DataScope);
         }
+        if (source.StartTime != null) {
+            this.StartTime = new Long(source.StartTime);
+        }
+        if (source.EndTime != null) {
+            this.EndTime = new Long(source.EndTime);
+        }
     }
 
 
@@ -65,6 +117,8 @@ public class DeliverRule extends AbstractModel {
      */
     public void toMap(HashMap<String, String> map, String prefix) {
         this.setParamSimple(map, prefix + "DataScope", this.DataScope);
+        this.setParamSimple(map, prefix + "StartTime", this.StartTime);
+        this.setParamSimple(map, prefix + "EndTime", this.EndTime);
 
     }
 }

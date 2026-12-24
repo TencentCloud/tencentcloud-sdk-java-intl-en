@@ -164,6 +164,13 @@ public class ImageRegistryInfo extends AbstractModel {
     private String UserName;
 
     /**
+    * <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
+    */
+    @SerializedName("ConnStatus")
+    @Expose
+    private String ConnStatus;
+
+    /**
      * Get <p>Repository id</p> 
      * @return RegistryId <p>Repository id</p>
      */
@@ -483,6 +490,22 @@ public class ImageRegistryInfo extends AbstractModel {
         this.UserName = UserName;
     }
 
+    /**
+     * Get <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul> 
+     * @return ConnStatus <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
+     */
+    public String getConnStatus() {
+        return this.ConnStatus;
+    }
+
+    /**
+     * Set <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
+     * @param ConnStatus <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
+     */
+    public void setConnStatus(String ConnStatus) {
+        this.ConnStatus = ConnStatus;
+    }
+
     public ImageRegistryInfo() {
     }
 
@@ -554,6 +577,9 @@ public class ImageRegistryInfo extends AbstractModel {
         if (source.UserName != null) {
             this.UserName = new String(source.UserName);
         }
+        if (source.ConnStatus != null) {
+            this.ConnStatus = new String(source.ConnStatus);
+        }
     }
 
 
@@ -581,6 +607,7 @@ public class ImageRegistryInfo extends AbstractModel {
         this.setParamSimple(map, prefix + "SyncFailReason", this.SyncFailReason);
         this.setParamObj(map, prefix + "RegionInfo.", this.RegionInfo);
         this.setParamSimple(map, prefix + "UserName", this.UserName);
+        this.setParamSimple(map, prefix + "ConnStatus", this.ConnStatus);
 
     }
 }

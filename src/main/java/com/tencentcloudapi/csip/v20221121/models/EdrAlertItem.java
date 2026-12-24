@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class EdrAlertItem extends AbstractModel {
 
     /**
-    * <p>Alarm table id</p>
+    * <p>Alarm table id.</p>
     */
     @SerializedName("Id")
     @Expose
@@ -38,21 +38,21 @@ public class EdrAlertItem extends AbstractModel {
     private Long AppId;
 
     /**
-    * <p>Alarm ID</p>
+    * <p>Alarm ID.</p>
     */
     @SerializedName("AlertId")
     @Expose
     private String AlertId;
 
     /**
-    * <p>Major category of alarm</p>
+    * <p>Alarm category.</p>
     */
     @SerializedName("AlertCategory")
     @Expose
     private String AlertCategory;
 
     /**
-    * <p>Alarm subcategory</p>
+    * <p>Alarm subcategory.</p>
     */
     @SerializedName("AlertSubType")
     @Expose
@@ -66,7 +66,7 @@ public class EdrAlertItem extends AbstractModel {
     private String RuleId;
 
     /**
-    * <p>Policy type</p>
+    * <p>Policy type.</p>
     */
     @SerializedName("RuleType")
     @Expose
@@ -80,21 +80,21 @@ public class EdrAlertItem extends AbstractModel {
     private String Level;
 
     /**
-    * <p>Alarm status</p>
+    * <p>Alarm status.</p>
     */
     @SerializedName("Status")
     @Expose
     private String Status;
 
     /**
-    * <p>Attack phase</p>
+    * <p>Attack phase.</p>
     */
     @SerializedName("AttackStage")
     @Expose
     private String AttackStage;
 
     /**
-    * <p>Detection mode</p>
+    * <p>Detection mode.</p>
     */
     @SerializedName("DetectMode")
     @Expose
@@ -115,21 +115,21 @@ public class EdrAlertItem extends AbstractModel {
     private String Quuid;
 
     /**
-    * <p>Whether to pay</p>
+    * <p>Whether it is paid.</p>
     */
     @SerializedName("IsProVersion")
     @Expose
     private Long IsProVersion;
 
     /**
-    * <p>Alarm source</p>
+    * <p>Alarm source.</p>
     */
     @SerializedName("AlertSource")
     @Expose
     private String AlertSource;
 
     /**
-    * <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
+    * <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
     */
     @SerializedName("MachineType")
     @Expose
@@ -164,14 +164,14 @@ public class EdrAlertItem extends AbstractModel {
     private Long EventCount;
 
     /**
-    * <p>Initial discovery time</p>
+    * <p>Initial discovery time.</p>
     */
     @SerializedName("FirstDetectTime")
     @Expose
     private String FirstDetectTime;
 
     /**
-    * <p>Most recent discovery time</p>
+    * <p>Latest discovery time.</p>
     */
     @SerializedName("LatestDetectTime")
     @Expose
@@ -185,21 +185,21 @@ public class EdrAlertItem extends AbstractModel {
     private String RuleName;
 
     /**
-    * <p>Policy type</p>
+    * <p>Policy type.</p>
     */
     @SerializedName("ContentType")
     @Expose
     private String ContentType;
 
     /**
-    * <p>Instance name</p>
+    * <p>Instance name.</p>
     */
     @SerializedName("InstanceName")
     @Expose
     private String InstanceName;
 
     /**
-    * <p>Public IP</p>
+    * <p>Public IP address.</p>
     */
     @SerializedName("PublicIp")
     @Expose
@@ -213,7 +213,7 @@ public class EdrAlertItem extends AbstractModel {
     private String PrivateIp;
 
     /**
-    * <p>Whether application protection is enabled for this machine</p>
+    * <p>Indicates whether application protection is enabled for this machine.</p>
     */
     @SerializedName("RaspOpen")
     @Expose
@@ -227,7 +227,7 @@ public class EdrAlertItem extends AbstractModel {
     private String ContainerName;
 
     /**
-    * <p>Container image name</p>
+    * <p>Container image name.</p>
     */
     @SerializedName("ImageName")
     @Expose
@@ -241,16 +241,16 @@ public class EdrAlertItem extends AbstractModel {
     private String ClusterName;
 
     /**
-     * Get <p>Alarm table id</p> 
-     * @return Id <p>Alarm table id</p>
+     * Get <p>Alarm table id.</p> 
+     * @return Id <p>Alarm table id.</p>
      */
     public Long getId() {
         return this.Id;
     }
 
     /**
-     * Set <p>Alarm table id</p>
-     * @param Id <p>Alarm table id</p>
+     * Set <p>Alarm table id.</p>
+     * @param Id <p>Alarm table id.</p>
      */
     public void setId(Long Id) {
         this.Id = Id;
@@ -273,48 +273,48 @@ public class EdrAlertItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Alarm ID</p> 
-     * @return AlertId <p>Alarm ID</p>
+     * Get <p>Alarm ID.</p> 
+     * @return AlertId <p>Alarm ID.</p>
      */
     public String getAlertId() {
         return this.AlertId;
     }
 
     /**
-     * Set <p>Alarm ID</p>
-     * @param AlertId <p>Alarm ID</p>
+     * Set <p>Alarm ID.</p>
+     * @param AlertId <p>Alarm ID.</p>
      */
     public void setAlertId(String AlertId) {
         this.AlertId = AlertId;
     }
 
     /**
-     * Get <p>Major category of alarm</p> 
-     * @return AlertCategory <p>Major category of alarm</p>
+     * Get <p>Alarm category.</p> 
+     * @return AlertCategory <p>Alarm category.</p>
      */
     public String getAlertCategory() {
         return this.AlertCategory;
     }
 
     /**
-     * Set <p>Major category of alarm</p>
-     * @param AlertCategory <p>Major category of alarm</p>
+     * Set <p>Alarm category.</p>
+     * @param AlertCategory <p>Alarm category.</p>
      */
     public void setAlertCategory(String AlertCategory) {
         this.AlertCategory = AlertCategory;
     }
 
     /**
-     * Get <p>Alarm subcategory</p> 
-     * @return AlertSubType <p>Alarm subcategory</p>
+     * Get <p>Alarm subcategory.</p> 
+     * @return AlertSubType <p>Alarm subcategory.</p>
      */
     public String getAlertSubType() {
         return this.AlertSubType;
     }
 
     /**
-     * Set <p>Alarm subcategory</p>
-     * @param AlertSubType <p>Alarm subcategory</p>
+     * Set <p>Alarm subcategory.</p>
+     * @param AlertSubType <p>Alarm subcategory.</p>
      */
     public void setAlertSubType(String AlertSubType) {
         this.AlertSubType = AlertSubType;
@@ -337,16 +337,16 @@ public class EdrAlertItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Policy type</p> 
-     * @return RuleType <p>Policy type</p>
+     * Get <p>Policy type.</p> 
+     * @return RuleType <p>Policy type.</p>
      */
     public Long getRuleType() {
         return this.RuleType;
     }
 
     /**
-     * Set <p>Policy type</p>
-     * @param RuleType <p>Policy type</p>
+     * Set <p>Policy type.</p>
+     * @param RuleType <p>Policy type.</p>
      */
     public void setRuleType(Long RuleType) {
         this.RuleType = RuleType;
@@ -369,48 +369,48 @@ public class EdrAlertItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Alarm status</p> 
-     * @return Status <p>Alarm status</p>
+     * Get <p>Alarm status.</p> 
+     * @return Status <p>Alarm status.</p>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>Alarm status</p>
-     * @param Status <p>Alarm status</p>
+     * Set <p>Alarm status.</p>
+     * @param Status <p>Alarm status.</p>
      */
     public void setStatus(String Status) {
         this.Status = Status;
     }
 
     /**
-     * Get <p>Attack phase</p> 
-     * @return AttackStage <p>Attack phase</p>
+     * Get <p>Attack phase.</p> 
+     * @return AttackStage <p>Attack phase.</p>
      */
     public String getAttackStage() {
         return this.AttackStage;
     }
 
     /**
-     * Set <p>Attack phase</p>
-     * @param AttackStage <p>Attack phase</p>
+     * Set <p>Attack phase.</p>
+     * @param AttackStage <p>Attack phase.</p>
      */
     public void setAttackStage(String AttackStage) {
         this.AttackStage = AttackStage;
     }
 
     /**
-     * Get <p>Detection mode</p> 
-     * @return DetectMode <p>Detection mode</p>
+     * Get <p>Detection mode.</p> 
+     * @return DetectMode <p>Detection mode.</p>
      */
     public String getDetectMode() {
         return this.DetectMode;
     }
 
     /**
-     * Set <p>Detection mode</p>
-     * @param DetectMode <p>Detection mode</p>
+     * Set <p>Detection mode.</p>
+     * @param DetectMode <p>Detection mode.</p>
      */
     public void setDetectMode(String DetectMode) {
         this.DetectMode = DetectMode;
@@ -449,48 +449,48 @@ public class EdrAlertItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Whether to pay</p> 
-     * @return IsProVersion <p>Whether to pay</p>
+     * Get <p>Whether it is paid.</p> 
+     * @return IsProVersion <p>Whether it is paid.</p>
      */
     public Long getIsProVersion() {
         return this.IsProVersion;
     }
 
     /**
-     * Set <p>Whether to pay</p>
-     * @param IsProVersion <p>Whether to pay</p>
+     * Set <p>Whether it is paid.</p>
+     * @param IsProVersion <p>Whether it is paid.</p>
      */
     public void setIsProVersion(Long IsProVersion) {
         this.IsProVersion = IsProVersion;
     }
 
     /**
-     * Get <p>Alarm source</p> 
-     * @return AlertSource <p>Alarm source</p>
+     * Get <p>Alarm source.</p> 
+     * @return AlertSource <p>Alarm source.</p>
      */
     public String getAlertSource() {
         return this.AlertSource;
     }
 
     /**
-     * Set <p>Alarm source</p>
-     * @param AlertSource <p>Alarm source</p>
+     * Set <p>Alarm source.</p>
+     * @param AlertSource <p>Alarm source.</p>
      */
     public void setAlertSource(String AlertSource) {
         this.AlertSource = AlertSource;
     }
 
     /**
-     * Get <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p> 
-     * @return MachineType <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
+     * Get <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p> 
+     * @return MachineType <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
      */
     public String getMachineType() {
         return this.MachineType;
     }
 
     /**
-     * Set <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
-     * @param MachineType <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
+     * Set <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
+     * @param MachineType <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
      */
     public void setMachineType(String MachineType) {
         this.MachineType = MachineType;
@@ -561,32 +561,32 @@ public class EdrAlertItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Initial discovery time</p> 
-     * @return FirstDetectTime <p>Initial discovery time</p>
+     * Get <p>Initial discovery time.</p> 
+     * @return FirstDetectTime <p>Initial discovery time.</p>
      */
     public String getFirstDetectTime() {
         return this.FirstDetectTime;
     }
 
     /**
-     * Set <p>Initial discovery time</p>
-     * @param FirstDetectTime <p>Initial discovery time</p>
+     * Set <p>Initial discovery time.</p>
+     * @param FirstDetectTime <p>Initial discovery time.</p>
      */
     public void setFirstDetectTime(String FirstDetectTime) {
         this.FirstDetectTime = FirstDetectTime;
     }
 
     /**
-     * Get <p>Most recent discovery time</p> 
-     * @return LatestDetectTime <p>Most recent discovery time</p>
+     * Get <p>Latest discovery time.</p> 
+     * @return LatestDetectTime <p>Latest discovery time.</p>
      */
     public String getLatestDetectTime() {
         return this.LatestDetectTime;
     }
 
     /**
-     * Set <p>Most recent discovery time</p>
-     * @param LatestDetectTime <p>Most recent discovery time</p>
+     * Set <p>Latest discovery time.</p>
+     * @param LatestDetectTime <p>Latest discovery time.</p>
      */
     public void setLatestDetectTime(String LatestDetectTime) {
         this.LatestDetectTime = LatestDetectTime;
@@ -609,48 +609,48 @@ public class EdrAlertItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Policy type</p> 
-     * @return ContentType <p>Policy type</p>
+     * Get <p>Policy type.</p> 
+     * @return ContentType <p>Policy type.</p>
      */
     public String getContentType() {
         return this.ContentType;
     }
 
     /**
-     * Set <p>Policy type</p>
-     * @param ContentType <p>Policy type</p>
+     * Set <p>Policy type.</p>
+     * @param ContentType <p>Policy type.</p>
      */
     public void setContentType(String ContentType) {
         this.ContentType = ContentType;
     }
 
     /**
-     * Get <p>Instance name</p> 
-     * @return InstanceName <p>Instance name</p>
+     * Get <p>Instance name.</p> 
+     * @return InstanceName <p>Instance name.</p>
      */
     public String getInstanceName() {
         return this.InstanceName;
     }
 
     /**
-     * Set <p>Instance name</p>
-     * @param InstanceName <p>Instance name</p>
+     * Set <p>Instance name.</p>
+     * @param InstanceName <p>Instance name.</p>
      */
     public void setInstanceName(String InstanceName) {
         this.InstanceName = InstanceName;
     }
 
     /**
-     * Get <p>Public IP</p> 
-     * @return PublicIp <p>Public IP</p>
+     * Get <p>Public IP address.</p> 
+     * @return PublicIp <p>Public IP address.</p>
      */
     public String getPublicIp() {
         return this.PublicIp;
     }
 
     /**
-     * Set <p>Public IP</p>
-     * @param PublicIp <p>Public IP</p>
+     * Set <p>Public IP address.</p>
+     * @param PublicIp <p>Public IP address.</p>
      */
     public void setPublicIp(String PublicIp) {
         this.PublicIp = PublicIp;
@@ -673,16 +673,16 @@ public class EdrAlertItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Whether application protection is enabled for this machine</p> 
-     * @return RaspOpen <p>Whether application protection is enabled for this machine</p>
+     * Get <p>Indicates whether application protection is enabled for this machine.</p> 
+     * @return RaspOpen <p>Indicates whether application protection is enabled for this machine.</p>
      */
     public Boolean getRaspOpen() {
         return this.RaspOpen;
     }
 
     /**
-     * Set <p>Whether application protection is enabled for this machine</p>
-     * @param RaspOpen <p>Whether application protection is enabled for this machine</p>
+     * Set <p>Indicates whether application protection is enabled for this machine.</p>
+     * @param RaspOpen <p>Indicates whether application protection is enabled for this machine.</p>
      */
     public void setRaspOpen(Boolean RaspOpen) {
         this.RaspOpen = RaspOpen;
@@ -705,16 +705,16 @@ public class EdrAlertItem extends AbstractModel {
     }
 
     /**
-     * Get <p>Container image name</p> 
-     * @return ImageName <p>Container image name</p>
+     * Get <p>Container image name.</p> 
+     * @return ImageName <p>Container image name.</p>
      */
     public String getImageName() {
         return this.ImageName;
     }
 
     /**
-     * Set <p>Container image name</p>
-     * @param ImageName <p>Container image name</p>
+     * Set <p>Container image name.</p>
+     * @param ImageName <p>Container image name.</p>
      */
     public void setImageName(String ImageName) {
         this.ImageName = ImageName;

@@ -356,7 +356,7 @@ In addition, the interface provides additional features for various scenarios, s
     }
 
     /**
-     *This API is used to recognize a Philippine SSSID/UMID card.
+     *This API is used to recognize a Philippine SSSID card.
      * @param req RecognizePhilippinesSssIDOCRRequest
      * @return RecognizePhilippinesSssIDOCRResponse
      * @throws TencentCloudSDKException

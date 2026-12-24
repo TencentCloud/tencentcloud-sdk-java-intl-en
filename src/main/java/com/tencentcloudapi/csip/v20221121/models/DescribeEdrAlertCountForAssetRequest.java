@@ -45,6 +45,13 @@ public class DescribeEdrAlertCountForAssetRequest extends AbstractModel {
     private EDRFilters [] Filters;
 
     /**
+    * <p>Content return mode (optional; defaults to FULL if not specified).</p><p>Enumerated values:</p><ul><li>FULL: Returns the total count (TotalCount) and counts for the four major categories; in global mode, it also includes the instance count (InstancesCount).</li><li>TOTAL_ONLY: Only the instance ID (InstanceId) and total count (TotalCount) are returned; all other count fields are always 0.</li></ul>
+    */
+    @SerializedName("ResponseMode")
+    @Expose
+    private String ResponseMode;
+
+    /**
      * Get <p>Group account member id</p> 
      * @return MemberId <p>Group account member id</p>
      */
@@ -92,6 +99,22 @@ public class DescribeEdrAlertCountForAssetRequest extends AbstractModel {
         this.Filters = Filters;
     }
 
+    /**
+     * Get <p>Content return mode (optional; defaults to FULL if not specified).</p><p>Enumerated values:</p><ul><li>FULL: Returns the total count (TotalCount) and counts for the four major categories; in global mode, it also includes the instance count (InstancesCount).</li><li>TOTAL_ONLY: Only the instance ID (InstanceId) and total count (TotalCount) are returned; all other count fields are always 0.</li></ul> 
+     * @return ResponseMode <p>Content return mode (optional; defaults to FULL if not specified).</p><p>Enumerated values:</p><ul><li>FULL: Returns the total count (TotalCount) and counts for the four major categories; in global mode, it also includes the instance count (InstancesCount).</li><li>TOTAL_ONLY: Only the instance ID (InstanceId) and total count (TotalCount) are returned; all other count fields are always 0.</li></ul>
+     */
+    public String getResponseMode() {
+        return this.ResponseMode;
+    }
+
+    /**
+     * Set <p>Content return mode (optional; defaults to FULL if not specified).</p><p>Enumerated values:</p><ul><li>FULL: Returns the total count (TotalCount) and counts for the four major categories; in global mode, it also includes the instance count (InstancesCount).</li><li>TOTAL_ONLY: Only the instance ID (InstanceId) and total count (TotalCount) are returned; all other count fields are always 0.</li></ul>
+     * @param ResponseMode <p>Content return mode (optional; defaults to FULL if not specified).</p><p>Enumerated values:</p><ul><li>FULL: Returns the total count (TotalCount) and counts for the four major categories; in global mode, it also includes the instance count (InstancesCount).</li><li>TOTAL_ONLY: Only the instance ID (InstanceId) and total count (TotalCount) are returned; all other count fields are always 0.</li></ul>
+     */
+    public void setResponseMode(String ResponseMode) {
+        this.ResponseMode = ResponseMode;
+    }
+
     public DescribeEdrAlertCountForAssetRequest() {
     }
 
@@ -118,6 +141,9 @@ public class DescribeEdrAlertCountForAssetRequest extends AbstractModel {
                 this.Filters[i] = new EDRFilters(source.Filters[i]);
             }
         }
+        if (source.ResponseMode != null) {
+            this.ResponseMode = new String(source.ResponseMode);
+        }
     }
 
 
@@ -128,6 +154,7 @@ public class DescribeEdrAlertCountForAssetRequest extends AbstractModel {
         this.setParamArraySimple(map, prefix + "MemberId.", this.MemberId);
         this.setParamArraySimple(map, prefix + "InstanceIds.", this.InstanceIds);
         this.setParamArrayObj(map, prefix + "Filters.", this.Filters);
+        this.setParamSimple(map, prefix + "ResponseMode", this.ResponseMode);
 
     }
 }

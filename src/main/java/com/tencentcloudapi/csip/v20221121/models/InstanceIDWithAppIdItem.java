@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class InstanceIDWithAppIdItem extends AbstractModel {
 
     /**
-    * AppId of the machine
+    * AppId of the machine.
     */
     @SerializedName("AppId")
     @Expose
@@ -38,16 +38,16 @@ public class InstanceIDWithAppIdItem extends AbstractModel {
     private String InstanceID;
 
     /**
-     * Get AppId of the machine 
-     * @return AppId AppId of the machine
+     * Get AppId of the machine. 
+     * @return AppId AppId of the machine.
      */
     public Long getAppId() {
         return this.AppId;
     }
 
     /**
-     * Set AppId of the machine
-     * @param AppId AppId of the machine
+     * Set AppId of the machine.
+     * @param AppId AppId of the machine.
      */
     public void setAppId(Long AppId) {
         this.AppId = AppId;

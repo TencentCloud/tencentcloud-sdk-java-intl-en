@@ -1251,7 +1251,7 @@ Create an AI scheduled task by entering the task name, prompt content, and trigg
     }
 
     /**
-     *This API is used to manually submit vulnerability repair tasks, specify the vulnerabilities to fix and the target hosts, create fixing tasks, and dispatch execution. It supports options such as specifying the timeout period and whether to create a snapshot. The FixItems array is used to precisely control which hosts each vulnerability or KB patch repairs.
+     *This API is used to manually submit a vulnerability fix task, specify the vulnerabilities to fix and target hosts, and the system creates the fix task and dispatches it for execution. Options such as the fix timeout period and whether to create snapshots are supported. The FixItems array is used to precisely control which hosts are fixed for each vulnerability/KB patch.
      * @param req CreateVulFixTaskRequest
      * @return CreateVulFixTaskResponse
      * @throws TencentCloudSDKException
@@ -1913,6 +1913,28 @@ This API is used to delete a scheduled task based on the specified AI scheduled 
     }
 
     /**
+     *This API is used to obtain the AI Agent host list, including host IDs, basic host information (machine type, public/private IP, tags, unique cloud host ID, and region), the Agent list on the host (name/model), metadata risks, identification time and identification method, sandbox information (plugin status, rule activation status/rule count/unhandled alert count for each module), unhandled alert count from skill scanning, and paid edition. Supported filters: InstanceID/InstanceId (exact match), InstanceName (fuzzy match, search by asset name), AgentName (exact match, multiple values with OR), Quuid (unique cloud host ID, multiple values with OR), MachineType (machine type, multiple values with OR), Region (region, exact match), TagList (asset tag name, multiple values with OR; the output parameter is a structured tag list named TagItems), PayStatus (paid edition, multiple values with OR; valid values are the same as the output parameter enumeration: BASIC/PRO/ULTIMATE/CHEAP_PRO). Multiple filters are combined with AND.
+     * @param req DescribeAIAgentHostListRequest
+     * @return DescribeAIAgentHostListResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeAIAgentHostListResponse DescribeAIAgentHostList(DescribeAIAgentHostListRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeAIAgentHostList", DescribeAIAgentHostListResponse.class);
+    }
+
+    /**
+     *This API is used to obtain AI Agent overview statistics, including AI Agent asset statistics, sandbox module rule activation/effective coverage and alert statistics, skill scanning alert statistics, and asset credential statistics.
+     * @param req DescribeAIAgentOverviewRequest
+     * @return DescribeAIAgentOverviewResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeAIAgentOverviewResponse DescribeAIAgentOverview(DescribeAIAgentOverviewRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeAIAgentOverview", DescribeAIAgentOverviewResponse.class);
+    }
+
+    /**
      *Search the skill list of an AI Agent
      * @param req DescribeAIAgentSkillListRequest
      * @return DescribeAIAgentSkillListResponse
@@ -2044,9 +2066,9 @@ This API is used to query the detailed information of a specified task execution
     }
 
     /**
-     *This API is used to query the scheduled AI task execution list.
+     *This API is used to query the execution list of AI scheduled tasks.
 
-Queries the historical execution records of AI scheduled tasks. Supports pagination and filtering by scheduled task ID.
+This API is used to query the historical execution records of AI scheduled tasks. Pagination and filtering by scheduled task ID are supported.
      * @param req DescribeAIScheduleTaskListRequest
      * @return DescribeAIScheduleTaskListResponse
      * @throws TencentCloudSDKException
@@ -2200,6 +2222,17 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
     }
 
     /**
+     *This API is used to return the client's custom runtime parameters and separate paginated lists for three host groups: business-first, security-first, and custom.
+     * @param req DescribeAgentRunModePolicyRequest
+     * @return DescribeAgentRunModePolicyResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeAgentRunModePolicyResponse DescribeAgentRunModePolicy(DescribeAgentRunModePolicyRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeAgentRunModePolicy", DescribeAgentRunModePolicyResponse.class);
+    }
+
+    /**
      *Query client running policies (policy groups). This is a standalone API split from DescribeAgentRunMode.
      * @param req DescribeAgentRunPolicyRequest
      * @return DescribeAgentRunPolicyResponse
@@ -2208,6 +2241,17 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
     public DescribeAgentRunPolicyResponse DescribeAgentRunPolicy(DescribeAgentRunPolicyRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeAgentRunPolicy", DescribeAgentRunPolicyResponse.class);
+    }
+
+    /**
+     *This API is used to query the CSC standalone client configuration and the asset scope for log collection. It is used together with ModifyAgentSecurityConfig.
+     * @param req DescribeAgentSecurityConfigRequest
+     * @return DescribeAgentSecurityConfigResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeAgentSecurityConfigResponse DescribeAgentSecurityConfig(DescribeAgentSecurityConfigRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeAgentSecurityConfig", DescribeAgentSecurityConfigResponse.class);
     }
 
     /**
@@ -2681,6 +2725,17 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
     public DescribeBucketInvokeIpListResponse DescribeBucketInvokeIpList(DescribeBucketInvokeIpListRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeBucketInvokeIpList", DescribeBucketInvokeIpListResponse.class);
+    }
+
+    /**
+     *This API is used to collect statistics on the trend of cloud resource configuration risks by handling category.
+     * @param req DescribeCFGRiskClassifyTrendRequest
+     * @return DescribeCFGRiskClassifyTrendResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCFGRiskClassifyTrendResponse DescribeCFGRiskClassifyTrend(DescribeCFGRiskClassifyTrendRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCFGRiskClassifyTrend", DescribeCFGRiskClassifyTrendResponse.class);
     }
 
     /**
@@ -4665,7 +4720,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
-     *Query the EDR alarm list.
+     *This API is used to obtain the EDR alert list.
      * @param req DescribeEdrAlertListRequest
      * @return DescribeEdrAlertListResponse
      * @throws TencentCloudSDKException
@@ -4863,7 +4918,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
-     *Query Internet exposure cycle count trend statistics.
+     *This API is used to query the trend statistics of internet-exposed assets by cycle.
      * @param req DescribeExposureTrendRequest
      * @return DescribeExposureTrendResponse
      * @throws TencentCloudSDKException
@@ -5116,7 +5171,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
-     *Query the repository asset overview of images
+     *This API is used to query the overview of image repository assets.
      * @param req DescribeImageRegistryAssetOverviewRequest
      * @return DescribeImageRegistryAssetOverviewResponse
      * @throws TencentCloudSDKException
@@ -5402,7 +5457,18 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
-     *This API is used to query the list of log ingestion overview information. It returns the current version configuration, the V1 column on the search page, and the list of configurable products used on the storage and delivery pages.
+     *This API is used to query the automatic synchronization policy for the log storage configuration of the current group. After this feature is enabled, the log ingestion and storage configurations of the source account are automatically synchronized to existing and newly managed group member accounts.
+     * @param req DescribeLogAnalysisAccessAutoSyncConfigRequest
+     * @return DescribeLogAnalysisAccessAutoSyncConfigResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisAccessAutoSyncConfigResponse DescribeLogAnalysisAccessAutoSyncConfig(DescribeLogAnalysisAccessAutoSyncConfigRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisAccessAutoSyncConfig", DescribeLogAnalysisAccessAutoSyncConfigResponse.class);
+    }
+
+    /**
+     *This API is used to query the list of log access overview information. It returns the current version configuration, the V1 column on the search page, and the list of configurable products used on the storage and delivery pages.
      * @param req DescribeLogAnalysisAccessConfigRequest
      * @return DescribeLogAnalysisAccessConfigResponse
      * @throws TencentCloudSDKException
@@ -5410,6 +5476,116 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     public DescribeLogAnalysisAccessConfigResponse DescribeLogAnalysisAccessConfig(DescribeLogAnalysisAccessConfigRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeLogAnalysisAccessConfig", DescribeLogAnalysisAccessConfigResponse.class);
+    }
+
+    /**
+     *This API is used to query the log access configurations of group members managed by an administrator. A group administrator can view the entire group, while a delegated administrator can only view the accounts under their management. Only administrators or delegated administrators can call this API; otherwise, UnauthorizedOperation is returned.
+     * @param req DescribeLogAnalysisAccessOrganizationRequest
+     * @return DescribeLogAnalysisAccessOrganizationResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisAccessOrganizationResponse DescribeLogAnalysisAccessOrganization(DescribeLogAnalysisAccessOrganizationRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisAccessOrganization", DescribeLogAnalysisAccessOrganizationResponse.class);
+    }
+
+    /**
+     *This API is used to query the managed accounts whose log ingestion configurations can be synchronized, excluding the first account in the public parameter MemberAppIDs. Group admins can view the entire group, while delegated admins can only view their managed accounts. Only the admin or delegated admin can call this API. Otherwise, UnauthorizedOperation is returned.
+     * @param req DescribeLogAnalysisAccessSyncListRequest
+     * @return DescribeLogAnalysisAccessSyncListResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisAccessSyncListResponse DescribeLogAnalysisAccessSyncList(DescribeLogAnalysisAccessSyncListRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisAccessSyncList", DescribeLogAnalysisAccessSyncListResponse.class);
+    }
+
+    /**
+     *This API is used to query the running log ingestion configuration synchronization tasks. Only the admin or delegated admin can call this API. Otherwise, UnauthorizedOperation is returned. If no task is running, an empty result is returned.
+     * @param req DescribeLogAnalysisAccessSyncTaskRequest
+     * @return DescribeLogAnalysisAccessSyncTaskResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisAccessSyncTaskResponse DescribeLogAnalysisAccessSyncTask(DescribeLogAnalysisAccessSyncTaskRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisAccessSyncTask", DescribeLogAnalysisAccessSyncTaskResponse.class);
+    }
+
+    /**
+     *Queries CLS log delivery configurations, aggregates them by log category, with rule groups nested under categories.
+     * @param req DescribeLogAnalysisCLSDeliveryRequest
+     * @return DescribeLogAnalysisCLSDeliveryResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisCLSDeliveryResponse DescribeLogAnalysisCLSDelivery(DescribeLogAnalysisCLSDeliveryRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisCLSDelivery", DescribeLogAnalysisCLSDeliveryResponse.class);
+    }
+
+    /**
+     *Query log type.
+     * @param req DescribeLogAnalysisCategoryTreeRequest
+     * @return DescribeLogAnalysisCategoryTreeResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisCategoryTreeResponse DescribeLogAnalysisCategoryTree(DescribeLogAnalysisCategoryTreeRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisCategoryTree", DescribeLogAnalysisCategoryTreeResponse.class);
+    }
+
+    /**
+     *This API is used to query Kafka log delivery configurations.
+     * @param req DescribeLogAnalysisKafkaDeliveryRequest
+     * @return DescribeLogAnalysisKafkaDeliveryResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisKafkaDeliveryResponse DescribeLogAnalysisKafkaDelivery(DescribeLogAnalysisKafkaDeliveryRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisKafkaDelivery", DescribeLogAnalysisKafkaDeliveryResponse.class);
+    }
+
+    /**
+     *This API is used to query the overall entitlement information of log analysis.
+     * @param req DescribeLogAnalysisPayInfoRequest
+     * @return DescribeLogAnalysisPayInfoResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisPayInfoResponse DescribeLogAnalysisPayInfo(DescribeLogAnalysisPayInfoRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisPayInfo", DescribeLogAnalysisPayInfoResponse.class);
+    }
+
+    /**
+     *This API is used to get the SPLUNK delivery configuration (only target address configurations) of the current account and the log type switches for delivery.
+     * @param req DescribeLogAnalysisSplunkDeliveryRequest
+     * @return DescribeLogAnalysisSplunkDeliveryResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisSplunkDeliveryResponse DescribeLogAnalysisSplunkDelivery(DescribeLogAnalysisSplunkDeliveryRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisSplunkDelivery", DescribeLogAnalysisSplunkDeliveryResponse.class);
+    }
+
+    /**
+     *This API is used to query the list of log center storage language configurations.
+     * @param req DescribeLogAnalysisStorageLanguageRequest
+     * @return DescribeLogAnalysisStorageLanguageResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisStorageLanguageResponse DescribeLogAnalysisStorageLanguage(DescribeLogAnalysisStorageLanguageRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisStorageLanguage", DescribeLogAnalysisStorageLanguageResponse.class);
+    }
+
+    /**
+     *This API is used to get the region where user logs are stored.
+     * @param req DescribeLogAnalysisStoreRegionRequest
+     * @return DescribeLogAnalysisStoreRegionResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisStoreRegionResponse DescribeLogAnalysisStoreRegion(DescribeLogAnalysisStoreRegionRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisStoreRegion", DescribeLogAnalysisStoreRegionResponse.class);
     }
 
     /**
@@ -5611,6 +5787,28 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
+     *This API is used to query the user quota information for network scanning.
+     * @param req DescribeNetScanQuotaInfoRequest
+     * @return DescribeNetScanQuotaInfoResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeNetScanQuotaInfoResponse DescribeNetScanQuotaInfo(DescribeNetScanQuotaInfoRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeNetScanQuotaInfo", DescribeNetScanQuotaInfoResponse.class);
+    }
+
+    /**
+     *This API is used to query the details of a single vulnerability risk.
+     * @param req DescribeNetScanVulRiskDetailRequest
+     * @return DescribeNetScanVulRiskDetailResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeNetScanVulRiskDetailResponse DescribeNetScanVulRiskDetail(DescribeNetScanVulRiskDetailRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeNetScanVulRiskDetail", DescribeNetScanVulRiskDetailResponse.class);
+    }
+
+    /**
      *Query client offline duration
      * @param req DescribeNotifyAgentOfflineDurationRequest
      * @return DescribeNotifyAgentOfflineDurationResponse
@@ -5663,6 +5861,25 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     public DescribeNotifySettingAlertResponse DescribeNotifySettingAlert(DescribeNotifySettingAlertRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeNotifySettingAlert", DescribeNotifySettingAlertResponse.class);
+    }
+
+    /**
+     *This API is used to query the automatic sharing configuration of the group to which the current account belongs. It is used to display the "Group Auto Sharing" configuration dialog.
+
+This API is used to return the auto sharing switch, the order account used as the sharing source, the shared account scope, and the enabling status of the unified sharing module and the list of optional order accounts. To query the quota value and sharing relationships of shared quotas, call DescribeShareQuotaInfo.
+
+Additional notes:
+1. Only administrators or delegated administrators can call this API. If a regular member calls this API, a permission error is returned. If the current account has not joined any group, a parameter error is returned.
+2. The group to which the configuration belongs is located by the currently logged-in account, so there is no need to pass in a member.
+3. If no configuration has been saved, no error is reported. The disabled status and the default configuration with the current account as the order account are returned. The query does not create a configuration record.
+4. If the saved order account leaves the group or is no longer an administrator, OwnerInvalidReason returns the reason for the invalidity. Auto sharing is suspended, and the original configuration is still displayed. You need to select an order account again and save the configuration.
+     * @param req DescribeOrganizationAutoShareConfigRequest
+     * @return DescribeOrganizationAutoShareConfigResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeOrganizationAutoShareConfigResponse DescribeOrganizationAutoShareConfig(DescribeOrganizationAutoShareConfigRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeOrganizationAutoShareConfig", DescribeOrganizationAutoShareConfigResponse.class);
     }
 
     /**
@@ -6029,6 +6246,17 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
+     *This API is used to query the custom threshold form of risk rules and the current configuration of the selected account.
+     * @param req DescribeRiskRuleParamsRequest
+     * @return DescribeRiskRuleParamsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeRiskRuleParamsResponse DescribeRiskRuleParams(DescribeRiskRuleParamsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeRiskRuleParams", DescribeRiskRuleParamsResponse.class);
+    }
+
+    /**
      *Illustrative example of the advanced configuration risk rule list
      * @param req DescribeRiskRulesRequest
      * @return DescribeRiskRulesResponse
@@ -6260,6 +6488,17 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
+     *This API is used to obtain the information of a task with a specified scan task ID.
+     * @param req DescribeScanTaskStatusRequest
+     * @return DescribeScanTaskStatusResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeScanTaskStatusResponse DescribeScanTaskStatus(DescribeScanTaskStatusRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeScanTaskStatus", DescribeScanTaskStatusResponse.class);
+    }
+
+    /**
      *Query the list of custom domain name endpoints for Tencent Cloud SCF
      * @param req DescribeScfCustomDomainEndpointsRequest
      * @return DescribeScfCustomDomainEndpointsResponse
@@ -6279,6 +6518,17 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     public DescribeSearchBugInfoResponse DescribeSearchBugInfo(DescribeSearchBugInfoRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeSearchBugInfo", DescribeSearchBugInfoResponse.class);
+    }
+
+    /**
+     *This API is used to query the list of CVM instance IDs bound to a security group by security group ID. It is used for the "Associated Instances" scenario in security group details. Only Tencent Cloud is supported. The results are filtered by the visible scope of the current account (including group account members), and a maximum of 2,000 instance IDs can be returned at a time.
+     * @param req DescribeSecurityGroupBindCVMsRequest
+     * @return DescribeSecurityGroupBindCVMsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeSecurityGroupBindCVMsResponse DescribeSecurityGroupBindCVMs(DescribeSecurityGroupBindCVMsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeSecurityGroupBindCVMs", DescribeSecurityGroupBindCVMsResponse.class);
     }
 
     /**
@@ -6568,6 +6818,17 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
+     *This API is used to get account security lake information.
+     * @param req DescribeUserSecurityLakeInfoListRequest
+     * @return DescribeUserSecurityLakeInfoListResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeUserSecurityLakeInfoListResponse DescribeUserSecurityLakeInfoList(DescribeUserSecurityLakeInfoListRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeUserSecurityLakeInfoList", DescribeUserSecurityLakeInfoListResponse.class);
+    }
+
+    /**
      *Vulnerability list in the risk center of the new security center
      * @param req DescribeVULListRequest
      * @return DescribeVULListResponse
@@ -6653,6 +6914,17 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     public DescribeVulFixRecommendListResponse DescribeVulFixRecommendList(DescribeVulFixRecommendListRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeVulFixRecommendList", DescribeVulFixRecommendListResponse.class);
+    }
+
+    /**
+     *This API is used to check the snapshot package capability of the selected LH instances, the shared snapshot quota of the primary account, and recently reusable snapshots before submitting a vulnerability fix task. Snapshot quantity quota check is not performed for CVM.
+     * @param req DescribeVulFixSnapshotPreCheckRequest
+     * @return DescribeVulFixSnapshotPreCheckResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeVulFixSnapshotPreCheckResponse DescribeVulFixSnapshotPreCheck(DescribeVulFixSnapshotPreCheckRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeVulFixSnapshotPreCheck", DescribeVulFixSnapshotPreCheckResponse.class);
     }
 
     /**
@@ -6788,7 +7060,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
-     *This API is used to query vulnerability scan settings.
+     *This API is used to obtain vulnerability scans (periodic scan).
      * @param req DescribeVulScanPeriodicRequest
      * @return DescribeVulScanPeriodicResponse
      * @throws TencentCloudSDKException
@@ -7020,6 +7292,17 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     }
 
     /**
+     *This API is used to modify custom parameters and machine ownership in two modes as needed. A maximum of 3,000 instances are allowed after deduplication of the four groups of instance IDs.
+     * @param req ModifyAgentRunModePolicyRequest
+     * @return ModifyAgentRunModePolicyResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyAgentRunModePolicyResponse ModifyAgentRunModePolicy(ModifyAgentRunModePolicyRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyAgentRunModePolicy", ModifyAgentRunModePolicyResponse.class);
+    }
+
+    /**
      *Modify the client running policy group. This API is used to set custom policies and associate machine lists.
      * @param req ModifyAgentRunPolicyRequest
      * @return ModifyAgentRunPolicyResponse
@@ -7028,6 +7311,17 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     public ModifyAgentRunPolicyResponse ModifyAgentRunPolicy(ModifyAgentRunPolicyRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifyAgentRunPolicy", ModifyAgentRunPolicyResponse.class);
+    }
+
+    /**
+     *This API is used to modify the CSC standalone client configuration and log collection asset scope as needed. It is used together with DescribeAgentSecurityConfig.
+     * @param req ModifyAgentSecurityConfigRequest
+     * @return ModifyAgentSecurityConfigResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyAgentSecurityConfigResponse ModifyAgentSecurityConfig(ModifyAgentSecurityConfigRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyAgentSecurityConfig", ModifyAgentSecurityConfigResponse.class);
     }
 
     /**
@@ -7845,7 +8139,18 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     }
 
     /**
-     *This API is used to modify the log ingestion overview information.
+     *This API is used to enable, modify, or disable the automatic synchronization policy for the current group's log storage configuration. After it is enabled, in addition to synchronizing the current eligible member accounts, the configuration of the source account will also be automatically synchronized by scheduled background tasks for accounts newly added to the group. To disable it, you only need to pass in Enabled=false.
+     * @param req ModifyLogAnalysisAccessAutoSyncConfigRequest
+     * @return ModifyLogAnalysisAccessAutoSyncConfigResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyLogAnalysisAccessAutoSyncConfigResponse ModifyLogAnalysisAccessAutoSyncConfig(ModifyLogAnalysisAccessAutoSyncConfigRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyLogAnalysisAccessAutoSyncConfig", ModifyLogAnalysisAccessAutoSyncConfigResponse.class);
+    }
+
+    /**
+     *This API is used to modify log access overview information.
      * @param req ModifyLogAnalysisAccessConfigRequest
      * @return ModifyLogAnalysisAccessConfigResponse
      * @throws TencentCloudSDKException
@@ -7853,6 +8158,17 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     public ModifyLogAnalysisAccessConfigResponse ModifyLogAnalysisAccessConfig(ModifyLogAnalysisAccessConfigRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifyLogAnalysisAccessConfig", ModifyLogAnalysisAccessConfigResponse.class);
+    }
+
+    /**
+     *This API is used to save CLS access configurations and only writes the access account. If not accessed, an access configuration is created for the current user (first-time access). If already accessed, member_appids is updated.
+     * @param req ModifyLogAnalysisCLSDeliveryConfigRequest
+     * @return ModifyLogAnalysisCLSDeliveryConfigResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyLogAnalysisCLSDeliveryConfigResponse ModifyLogAnalysisCLSDeliveryConfig(ModifyLogAnalysisCLSDeliveryConfigRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyLogAnalysisCLSDeliveryConfig", ModifyLogAnalysisCLSDeliveryConfigResponse.class);
     }
 
     /**
@@ -7864,6 +8180,50 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     public ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetail(ModifyLogAnalysisCLSDeliveryDetailRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifyLogAnalysisCLSDeliveryDetail", ModifyLogAnalysisCLSDeliveryDetailResponse.class);
+    }
+
+    /**
+     *This API is used to save Kafka access configurations and delivery rules.
+     * @param req ModifyLogAnalysisKafkaDeliveryConfigRequest
+     * @return ModifyLogAnalysisKafkaDeliveryConfigResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyLogAnalysisKafkaDeliveryConfigResponse ModifyLogAnalysisKafkaDeliveryConfig(ModifyLogAnalysisKafkaDeliveryConfigRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyLogAnalysisKafkaDeliveryConfig", ModifyLogAnalysisKafkaDeliveryConfigResponse.class);
+    }
+
+    /**
+     *This API is used to save Kafka delivery rules.
+     * @param req ModifyLogAnalysisKafkaDeliveryDetailRequest
+     * @return ModifyLogAnalysisKafkaDeliveryDetailResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyLogAnalysisKafkaDeliveryDetailResponse ModifyLogAnalysisKafkaDeliveryDetail(ModifyLogAnalysisKafkaDeliveryDetailRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyLogAnalysisKafkaDeliveryDetail", ModifyLogAnalysisKafkaDeliveryDetailResponse.class);
+    }
+
+    /**
+     *This API is used to save the SPLUNK delivery configuration.
+     * @param req ModifyLogAnalysisSplunkDeliveryConfigRequest
+     * @return ModifyLogAnalysisSplunkDeliveryConfigResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyLogAnalysisSplunkDeliveryConfigResponse ModifyLogAnalysisSplunkDeliveryConfig(ModifyLogAnalysisSplunkDeliveryConfigRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyLogAnalysisSplunkDeliveryConfig", ModifyLogAnalysisSplunkDeliveryConfigResponse.class);
+    }
+
+    /**
+     *This API is used to modify the storage language configuration of the log center.
+     * @param req ModifyLogAnalysisStorageLanguageRequest
+     * @return ModifyLogAnalysisStorageLanguageResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyLogAnalysisStorageLanguageResponse ModifyLogAnalysisStorageLanguage(ModifyLogAnalysisStorageLanguageRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyLogAnalysisStorageLanguage", ModifyLogAnalysisStorageLanguageResponse.class);
     }
 
     /**
@@ -8065,6 +8425,29 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     }
 
     /**
+     *This API is used to save the auto-sharing configuration of the group to which the current account belongs. It is used to submit the "Group Auto-Sharing" configuration dialog.
+
+After it is enabled or modified, the backend automatically shares the module quota of the specified order account with group member accounts within the scope based on the configuration. Disabling it only stops subsequent auto-sharing and does not revoke the sharing that has already been generated.
+
+Additional notes:
+1. Only administrators or delegated administrators can call this API. If a regular member calls this API, an operation permission error is returned. If the current account has not joined any group, a parameter error is returned.
+2. The group to which the configuration belongs is located by the currently logged-in account, and no member needs to be passed in.
+3. When disabling, only pass in Enabled=false. The saved sharing scope and module configuration are retained. Repeated disabling returns success.
+4. When enabling or modifying, OwnerAppID must be the administrator or delegated administrator account of the current group and must be able to manage all group members. A delegated administrator who can only manage some members will receive an operation permission error. When AccountScope is ALL, it is shared with all group accounts. When AccountScope is ADMIN, it is shared only with administrators and delegated administrators.
+5. If the submitted configuration is exactly the same as the saved configuration, it is not saved again and success is returned directly. Modified configurations take effect as a whole based on the submitted content and do not retroactively process sharing that has already been generated.
+6. If the configuration of the same group is modified by multiple administrators at the same time, a request submitted later may fail because the configuration has already been modified by another administrator. Query the configuration again before resubmitting.
+7. A successful save only indicates that the configuration has been saved. Auto-sharing is executed step by step based on the configuration. Call DescribeOrganizationAutoShareConfig again to confirm the latest configuration.
+8. Only the unified sharing modules mentioned above are supported. COS_AUDIT is not supported. If the request contains unsupported modules, a parameter error is returned for the entire request and no configuration is saved. To share COS audit, use the ModifyCosAuditMonitorAccount API.
+     * @param req ModifyOrganizationAutoShareConfigRequest
+     * @return ModifyOrganizationAutoShareConfigResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyOrganizationAutoShareConfigResponse ModifyOrganizationAutoShareConfig(ModifyOrganizationAutoShareConfigRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyOrganizationAutoShareConfig", ModifyOrganizationAutoShareConfigResponse.class);
+    }
+
+    /**
      *Modify the auto-scaling configuration (multi-module and expandable; only the CWP module is available in the current period).
 
 Auto-scaling is an external user-oriented concept equivalent to automatic purchase (auto_repurchase) at the underlying layer: when an account has new assets, the desired authorization is automatically purchased.
@@ -8151,6 +8534,17 @@ Supplemental description:
     }
 
     /**
+     *This API is used to modify custom thresholds for risk rules.
+     * @param req ModifyRiskRuleParamsRequest
+     * @return ModifyRiskRuleParamsResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyRiskRuleParamsResponse ModifyRiskRuleParams(ModifyRiskRuleParamsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyRiskRuleParams", ModifyRiskRuleParamsResponse.class);
+    }
+
+    /**
      *Update the periodic scanning plan
      * @param req ModifyRiskScanCronConfigRequest
      * @return ModifyRiskScanCronConfigResponse
@@ -8192,6 +8586,17 @@ Supplemental description:
     public ModifySandboxAlertStatusResponse ModifySandboxAlertStatus(ModifySandboxAlertStatusRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifySandboxAlertStatus", ModifySandboxAlertStatusResponse.class);
+    }
+
+    /**
+     *This API is used to batch set the sandbox hook auto-injection switch for host AI Agents, controlling whether the policy delivers the configuration for enabling hooks.
+     * @param req ModifySandboxAutoHookSwitchRequest
+     * @return ModifySandboxAutoHookSwitchResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifySandboxAutoHookSwitchResponse ModifySandboxAutoHookSwitch(ModifySandboxAutoHookSwitchRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifySandboxAutoHookSwitch", ModifySandboxAutoHookSwitchResponse.class);
     }
 
     /**
@@ -8327,7 +8732,7 @@ Supplemental description:
     }
 
     /**
-     *This API is used to modify vulnerability scanning (period scanning).
+     *This API is used to modify vulnerability scanning (periodic scan).
      * @param req ModifyVulScanPeriodicRequest
      * @return ModifyVulScanPeriodicResponse
      * @throws TencentCloudSDKException
@@ -8676,6 +9081,17 @@ Supplemental description:
     public SyncImageRegistryResponse SyncImageRegistry(SyncImageRegistryRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "SyncImageRegistry", SyncImageRegistryResponse.class);
+    }
+
+    /**
+     *This API is used to synchronize log ingestion configurations.
+     * @param req SyncLogAnalysisAccessConfigRequest
+     * @return SyncLogAnalysisAccessConfigResponse
+     * @throws TencentCloudSDKException
+     */
+    public SyncLogAnalysisAccessConfigResponse SyncLogAnalysisAccessConfig(SyncLogAnalysisAccessConfigRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "SyncLogAnalysisAccessConfig", SyncLogAnalysisAccessConfigResponse.class);
     }
 
     /**
