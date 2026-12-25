@@ -38,21 +38,21 @@ public class AIScheduleUserIdentity extends AbstractModel {
     private String Uin;
 
     /**
-    * <p>Sub-account uin</p>
+    * <p>Sub-account uin.</p>
     */
     @SerializedName("SubUin")
     @Expose
     private String SubUin;
 
     /**
-    * <p>uid</p>
+    * <p>User ID.</p>
     */
     @SerializedName("UserId")
     @Expose
     private String UserId;
 
     /**
-    * <p>Robot ID</p>
+    * <p>Robot ID.</p>
     */
     @SerializedName("BotId")
     @Expose
@@ -66,7 +66,7 @@ public class AIScheduleUserIdentity extends AbstractModel {
     private String ChatId;
 
     /**
-    * <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud</p>
+    * <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud.</p>
     */
     @SerializedName("Channel")
     @Expose
@@ -105,48 +105,48 @@ public class AIScheduleUserIdentity extends AbstractModel {
     }
 
     /**
-     * Get <p>Sub-account uin</p> 
-     * @return SubUin <p>Sub-account uin</p>
+     * Get <p>Sub-account uin.</p> 
+     * @return SubUin <p>Sub-account uin.</p>
      */
     public String getSubUin() {
         return this.SubUin;
     }
 
     /**
-     * Set <p>Sub-account uin</p>
-     * @param SubUin <p>Sub-account uin</p>
+     * Set <p>Sub-account uin.</p>
+     * @param SubUin <p>Sub-account uin.</p>
      */
     public void setSubUin(String SubUin) {
         this.SubUin = SubUin;
     }
 
     /**
-     * Get <p>uid</p> 
-     * @return UserId <p>uid</p>
+     * Get <p>User ID.</p> 
+     * @return UserId <p>User ID.</p>
      */
     public String getUserId() {
         return this.UserId;
     }
 
     /**
-     * Set <p>uid</p>
-     * @param UserId <p>uid</p>
+     * Set <p>User ID.</p>
+     * @param UserId <p>User ID.</p>
      */
     public void setUserId(String UserId) {
         this.UserId = UserId;
     }
 
     /**
-     * Get <p>Robot ID</p> 
-     * @return BotId <p>Robot ID</p>
+     * Get <p>Robot ID.</p> 
+     * @return BotId <p>Robot ID.</p>
      */
     public String getBotId() {
         return this.BotId;
     }
 
     /**
-     * Set <p>Robot ID</p>
-     * @param BotId <p>Robot ID</p>
+     * Set <p>Robot ID.</p>
+     * @param BotId <p>Robot ID.</p>
      */
     public void setBotId(String BotId) {
         this.BotId = BotId;
@@ -169,16 +169,16 @@ public class AIScheduleUserIdentity extends AbstractModel {
     }
 
     /**
-     * Get <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud</p> 
-     * @return Channel <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud</p>
+     * Get <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud.</p> 
+     * @return Channel <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud.</p>
      */
     public String getChannel() {
         return this.Channel;
     }
 
     /**
-     * Set <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud</p>
-     * @param Channel <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud</p>
+     * Set <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud.</p>
+     * @param Channel <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud.</p>
      */
     public void setChannel(String Channel) {
         this.Channel = Channel;

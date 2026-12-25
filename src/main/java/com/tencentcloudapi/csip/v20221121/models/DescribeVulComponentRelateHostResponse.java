@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DescribeVulComponentRelateHostResponse extends AbstractModel {
 
     /**
-    * <p>List of hosts affected by the component</p>
+    * <p>List of affected hosts</p>
     */
     @SerializedName("List")
     @Expose
     private HostVulComponent [] List;
 
     /**
-    * <p>Total number of secrets.</p>
+    * <p>Total number of secrets</p>
     */
     @SerializedName("TotalCount")
     @Expose
@@ -45,32 +45,32 @@ public class DescribeVulComponentRelateHostResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>List of hosts affected by the component</p> 
-     * @return List <p>List of hosts affected by the component</p>
+     * Get <p>List of affected hosts</p> 
+     * @return List <p>List of affected hosts</p>
      */
     public HostVulComponent [] getList() {
         return this.List;
     }
 
     /**
-     * Set <p>List of hosts affected by the component</p>
-     * @param List <p>List of hosts affected by the component</p>
+     * Set <p>List of affected hosts</p>
+     * @param List <p>List of affected hosts</p>
      */
     public void setList(HostVulComponent [] List) {
         this.List = List;
     }
 
     /**
-     * Get <p>Total number of secrets.</p> 
-     * @return TotalCount <p>Total number of secrets.</p>
+     * Get <p>Total number of secrets</p> 
+     * @return TotalCount <p>Total number of secrets</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set <p>Total number of secrets.</p>
-     * @param TotalCount <p>Total number of secrets.</p>
+     * Set <p>Total number of secrets</p>
+     * @param TotalCount <p>Total number of secrets</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;

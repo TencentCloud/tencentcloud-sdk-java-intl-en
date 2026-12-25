@@ -24,302 +24,371 @@ import java.util.HashMap;
 public class BackupLog extends AbstractModel {
 
     /**
-    * Index.
+    * <p>Index</p>
     */
     @SerializedName("Id")
     @Expose
     private Long Id;
 
     /**
-    * Index start time.
+    * <p>Index start time</p>
     */
     @SerializedName("IndexStartTime")
     @Expose
     private Long IndexStartTime;
 
     /**
-    * Index end time.
+    * <p>Index end time</p>
     */
     @SerializedName("IndexEndTime")
     @Expose
     private Long IndexEndTime;
 
     /**
-    * Compressed size after backup, in MB.
+    * <p>Compressed size after backup. Unit: M</p>
     */
     @SerializedName("BackupSize")
     @Expose
     private Long BackupSize;
 
     /**
-    * Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
+    * <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
     */
     @SerializedName("Status")
     @Expose
     private Long Status;
 
     /**
-    * Remaining restore time in minutes. Minutes must be converted by the frontend.
+    * <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
     */
     @SerializedName("RestoreProcessRemindTime")
     @Expose
     private Long RestoreProcessRemindTime;
 
     /**
-    * Time until which restored logs are retained.
+    * <p>Time retained for restore logs</p>
     */
     @SerializedName("RestoreRemindTime")
     @Expose
     private Long RestoreRemindTime;
 
     /**
-    * Restoration index size.
+    * <p>Index size for recovery</p>
     */
     @SerializedName("RestoreIndexSize")
     @Expose
     private Long RestoreIndexSize;
 
     /**
-    * End time of the recovery log execution.
+    * <p>Restore log execution end time</p>
     */
     @SerializedName("RestoreEndTime")
     @Expose
     private Long RestoreEndTime;
 
     /**
-    * appId to which the backup belongs
+    * <p>appId of the backup</p>
     */
     @SerializedName("AppId")
     @Expose
     private Long AppId;
 
     /**
-    * Asset ID to which the backup belongs
+    * <p>Asset ID to which the backup belongs</p>
     */
     @SerializedName("AssetId")
     @Expose
     private Long AssetId;
 
     /**
-    * Account nickname
+    * <p>Account nickname.</p>
     */
     @SerializedName("NickName")
     @Expose
     private String NickName;
 
     /**
-    * uin of the account to which the asset belongs
+    * <p>uin of the account associated with the asset</p>
     */
     @SerializedName("Uin")
     @Expose
     private String Uin;
 
     /**
-     * Get Index. 
-     * @return Id Index.
+    * <p>Instance ID.</p>
+    */
+    @SerializedName("InstanceId")
+    @Expose
+    private String InstanceId;
+
+    /**
+    * <p>Instance name.</p>
+    */
+    @SerializedName("InstanceName")
+    @Expose
+    private String InstanceName;
+
+    /**
+    * <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
+    */
+    @SerializedName("AssetType")
+    @Expose
+    private String AssetType;
+
+    /**
+     * Get <p>Index</p> 
+     * @return Id <p>Index</p>
      */
     public Long getId() {
         return this.Id;
     }
 
     /**
-     * Set Index.
-     * @param Id Index.
+     * Set <p>Index</p>
+     * @param Id <p>Index</p>
      */
     public void setId(Long Id) {
         this.Id = Id;
     }
 
     /**
-     * Get Index start time. 
-     * @return IndexStartTime Index start time.
+     * Get <p>Index start time</p> 
+     * @return IndexStartTime <p>Index start time</p>
      */
     public Long getIndexStartTime() {
         return this.IndexStartTime;
     }
 
     /**
-     * Set Index start time.
-     * @param IndexStartTime Index start time.
+     * Set <p>Index start time</p>
+     * @param IndexStartTime <p>Index start time</p>
      */
     public void setIndexStartTime(Long IndexStartTime) {
         this.IndexStartTime = IndexStartTime;
     }
 
     /**
-     * Get Index end time. 
-     * @return IndexEndTime Index end time.
+     * Get <p>Index end time</p> 
+     * @return IndexEndTime <p>Index end time</p>
      */
     public Long getIndexEndTime() {
         return this.IndexEndTime;
     }
 
     /**
-     * Set Index end time.
-     * @param IndexEndTime Index end time.
+     * Set <p>Index end time</p>
+     * @param IndexEndTime <p>Index end time</p>
      */
     public void setIndexEndTime(Long IndexEndTime) {
         this.IndexEndTime = IndexEndTime;
     }
 
     /**
-     * Get Compressed size after backup, in MB. 
-     * @return BackupSize Compressed size after backup, in MB.
+     * Get <p>Compressed size after backup. Unit: M</p> 
+     * @return BackupSize <p>Compressed size after backup. Unit: M</p>
      */
     public Long getBackupSize() {
         return this.BackupSize;
     }
 
     /**
-     * Set Compressed size after backup, in MB.
-     * @param BackupSize Compressed size after backup, in MB.
+     * Set <p>Compressed size after backup. Unit: M</p>
+     * @param BackupSize <p>Compressed size after backup. Unit: M</p>
      */
     public void setBackupSize(Long BackupSize) {
         this.BackupSize = BackupSize;
     }
 
     /**
-     * Get Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted. 
-     * @return Status Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
+     * Get <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p> 
+     * @return Status <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
      */
     public Long getStatus() {
         return this.Status;
     }
 
     /**
-     * Set Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
-     * @param Status Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
+     * Set <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
+     * @param Status <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
      */
     public void setStatus(Long Status) {
         this.Status = Status;
     }
 
     /**
-     * Get Remaining restore time in minutes. Minutes must be converted by the frontend. 
-     * @return RestoreProcessRemindTime Remaining restore time in minutes. Minutes must be converted by the frontend.
+     * Get <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p> 
+     * @return RestoreProcessRemindTime <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
      */
     public Long getRestoreProcessRemindTime() {
         return this.RestoreProcessRemindTime;
     }
 
     /**
-     * Set Remaining restore time in minutes. Minutes must be converted by the frontend.
-     * @param RestoreProcessRemindTime Remaining restore time in minutes. Minutes must be converted by the frontend.
+     * Set <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
+     * @param RestoreProcessRemindTime <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
      */
     public void setRestoreProcessRemindTime(Long RestoreProcessRemindTime) {
         this.RestoreProcessRemindTime = RestoreProcessRemindTime;
     }
 
     /**
-     * Get Time until which restored logs are retained. 
-     * @return RestoreRemindTime Time until which restored logs are retained.
+     * Get <p>Time retained for restore logs</p> 
+     * @return RestoreRemindTime <p>Time retained for restore logs</p>
      */
     public Long getRestoreRemindTime() {
         return this.RestoreRemindTime;
     }
 
     /**
-     * Set Time until which restored logs are retained.
-     * @param RestoreRemindTime Time until which restored logs are retained.
+     * Set <p>Time retained for restore logs</p>
+     * @param RestoreRemindTime <p>Time retained for restore logs</p>
      */
     public void setRestoreRemindTime(Long RestoreRemindTime) {
         this.RestoreRemindTime = RestoreRemindTime;
     }
 
     /**
-     * Get Restoration index size. 
-     * @return RestoreIndexSize Restoration index size.
+     * Get <p>Index size for recovery</p> 
+     * @return RestoreIndexSize <p>Index size for recovery</p>
      */
     public Long getRestoreIndexSize() {
         return this.RestoreIndexSize;
     }
 
     /**
-     * Set Restoration index size.
-     * @param RestoreIndexSize Restoration index size.
+     * Set <p>Index size for recovery</p>
+     * @param RestoreIndexSize <p>Index size for recovery</p>
      */
     public void setRestoreIndexSize(Long RestoreIndexSize) {
         this.RestoreIndexSize = RestoreIndexSize;
     }
 
     /**
-     * Get End time of the recovery log execution. 
-     * @return RestoreEndTime End time of the recovery log execution.
+     * Get <p>Restore log execution end time</p> 
+     * @return RestoreEndTime <p>Restore log execution end time</p>
      */
     public Long getRestoreEndTime() {
         return this.RestoreEndTime;
     }
 
     /**
-     * Set End time of the recovery log execution.
-     * @param RestoreEndTime End time of the recovery log execution.
+     * Set <p>Restore log execution end time</p>
+     * @param RestoreEndTime <p>Restore log execution end time</p>
      */
     public void setRestoreEndTime(Long RestoreEndTime) {
         this.RestoreEndTime = RestoreEndTime;
     }
 
     /**
-     * Get appId to which the backup belongs 
-     * @return AppId appId to which the backup belongs
+     * Get <p>appId of the backup</p> 
+     * @return AppId <p>appId of the backup</p>
      */
     public Long getAppId() {
         return this.AppId;
     }
 
     /**
-     * Set appId to which the backup belongs
-     * @param AppId appId to which the backup belongs
+     * Set <p>appId of the backup</p>
+     * @param AppId <p>appId of the backup</p>
      */
     public void setAppId(Long AppId) {
         this.AppId = AppId;
     }
 
     /**
-     * Get Asset ID to which the backup belongs 
-     * @return AssetId Asset ID to which the backup belongs
+     * Get <p>Asset ID to which the backup belongs</p> 
+     * @return AssetId <p>Asset ID to which the backup belongs</p>
      */
     public Long getAssetId() {
         return this.AssetId;
     }
 
     /**
-     * Set Asset ID to which the backup belongs
-     * @param AssetId Asset ID to which the backup belongs
+     * Set <p>Asset ID to which the backup belongs</p>
+     * @param AssetId <p>Asset ID to which the backup belongs</p>
      */
     public void setAssetId(Long AssetId) {
         this.AssetId = AssetId;
     }
 
     /**
-     * Get Account nickname 
-     * @return NickName Account nickname
+     * Get <p>Account nickname.</p> 
+     * @return NickName <p>Account nickname.</p>
      */
     public String getNickName() {
         return this.NickName;
     }
 
     /**
-     * Set Account nickname
-     * @param NickName Account nickname
+     * Set <p>Account nickname.</p>
+     * @param NickName <p>Account nickname.</p>
      */
     public void setNickName(String NickName) {
         this.NickName = NickName;
     }
 
     /**
-     * Get uin of the account to which the asset belongs 
-     * @return Uin uin of the account to which the asset belongs
+     * Get <p>uin of the account associated with the asset</p> 
+     * @return Uin <p>uin of the account associated with the asset</p>
      */
     public String getUin() {
         return this.Uin;
     }
 
     /**
-     * Set uin of the account to which the asset belongs
-     * @param Uin uin of the account to which the asset belongs
+     * Set <p>uin of the account associated with the asset</p>
+     * @param Uin <p>uin of the account associated with the asset</p>
      */
     public void setUin(String Uin) {
         this.Uin = Uin;
+    }
+
+    /**
+     * Get <p>Instance ID.</p> 
+     * @return InstanceId <p>Instance ID.</p>
+     */
+    public String getInstanceId() {
+        return this.InstanceId;
+    }
+
+    /**
+     * Set <p>Instance ID.</p>
+     * @param InstanceId <p>Instance ID.</p>
+     */
+    public void setInstanceId(String InstanceId) {
+        this.InstanceId = InstanceId;
+    }
+
+    /**
+     * Get <p>Instance name.</p> 
+     * @return InstanceName <p>Instance name.</p>
+     */
+    public String getInstanceName() {
+        return this.InstanceName;
+    }
+
+    /**
+     * Set <p>Instance name.</p>
+     * @param InstanceName <p>Instance name.</p>
+     */
+    public void setInstanceName(String InstanceName) {
+        this.InstanceName = InstanceName;
+    }
+
+    /**
+     * Get <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul> 
+     * @return AssetType <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
+     */
+    public String getAssetType() {
+        return this.AssetType;
+    }
+
+    /**
+     * Set <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
+     * @param AssetType <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
+     */
+    public void setAssetType(String AssetType) {
+        this.AssetType = AssetType;
     }
 
     public BackupLog() {
@@ -369,6 +438,15 @@ public class BackupLog extends AbstractModel {
         if (source.Uin != null) {
             this.Uin = new String(source.Uin);
         }
+        if (source.InstanceId != null) {
+            this.InstanceId = new String(source.InstanceId);
+        }
+        if (source.InstanceName != null) {
+            this.InstanceName = new String(source.InstanceName);
+        }
+        if (source.AssetType != null) {
+            this.AssetType = new String(source.AssetType);
+        }
     }
 
 
@@ -389,6 +467,9 @@ public class BackupLog extends AbstractModel {
         this.setParamSimple(map, prefix + "AssetId", this.AssetId);
         this.setParamSimple(map, prefix + "NickName", this.NickName);
         this.setParamSimple(map, prefix + "Uin", this.Uin);
+        this.setParamSimple(map, prefix + "InstanceId", this.InstanceId);
+        this.setParamSimple(map, prefix + "InstanceName", this.InstanceName);
+        this.setParamSimple(map, prefix + "AssetType", this.AssetType);
 
     }
 }

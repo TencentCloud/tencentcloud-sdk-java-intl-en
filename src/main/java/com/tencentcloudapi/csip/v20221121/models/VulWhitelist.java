@@ -45,7 +45,7 @@ public class VulWhitelist extends AbstractModel {
     private String Remark;
 
     /**
-    * <p>Account</p>
+    * <p>Associated account</p>
     */
     @SerializedName("AppId")
     @Expose
@@ -66,14 +66,14 @@ public class VulWhitelist extends AbstractModel {
     private String UpdateTime;
 
     /**
-    * <p>Policy switch (0-off, 1-on)</p>
+    * <p>Policy switch (0: off, 1: on)</p>
     */
     @SerializedName("Switch")
     @Expose
     private Long Switch;
 
     /**
-    * <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
+    * <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
     */
     @SerializedName("AssetRange")
     @Expose
@@ -87,7 +87,7 @@ public class VulWhitelist extends AbstractModel {
     private Long KBId;
 
     /**
-    * <p>Vulnerability Id</p>
+    * <p>vulnerability Id</p>
     */
     @SerializedName("VulId")
     @Expose
@@ -142,16 +142,16 @@ public class VulWhitelist extends AbstractModel {
     }
 
     /**
-     * Get <p>Account</p> 
-     * @return AppId <p>Account</p>
+     * Get <p>Associated account</p> 
+     * @return AppId <p>Associated account</p>
      */
     public Long getAppId() {
         return this.AppId;
     }
 
     /**
-     * Set <p>Account</p>
-     * @param AppId <p>Account</p>
+     * Set <p>Associated account</p>
+     * @param AppId <p>Associated account</p>
      */
     public void setAppId(Long AppId) {
         this.AppId = AppId;
@@ -190,32 +190,32 @@ public class VulWhitelist extends AbstractModel {
     }
 
     /**
-     * Get <p>Policy switch (0-off, 1-on)</p> 
-     * @return Switch <p>Policy switch (0-off, 1-on)</p>
+     * Get <p>Policy switch (0: off, 1: on)</p> 
+     * @return Switch <p>Policy switch (0: off, 1: on)</p>
      */
     public Long getSwitch() {
         return this.Switch;
     }
 
     /**
-     * Set <p>Policy switch (0-off, 1-on)</p>
-     * @param Switch <p>Policy switch (0-off, 1-on)</p>
+     * Set <p>Policy switch (0: off, 1: on)</p>
+     * @param Switch <p>Policy switch (0: off, 1: on)</p>
      */
     public void setSwitch(Long Switch) {
         this.Switch = Switch;
     }
 
     /**
-     * Get <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul> 
-     * @return AssetRange <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
+     * Get <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul> 
+     * @return AssetRange <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
      */
     public Long getAssetRange() {
         return this.AssetRange;
     }
 
     /**
-     * Set <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
-     * @param AssetRange <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
+     * Set <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
+     * @param AssetRange <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
      */
     public void setAssetRange(Long AssetRange) {
         this.AssetRange = AssetRange;
@@ -238,16 +238,16 @@ public class VulWhitelist extends AbstractModel {
     }
 
     /**
-     * Get <p>Vulnerability Id</p> 
-     * @return VulId <p>Vulnerability Id</p>
+     * Get <p>vulnerability Id</p> 
+     * @return VulId <p>vulnerability Id</p>
      */
     public Long getVulId() {
         return this.VulId;
     }
 
     /**
-     * Set <p>Vulnerability Id</p>
-     * @param VulId <p>Vulnerability Id</p>
+     * Set <p>vulnerability Id</p>
+     * @param VulId <p>vulnerability Id</p>
      */
     public void setVulId(Long VulId) {
         this.VulId = VulId;

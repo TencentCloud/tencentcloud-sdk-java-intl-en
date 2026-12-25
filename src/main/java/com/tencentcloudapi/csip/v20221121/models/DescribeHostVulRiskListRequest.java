@@ -31,35 +31,35 @@ public class DescribeHostVulRiskListRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-    * <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
+    * <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
     */
     @SerializedName("Filters")
     @Expose
     private Filters [] Filters;
 
     /**
-    * <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+    * <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-    * <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+    * <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+    * <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
     */
     @SerializedName("Order")
     @Expose
     private String Order;
 
     /**
-    * <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
+    * <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
     */
     @SerializedName("By")
     @Expose
@@ -82,80 +82,80 @@ public class DescribeHostVulRiskListRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p> 
-     * @return Filters <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
+     * Get <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p> 
+     * @return Filters <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
      */
     public Filters [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
-     * @param Filters <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
+     * Set <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
+     * @param Filters <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
      */
     public void setFilters(Filters [] Filters) {
         this.Filters = Filters;
     }
 
     /**
-     * Get <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p> 
-     * @return Limit <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+     * Get <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p> 
+     * @return Limit <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
-     * @param Limit <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+     * Set <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+     * @param Limit <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
     }
 
     /**
-     * Get <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p> 
-     * @return Offset <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+     * Get <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p> 
+     * @return Offset <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
-     * @param Offset <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+     * Set <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
+     * @param Offset <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p> 
-     * @return Order <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+     * Get <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p> 
+     * @return Order <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
      */
     public String getOrder() {
         return this.Order;
     }
 
     /**
-     * Set <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
-     * @param Order <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+     * Set <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
+     * @param Order <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
      */
     public void setOrder(String Order) {
         this.Order = Order;
     }
 
     /**
-     * Get <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p> 
-     * @return By <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
+     * Get <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p> 
+     * @return By <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
      */
     public String getBy() {
         return this.By;
     }
 
     /**
-     * Set <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
-     * @param By <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
+     * Set <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
+     * @param By <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
      */
     public void setBy(String By) {
         this.By = By;

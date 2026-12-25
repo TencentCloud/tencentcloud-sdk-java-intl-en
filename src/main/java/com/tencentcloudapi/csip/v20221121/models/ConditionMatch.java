@@ -24,95 +24,141 @@ import java.util.HashMap;
 public class ConditionMatch extends AbstractModel {
 
     /**
-    * <p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
+    * <p>Image ID match string (choose one of three, and only one can be non-empty).</p>
     */
     @SerializedName("ImageIDMatchString")
     @Expose
     private String ImageIDMatchString;
 
     /**
-    * <p>Image name match string (choose one of three, one and only one is non-empty)</p>
+    * <p>Image name match string (choose one of three, and only one can be non-empty).</p>
     */
     @SerializedName("ImageNameMatchString")
     @Expose
     private String ImageNameMatchString;
 
     /**
-    * <p>Image address match string (Select one of the three. One and only one is non-empty)</p>
+    * <p>Image address match string (choose one of three, and only one can be non-empty).</p>
     */
     @SerializedName("ImageAddressMatchString")
     @Expose
     private String ImageAddressMatchString;
 
     /**
-    * <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
+    * <p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
     */
     @SerializedName("MatchType")
     @Expose
     private String MatchType;
 
     /**
-     * Get <p>Image ID match string (select one of the three, one and only one can be non-empty)</p> 
-     * @return ImageIDMatchString <p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
+    * <p>Node ID match string.</p>
+    */
+    @SerializedName("NodeIDMatchString")
+    @Expose
+    private String NodeIDMatchString;
+
+    /**
+    * <p>Node name match string.</p>
+    */
+    @SerializedName("NodeNameMatchString")
+    @Expose
+    private String NodeNameMatchString;
+
+    /**
+     * Get <p>Image ID match string (choose one of three, and only one can be non-empty).</p> 
+     * @return ImageIDMatchString <p>Image ID match string (choose one of three, and only one can be non-empty).</p>
      */
     public String getImageIDMatchString() {
         return this.ImageIDMatchString;
     }
 
     /**
-     * Set <p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
-     * @param ImageIDMatchString <p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
+     * Set <p>Image ID match string (choose one of three, and only one can be non-empty).</p>
+     * @param ImageIDMatchString <p>Image ID match string (choose one of three, and only one can be non-empty).</p>
      */
     public void setImageIDMatchString(String ImageIDMatchString) {
         this.ImageIDMatchString = ImageIDMatchString;
     }
 
     /**
-     * Get <p>Image name match string (choose one of three, one and only one is non-empty)</p> 
-     * @return ImageNameMatchString <p>Image name match string (choose one of three, one and only one is non-empty)</p>
+     * Get <p>Image name match string (choose one of three, and only one can be non-empty).</p> 
+     * @return ImageNameMatchString <p>Image name match string (choose one of three, and only one can be non-empty).</p>
      */
     public String getImageNameMatchString() {
         return this.ImageNameMatchString;
     }
 
     /**
-     * Set <p>Image name match string (choose one of three, one and only one is non-empty)</p>
-     * @param ImageNameMatchString <p>Image name match string (choose one of three, one and only one is non-empty)</p>
+     * Set <p>Image name match string (choose one of three, and only one can be non-empty).</p>
+     * @param ImageNameMatchString <p>Image name match string (choose one of three, and only one can be non-empty).</p>
      */
     public void setImageNameMatchString(String ImageNameMatchString) {
         this.ImageNameMatchString = ImageNameMatchString;
     }
 
     /**
-     * Get <p>Image address match string (Select one of the three. One and only one is non-empty)</p> 
-     * @return ImageAddressMatchString <p>Image address match string (Select one of the three. One and only one is non-empty)</p>
+     * Get <p>Image address match string (choose one of three, and only one can be non-empty).</p> 
+     * @return ImageAddressMatchString <p>Image address match string (choose one of three, and only one can be non-empty).</p>
      */
     public String getImageAddressMatchString() {
         return this.ImageAddressMatchString;
     }
 
     /**
-     * Set <p>Image address match string (Select one of the three. One and only one is non-empty)</p>
-     * @param ImageAddressMatchString <p>Image address match string (Select one of the three. One and only one is non-empty)</p>
+     * Set <p>Image address match string (choose one of three, and only one can be non-empty).</p>
+     * @param ImageAddressMatchString <p>Image address match string (choose one of three, and only one can be non-empty).</p>
      */
     public void setImageAddressMatchString(String ImageAddressMatchString) {
         this.ImageAddressMatchString = ImageAddressMatchString;
     }
 
     /**
-     * Get <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p> 
-     * @return MatchType <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
+     * Get <p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p> 
+     * @return MatchType <p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
      */
     public String getMatchType() {
         return this.MatchType;
     }
 
     /**
-     * Set <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
-     * @param MatchType <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
+     * Set <p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
+     * @param MatchType <p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
      */
     public void setMatchType(String MatchType) {
         this.MatchType = MatchType;
+    }
+
+    /**
+     * Get <p>Node ID match string.</p> 
+     * @return NodeIDMatchString <p>Node ID match string.</p>
+     */
+    public String getNodeIDMatchString() {
+        return this.NodeIDMatchString;
+    }
+
+    /**
+     * Set <p>Node ID match string.</p>
+     * @param NodeIDMatchString <p>Node ID match string.</p>
+     */
+    public void setNodeIDMatchString(String NodeIDMatchString) {
+        this.NodeIDMatchString = NodeIDMatchString;
+    }
+
+    /**
+     * Get <p>Node name match string.</p> 
+     * @return NodeNameMatchString <p>Node name match string.</p>
+     */
+    public String getNodeNameMatchString() {
+        return this.NodeNameMatchString;
+    }
+
+    /**
+     * Set <p>Node name match string.</p>
+     * @param NodeNameMatchString <p>Node name match string.</p>
+     */
+    public void setNodeNameMatchString(String NodeNameMatchString) {
+        this.NodeNameMatchString = NodeNameMatchString;
     }
 
     public ConditionMatch() {
@@ -135,6 +181,12 @@ public class ConditionMatch extends AbstractModel {
         if (source.MatchType != null) {
             this.MatchType = new String(source.MatchType);
         }
+        if (source.NodeIDMatchString != null) {
+            this.NodeIDMatchString = new String(source.NodeIDMatchString);
+        }
+        if (source.NodeNameMatchString != null) {
+            this.NodeNameMatchString = new String(source.NodeNameMatchString);
+        }
     }
 
 
@@ -146,6 +198,8 @@ public class ConditionMatch extends AbstractModel {
         this.setParamSimple(map, prefix + "ImageNameMatchString", this.ImageNameMatchString);
         this.setParamSimple(map, prefix + "ImageAddressMatchString", this.ImageAddressMatchString);
         this.setParamSimple(map, prefix + "MatchType", this.MatchType);
+        this.setParamSimple(map, prefix + "NodeIDMatchString", this.NodeIDMatchString);
+        this.setParamSimple(map, prefix + "NodeNameMatchString", this.NodeNameMatchString);
 
     }
 }

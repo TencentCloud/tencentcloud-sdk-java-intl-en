@@ -24,92 +24,92 @@ import java.util.HashMap;
 public class RuleContentFileOperation extends AbstractModel {
 
     /**
-    * 
+    * <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
     */
     @SerializedName("Process")
     @Expose
     private RuleContentProcessInfo Process;
 
     /**
-    * 
+    * <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
     */
     @SerializedName("ParentProcess")
     @Expose
     private RuleContentProcessInfo ParentProcess;
 
     /**
-    * 
+    * <p>Target file path (regular expression).</p>
     */
     @SerializedName("FilePath")
     @Expose
     private String FilePath;
 
     /**
-    * 
+    * <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
     */
     @SerializedName("FileActions")
     @Expose
     private String [] FileActions;
 
     /**
-     * Get  
-     * @return Process 
+     * Get <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p> 
+     * @return Process <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
      */
     public RuleContentProcessInfo getProcess() {
         return this.Process;
     }
 
     /**
-     * Set 
-     * @param Process 
+     * Set <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
+     * @param Process <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
      */
     public void setProcess(RuleContentProcessInfo Process) {
         this.Process = Process;
     }
 
     /**
-     * Get  
-     * @return ParentProcess 
+     * Get <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p> 
+     * @return ParentProcess <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
      */
     public RuleContentProcessInfo getParentProcess() {
         return this.ParentProcess;
     }
 
     /**
-     * Set 
-     * @param ParentProcess 
+     * Set <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
+     * @param ParentProcess <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
      */
     public void setParentProcess(RuleContentProcessInfo ParentProcess) {
         this.ParentProcess = ParentProcess;
     }
 
     /**
-     * Get  
-     * @return FilePath 
+     * Get <p>Target file path (regular expression).</p> 
+     * @return FilePath <p>Target file path (regular expression).</p>
      */
     public String getFilePath() {
         return this.FilePath;
     }
 
     /**
-     * Set 
-     * @param FilePath 
+     * Set <p>Target file path (regular expression).</p>
+     * @param FilePath <p>Target file path (regular expression).</p>
      */
     public void setFilePath(String FilePath) {
         this.FilePath = FilePath;
     }
 
     /**
-     * Get  
-     * @return FileActions 
+     * Get <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p> 
+     * @return FileActions <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
      */
     public String [] getFileActions() {
         return this.FileActions;
     }
 
     /**
-     * Set 
-     * @param FileActions 
+     * Set <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
+     * @param FileActions <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
      */
     public void setFileActions(String [] FileActions) {
         this.FileActions = FileActions;

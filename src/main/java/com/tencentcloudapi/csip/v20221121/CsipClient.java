@@ -94,7 +94,7 @@ public class CsipClient extends AbstractClient{
     }
 
     /**
-     *Add a vulnerability allowlist
+     *Adds a vulnerability allowlist.
      * @param req AddVulWhitelistRequest
      * @return AddVulWhitelistResponse
      * @throws TencentCloudSDKException
@@ -1273,7 +1273,7 @@ Create an AI scheduled task by entering the task name, prompt content, and trigg
     }
 
     /**
-     *This API is used to create a vulnerability rescan
+     *This API is used to create a vulnerability rescan.
      * @param req CreateVulReScanRequest
      * @return CreateVulReScanResponse
      * @throws TencentCloudSDKException
@@ -1295,7 +1295,7 @@ Create an AI scheduled task by entering the task name, prompt content, and trigg
     }
 
     /**
-     *This API is used to create a vulnerability scanning (one-click scan).
+     *This API is used to create a one-click vulnerability scan.
      * @param req CreateVulScanManualRequest
      * @return CreateVulScanManualResponse
      * @throws TencentCloudSDKException
@@ -1847,7 +1847,7 @@ This API is used to delete a scheduled task based on the specified AI scheduled 
     }
 
     /**
-     *This API is used to delete a vulnerability allowlist.
+     *Deletes a vulnerability allowlist
      * @param req DeleteVulWhitelistRequest
      * @return DeleteVulWhitelistResponse
      * @throws TencentCloudSDKException
@@ -2014,9 +2014,9 @@ The original address of the input file. Returns a signed temporary download link
     }
 
     /**
-     *Query the list of AI scheduled tasks.
+     *This API is used to query the list of AI scheduled tasks.
 
-Supports paging query and status filtering, and returns the scheduled task list and total number of entries.
+This API supports paginated queries and status filtering, and returns the list of scheduled tasks and the total count.
      * @param req DescribeAIScheduleListRequest
      * @return DescribeAIScheduleListResponse
      * @throws TencentCloudSDKException
@@ -2706,6 +2706,17 @@ This API is used to query the historical execution records of AI scheduled tasks
     }
 
     /**
+     *This API is used to query password cracking configuration, including determining rules, three blocking switches, blocking duration, and effective asset scopes of custom rules and built-in rules. If the tenant has not saved determining rules, default rules are returned.
+     * @param req DescribeBruteAttackConfigEDRRequest
+     * @return DescribeBruteAttackConfigEDRResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeBruteAttackConfigEDRResponse DescribeBruteAttackConfigEDR(DescribeBruteAttackConfigEDRRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeBruteAttackConfigEDR", DescribeBruteAttackConfigEDRResponse.class);
+    }
+
+    /**
      *This API is used to obtain brute force cracking rules.
      * @param req DescribeBruteAttackRulesRequest
      * @return DescribeBruteAttackRulesResponse
@@ -2791,6 +2802,17 @@ This API is used to query the historical execution records of AI scheduled tasks
     public DescribeCLSLogListV3Response DescribeCLSLogListV3(DescribeCLSLogListV3Request req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeCLSLogListV3", DescribeCLSLogListV3Response.class);
+    }
+
+    /**
+     *Get cls regional information
+     * @param req DescribeCLSRegionsRequest
+     * @return DescribeCLSRegionsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeCLSRegionsResponse DescribeCLSRegions(DescribeCLSRegionsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeCLSRegions", DescribeCLSRegionsResponse.class);
     }
 
     /**
@@ -4709,7 +4731,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
-     *This API is used to obtain EDR alert details, including complete information such as alert content JSON, asset enrichment, and intelligence enrichment.
+     *This API is used to obtain EDR alarm details, including complete information such as alarm content JSON, asset enrichment, and threat intelligence enrichment.
      * @param req DescribeEdrAlertInfoRequest
      * @return DescribeEdrAlertInfoResponse
      * @throws TencentCloudSDKException
@@ -4973,7 +4995,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
-     *This API is used to obtain host vulnerability VPR information.
+     *This API is used to obtain VPR information of host vulnerabilities.
      * @param req DescribeHostVulItemVPRInfoRequest
      * @return DescribeHostVulItemVPRInfoResponse
      * @throws TencentCloudSDKException
@@ -4984,7 +5006,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
-     *This API is used to obtain the host vulnerability overview.
+     *This API is used to obtain the vulnerability overview of hosts.
      * @param req DescribeHostVulOverviewRequest
      * @return DescribeHostVulOverviewResponse
      * @throws TencentCloudSDKException
@@ -5006,7 +5028,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     }
 
     /**
-     *This API is used to retrieve the host vulnerability risk list.
+     *This API is used to obtain the vulnerability risk list of a host.
      * @param req DescribeHostVulRiskListRequest
      * @return DescribeHostVulRiskListResponse
      * @throws TencentCloudSDKException
@@ -5542,6 +5564,39 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
     public DescribeLogAnalysisKafkaDeliveryResponse DescribeLogAnalysisKafkaDelivery(DescribeLogAnalysisKafkaDeliveryRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeLogAnalysisKafkaDelivery", DescribeLogAnalysisKafkaDeliveryResponse.class);
+    }
+
+    /**
+     *This API is used to query the list of running CKafka instances under the current account, with results covering multiple supported regions.
+     * @param req DescribeLogAnalysisKafkaInstancesRequest
+     * @return DescribeLogAnalysisKafkaInstancesResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisKafkaInstancesResponse DescribeLogAnalysisKafkaInstances(DescribeLogAnalysisKafkaInstancesRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisKafkaInstances", DescribeLogAnalysisKafkaInstancesResponse.class);
+    }
+
+    /**
+     *This API is used to query the routing configuration of a CKafka instance in a specified region and return the access address and authentication information by access method.
+     * @param req DescribeLogAnalysisKafkaRoutersRequest
+     * @return DescribeLogAnalysisKafkaRoutersResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisKafkaRoutersResponse DescribeLogAnalysisKafkaRouters(DescribeLogAnalysisKafkaRoutersRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisKafkaRouters", DescribeLogAnalysisKafkaRoutersResponse.class);
+    }
+
+    /**
+     *This API is used to query the Topic list in CKafka instances in a specified region.
+     * @param req DescribeLogAnalysisKafkaTopicsRequest
+     * @return DescribeLogAnalysisKafkaTopicsResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeLogAnalysisKafkaTopicsResponse DescribeLogAnalysisKafkaTopics(DescribeLogAnalysisKafkaTopicsRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeLogAnalysisKafkaTopics", DescribeLogAnalysisKafkaTopicsResponse.class);
     }
 
     /**
@@ -6180,6 +6235,17 @@ Additional notes:
     }
 
     /**
+     *Risk center period scanning plan
+     * @param req DescribeRiskCenterScanPlansRequest
+     * @return DescribeRiskCenterScanPlansResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeRiskCenterScanPlansResponse DescribeRiskCenterScanPlans(DescribeRiskCenterScanPlansRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeRiskCenterScanPlans", DescribeRiskCenterScanPlansResponse.class);
+    }
+
+    /**
      *Obtain Risk Service List
      * @param req DescribeRiskCenterServerRiskListRequest
      * @return DescribeRiskCenterServerRiskListResponse
@@ -6232,6 +6298,17 @@ Additional notes:
     public DescribeRiskItemListResponse DescribeRiskItemList(DescribeRiskItemListRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "DescribeRiskItemList", DescribeRiskItemListResponse.class);
+    }
+
+    /**
+     *Query exception login detection settings. If the tenant has no configuration record, return the default configuration constructed by payment level (not stored).
+     * @param req DescribeRiskLoginDetectConfigEDRRequest
+     * @return DescribeRiskLoginDetectConfigEDRResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribeRiskLoginDetectConfigEDRResponse DescribeRiskLoginDetectConfigEDR(DescribeRiskLoginDetectConfigEDRRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribeRiskLoginDetectConfigEDR", DescribeRiskLoginDetectConfigEDRResponse.class);
     }
 
     /**
@@ -6598,7 +6675,7 @@ Additional notes:
     }
 
     /**
-     *This API is used to query Skill security detection billing information, including order status, total quota, consumed quota, expiration time, and payment mode. If no order exists, zero values are returned (only TimeNow and BetaEndTime). Trial orders are claimed through ModifyTrialStatus(Module=9), and official orders are created through the billing system.
+     *Queries billing information for Skill security detection, including order status, total quota, consumed quota, expiration time, and payment mode. Returns zero values when no order exists (only TimeNow and BetaEndTime). Trial orders are claimed through ModifyTrialStatus(Module=9), and formal orders are generated by the billing system. Postpaid resource information is returned through PostPayStatus, PostPayResourceId, and PostPayBeginTime, independent of prepaid order fields. Both can be valid at the same time (overflow usage enters postpaid after the prepaid quota is exhausted).
      * @param req DescribeSkillScanPayInfoRequest
      * @return DescribeSkillScanPayInfoResponse
      * @throws TencentCloudSDKException
@@ -6895,7 +6972,7 @@ Additional notes:
     }
 
     /**
-     *This API is used to query the associated server of a vulnerable component.
+     *This API is used to obtain the hosts associated with a vulnerability component.
      * @param req DescribeVulComponentRelateHostRequest
      * @return DescribeVulComponentRelateHostResponse
      * @throws TencentCloudSDKException
@@ -6983,7 +7060,7 @@ Additional notes:
     }
 
     /**
-     *This API is used to query host-associated vulnerability components.
+     *This API is used to obtain associated components of vulnerable hosts.
      * @param req DescribeVulHostRelateComponentRequest
      * @return DescribeVulHostRelateComponentResponse
      * @throws TencentCloudSDKException
@@ -6994,7 +7071,7 @@ Additional notes:
     }
 
     /**
-     *This API is used to retrieve the vulnerability ignore list.
+     *Get the vulnerability ignore list
      * @param req DescribeVulIgnoreRuleListRequest
      * @return DescribeVulIgnoreRuleListResponse
      * @throws TencentCloudSDKException
@@ -7005,7 +7082,7 @@ Additional notes:
     }
 
     /**
-     *This API is used to obtain vulnerability list
+     *This API is used to obtain vulnerability list.
      * @param req DescribeVulItemListRequest
      * @return DescribeVulItemListResponse
      * @throws TencentCloudSDKException
@@ -7071,7 +7148,7 @@ Additional notes:
     }
 
     /**
-     *This API is used to retrieve vulnerability scanning task detail
+     *Get vulnerability scan task details
      * @param req DescribeVulScanTaskDetailRequest
      * @return DescribeVulScanTaskDetailResponse
      * @throws TencentCloudSDKException
@@ -7082,7 +7159,7 @@ Additional notes:
     }
 
     /**
-     *This API is used to search vulnerability scanning task history
+     *Query vulnerability scanning task history
      * @param req DescribeVulScanTaskListRequest
      * @return DescribeVulScanTaskListResponse
      * @throws TencentCloudSDKException
@@ -7479,6 +7556,17 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     }
 
     /**
+     *Modify password cracking configuration and save with full coverage by AppId. Determining rules support 1-5 entries, with full coverage across 5 levels and inactive levels set to 0. Support selecting asset scope by security center tag. When Scope=0, the tag and corresponding Quuids are in an OR relationship.
+     * @param req ModifyBruteAttackConfigEDRRequest
+     * @return ModifyBruteAttackConfigEDRResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyBruteAttackConfigEDRResponse ModifyBruteAttackConfigEDR(ModifyBruteAttackConfigEDRRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyBruteAttackConfigEDR", ModifyBruteAttackConfigEDRResponse.class);
+    }
+
+    /**
      *This API is used to modify brute force cracking rules.
      * @param req ModifyBruteAttackRulesRequest
      * @return ModifyBruteAttackRulesResponse
@@ -7619,6 +7707,17 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     public ModifyCspmShardConfigResponse ModifyCspmShardConfig(ModifyCspmShardConfigRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifyCspmShardConfig", ModifyCspmShardConfigResponse.class);
+    }
+
+    /**
+     *Edit sdl shared account
+     * @param req ModifyDisableShareSecurityLakeRequest
+     * @return ModifyDisableShareSecurityLakeResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyDisableShareSecurityLakeResponse ModifyDisableShareSecurityLake(ModifyDisableShareSecurityLakeRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyDisableShareSecurityLake", ModifyDisableShareSecurityLakeResponse.class);
     }
 
     /**
@@ -8040,6 +8139,17 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     }
 
     /**
+     *Edit sdl shared account
+     * @param req ModifyEnableShareSecurityLakeRequest
+     * @return ModifyEnableShareSecurityLakeResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyEnableShareSecurityLakeResponse ModifyEnableShareSecurityLake(ModifyEnableShareSecurityLakeRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyEnableShareSecurityLake", ModifyEnableShareSecurityLakeResponse.class);
+    }
+
+    /**
      *Update automatic cloud boundary tagging rules
      * @param req ModifyExposureAutoTagRuleRequest
      * @return ModifyExposureAutoTagRuleResponse
@@ -8180,6 +8290,17 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
     public ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetail(ModifyLogAnalysisCLSDeliveryDetailRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifyLogAnalysisCLSDeliveryDetail", ModifyLogAnalysisCLSDeliveryDetailResponse.class);
+    }
+
+    /**
+     *Modify the shipping switch for log categories (kafka / cls / splunk). All rule groups under each category take effect together.
+     * @param req ModifyLogAnalysisDeliverySwitchRequest
+     * @return ModifyLogAnalysisDeliverySwitchResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyLogAnalysisDeliverySwitchResponse ModifyLogAnalysisDeliverySwitch(ModifyLogAnalysisDeliverySwitchRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyLogAnalysisDeliverySwitch", ModifyLogAnalysisDeliverySwitchResponse.class);
     }
 
     /**
@@ -8534,6 +8655,17 @@ Supplemental description:
     }
 
     /**
+     *Modify exception login detection settings and save the configuration with full coverage by AppId.
+     * @param req ModifyRiskLoginDetectConfigEDRRequest
+     * @return ModifyRiskLoginDetectConfigEDRResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyRiskLoginDetectConfigEDRResponse ModifyRiskLoginDetectConfigEDR(ModifyRiskLoginDetectConfigEDRRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyRiskLoginDetectConfigEDR", ModifyRiskLoginDetectConfigEDRResponse.class);
+    }
+
+    /**
      *This API is used to modify custom thresholds for risk rules.
      * @param req ModifyRiskRuleParamsRequest
      * @return ModifyRiskRuleParamsResponse
@@ -8754,7 +8886,7 @@ Supplemental description:
     }
 
     /**
-     *This API is used to modify the vulnerability allowlist switch.
+     *Modify the vulnerability allowlist switch
      * @param req ModifyVulWhitelistSwitchRequest
      * @return ModifyVulWhitelistSwitchResponse
      * @throws TencentCloudSDKException

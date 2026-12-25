@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class DescribeEdrAlertInfoRequest extends AbstractModel {
 
     /**
-    * <p>Alarm location information (including cross-account AppID)</p>
+    * <p>Alert locating information (including cross-account AppID).</p>
     */
     @SerializedName("Target")
     @Expose
     private EdrAlertTarget Target;
 
     /**
-    * <p>Group account member id</p>
+    * <p>Member id of the organization account.</p>
     */
     @SerializedName("MemberId")
     @Expose
     private String [] MemberId;
 
     /**
-     * Get <p>Alarm location information (including cross-account AppID)</p> 
-     * @return Target <p>Alarm location information (including cross-account AppID)</p>
+     * Get <p>Alert locating information (including cross-account AppID).</p> 
+     * @return Target <p>Alert locating information (including cross-account AppID).</p>
      */
     public EdrAlertTarget getTarget() {
         return this.Target;
     }
 
     /**
-     * Set <p>Alarm location information (including cross-account AppID)</p>
-     * @param Target <p>Alarm location information (including cross-account AppID)</p>
+     * Set <p>Alert locating information (including cross-account AppID).</p>
+     * @param Target <p>Alert locating information (including cross-account AppID).</p>
      */
     public void setTarget(EdrAlertTarget Target) {
         this.Target = Target;
     }
 
     /**
-     * Get <p>Group account member id</p> 
-     * @return MemberId <p>Group account member id</p>
+     * Get <p>Member id of the organization account.</p> 
+     * @return MemberId <p>Member id of the organization account.</p>
      */
     public String [] getMemberId() {
         return this.MemberId;
     }
 
     /**
-     * Set <p>Group account member id</p>
-     * @param MemberId <p>Group account member id</p>
+     * Set <p>Member id of the organization account.</p>
+     * @param MemberId <p>Member id of the organization account.</p>
      */
     public void setMemberId(String [] MemberId) {
         this.MemberId = MemberId;

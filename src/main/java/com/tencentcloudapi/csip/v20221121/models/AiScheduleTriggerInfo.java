@@ -31,7 +31,7 @@ public class AiScheduleTriggerInfo extends AbstractModel {
     private String TriggerId;
 
     /**
-    * <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
+    * <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
     */
     @SerializedName("TriggerType")
     @Expose
@@ -54,16 +54,16 @@ public class AiScheduleTriggerInfo extends AbstractModel {
     }
 
     /**
-     * Get <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p> 
-     * @return TriggerType <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
+     * Get <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p> 
+     * @return TriggerType <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
      */
     public Long getTriggerType() {
         return this.TriggerType;
     }
 
     /**
-     * Set <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
-     * @param TriggerType <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
+     * Set <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
+     * @param TriggerType <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
      */
     public void setTriggerType(Long TriggerType) {
         this.TriggerType = TriggerType;

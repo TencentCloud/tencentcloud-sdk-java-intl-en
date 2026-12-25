@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class HostVulOverview extends AbstractModel {
 
     /**
-    * <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
+    * <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
     */
     @SerializedName("UrgentRepairCount")
     @Expose
@@ -38,21 +38,21 @@ public class HostVulOverview extends AbstractModel {
     private Long DefendHostCount;
 
     /**
-    * <p>Total hosts</p>
+    * <p>Total number of hosts</p>
     */
     @SerializedName("TotalHostCount")
     @Expose
     private Long TotalHostCount;
 
     /**
-    * <p>Total number of times vulnerabilities have been fixed</p>
+    * <p>Total number of fixed vulnerabilities</p>
     */
     @SerializedName("FixedVulCount")
     @Expose
     private Long FixedVulCount;
 
     /**
-    * <p>Linux software vulnerability count</p>
+    * <p>Number of Linux software vulnerabilities</p>
     */
     @SerializedName("LinuxVulCount")
     @Expose
@@ -87,21 +87,21 @@ public class HostVulOverview extends AbstractModel {
     private Long EmergencyCount;
 
     /**
-    * <p>Total number of vulnerability knowledge base</p>
+    * <p>Total vulnerabilities in the vulnerability knowledge base</p>
     */
     @SerializedName("VulItemCount")
     @Expose
     private Long VulItemCount;
 
     /**
-    * <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+    * <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
     */
     @SerializedName("LatestScanTime")
     @Expose
     private String LatestScanTime;
 
     /**
-    * <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+    * <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
     */
     @SerializedName("EnableTimingScan")
     @Expose
@@ -115,44 +115,44 @@ public class HostVulOverview extends AbstractModel {
     private Long CriticalRepairCount;
 
     /**
-    * <p>Critical Linux vulnerability fix count</p>
+    * <p>Number of critically fixed Linux vulnerabilities</p>
     */
     @SerializedName("CriticalRepairLinuxVulCount")
     @Expose
     private Long CriticalRepairLinuxVulCount;
 
     /**
-    * <p>Severe application vulnerability fix count</p>
+    * <p>Number of severely fixed application vulnerabilities</p>
     */
     @SerializedName("CriticalRepairAppVulCount")
     @Expose
     private Long CriticalRepairAppVulCount;
 
     /**
-    * <p>Critical fix for Web-CMS vulnerabilities</p>
+    * <p>Number of critical Web-CMS vulnerabilities fixed</p>
     */
     @SerializedName("CriticalRepairWebCMSVulCount")
     @Expose
     private Long CriticalRepairWebCMSVulCount;
 
     /**
-    * <p>Critical fix emergency vulnerability count</p>
+    * <p>Number of critical fixes for emergency vulnerabilities</p>
     */
     @SerializedName("CriticalRepairEmergencyCount")
     @Expose
     private Long CriticalRepairEmergencyCount;
 
     /**
-     * Get <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p> 
-     * @return UrgentRepairCount <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
+     * Get <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p> 
+     * @return UrgentRepairCount <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
      */
     public Long getUrgentRepairCount() {
         return this.UrgentRepairCount;
     }
 
     /**
-     * Set <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
-     * @param UrgentRepairCount <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
+     * Set <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
+     * @param UrgentRepairCount <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
      */
     public void setUrgentRepairCount(Long UrgentRepairCount) {
         this.UrgentRepairCount = UrgentRepairCount;
@@ -175,48 +175,48 @@ public class HostVulOverview extends AbstractModel {
     }
 
     /**
-     * Get <p>Total hosts</p> 
-     * @return TotalHostCount <p>Total hosts</p>
+     * Get <p>Total number of hosts</p> 
+     * @return TotalHostCount <p>Total number of hosts</p>
      */
     public Long getTotalHostCount() {
         return this.TotalHostCount;
     }
 
     /**
-     * Set <p>Total hosts</p>
-     * @param TotalHostCount <p>Total hosts</p>
+     * Set <p>Total number of hosts</p>
+     * @param TotalHostCount <p>Total number of hosts</p>
      */
     public void setTotalHostCount(Long TotalHostCount) {
         this.TotalHostCount = TotalHostCount;
     }
 
     /**
-     * Get <p>Total number of times vulnerabilities have been fixed</p> 
-     * @return FixedVulCount <p>Total number of times vulnerabilities have been fixed</p>
+     * Get <p>Total number of fixed vulnerabilities</p> 
+     * @return FixedVulCount <p>Total number of fixed vulnerabilities</p>
      */
     public Long getFixedVulCount() {
         return this.FixedVulCount;
     }
 
     /**
-     * Set <p>Total number of times vulnerabilities have been fixed</p>
-     * @param FixedVulCount <p>Total number of times vulnerabilities have been fixed</p>
+     * Set <p>Total number of fixed vulnerabilities</p>
+     * @param FixedVulCount <p>Total number of fixed vulnerabilities</p>
      */
     public void setFixedVulCount(Long FixedVulCount) {
         this.FixedVulCount = FixedVulCount;
     }
 
     /**
-     * Get <p>Linux software vulnerability count</p> 
-     * @return LinuxVulCount <p>Linux software vulnerability count</p>
+     * Get <p>Number of Linux software vulnerabilities</p> 
+     * @return LinuxVulCount <p>Number of Linux software vulnerabilities</p>
      */
     public Long getLinuxVulCount() {
         return this.LinuxVulCount;
     }
 
     /**
-     * Set <p>Linux software vulnerability count</p>
-     * @param LinuxVulCount <p>Linux software vulnerability count</p>
+     * Set <p>Number of Linux software vulnerabilities</p>
+     * @param LinuxVulCount <p>Number of Linux software vulnerabilities</p>
      */
     public void setLinuxVulCount(Long LinuxVulCount) {
         this.LinuxVulCount = LinuxVulCount;
@@ -287,48 +287,48 @@ public class HostVulOverview extends AbstractModel {
     }
 
     /**
-     * Get <p>Total number of vulnerability knowledge base</p> 
-     * @return VulItemCount <p>Total number of vulnerability knowledge base</p>
+     * Get <p>Total vulnerabilities in the vulnerability knowledge base</p> 
+     * @return VulItemCount <p>Total vulnerabilities in the vulnerability knowledge base</p>
      */
     public Long getVulItemCount() {
         return this.VulItemCount;
     }
 
     /**
-     * Set <p>Total number of vulnerability knowledge base</p>
-     * @param VulItemCount <p>Total number of vulnerability knowledge base</p>
+     * Set <p>Total vulnerabilities in the vulnerability knowledge base</p>
+     * @param VulItemCount <p>Total vulnerabilities in the vulnerability knowledge base</p>
      */
     public void setVulItemCount(Long VulItemCount) {
         this.VulItemCount = VulItemCount;
     }
 
     /**
-     * Get <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p> 
-     * @return LatestScanTime <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+     * Get <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p> 
+     * @return LatestScanTime <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
      */
     public String getLatestScanTime() {
         return this.LatestScanTime;
     }
 
     /**
-     * Set <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
-     * @param LatestScanTime <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+     * Set <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+     * @param LatestScanTime <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
      */
     public void setLatestScanTime(String LatestScanTime) {
         this.LatestScanTime = LatestScanTime;
     }
 
     /**
-     * Get <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul> 
-     * @return EnableTimingScan <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+     * Get <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul> 
+     * @return EnableTimingScan <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
      */
     public Long getEnableTimingScan() {
         return this.EnableTimingScan;
     }
 
     /**
-     * Set <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
-     * @param EnableTimingScan <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+     * Set <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+     * @param EnableTimingScan <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
      */
     public void setEnableTimingScan(Long EnableTimingScan) {
         this.EnableTimingScan = EnableTimingScan;
@@ -351,64 +351,64 @@ public class HostVulOverview extends AbstractModel {
     }
 
     /**
-     * Get <p>Critical Linux vulnerability fix count</p> 
-     * @return CriticalRepairLinuxVulCount <p>Critical Linux vulnerability fix count</p>
+     * Get <p>Number of critically fixed Linux vulnerabilities</p> 
+     * @return CriticalRepairLinuxVulCount <p>Number of critically fixed Linux vulnerabilities</p>
      */
     public Long getCriticalRepairLinuxVulCount() {
         return this.CriticalRepairLinuxVulCount;
     }
 
     /**
-     * Set <p>Critical Linux vulnerability fix count</p>
-     * @param CriticalRepairLinuxVulCount <p>Critical Linux vulnerability fix count</p>
+     * Set <p>Number of critically fixed Linux vulnerabilities</p>
+     * @param CriticalRepairLinuxVulCount <p>Number of critically fixed Linux vulnerabilities</p>
      */
     public void setCriticalRepairLinuxVulCount(Long CriticalRepairLinuxVulCount) {
         this.CriticalRepairLinuxVulCount = CriticalRepairLinuxVulCount;
     }
 
     /**
-     * Get <p>Severe application vulnerability fix count</p> 
-     * @return CriticalRepairAppVulCount <p>Severe application vulnerability fix count</p>
+     * Get <p>Number of severely fixed application vulnerabilities</p> 
+     * @return CriticalRepairAppVulCount <p>Number of severely fixed application vulnerabilities</p>
      */
     public Long getCriticalRepairAppVulCount() {
         return this.CriticalRepairAppVulCount;
     }
 
     /**
-     * Set <p>Severe application vulnerability fix count</p>
-     * @param CriticalRepairAppVulCount <p>Severe application vulnerability fix count</p>
+     * Set <p>Number of severely fixed application vulnerabilities</p>
+     * @param CriticalRepairAppVulCount <p>Number of severely fixed application vulnerabilities</p>
      */
     public void setCriticalRepairAppVulCount(Long CriticalRepairAppVulCount) {
         this.CriticalRepairAppVulCount = CriticalRepairAppVulCount;
     }
 
     /**
-     * Get <p>Critical fix for Web-CMS vulnerabilities</p> 
-     * @return CriticalRepairWebCMSVulCount <p>Critical fix for Web-CMS vulnerabilities</p>
+     * Get <p>Number of critical Web-CMS vulnerabilities fixed</p> 
+     * @return CriticalRepairWebCMSVulCount <p>Number of critical Web-CMS vulnerabilities fixed</p>
      */
     public Long getCriticalRepairWebCMSVulCount() {
         return this.CriticalRepairWebCMSVulCount;
     }
 
     /**
-     * Set <p>Critical fix for Web-CMS vulnerabilities</p>
-     * @param CriticalRepairWebCMSVulCount <p>Critical fix for Web-CMS vulnerabilities</p>
+     * Set <p>Number of critical Web-CMS vulnerabilities fixed</p>
+     * @param CriticalRepairWebCMSVulCount <p>Number of critical Web-CMS vulnerabilities fixed</p>
      */
     public void setCriticalRepairWebCMSVulCount(Long CriticalRepairWebCMSVulCount) {
         this.CriticalRepairWebCMSVulCount = CriticalRepairWebCMSVulCount;
     }
 
     /**
-     * Get <p>Critical fix emergency vulnerability count</p> 
-     * @return CriticalRepairEmergencyCount <p>Critical fix emergency vulnerability count</p>
+     * Get <p>Number of critical fixes for emergency vulnerabilities</p> 
+     * @return CriticalRepairEmergencyCount <p>Number of critical fixes for emergency vulnerabilities</p>
      */
     public Long getCriticalRepairEmergencyCount() {
         return this.CriticalRepairEmergencyCount;
     }
 
     /**
-     * Set <p>Critical fix emergency vulnerability count</p>
-     * @param CriticalRepairEmergencyCount <p>Critical fix emergency vulnerability count</p>
+     * Set <p>Number of critical fixes for emergency vulnerabilities</p>
+     * @param CriticalRepairEmergencyCount <p>Number of critical fixes for emergency vulnerabilities</p>
      */
     public void setCriticalRepairEmergencyCount(Long CriticalRepairEmergencyCount) {
         this.CriticalRepairEmergencyCount = CriticalRepairEmergencyCount;

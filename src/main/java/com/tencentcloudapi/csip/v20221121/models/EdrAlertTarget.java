@@ -24,138 +24,138 @@ import java.util.HashMap;
 public class EdrAlertTarget extends AbstractModel {
 
     /**
-    * <p>Alarm primary key ID</p>
+    * <p>Primary key ID of the alert</p>
     */
     @SerializedName("Id")
     @Expose
     private Long Id;
 
     /**
-    * <p>Alarm account ID (across different accounts, required by frontend)</p>
+    * <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
     */
     @SerializedName("AppId")
     @Expose
     private Long AppId;
 
     /**
-    * <p>Alarm unique ID</p>
+    * <p>Unique alert ID</p>
     */
     @SerializedName("AlertId")
     @Expose
     private String AlertId;
 
     /**
-    * <p>Host UUID (Optional, returned from the list and passed through)</p>
+    * <p>Host UUID (optional, passed through from the list)</p>
     */
     @SerializedName("Quuid")
     @Expose
     private String Quuid;
 
     /**
-    * <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
+    * <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
     */
     @SerializedName("InstanceId")
     @Expose
     private String InstanceId;
 
     /**
-    * <p>Alarm sub-type</p>
+    * <p>Alert subtype</p>
     */
     @SerializedName("AlertSubType")
     @Expose
     private String AlertSubType;
 
     /**
-     * Get <p>Alarm primary key ID</p> 
-     * @return Id <p>Alarm primary key ID</p>
+     * Get <p>Primary key ID of the alert</p> 
+     * @return Id <p>Primary key ID of the alert</p>
      */
     public Long getId() {
         return this.Id;
     }
 
     /**
-     * Set <p>Alarm primary key ID</p>
-     * @param Id <p>Alarm primary key ID</p>
+     * Set <p>Primary key ID of the alert</p>
+     * @param Id <p>Primary key ID of the alert</p>
      */
     public void setId(Long Id) {
         this.Id = Id;
     }
 
     /**
-     * Get <p>Alarm account ID (across different accounts, required by frontend)</p> 
-     * @return AppId <p>Alarm account ID (across different accounts, required by frontend)</p>
+     * Get <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p> 
+     * @return AppId <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
      */
     public Long getAppId() {
         return this.AppId;
     }
 
     /**
-     * Set <p>Alarm account ID (across different accounts, required by frontend)</p>
-     * @param AppId <p>Alarm account ID (across different accounts, required by frontend)</p>
+     * Set <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
+     * @param AppId <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
      */
     public void setAppId(Long AppId) {
         this.AppId = AppId;
     }
 
     /**
-     * Get <p>Alarm unique ID</p> 
-     * @return AlertId <p>Alarm unique ID</p>
+     * Get <p>Unique alert ID</p> 
+     * @return AlertId <p>Unique alert ID</p>
      */
     public String getAlertId() {
         return this.AlertId;
     }
 
     /**
-     * Set <p>Alarm unique ID</p>
-     * @param AlertId <p>Alarm unique ID</p>
+     * Set <p>Unique alert ID</p>
+     * @param AlertId <p>Unique alert ID</p>
      */
     public void setAlertId(String AlertId) {
         this.AlertId = AlertId;
     }
 
     /**
-     * Get <p>Host UUID (Optional, returned from the list and passed through)</p> 
-     * @return Quuid <p>Host UUID (Optional, returned from the list and passed through)</p>
+     * Get <p>Host UUID (optional, passed through from the list)</p> 
+     * @return Quuid <p>Host UUID (optional, passed through from the list)</p>
      */
     public String getQuuid() {
         return this.Quuid;
     }
 
     /**
-     * Set <p>Host UUID (Optional, returned from the list and passed through)</p>
-     * @param Quuid <p>Host UUID (Optional, returned from the list and passed through)</p>
+     * Set <p>Host UUID (optional, passed through from the list)</p>
+     * @param Quuid <p>Host UUID (optional, passed through from the list)</p>
      */
     public void setQuuid(String Quuid) {
         this.Quuid = Quuid;
     }
 
     /**
-     * Get <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p> 
-     * @return InstanceId <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
+     * Get <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p> 
+     * @return InstanceId <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
      */
     public String getInstanceId() {
         return this.InstanceId;
     }
 
     /**
-     * Set <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
-     * @param InstanceId <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
+     * Set <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
+     * @param InstanceId <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
      */
     public void setInstanceId(String InstanceId) {
         this.InstanceId = InstanceId;
     }
 
     /**
-     * Get <p>Alarm sub-type</p> 
-     * @return AlertSubType <p>Alarm sub-type</p>
+     * Get <p>Alert subtype</p> 
+     * @return AlertSubType <p>Alert subtype</p>
      */
     public String getAlertSubType() {
         return this.AlertSubType;
     }
 
     /**
-     * Set <p>Alarm sub-type</p>
-     * @param AlertSubType <p>Alarm sub-type</p>
+     * Set <p>Alert subtype</p>
+     * @param AlertSubType <p>Alert subtype</p>
      */
     public void setAlertSubType(String AlertSubType) {
         this.AlertSubType = AlertSubType;

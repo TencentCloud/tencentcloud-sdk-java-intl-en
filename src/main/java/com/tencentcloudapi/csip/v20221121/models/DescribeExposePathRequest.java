@@ -31,28 +31,28 @@ public class DescribeExposePathRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-    * Asset ID
+    * <p>Asset ID.</p>
     */
     @SerializedName("AssetId")
     @Expose
     private String AssetId;
 
     /**
-    * Asset IP
+    * <p>Asset IP</p>
     */
     @SerializedName("Ip")
     @Expose
     private String Ip;
 
     /**
-    * Asset domain
+    * <p>Asset Domain</p>
     */
     @SerializedName("Domain")
     @Expose
     private String Domain;
 
     /**
-    * Port or port range
+    * <p>Port or port range</p>
     */
     @SerializedName("Port")
     @Expose
@@ -75,64 +75,64 @@ public class DescribeExposePathRequest extends AbstractModel {
     }
 
     /**
-     * Get Asset ID 
-     * @return AssetId Asset ID
+     * Get <p>Asset ID.</p> 
+     * @return AssetId <p>Asset ID.</p>
      */
     public String getAssetId() {
         return this.AssetId;
     }
 
     /**
-     * Set Asset ID
-     * @param AssetId Asset ID
+     * Set <p>Asset ID.</p>
+     * @param AssetId <p>Asset ID.</p>
      */
     public void setAssetId(String AssetId) {
         this.AssetId = AssetId;
     }
 
     /**
-     * Get Asset IP 
-     * @return Ip Asset IP
+     * Get <p>Asset IP</p> 
+     * @return Ip <p>Asset IP</p>
      */
     public String getIp() {
         return this.Ip;
     }
 
     /**
-     * Set Asset IP
-     * @param Ip Asset IP
+     * Set <p>Asset IP</p>
+     * @param Ip <p>Asset IP</p>
      */
     public void setIp(String Ip) {
         this.Ip = Ip;
     }
 
     /**
-     * Get Asset domain 
-     * @return Domain Asset domain
+     * Get <p>Asset Domain</p> 
+     * @return Domain <p>Asset Domain</p>
      */
     public String getDomain() {
         return this.Domain;
     }
 
     /**
-     * Set Asset domain
-     * @param Domain Asset domain
+     * Set <p>Asset Domain</p>
+     * @param Domain <p>Asset Domain</p>
      */
     public void setDomain(String Domain) {
         this.Domain = Domain;
     }
 
     /**
-     * Get Port or port range 
-     * @return Port Port or port range
+     * Get <p>Port or port range</p> 
+     * @return Port <p>Port or port range</p>
      */
     public String getPort() {
         return this.Port;
     }
 
     /**
-     * Set Port or port range
-     * @param Port Port or port range
+     * Set <p>Port or port range</p>
+     * @param Port <p>Port or port range</p>
      */
     public void setPort(String Port) {
         this.Port = Port;

@@ -38,7 +38,7 @@ public class DescribeVulScanTaskDetailResponse extends AbstractModel {
     private Long Total;
 
     /**
-    * <p>Vulnerability count</p>
+    * <p>Number of vulnerabilities</p>
     */
     @SerializedName("Vuls")
     @Expose
@@ -52,14 +52,14 @@ public class DescribeVulScanTaskDetailResponse extends AbstractModel {
     private Long Scanned;
 
     /**
-    * <p>Risk quantity.</p>
+    * <p>Number of risks</p>
     */
     @SerializedName("Risk")
     @Expose
     private Long Risk;
 
     /**
-    * <p>Number of failures.</p>
+    * <p>Number of failures</p>
     */
     @SerializedName("Failed")
     @Expose
@@ -80,7 +80,7 @@ public class DescribeVulScanTaskDetailResponse extends AbstractModel {
     private String TaskPdf;
 
     /**
-    * <p>Task excel report address</p>
+    * <p>excel report address of the task</p>
     */
     @SerializedName("TaskExcel")
     @Expose
@@ -154,16 +154,16 @@ public class DescribeVulScanTaskDetailResponse extends AbstractModel {
     }
 
     /**
-     * Get <p>Vulnerability count</p> 
-     * @return Vuls <p>Vulnerability count</p>
+     * Get <p>Number of vulnerabilities</p> 
+     * @return Vuls <p>Number of vulnerabilities</p>
      */
     public Long getVuls() {
         return this.Vuls;
     }
 
     /**
-     * Set <p>Vulnerability count</p>
-     * @param Vuls <p>Vulnerability count</p>
+     * Set <p>Number of vulnerabilities</p>
+     * @param Vuls <p>Number of vulnerabilities</p>
      */
     public void setVuls(Long Vuls) {
         this.Vuls = Vuls;
@@ -186,32 +186,32 @@ public class DescribeVulScanTaskDetailResponse extends AbstractModel {
     }
 
     /**
-     * Get <p>Risk quantity.</p> 
-     * @return Risk <p>Risk quantity.</p>
+     * Get <p>Number of risks</p> 
+     * @return Risk <p>Number of risks</p>
      */
     public Long getRisk() {
         return this.Risk;
     }
 
     /**
-     * Set <p>Risk quantity.</p>
-     * @param Risk <p>Risk quantity.</p>
+     * Set <p>Number of risks</p>
+     * @param Risk <p>Number of risks</p>
      */
     public void setRisk(Long Risk) {
         this.Risk = Risk;
     }
 
     /**
-     * Get <p>Number of failures.</p> 
-     * @return Failed <p>Number of failures.</p>
+     * Get <p>Number of failures</p> 
+     * @return Failed <p>Number of failures</p>
      */
     public Long getFailed() {
         return this.Failed;
     }
 
     /**
-     * Set <p>Number of failures.</p>
-     * @param Failed <p>Number of failures.</p>
+     * Set <p>Number of failures</p>
+     * @param Failed <p>Number of failures</p>
      */
     public void setFailed(Long Failed) {
         this.Failed = Failed;
@@ -250,16 +250,16 @@ public class DescribeVulScanTaskDetailResponse extends AbstractModel {
     }
 
     /**
-     * Get <p>Task excel report address</p> 
-     * @return TaskExcel <p>Task excel report address</p>
+     * Get <p>excel report address of the task</p> 
+     * @return TaskExcel <p>excel report address of the task</p>
      */
     public String getTaskExcel() {
         return this.TaskExcel;
     }
 
     /**
-     * Set <p>Task excel report address</p>
-     * @param TaskExcel <p>Task excel report address</p>
+     * Set <p>excel report address of the task</p>
+     * @param TaskExcel <p>excel report address of the task</p>
      */
     public void setTaskExcel(String TaskExcel) {
         this.TaskExcel = TaskExcel;

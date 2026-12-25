@@ -31,7 +31,7 @@ public class VulSpreadTrend extends AbstractModel {
     private String Date;
 
     /**
-    * <p>Propagation trend numeric value of the date</p>
+    * <p>Propagation trend value on this date</p>
     */
     @SerializedName("Trend")
     @Expose
@@ -54,16 +54,16 @@ public class VulSpreadTrend extends AbstractModel {
     }
 
     /**
-     * Get <p>Propagation trend numeric value of the date</p> 
-     * @return Trend <p>Propagation trend numeric value of the date</p>
+     * Get <p>Propagation trend value on this date</p> 
+     * @return Trend <p>Propagation trend value on this date</p>
      */
     public Float getTrend() {
         return this.Trend;
     }
 
     /**
-     * Set <p>Propagation trend numeric value of the date</p>
-     * @param Trend <p>Propagation trend numeric value of the date</p>
+     * Set <p>Propagation trend value on this date</p>
+     * @param Trend <p>Propagation trend value on this date</p>
      */
     public void setTrend(Float Trend) {
         this.Trend = Trend;

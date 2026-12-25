@@ -45,21 +45,21 @@ public class HostVulRisk extends AbstractModel {
     private String LatestScanTime;
 
     /**
-    * <p>Account list it belongs to</p>
+    * <p>Account list belonging to</p>
     */
     @SerializedName("Account")
     @Expose
     private AccountBriefInfo [] Account;
 
     /**
-    * <p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
+    * <p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
     */
     @SerializedName("DefendStatus")
     @Expose
     private String DefendStatus;
 
     /**
-    * <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+    * <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
     */
     @SerializedName("RiskStatus")
     @Expose
@@ -121,48 +121,48 @@ public class HostVulRisk extends AbstractModel {
     }
 
     /**
-     * Get <p>Account list it belongs to</p> 
-     * @return Account <p>Account list it belongs to</p>
+     * Get <p>Account list belonging to</p> 
+     * @return Account <p>Account list belonging to</p>
      */
     public AccountBriefInfo [] getAccount() {
         return this.Account;
     }
 
     /**
-     * Set <p>Account list it belongs to</p>
-     * @param Account <p>Account list it belongs to</p>
+     * Set <p>Account list belonging to</p>
+     * @param Account <p>Account list belonging to</p>
      */
     public void setAccount(AccountBriefInfo [] Account) {
         this.Account = Account;
     }
 
     /**
-     * Get <p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p> 
-     * @return DefendStatus <p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
+     * Get <p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p> 
+     * @return DefendStatus <p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
      */
     public String getDefendStatus() {
         return this.DefendStatus;
     }
 
     /**
-     * Set <p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
-     * @param DefendStatus <p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
+     * Set <p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
+     * @param DefendStatus <p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
      */
     public void setDefendStatus(String DefendStatus) {
         this.DefendStatus = DefendStatus;
     }
 
     /**
-     * Get <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p> 
-     * @return RiskStatus <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+     * Get <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p> 
+     * @return RiskStatus <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
      */
     public String getRiskStatus() {
         return this.RiskStatus;
     }
 
     /**
-     * Set <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
-     * @param RiskStatus <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+     * Set <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+     * @param RiskStatus <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
      */
     public void setRiskStatus(String RiskStatus) {
         this.RiskStatus = RiskStatus;

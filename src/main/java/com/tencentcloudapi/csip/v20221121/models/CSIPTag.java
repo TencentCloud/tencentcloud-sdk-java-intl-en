@@ -24,21 +24,21 @@ import java.util.HashMap;
 public class CSIPTag extends AbstractModel {
 
     /**
-    * <p>Tag color</p>
+    * <p>Tag color.</p>
     */
     @SerializedName("TagColor")
     @Expose
     private String TagColor;
 
     /**
-    * <p>Tag ID</p>
+    * <p>Tag ID.</p>
     */
     @SerializedName("TagID")
     @Expose
     private Long TagID;
 
     /**
-    * <p>Tag key (returned in Chinese or English according to the language environment)</p>
+    * <p>Tag key (returned in Chinese or English based on the language environment).</p>
     */
     @SerializedName("TagKey")
     @Expose
@@ -52,48 +52,48 @@ public class CSIPTag extends AbstractModel {
     private String TagValue;
 
     /**
-     * Get <p>Tag color</p> 
-     * @return TagColor <p>Tag color</p>
+     * Get <p>Tag color.</p> 
+     * @return TagColor <p>Tag color.</p>
      */
     public String getTagColor() {
         return this.TagColor;
     }
 
     /**
-     * Set <p>Tag color</p>
-     * @param TagColor <p>Tag color</p>
+     * Set <p>Tag color.</p>
+     * @param TagColor <p>Tag color.</p>
      */
     public void setTagColor(String TagColor) {
         this.TagColor = TagColor;
     }
 
     /**
-     * Get <p>Tag ID</p> 
-     * @return TagID <p>Tag ID</p>
+     * Get <p>Tag ID.</p> 
+     * @return TagID <p>Tag ID.</p>
      */
     public Long getTagID() {
         return this.TagID;
     }
 
     /**
-     * Set <p>Tag ID</p>
-     * @param TagID <p>Tag ID</p>
+     * Set <p>Tag ID.</p>
+     * @param TagID <p>Tag ID.</p>
      */
     public void setTagID(Long TagID) {
         this.TagID = TagID;
     }
 
     /**
-     * Get <p>Tag key (returned in Chinese or English according to the language environment)</p> 
-     * @return TagKey <p>Tag key (returned in Chinese or English according to the language environment)</p>
+     * Get <p>Tag key (returned in Chinese or English based on the language environment).</p> 
+     * @return TagKey <p>Tag key (returned in Chinese or English based on the language environment).</p>
      */
     public String getTagKey() {
         return this.TagKey;
     }
 
     /**
-     * Set <p>Tag key (returned in Chinese or English according to the language environment)</p>
-     * @param TagKey <p>Tag key (returned in Chinese or English according to the language environment)</p>
+     * Set <p>Tag key (returned in Chinese or English based on the language environment).</p>
+     * @param TagKey <p>Tag key (returned in Chinese or English based on the language environment).</p>
      */
     public void setTagKey(String TagKey) {
         this.TagKey = TagKey;

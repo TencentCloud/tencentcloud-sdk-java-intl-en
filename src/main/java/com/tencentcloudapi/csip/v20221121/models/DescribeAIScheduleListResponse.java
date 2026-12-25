@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DescribeAIScheduleListResponse extends AbstractModel {
 
     /**
-    * <p>AI scheduled task list.</p>
+    * <p>List of AI scheduled tasks.</p>
     */
     @SerializedName("ScheduleSet")
     @Expose
     private AiScheduleInfo [] ScheduleSet;
 
     /**
-    * <p>Total quantity.</p>
+    * <p>Total number of entries.</p>
     */
     @SerializedName("TotalCount")
     @Expose
@@ -45,32 +45,32 @@ public class DescribeAIScheduleListResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>AI scheduled task list.</p> 
-     * @return ScheduleSet <p>AI scheduled task list.</p>
+     * Get <p>List of AI scheduled tasks.</p> 
+     * @return ScheduleSet <p>List of AI scheduled tasks.</p>
      */
     public AiScheduleInfo [] getScheduleSet() {
         return this.ScheduleSet;
     }
 
     /**
-     * Set <p>AI scheduled task list.</p>
-     * @param ScheduleSet <p>AI scheduled task list.</p>
+     * Set <p>List of AI scheduled tasks.</p>
+     * @param ScheduleSet <p>List of AI scheduled tasks.</p>
      */
     public void setScheduleSet(AiScheduleInfo [] ScheduleSet) {
         this.ScheduleSet = ScheduleSet;
     }
 
     /**
-     * Get <p>Total quantity.</p> 
-     * @return TotalCount <p>Total quantity.</p>
+     * Get <p>Total number of entries.</p> 
+     * @return TotalCount <p>Total number of entries.</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set <p>Total quantity.</p>
-     * @param TotalCount <p>Total quantity.</p>
+     * Set <p>Total number of entries.</p>
+     * @param TotalCount <p>Total number of entries.</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;

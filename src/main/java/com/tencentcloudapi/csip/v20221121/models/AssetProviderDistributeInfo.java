@@ -59,6 +59,13 @@ public class AssetProviderDistributeInfo extends AbstractModel {
     private Long AzureAssetCount;
 
     /**
+    * <p>Number of Tencent TCE proprietary cloud assets</p>
+    */
+    @SerializedName("TceAssetCount")
+    @Expose
+    private Long TceAssetCount;
+
+    /**
      * Get <p>Total number of Tencent Cloud assets</p> 
      * @return TencentAssetCount <p>Total number of Tencent Cloud assets</p>
      */
@@ -138,6 +145,22 @@ public class AssetProviderDistributeInfo extends AbstractModel {
         this.AzureAssetCount = AzureAssetCount;
     }
 
+    /**
+     * Get <p>Number of Tencent TCE proprietary cloud assets</p> 
+     * @return TceAssetCount <p>Number of Tencent TCE proprietary cloud assets</p>
+     */
+    public Long getTceAssetCount() {
+        return this.TceAssetCount;
+    }
+
+    /**
+     * Set <p>Number of Tencent TCE proprietary cloud assets</p>
+     * @param TceAssetCount <p>Number of Tencent TCE proprietary cloud assets</p>
+     */
+    public void setTceAssetCount(Long TceAssetCount) {
+        this.TceAssetCount = TceAssetCount;
+    }
+
     public AssetProviderDistributeInfo() {
     }
 
@@ -161,6 +184,9 @@ public class AssetProviderDistributeInfo extends AbstractModel {
         if (source.AzureAssetCount != null) {
             this.AzureAssetCount = new Long(source.AzureAssetCount);
         }
+        if (source.TceAssetCount != null) {
+            this.TceAssetCount = new Long(source.TceAssetCount);
+        }
     }
 
 
@@ -173,6 +199,7 @@ public class AssetProviderDistributeInfo extends AbstractModel {
         this.setParamSimple(map, prefix + "AwsAssetCount", this.AwsAssetCount);
         this.setParamSimple(map, prefix + "OtherAssetCount", this.OtherAssetCount);
         this.setParamSimple(map, prefix + "AzureAssetCount", this.AzureAssetCount);
+        this.setParamSimple(map, prefix + "TceAssetCount", this.TceAssetCount);
 
     }
 }

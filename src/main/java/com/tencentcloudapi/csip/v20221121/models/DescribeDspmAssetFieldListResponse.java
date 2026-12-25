@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DescribeDspmAssetFieldListResponse extends AbstractModel {
 
     /**
-    * Total number.
+    * <p>Total.</p>
     */
     @SerializedName("TotalCount")
     @Expose
     private Long TotalCount;
 
     /**
-    * Result set.
+    * <p>Result set</p>
     */
     @SerializedName("DataSet")
     @Expose
@@ -45,32 +45,32 @@ public class DescribeDspmAssetFieldListResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get Total number. 
-     * @return TotalCount Total number.
+     * Get <p>Total.</p> 
+     * @return TotalCount <p>Total.</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set Total number.
-     * @param TotalCount Total number.
+     * Set <p>Total.</p>
+     * @param TotalCount <p>Total.</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;
     }
 
     /**
-     * Get Result set. 
-     * @return DataSet Result set.
+     * Get <p>Result set</p> 
+     * @return DataSet <p>Result set</p>
      */
     public DspmAssetFieldInfo [] getDataSet() {
         return this.DataSet;
     }
 
     /**
-     * Set Result set.
-     * @param DataSet Result set.
+     * Set <p>Result set</p>
+     * @param DataSet <p>Result set</p>
      */
     public void setDataSet(DspmAssetFieldInfo [] DataSet) {
         this.DataSet = DataSet;

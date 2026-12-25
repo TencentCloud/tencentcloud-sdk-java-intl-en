@@ -31,35 +31,35 @@ public class DescribeVulIgnoreRuleListRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-    * <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
+    * <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
     */
     @SerializedName("Filters")
     @Expose
     private Filters [] Filters;
 
     /**
-    * <p>Page size, default 10, maximum 100</p>
+    * <p>Pagination size. Default: 10. Maximum: 100</p>
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-    * <p>Pagination offset, starting from 0.</p>
+    * <p>Pagination offset, starts from 0</p>
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
+    * <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
     */
     @SerializedName("Order")
     @Expose
     private String Order;
 
     /**
-    * <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
+    * <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
     */
     @SerializedName("By")
     @Expose
@@ -82,80 +82,80 @@ public class DescribeVulIgnoreRuleListRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li> 
-     * @return Filters <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
+     * Get <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li> 
+     * @return Filters <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
      */
     public Filters [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
-     * @param Filters <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
+     * Set <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
+     * @param Filters <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
      */
     public void setFilters(Filters [] Filters) {
         this.Filters = Filters;
     }
 
     /**
-     * Get <p>Page size, default 10, maximum 100</p> 
-     * @return Limit <p>Page size, default 10, maximum 100</p>
+     * Get <p>Pagination size. Default: 10. Maximum: 100</p> 
+     * @return Limit <p>Pagination size. Default: 10. Maximum: 100</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set <p>Page size, default 10, maximum 100</p>
-     * @param Limit <p>Page size, default 10, maximum 100</p>
+     * Set <p>Pagination size. Default: 10. Maximum: 100</p>
+     * @param Limit <p>Pagination size. Default: 10. Maximum: 100</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
     }
 
     /**
-     * Get <p>Pagination offset, starting from 0.</p> 
-     * @return Offset <p>Pagination offset, starting from 0.</p>
+     * Get <p>Pagination offset, starts from 0</p> 
+     * @return Offset <p>Pagination offset, starts from 0</p>
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set <p>Pagination offset, starting from 0.</p>
-     * @param Offset <p>Pagination offset, starting from 0.</p>
+     * Set <p>Pagination offset, starts from 0</p>
+     * @param Offset <p>Pagination offset, starts from 0</p>
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p> 
-     * @return Order <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
+     * Get <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p> 
+     * @return Order <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
      */
     public String getOrder() {
         return this.Order;
     }
 
     /**
-     * Set <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
-     * @param Order <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
+     * Set <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
+     * @param Order <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
      */
     public void setOrder(String Order) {
         this.Order = Order;
     }
 
     /**
-     * Get <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p> 
-     * @return By <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
+     * Get <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p> 
+     * @return By <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
      */
     public String getBy() {
         return this.By;
     }
 
     /**
-     * Set <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
-     * @param By <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
+     * Set <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
+     * @param By <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
      */
     public void setBy(String By) {
         this.By = By;

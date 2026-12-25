@@ -24,46 +24,46 @@ import java.util.HashMap;
 public class ImageIDWithAppIdItem extends AbstractModel {
 
     /**
-    * <p>Account ID</p>
+    * <p>Account ID.</p>
     */
     @SerializedName("AppId")
     @Expose
     private Long AppId;
 
     /**
-    * <p>Container image ID</p>
+    * <p>Container image ID.</p>
     */
     @SerializedName("ImageID")
     @Expose
     private String ImageID;
 
     /**
-     * Get <p>Account ID</p> 
-     * @return AppId <p>Account ID</p>
+     * Get <p>Account ID.</p> 
+     * @return AppId <p>Account ID.</p>
      */
     public Long getAppId() {
         return this.AppId;
     }
 
     /**
-     * Set <p>Account ID</p>
-     * @param AppId <p>Account ID</p>
+     * Set <p>Account ID.</p>
+     * @param AppId <p>Account ID.</p>
      */
     public void setAppId(Long AppId) {
         this.AppId = AppId;
     }
 
     /**
-     * Get <p>Container image ID</p> 
-     * @return ImageID <p>Container image ID</p>
+     * Get <p>Container image ID.</p> 
+     * @return ImageID <p>Container image ID.</p>
      */
     public String getImageID() {
         return this.ImageID;
     }
 
     /**
-     * Set <p>Container image ID</p>
-     * @param ImageID <p>Container image ID</p>
+     * Set <p>Container image ID.</p>
+     * @param ImageID <p>Container image ID.</p>
      */
     public void setImageID(String ImageID) {
         this.ImageID = ImageID;

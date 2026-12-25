@@ -220,6 +220,13 @@ public class DspmDbAsset extends AbstractModel {
     private String LogDeliveryDisableReason;
 
     /**
+    * <p>Detailed explanation of why log audit cannot be enabled</p>
+    */
+    @SerializedName("LogDeliveryDisableMessage")
+    @Expose
+    private String LogDeliveryDisableMessage;
+
+    /**
     * <p>Start timestamp of online log, accurate to second</p>
     */
     @SerializedName("OldestOnlineLogTimestamp")
@@ -281,6 +288,13 @@ public class DspmDbAsset extends AbstractModel {
     @SerializedName("ClusterName")
     @Expose
     private String ClusterName;
+
+    /**
+    * <p>Database version.</p>
+    */
+    @SerializedName("DbVersion")
+    @Expose
+    private String DbVersion;
 
     /**
      * Get <p>Asset instance Id</p> 
@@ -731,6 +745,22 @@ public class DspmDbAsset extends AbstractModel {
     }
 
     /**
+     * Get <p>Detailed explanation of why log audit cannot be enabled</p> 
+     * @return LogDeliveryDisableMessage <p>Detailed explanation of why log audit cannot be enabled</p>
+     */
+    public String getLogDeliveryDisableMessage() {
+        return this.LogDeliveryDisableMessage;
+    }
+
+    /**
+     * Set <p>Detailed explanation of why log audit cannot be enabled</p>
+     * @param LogDeliveryDisableMessage <p>Detailed explanation of why log audit cannot be enabled</p>
+     */
+    public void setLogDeliveryDisableMessage(String LogDeliveryDisableMessage) {
+        this.LogDeliveryDisableMessage = LogDeliveryDisableMessage;
+    }
+
+    /**
      * Get <p>Start timestamp of online log, accurate to second</p> 
      * @return OldestOnlineLogTimestamp <p>Start timestamp of online log, accurate to second</p>
      */
@@ -874,6 +904,22 @@ public class DspmDbAsset extends AbstractModel {
         this.ClusterName = ClusterName;
     }
 
+    /**
+     * Get <p>Database version.</p> 
+     * @return DbVersion <p>Database version.</p>
+     */
+    public String getDbVersion() {
+        return this.DbVersion;
+    }
+
+    /**
+     * Set <p>Database version.</p>
+     * @param DbVersion <p>Database version.</p>
+     */
+    public void setDbVersion(String DbVersion) {
+        this.DbVersion = DbVersion;
+    }
+
     public DspmDbAsset() {
     }
 
@@ -969,6 +1015,9 @@ public class DspmDbAsset extends AbstractModel {
         if (source.LogDeliveryDisableReason != null) {
             this.LogDeliveryDisableReason = new String(source.LogDeliveryDisableReason);
         }
+        if (source.LogDeliveryDisableMessage != null) {
+            this.LogDeliveryDisableMessage = new String(source.LogDeliveryDisableMessage);
+        }
         if (source.OldestOnlineLogTimestamp != null) {
             this.OldestOnlineLogTimestamp = new Long(source.OldestOnlineLogTimestamp);
         }
@@ -995,6 +1044,9 @@ public class DspmDbAsset extends AbstractModel {
         }
         if (source.ClusterName != null) {
             this.ClusterName = new String(source.ClusterName);
+        }
+        if (source.DbVersion != null) {
+            this.DbVersion = new String(source.DbVersion);
         }
     }
 
@@ -1031,6 +1083,7 @@ public class DspmDbAsset extends AbstractModel {
         this.setParamSimple(map, prefix + "SecurityAnalyseStatus", this.SecurityAnalyseStatus);
         this.setParamSimple(map, prefix + "TotalAuditLogs", this.TotalAuditLogs);
         this.setParamSimple(map, prefix + "LogDeliveryDisableReason", this.LogDeliveryDisableReason);
+        this.setParamSimple(map, prefix + "LogDeliveryDisableMessage", this.LogDeliveryDisableMessage);
         this.setParamSimple(map, prefix + "OldestOnlineLogTimestamp", this.OldestOnlineLogTimestamp);
         this.setParamSimple(map, prefix + "NewestOnlineLogTimestamp", this.NewestOnlineLogTimestamp);
         this.setParamSimple(map, prefix + "OperationErrorMsg", this.OperationErrorMsg);
@@ -1040,6 +1093,7 @@ public class DspmDbAsset extends AbstractModel {
         this.setParamSimple(map, prefix + "IdentifyScanSupported", this.IdentifyScanSupported);
         this.setParamSimple(map, prefix + "ClusterId", this.ClusterId);
         this.setParamSimple(map, prefix + "ClusterName", this.ClusterName);
+        this.setParamSimple(map, prefix + "DbVersion", this.DbVersion);
 
     }
 }

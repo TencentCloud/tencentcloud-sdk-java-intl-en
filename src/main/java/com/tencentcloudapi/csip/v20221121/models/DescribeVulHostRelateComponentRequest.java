@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeVulHostRelateComponentRequest extends AbstractModel {
 
     /**
-    * <p>Vulnerability ID (vul_vuls.id)</p>
+    * <p>vulnerability ID (vul_vuls.id)</p>
     */
     @SerializedName("VulID")
     @Expose
@@ -45,16 +45,16 @@ public class DescribeVulHostRelateComponentRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-     * Get <p>Vulnerability ID (vul_vuls.id)</p> 
-     * @return VulID <p>Vulnerability ID (vul_vuls.id)</p>
+     * Get <p>vulnerability ID (vul_vuls.id)</p> 
+     * @return VulID <p>vulnerability ID (vul_vuls.id)</p>
      */
     public Long getVulID() {
         return this.VulID;
     }
 
     /**
-     * Set <p>Vulnerability ID (vul_vuls.id)</p>
-     * @param VulID <p>Vulnerability ID (vul_vuls.id)</p>
+     * Set <p>vulnerability ID (vul_vuls.id)</p>
+     * @param VulID <p>vulnerability ID (vul_vuls.id)</p>
      */
     public void setVulID(Long VulID) {
         this.VulID = VulID;

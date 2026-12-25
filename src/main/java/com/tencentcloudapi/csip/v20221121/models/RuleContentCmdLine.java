@@ -24,69 +24,69 @@ import java.util.HashMap;
 public class RuleContentCmdLine extends AbstractModel {
 
     /**
-    * <p>Process command line information</p>
+    * <p>Process command-line information.</p>
     */
     @SerializedName("Process")
     @Expose
     private RuleContentProcessInfo Process;
 
     /**
-    * <p>Command line information of the parent process</p>
+    * <p>Parent process command-line information.</p>
     */
     @SerializedName("ParentProcess")
     @Expose
     private RuleContentProcessInfo ParentProcess;
 
     /**
-    * <p>Command line information of the ancestor process</p>
+    * <p>Ancestor process command-line information.</p>
     */
     @SerializedName("AncestorProcess")
     @Expose
     private RuleContentProcessInfo AncestorProcess;
 
     /**
-     * Get <p>Process command line information</p> 
-     * @return Process <p>Process command line information</p>
+     * Get <p>Process command-line information.</p> 
+     * @return Process <p>Process command-line information.</p>
      */
     public RuleContentProcessInfo getProcess() {
         return this.Process;
     }
 
     /**
-     * Set <p>Process command line information</p>
-     * @param Process <p>Process command line information</p>
+     * Set <p>Process command-line information.</p>
+     * @param Process <p>Process command-line information.</p>
      */
     public void setProcess(RuleContentProcessInfo Process) {
         this.Process = Process;
     }
 
     /**
-     * Get <p>Command line information of the parent process</p> 
-     * @return ParentProcess <p>Command line information of the parent process</p>
+     * Get <p>Parent process command-line information.</p> 
+     * @return ParentProcess <p>Parent process command-line information.</p>
      */
     public RuleContentProcessInfo getParentProcess() {
         return this.ParentProcess;
     }
 
     /**
-     * Set <p>Command line information of the parent process</p>
-     * @param ParentProcess <p>Command line information of the parent process</p>
+     * Set <p>Parent process command-line information.</p>
+     * @param ParentProcess <p>Parent process command-line information.</p>
      */
     public void setParentProcess(RuleContentProcessInfo ParentProcess) {
         this.ParentProcess = ParentProcess;
     }
 
     /**
-     * Get <p>Command line information of the ancestor process</p> 
-     * @return AncestorProcess <p>Command line information of the ancestor process</p>
+     * Get <p>Ancestor process command-line information.</p> 
+     * @return AncestorProcess <p>Ancestor process command-line information.</p>
      */
     public RuleContentProcessInfo getAncestorProcess() {
         return this.AncestorProcess;
     }
 
     /**
-     * Set <p>Command line information of the ancestor process</p>
-     * @param AncestorProcess <p>Command line information of the ancestor process</p>
+     * Set <p>Ancestor process command-line information.</p>
+     * @param AncestorProcess <p>Ancestor process command-line information.</p>
      */
     public void setAncestorProcess(RuleContentProcessInfo AncestorProcess) {
         this.AncestorProcess = AncestorProcess;

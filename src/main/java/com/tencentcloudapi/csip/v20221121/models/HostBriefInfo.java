@@ -32,7 +32,7 @@ Parameter format: such as ins-instance
     private String InstanceID;
 
     /**
-    * Host QUUID (CWP internal unique identifier)
+    * Host QUUID (unique ID of CWP)
     */
     @SerializedName("QUUID")
     @Expose
@@ -62,9 +62,9 @@ Parameter format: such as ins-instance
     /**
     * CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
     */
     @SerializedName("AgentStatus")
     @Expose
@@ -74,7 +74,7 @@ UNINSTALLED: Not installed
     * CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
     */
     @SerializedName("InstanceStatus")
@@ -89,21 +89,21 @@ UNKNOWN: unknown
     private String Name;
 
     /**
-    * Account information belonging to
+    * Account information
     */
     @SerializedName("Account")
     @Expose
     private AccountBriefInfo Account;
 
     /**
-    * Asset tag list (CSIP internal assets)
+    * List of asset tags (internal CSIP asset tags)
     */
     @SerializedName("TagItem")
     @Expose
     private MiniTagItem [] TagItem;
 
     /**
-    * Tag list on cloud (Tag on cloud asset)
+    * Tag list on the cloud (cloud asset tag)
     */
     @SerializedName("CloudTag")
     @Expose
@@ -130,16 +130,16 @@ Parameter format: such as ins-instance
     }
 
     /**
-     * Get Host QUUID (CWP internal unique identifier) 
-     * @return QUUID Host QUUID (CWP internal unique identifier)
+     * Get Host QUUID (unique ID of CWP) 
+     * @return QUUID Host QUUID (unique ID of CWP)
      */
     public String getQUUID() {
         return this.QUUID;
     }
 
     /**
-     * Set Host QUUID (CWP internal unique identifier)
-     * @param QUUID Host QUUID (CWP internal unique identifier)
+     * Set Host QUUID (unique ID of CWP)
+     * @param QUUID Host QUUID (unique ID of CWP)
      */
     public void setQUUID(String QUUID) {
         this.QUUID = QUUID;
@@ -196,14 +196,14 @@ Parameter format: such as ins-instance
     /**
      * Get CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed 
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed 
      * @return AgentStatus CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
      */
     public String getAgentStatus() {
         return this.AgentStatus;
@@ -212,14 +212,14 @@ UNINSTALLED: Not installed
     /**
      * Set CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
      * @param AgentStatus CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
      */
     public void setAgentStatus(String AgentStatus) {
         this.AgentStatus = AgentStatus;
@@ -229,12 +229,12 @@ UNINSTALLED: Not installed
      * Get CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown 
      * @return InstanceStatus CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
      */
     public String getInstanceStatus() {
@@ -245,12 +245,12 @@ UNKNOWN: unknown
      * Set CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
      * @param InstanceStatus CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
      */
     public void setInstanceStatus(String InstanceStatus) {
@@ -274,48 +274,48 @@ UNKNOWN: unknown
     }
 
     /**
-     * Get Account information belonging to 
-     * @return Account Account information belonging to
+     * Get Account information 
+     * @return Account Account information
      */
     public AccountBriefInfo getAccount() {
         return this.Account;
     }
 
     /**
-     * Set Account information belonging to
-     * @param Account Account information belonging to
+     * Set Account information
+     * @param Account Account information
      */
     public void setAccount(AccountBriefInfo Account) {
         this.Account = Account;
     }
 
     /**
-     * Get Asset tag list (CSIP internal assets) 
-     * @return TagItem Asset tag list (CSIP internal assets)
+     * Get List of asset tags (internal CSIP asset tags) 
+     * @return TagItem List of asset tags (internal CSIP asset tags)
      */
     public MiniTagItem [] getTagItem() {
         return this.TagItem;
     }
 
     /**
-     * Set Asset tag list (CSIP internal assets)
-     * @param TagItem Asset tag list (CSIP internal assets)
+     * Set List of asset tags (internal CSIP asset tags)
+     * @param TagItem List of asset tags (internal CSIP asset tags)
      */
     public void setTagItem(MiniTagItem [] TagItem) {
         this.TagItem = TagItem;
     }
 
     /**
-     * Get Tag list on cloud (Tag on cloud asset) 
-     * @return CloudTag Tag list on cloud (Tag on cloud asset)
+     * Get Tag list on the cloud (cloud asset tag) 
+     * @return CloudTag Tag list on the cloud (cloud asset tag)
      */
     public Tag [] getCloudTag() {
         return this.CloudTag;
     }
 
     /**
-     * Set Tag list on cloud (Tag on cloud asset)
-     * @param CloudTag Tag list on cloud (Tag on cloud asset)
+     * Set Tag list on the cloud (cloud asset tag)
+     * @param CloudTag Tag list on the cloud (cloud asset tag)
      */
     public void setCloudTag(Tag [] CloudTag) {
         this.CloudTag = CloudTag;

@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeVulHostRelateComponentResponse extends AbstractModel {
 
     /**
-    * <p>List of hosts affected by the component</p>
+    * <p>Host list affected by this component</p>
     */
     @SerializedName("List")
     @Expose
@@ -38,16 +38,16 @@ public class DescribeVulHostRelateComponentResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>List of hosts affected by the component</p> 
-     * @return List <p>List of hosts affected by the component</p>
+     * Get <p>Host list affected by this component</p> 
+     * @return List <p>Host list affected by this component</p>
      */
     public HostVulComponent [] getList() {
         return this.List;
     }
 
     /**
-     * Set <p>List of hosts affected by the component</p>
-     * @param List <p>List of hosts affected by the component</p>
+     * Set <p>Host list affected by this component</p>
+     * @param List <p>Host list affected by this component</p>
      */
     public void setList(HostVulComponent [] List) {
         this.List = List;

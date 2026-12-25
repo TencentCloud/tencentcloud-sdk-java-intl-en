@@ -66,14 +66,14 @@ public class VulScanTaskDetail extends AbstractModel {
     private String PrivateIp;
 
     /**
-    * <p>os</p>
+    * <p>Operating system.</p>
     */
     @SerializedName("OS")
     @Expose
     private String OS;
 
     /**
-    * <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
+    * <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
     */
     @SerializedName("Status")
     @Expose
@@ -94,14 +94,14 @@ public class VulScanTaskDetail extends AbstractModel {
     private String EndTime;
 
     /**
-    * <p>Vulnerability count</p>
+    * <p>Number of vulnerabilities</p>
     */
     @SerializedName("Vuls")
     @Expose
     private Long Vuls;
 
     /**
-    * <p>Failure reason</p>
+    * <p>Reason for failure</p>
     */
     @SerializedName("Description")
     @Expose
@@ -204,32 +204,32 @@ public class VulScanTaskDetail extends AbstractModel {
     }
 
     /**
-     * Get <p>os</p> 
-     * @return OS <p>os</p>
+     * Get <p>Operating system.</p> 
+     * @return OS <p>Operating system.</p>
      */
     public String getOS() {
         return this.OS;
     }
 
     /**
-     * Set <p>os</p>
-     * @param OS <p>os</p>
+     * Set <p>Operating system.</p>
+     * @param OS <p>Operating system.</p>
      */
     public void setOS(String OS) {
         this.OS = OS;
     }
 
     /**
-     * Get <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul> 
-     * @return Status <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
+     * Get <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul> 
+     * @return Status <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
-     * @param Status <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
+     * Set <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
+     * @param Status <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
      */
     public void setStatus(String Status) {
         this.Status = Status;
@@ -268,32 +268,32 @@ public class VulScanTaskDetail extends AbstractModel {
     }
 
     /**
-     * Get <p>Vulnerability count</p> 
-     * @return Vuls <p>Vulnerability count</p>
+     * Get <p>Number of vulnerabilities</p> 
+     * @return Vuls <p>Number of vulnerabilities</p>
      */
     public Long getVuls() {
         return this.Vuls;
     }
 
     /**
-     * Set <p>Vulnerability count</p>
-     * @param Vuls <p>Vulnerability count</p>
+     * Set <p>Number of vulnerabilities</p>
+     * @param Vuls <p>Number of vulnerabilities</p>
      */
     public void setVuls(Long Vuls) {
         this.Vuls = Vuls;
     }
 
     /**
-     * Get <p>Failure reason</p> 
-     * @return Description <p>Failure reason</p>
+     * Get <p>Reason for failure</p> 
+     * @return Description <p>Reason for failure</p>
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set <p>Failure reason</p>
-     * @param Description <p>Failure reason</p>
+     * Set <p>Reason for failure</p>
+     * @param Description <p>Reason for failure</p>
      */
     public void setDescription(String Description) {
         this.Description = Description;

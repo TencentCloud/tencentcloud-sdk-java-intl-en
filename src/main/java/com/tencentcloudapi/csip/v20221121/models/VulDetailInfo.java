@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class VulDetailInfo extends AbstractModel {
 
     /**
-    * <p>Vulnerability ID</p>
+    * <p>vulnerability ID</p>
     */
     @SerializedName("ID")
     @Expose
@@ -48,8 +48,8 @@ public class VulDetailInfo extends AbstractModel {
     * Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
     */
@@ -66,7 +66,7 @@ Parameter format: YYYY-MM-DD HH:mm:ss
     private String PublishTime;
 
     /**
-    * <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
+    * <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
     */
     @SerializedName("CheckMethod")
     @Expose
@@ -75,8 +75,8 @@ Parameter format: YYYY-MM-DD HH:mm:ss
     /**
     * Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
     */
     @SerializedName("DefendStatus")
@@ -86,7 +86,7 @@ NOT_ENABLED: not enabled
     /**
     * Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
     */
     @SerializedName("SupportFix")
@@ -94,7 +94,7 @@ false: Not supported
     private Boolean SupportFix;
 
     /**
-    * VPR rating information (including rating result, description, and phased score)
+    * VPR rating information (including rating result, description, and staged score)
     */
     @SerializedName("VRPRatingInfo")
     @Expose
@@ -109,7 +109,7 @@ Valid values: [0.0, 10.0]
     private Float CvssScore;
 
     /**
-    * VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+    * VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
     */
     @SerializedName("Label")
     @Expose
@@ -137,7 +137,7 @@ Valid values: [0.0, 10.0]
     private Long DefendHostCount;
 
     /**
-    * Number of hosts with vulnerability defense disabled
+    * Number of hosts for which vulnerability defense is not enabled
     */
     @SerializedName("NotDefendHostCount")
     @Expose
@@ -154,12 +154,12 @@ Parameter format: YYYY-MM-DD HH:mm:ss
     /**
     * CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
     */
     @SerializedName("CVSSLevel")
     @Expose
@@ -173,17 +173,17 @@ CRITICAL
     private String [] VulAffect;
 
     /**
-    * Whether included in the KVE (Known Vulnerability Exploitation) library
+    * Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
+true: Included
+false: Not included
     */
     @SerializedName("KVERecord")
     @Expose
     private Boolean KVERecord;
 
     /**
-    * KVE collection time
+    * KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
     */
     @SerializedName("KVERecordTime")
@@ -191,7 +191,7 @@ Parameter format: YYYY-MM-DD HH:mm:ss
     private String KVERecordTime;
 
     /**
-    * EPSS score (vulnerability type probability prediction)
+    * EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
     */
     @SerializedName("EPSSScore")
@@ -213,21 +213,21 @@ Valid values: [0.0, 1.0]
     private String [] AffectProduct;
 
     /**
-    * Vulnerability type mechanism description
+    * Explanation of vulnerability exploitation mechanisms
     */
     @SerializedName("Mechanism")
     @Expose
     private String Mechanism;
 
     /**
-    * Pre-deployment instructions for vulnerability type
+    * Pre-deployment Instructions for vulnerability type
     */
     @SerializedName("Precondition")
     @Expose
     private String Precondition;
 
     /**
-    * Latest vulnerability spread trend data list (by date)
+    * Data list of the latest vulnerability propagation trend by date.
     */
     @SerializedName("LatestTrend")
     @Expose
@@ -262,16 +262,16 @@ Valid values: [0.0, 1.0]
     private VulVendorProduct [] AffectVendorProduct;
 
     /**
-     * Get <p>Vulnerability ID</p> 
-     * @return ID <p>Vulnerability ID</p>
+     * Get <p>vulnerability ID</p> 
+     * @return ID <p>vulnerability ID</p>
      */
     public Long getID() {
         return this.ID;
     }
 
     /**
-     * Set <p>Vulnerability ID</p>
-     * @param ID <p>Vulnerability ID</p>
+     * Set <p>vulnerability ID</p>
+     * @param ID <p>vulnerability ID</p>
      */
     public void setID(Long ID) {
         this.ID = ID;
@@ -313,15 +313,15 @@ Valid values: [0.0, 1.0]
      * Get Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability 
      * @return Category Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
      */
@@ -333,15 +333,15 @@ EMERGENCY: Urgent vulnerability
      * Set Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
      * @param Category Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
      */
@@ -370,16 +370,16 @@ Parameter format: YYYY-MM-DD HH:mm:ss
     }
 
     /**
-     * Get <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul> 
-     * @return CheckMethod <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
+     * Get <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul> 
+     * @return CheckMethod <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
      */
     public String getCheckMethod() {
         return this.CheckMethod;
     }
 
     /**
-     * Set <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
-     * @param CheckMethod <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
+     * Set <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
+     * @param CheckMethod <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
      */
     public void setCheckMethod(String CheckMethod) {
         this.CheckMethod = CheckMethod;
@@ -388,13 +388,13 @@ Parameter format: YYYY-MM-DD HH:mm:ss
     /**
      * Get Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled 
      * @return DefendStatus Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
      */
     public String getDefendStatus() {
@@ -404,13 +404,13 @@ NOT_ENABLED: not enabled
     /**
      * Set Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
      * @param DefendStatus Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
      */
     public void setDefendStatus(String DefendStatus) {
@@ -420,11 +420,11 @@ NOT_ENABLED: not enabled
     /**
      * Get Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported 
      * @return SupportFix Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
      */
     public Boolean getSupportFix() {
@@ -434,11 +434,11 @@ false: Not supported
     /**
      * Set Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
      * @param SupportFix Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
      */
     public void setSupportFix(Boolean SupportFix) {
@@ -446,16 +446,16 @@ false: Not supported
     }
 
     /**
-     * Get VPR rating information (including rating result, description, and phased score) 
-     * @return VRPRatingInfo VPR rating information (including rating result, description, and phased score)
+     * Get VPR rating information (including rating result, description, and staged score) 
+     * @return VRPRatingInfo VPR rating information (including rating result, description, and staged score)
      */
     public VPRRatingInfo getVRPRatingInfo() {
         return this.VRPRatingInfo;
     }
 
     /**
-     * Set VPR rating information (including rating result, description, and phased score)
-     * @param VRPRatingInfo VPR rating information (including rating result, description, and phased score)
+     * Set VPR rating information (including rating result, description, and staged score)
+     * @param VRPRatingInfo VPR rating information (including rating result, description, and staged score)
      */
     public void setVRPRatingInfo(VPRRatingInfo VRPRatingInfo) {
         this.VRPRatingInfo = VRPRatingInfo;
@@ -482,16 +482,16 @@ Valid values: [0.0, 10.0]
     }
 
     /**
-     * Get VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required) 
-     * @return Label VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+     * Get VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required) 
+     * @return Label VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
      */
     public VPRLabel [] getLabel() {
         return this.Label;
     }
 
     /**
-     * Set VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
-     * @param Label VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+     * Set VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+     * @param Label VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
      */
     public void setLabel(VPRLabel [] Label) {
         this.Label = Label;
@@ -546,16 +546,16 @@ Valid values: [0.0, 10.0]
     }
 
     /**
-     * Get Number of hosts with vulnerability defense disabled 
-     * @return NotDefendHostCount Number of hosts with vulnerability defense disabled
+     * Get Number of hosts for which vulnerability defense is not enabled 
+     * @return NotDefendHostCount Number of hosts for which vulnerability defense is not enabled
      */
     public Long getNotDefendHostCount() {
         return this.NotDefendHostCount;
     }
 
     /**
-     * Set Number of hosts with vulnerability defense disabled
-     * @param NotDefendHostCount Number of hosts with vulnerability defense disabled
+     * Set Number of hosts for which vulnerability defense is not enabled
+     * @param NotDefendHostCount Number of hosts for which vulnerability defense is not enabled
      */
     public void setNotDefendHostCount(Long NotDefendHostCount) {
         this.NotDefendHostCount = NotDefendHostCount;
@@ -584,20 +584,20 @@ Parameter format: YYYY-MM-DD HH:mm:ss
     /**
      * Get CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL 
+CRITICAL: Critical 
      * @return CVSSLevel CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
      */
     public String getCVSSLevel() {
         return this.CVSSLevel;
@@ -606,20 +606,20 @@ CRITICAL
     /**
      * Set CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
      * @param CVSSLevel CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
      */
     public void setCVSSLevel(String CVSSLevel) {
         this.CVSSLevel = CVSSLevel;
@@ -642,37 +642,37 @@ CRITICAL
     }
 
     /**
-     * Get Whether included in the KVE (Known Vulnerability Exploitation) library
+     * Get Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded 
-     * @return KVERecord Whether included in the KVE (Known Vulnerability Exploitation) library
+true: Included
+false: Not included 
+     * @return KVERecord Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
+true: Included
+false: Not included
      */
     public Boolean getKVERecord() {
         return this.KVERecord;
     }
 
     /**
-     * Set Whether included in the KVE (Known Vulnerability Exploitation) library
+     * Set Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
-     * @param KVERecord Whether included in the KVE (Known Vulnerability Exploitation) library
+true: Included
+false: Not included
+     * @param KVERecord Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
+true: Included
+false: Not included
      */
     public void setKVERecord(Boolean KVERecord) {
         this.KVERecord = KVERecord;
     }
 
     /**
-     * Get KVE collection time
+     * Get KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss 
-     * @return KVERecordTime KVE collection time
+     * @return KVERecordTime KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
      */
     public String getKVERecordTime() {
@@ -680,9 +680,9 @@ Parameter format: YYYY-MM-DD HH:mm:ss
     }
 
     /**
-     * Set KVE collection time
+     * Set KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
-     * @param KVERecordTime KVE collection time
+     * @param KVERecordTime KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
      */
     public void setKVERecordTime(String KVERecordTime) {
@@ -690,9 +690,9 @@ Parameter format: YYYY-MM-DD HH:mm:ss
     }
 
     /**
-     * Get EPSS score (vulnerability type probability prediction)
+     * Get EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0] 
-     * @return EPSSScore EPSS score (vulnerability type probability prediction)
+     * @return EPSSScore EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
      */
     public Float getEPSSScore() {
@@ -700,9 +700,9 @@ Valid values: [0.0, 1.0]
     }
 
     /**
-     * Set EPSS score (vulnerability type probability prediction)
+     * Set EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
-     * @param EPSSScore EPSS score (vulnerability type probability prediction)
+     * @param EPSSScore EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
      */
     public void setEPSSScore(Float EPSSScore) {
@@ -742,48 +742,48 @@ Valid values: [0.0, 1.0]
     }
 
     /**
-     * Get Vulnerability type mechanism description 
-     * @return Mechanism Vulnerability type mechanism description
+     * Get Explanation of vulnerability exploitation mechanisms 
+     * @return Mechanism Explanation of vulnerability exploitation mechanisms
      */
     public String getMechanism() {
         return this.Mechanism;
     }
 
     /**
-     * Set Vulnerability type mechanism description
-     * @param Mechanism Vulnerability type mechanism description
+     * Set Explanation of vulnerability exploitation mechanisms
+     * @param Mechanism Explanation of vulnerability exploitation mechanisms
      */
     public void setMechanism(String Mechanism) {
         this.Mechanism = Mechanism;
     }
 
     /**
-     * Get Pre-deployment instructions for vulnerability type 
-     * @return Precondition Pre-deployment instructions for vulnerability type
+     * Get Pre-deployment Instructions for vulnerability type 
+     * @return Precondition Pre-deployment Instructions for vulnerability type
      */
     public String getPrecondition() {
         return this.Precondition;
     }
 
     /**
-     * Set Pre-deployment instructions for vulnerability type
-     * @param Precondition Pre-deployment instructions for vulnerability type
+     * Set Pre-deployment Instructions for vulnerability type
+     * @param Precondition Pre-deployment Instructions for vulnerability type
      */
     public void setPrecondition(String Precondition) {
         this.Precondition = Precondition;
     }
 
     /**
-     * Get Latest vulnerability spread trend data list (by date) 
-     * @return LatestTrend Latest vulnerability spread trend data list (by date)
+     * Get Data list of the latest vulnerability propagation trend by date. 
+     * @return LatestTrend Data list of the latest vulnerability propagation trend by date.
      */
     public VulSpreadTrend [] getLatestTrend() {
         return this.LatestTrend;
     }
 
     /**
-     * Set Latest vulnerability spread trend data list (by date)
-     * @param LatestTrend Latest vulnerability spread trend data list (by date)
+     * Set Data list of the latest vulnerability propagation trend by date.
+     * @param LatestTrend Data list of the latest vulnerability propagation trend by date.
      */
     public void setLatestTrend(VulSpreadTrend [] LatestTrend) {
         this.LatestTrend = LatestTrend;

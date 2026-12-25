@@ -24,108 +24,122 @@ import java.util.HashMap;
 public class DspmRiskCount extends AbstractModel {
 
     /**
-    * Number of Pending Risks
+    * <p>Number of pending risks</p>
     */
     @SerializedName("UnprocessedRisk")
     @Expose
     private Long UnprocessedRisk;
 
     /**
-    * Configuration risk count
+    * <p>Number of configuration risks</p>
     */
     @SerializedName("ConfigurationRisk")
     @Expose
     private Long ConfigurationRisk;
 
     /**
-    * Baseline risk count
+    * <p>Baseline risk count</p>
     */
     @SerializedName("BaselineDeviation")
     @Expose
     private Long BaselineDeviation;
 
     /**
-    * Number of leakage risks
+    * <p>Number of leakage risks</p>
     */
     @SerializedName("LeakDetection")
     @Expose
     private Long LeakDetection;
 
     /**
-    * Number of SQL abnormal behavior risks
+    * <p>Number of SQL abnormal behavior risks</p>
     */
     @SerializedName("SQLBehaviorAnomaly")
     @Expose
     private Long SQLBehaviorAnomaly;
 
     /**
-    * Number of permission exception risks
+    * <p>Number of permission exception risks</p>
     */
     @SerializedName("PermissionAnomaly")
     @Expose
     private Long PermissionAnomaly;
 
     /**
-    * Number of login behavior anomaly risks
+    * <p>Number of login behavior anomaly risks</p>
     */
     @SerializedName("LoginBehaviorAnomaly")
     @Expose
     private Long LoginBehaviorAnomaly;
 
     /**
-    * Number of attack surface risks
+    * <p>Number of attack surface risks</p>
     */
     @SerializedName("AttackSurfaceRisk")
     @Expose
     private Long AttackSurfaceRisk;
 
     /**
-    * Number of sensitive operations on the account
+    * <p>Count of sensitive operations on the account</p>
     */
     @SerializedName("AccountSensitiveOperation")
     @Expose
     private Long AccountSensitiveOperation;
 
     /**
-    * Pending alarm count
+    * <p>Number of pending alarms</p>
     */
     @SerializedName("UnprocessedAlarm")
     @Expose
     private Long UnprocessedAlarm;
 
     /**
-    * Newly-added event alarm
+    * <p>Add new event alarm</p>
     */
     @SerializedName("NumOfNewAlarmEvent")
     @Expose
     private Long NumOfNewAlarmEvent;
 
     /**
-    * Newly-added configuration risk
+    * <p>New configuration risk</p>
     */
     @SerializedName("NumOfNewConfigRisk")
     @Expose
     private Long NumOfNewConfigRisk;
 
     /**
-     * Get Number of Pending Risks 
-     * @return UnprocessedRisk Number of Pending Risks
+    * <p>Number of account risk entries</p>
+    */
+    @SerializedName("AccountRisk")
+    @Expose
+    private Long AccountRisk;
+
+    /**
+    * <p>Number of configuration risk entries</p>
+    */
+    @SerializedName("ConfigRisk")
+    @Expose
+    private Long ConfigRisk;
+
+    /**
+     * Get <p>Number of pending risks</p> 
+     * @return UnprocessedRisk <p>Number of pending risks</p>
      */
     public Long getUnprocessedRisk() {
         return this.UnprocessedRisk;
     }
 
     /**
-     * Set Number of Pending Risks
-     * @param UnprocessedRisk Number of Pending Risks
+     * Set <p>Number of pending risks</p>
+     * @param UnprocessedRisk <p>Number of pending risks</p>
      */
     public void setUnprocessedRisk(Long UnprocessedRisk) {
         this.UnprocessedRisk = UnprocessedRisk;
     }
 
     /**
-     * Get Configuration risk count 
-     * @return ConfigurationRisk Configuration risk count
+     * Get <p>Number of configuration risks</p> 
+     * @return ConfigurationRisk <p>Number of configuration risks</p>
      * @deprecated
      */
     @Deprecated
@@ -134,8 +148,8 @@ public class DspmRiskCount extends AbstractModel {
     }
 
     /**
-     * Set Configuration risk count
-     * @param ConfigurationRisk Configuration risk count
+     * Set <p>Number of configuration risks</p>
+     * @param ConfigurationRisk <p>Number of configuration risks</p>
      * @deprecated
      */
     @Deprecated
@@ -144,8 +158,8 @@ public class DspmRiskCount extends AbstractModel {
     }
 
     /**
-     * Get Baseline risk count 
-     * @return BaselineDeviation Baseline risk count
+     * Get <p>Baseline risk count</p> 
+     * @return BaselineDeviation <p>Baseline risk count</p>
      * @deprecated
      */
     @Deprecated
@@ -154,8 +168,8 @@ public class DspmRiskCount extends AbstractModel {
     }
 
     /**
-     * Set Baseline risk count
-     * @param BaselineDeviation Baseline risk count
+     * Set <p>Baseline risk count</p>
+     * @param BaselineDeviation <p>Baseline risk count</p>
      * @deprecated
      */
     @Deprecated
@@ -164,8 +178,8 @@ public class DspmRiskCount extends AbstractModel {
     }
 
     /**
-     * Get Number of leakage risks 
-     * @return LeakDetection Number of leakage risks
+     * Get <p>Number of leakage risks</p> 
+     * @return LeakDetection <p>Number of leakage risks</p>
      * @deprecated
      */
     @Deprecated
@@ -174,8 +188,8 @@ public class DspmRiskCount extends AbstractModel {
     }
 
     /**
-     * Set Number of leakage risks
-     * @param LeakDetection Number of leakage risks
+     * Set <p>Number of leakage risks</p>
+     * @param LeakDetection <p>Number of leakage risks</p>
      * @deprecated
      */
     @Deprecated
@@ -184,131 +198,163 @@ public class DspmRiskCount extends AbstractModel {
     }
 
     /**
-     * Get Number of SQL abnormal behavior risks 
-     * @return SQLBehaviorAnomaly Number of SQL abnormal behavior risks
+     * Get <p>Number of SQL abnormal behavior risks</p> 
+     * @return SQLBehaviorAnomaly <p>Number of SQL abnormal behavior risks</p>
      */
     public Long getSQLBehaviorAnomaly() {
         return this.SQLBehaviorAnomaly;
     }
 
     /**
-     * Set Number of SQL abnormal behavior risks
-     * @param SQLBehaviorAnomaly Number of SQL abnormal behavior risks
+     * Set <p>Number of SQL abnormal behavior risks</p>
+     * @param SQLBehaviorAnomaly <p>Number of SQL abnormal behavior risks</p>
      */
     public void setSQLBehaviorAnomaly(Long SQLBehaviorAnomaly) {
         this.SQLBehaviorAnomaly = SQLBehaviorAnomaly;
     }
 
     /**
-     * Get Number of permission exception risks 
-     * @return PermissionAnomaly Number of permission exception risks
+     * Get <p>Number of permission exception risks</p> 
+     * @return PermissionAnomaly <p>Number of permission exception risks</p>
      */
     public Long getPermissionAnomaly() {
         return this.PermissionAnomaly;
     }
 
     /**
-     * Set Number of permission exception risks
-     * @param PermissionAnomaly Number of permission exception risks
+     * Set <p>Number of permission exception risks</p>
+     * @param PermissionAnomaly <p>Number of permission exception risks</p>
      */
     public void setPermissionAnomaly(Long PermissionAnomaly) {
         this.PermissionAnomaly = PermissionAnomaly;
     }
 
     /**
-     * Get Number of login behavior anomaly risks 
-     * @return LoginBehaviorAnomaly Number of login behavior anomaly risks
+     * Get <p>Number of login behavior anomaly risks</p> 
+     * @return LoginBehaviorAnomaly <p>Number of login behavior anomaly risks</p>
      */
     public Long getLoginBehaviorAnomaly() {
         return this.LoginBehaviorAnomaly;
     }
 
     /**
-     * Set Number of login behavior anomaly risks
-     * @param LoginBehaviorAnomaly Number of login behavior anomaly risks
+     * Set <p>Number of login behavior anomaly risks</p>
+     * @param LoginBehaviorAnomaly <p>Number of login behavior anomaly risks</p>
      */
     public void setLoginBehaviorAnomaly(Long LoginBehaviorAnomaly) {
         this.LoginBehaviorAnomaly = LoginBehaviorAnomaly;
     }
 
     /**
-     * Get Number of attack surface risks 
-     * @return AttackSurfaceRisk Number of attack surface risks
+     * Get <p>Number of attack surface risks</p> 
+     * @return AttackSurfaceRisk <p>Number of attack surface risks</p>
      */
     public Long getAttackSurfaceRisk() {
         return this.AttackSurfaceRisk;
     }
 
     /**
-     * Set Number of attack surface risks
-     * @param AttackSurfaceRisk Number of attack surface risks
+     * Set <p>Number of attack surface risks</p>
+     * @param AttackSurfaceRisk <p>Number of attack surface risks</p>
      */
     public void setAttackSurfaceRisk(Long AttackSurfaceRisk) {
         this.AttackSurfaceRisk = AttackSurfaceRisk;
     }
 
     /**
-     * Get Number of sensitive operations on the account 
-     * @return AccountSensitiveOperation Number of sensitive operations on the account
+     * Get <p>Count of sensitive operations on the account</p> 
+     * @return AccountSensitiveOperation <p>Count of sensitive operations on the account</p>
      */
     public Long getAccountSensitiveOperation() {
         return this.AccountSensitiveOperation;
     }
 
     /**
-     * Set Number of sensitive operations on the account
-     * @param AccountSensitiveOperation Number of sensitive operations on the account
+     * Set <p>Count of sensitive operations on the account</p>
+     * @param AccountSensitiveOperation <p>Count of sensitive operations on the account</p>
      */
     public void setAccountSensitiveOperation(Long AccountSensitiveOperation) {
         this.AccountSensitiveOperation = AccountSensitiveOperation;
     }
 
     /**
-     * Get Pending alarm count 
-     * @return UnprocessedAlarm Pending alarm count
+     * Get <p>Number of pending alarms</p> 
+     * @return UnprocessedAlarm <p>Number of pending alarms</p>
      */
     public Long getUnprocessedAlarm() {
         return this.UnprocessedAlarm;
     }
 
     /**
-     * Set Pending alarm count
-     * @param UnprocessedAlarm Pending alarm count
+     * Set <p>Number of pending alarms</p>
+     * @param UnprocessedAlarm <p>Number of pending alarms</p>
      */
     public void setUnprocessedAlarm(Long UnprocessedAlarm) {
         this.UnprocessedAlarm = UnprocessedAlarm;
     }
 
     /**
-     * Get Newly-added event alarm 
-     * @return NumOfNewAlarmEvent Newly-added event alarm
+     * Get <p>Add new event alarm</p> 
+     * @return NumOfNewAlarmEvent <p>Add new event alarm</p>
      */
     public Long getNumOfNewAlarmEvent() {
         return this.NumOfNewAlarmEvent;
     }
 
     /**
-     * Set Newly-added event alarm
-     * @param NumOfNewAlarmEvent Newly-added event alarm
+     * Set <p>Add new event alarm</p>
+     * @param NumOfNewAlarmEvent <p>Add new event alarm</p>
      */
     public void setNumOfNewAlarmEvent(Long NumOfNewAlarmEvent) {
         this.NumOfNewAlarmEvent = NumOfNewAlarmEvent;
     }
 
     /**
-     * Get Newly-added configuration risk 
-     * @return NumOfNewConfigRisk Newly-added configuration risk
+     * Get <p>New configuration risk</p> 
+     * @return NumOfNewConfigRisk <p>New configuration risk</p>
      */
     public Long getNumOfNewConfigRisk() {
         return this.NumOfNewConfigRisk;
     }
 
     /**
-     * Set Newly-added configuration risk
-     * @param NumOfNewConfigRisk Newly-added configuration risk
+     * Set <p>New configuration risk</p>
+     * @param NumOfNewConfigRisk <p>New configuration risk</p>
      */
     public void setNumOfNewConfigRisk(Long NumOfNewConfigRisk) {
         this.NumOfNewConfigRisk = NumOfNewConfigRisk;
+    }
+
+    /**
+     * Get <p>Number of account risk entries</p> 
+     * @return AccountRisk <p>Number of account risk entries</p>
+     */
+    public Long getAccountRisk() {
+        return this.AccountRisk;
+    }
+
+    /**
+     * Set <p>Number of account risk entries</p>
+     * @param AccountRisk <p>Number of account risk entries</p>
+     */
+    public void setAccountRisk(Long AccountRisk) {
+        this.AccountRisk = AccountRisk;
+    }
+
+    /**
+     * Get <p>Number of configuration risk entries</p> 
+     * @return ConfigRisk <p>Number of configuration risk entries</p>
+     */
+    public Long getConfigRisk() {
+        return this.ConfigRisk;
+    }
+
+    /**
+     * Set <p>Number of configuration risk entries</p>
+     * @param ConfigRisk <p>Number of configuration risk entries</p>
+     */
+    public void setConfigRisk(Long ConfigRisk) {
+        this.ConfigRisk = ConfigRisk;
     }
 
     public DspmRiskCount() {
@@ -355,6 +401,12 @@ public class DspmRiskCount extends AbstractModel {
         if (source.NumOfNewConfigRisk != null) {
             this.NumOfNewConfigRisk = new Long(source.NumOfNewConfigRisk);
         }
+        if (source.AccountRisk != null) {
+            this.AccountRisk = new Long(source.AccountRisk);
+        }
+        if (source.ConfigRisk != null) {
+            this.ConfigRisk = new Long(source.ConfigRisk);
+        }
     }
 
 
@@ -374,6 +426,8 @@ public class DspmRiskCount extends AbstractModel {
         this.setParamSimple(map, prefix + "UnprocessedAlarm", this.UnprocessedAlarm);
         this.setParamSimple(map, prefix + "NumOfNewAlarmEvent", this.NumOfNewAlarmEvent);
         this.setParamSimple(map, prefix + "NumOfNewConfigRisk", this.NumOfNewConfigRisk);
+        this.setParamSimple(map, prefix + "AccountRisk", this.AccountRisk);
+        this.setParamSimple(map, prefix + "ConfigRisk", this.ConfigRisk);
 
     }
 }

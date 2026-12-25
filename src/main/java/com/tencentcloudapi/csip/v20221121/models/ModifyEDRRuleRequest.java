@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class ModifyEDRRuleRequest extends AbstractModel {
 
     /**
-    * <p>Policy type / Rule Type: 0-System policy/System Rule, 1-Custom policy/Custom Rule</p>
+    * <p>Policy type / Rule Type: 0 - System policy / System Rule, 1 - Custom policy / Custom Rule</p>
     */
     @SerializedName("RuleType")
     @Expose
     private Long RuleType;
 
     /**
-    * <p>Execution action / Action: 0-Alert, 1-Allow, 2-Alert and Block</p>
+    * <p>Action: 0-Alert, 1-Allow, 2-Alert and Block</p>
     */
     @SerializedName("AlertAction")
     @Expose
@@ -52,14 +52,14 @@ public class ModifyEDRRuleRequest extends AbstractModel {
     private Long TCSSScope;
 
     /**
-    * <p>Switch / Status: 0-Enabled, 1-Disabled</p>
+    * <p>Status: 0-Enabled, 1-Disabled</p>
     */
     @SerializedName("Status")
     @Expose
     private Long Status;
 
     /**
-    * <p>Group account member id</p>
+    * <p>Member id of the group account.</p>
     */
     @SerializedName("MemberId")
     @Expose
@@ -80,21 +80,21 @@ public class ModifyEDRRuleRequest extends AbstractModel {
     private String ContentType;
 
     /**
-    * <p>Alarm Level: 1-High risk, 2-Medium risk, 3-Low risk, 4-Notification</p>
+    * <p>Alert Level: 1-High, 2-Medium, 3-Low, 4-Reminder</p>
     */
     @SerializedName("Level")
     @Expose
     private Long Level;
 
     /**
-    * <p>Detection Mode: 0-Precise, 1-Balanced, 2-Deep</p>
+    * <p>Detect Mode: 0-Precise, 1-Balanced, 2-Deep</p>
     */
     @SerializedName("DetectMode")
     @Expose
     private Long DetectMode;
 
     /**
-    * <p>Attack phase</p>
+    * <p>Attack stage.</p>
     */
     @SerializedName("AttackStage")
     @Expose
@@ -108,7 +108,7 @@ public class ModifyEDRRuleRequest extends AbstractModel {
     private String RuleID;
 
     /**
-    * <p>Policy description</p>
+    * <p>Policy description.</p>
     */
     @SerializedName("Description")
     @Expose
@@ -122,172 +122,207 @@ public class ModifyEDRRuleRequest extends AbstractModel {
     private Long DealOldEvents;
 
     /**
-    * <p>List of MD5 values passed in when ContentType=md5</p>
+    * <p>List of MD5 values to pass in when ContentType=md5.</p>
     */
     @SerializedName("Md5List")
     @Expose
     private String [] Md5List;
 
     /**
-    * <p>List of file names passed in when ContentType=custom_file (Base64 code)</p>
+    * <p>List of file names to pass in when ContentType=custom_file (Base64-encoded).</p>
     */
     @SerializedName("FileName")
     @Expose
     private String [] FileName;
 
     /**
-    * <p>Directory list of files passed in when ContentType=custom_file (Base64-encoded)</p>
+    * <p>List of file directories to pass in when ContentType=custom_file (Base64-encoded).</p>
     */
     @SerializedName("FileDirectory")
     @Expose
     private String [] FileDirectory;
 
     /**
-    * <p>Command line rule passed in when ContentType=cmdline. The Exe/Cmdline fields of Process/PProcess/AProcess need to be Base64 encoded</p>
+    * <p>Command line rules to pass in when ContentType=cmdline. The Exe/Cmdline fields of Process/PProcess/AProcess need to be Base64-encoded.</p>
     */
     @SerializedName("CmdLineRules")
     @Expose
     private RuleContentCmdLine CmdLineRules;
 
     /**
-    * <p>List of domain names passed in when ContentType=dns (Base64-encoded)</p>
+    * <p>List of domain names to pass in when ContentType=dns (Base64-encoded).</p>
     */
     @SerializedName("Domains")
     @Expose
     private String [] Domains;
 
     /**
-    * <p>Outbound IP list passed in when ContentType=ip_outbound (Base64-encoded)</p>
+    * <p>List of outbound IP addresses to pass in when ContentType=ip_outbound (Base64-encoded).</p>
     */
     @SerializedName("OutboundIP")
     @Expose
     private String [] OutboundIP;
 
     /**
-    * <p>Inbound IP list passed in when ContentType=ip_inbound (Base64-encoded)</p>
+    * <p>List of inbound IP addresses to pass in when ContentType=ip_inbound (Base64-encoded).</p>
     */
     @SerializedName("InboundIP")
     @Expose
     private String [] InboundIP;
 
     /**
-    * <p>Image ID list / Image IDs (when TCSSScope=0)</p>
+    * <p>Image IDs / Image IDs (when TCSSScope=0)</p>
     */
     @SerializedName("ImageIDs")
     @Expose
     private String [] ImageIDs;
 
     /**
-    * <p>Process network rule passed in when ContentType=process_network</p>
+    * <p>Process network rules to pass in when ContentType=process_network.</p>
     */
     @SerializedName("ProcessNetworkRules")
     @Expose
     private RuleContentProcessNetwork ProcessNetworkRules;
 
     /**
-    * <p>APPID of the selected accounts</p>
+    * <p>APPID of the selected multiple accounts.</p>
     */
     @SerializedName("TargetAppIDs")
     @Expose
     private Long [] TargetAppIDs;
 
     /**
-    * <p>Allowlisted target machine information of the alarm</p>
+    * <p>Information about the target machines to be allowlisted for the alert.</p>
     */
     @SerializedName("Target")
     @Expose
     private EdrAlertTarget Target;
 
     /**
-    * <p>Instance ID and APPID corresponding to the custom asset</p>
+    * <p>Instance ID and APPID corresponding to the selected asset.</p>
     */
     @SerializedName("InstanceIDsWithAppId")
     @Expose
     private InstanceIDWithAppIdItem [] InstanceIDsWithAppId;
 
     /**
-    * <p>Select all instance IDs and APPIDs excluded from assets</p>
+    * <p>Instance IDs and APPIDs excluded from the all-selected assets.</p>
     */
     @SerializedName("ExcludeInstanceIDsWithAppId")
     @Expose
     private InstanceIDWithAppIdItem [] ExcludeInstanceIDsWithAppId;
 
     /**
-    * <p>Security center tag ID list (host asset scope "Select by tag", only applicable to hosts); capacity limit 100 (truncate if exceeded). Tag source API: DescribeAssetTagTree</p>
+    * <p>List of Security Center tag IDs (host asset scope "Select by tag", effective only for hosts); Upper limit: 100 (truncated if exceeded). Tag source API: DescribeAssetTagTree.</p>
     */
     @SerializedName("TagIDs")
     @Expose
     private String [] TagIDs;
 
     /**
-    * <p>Specify the cluster list to take effect (each item includes AppId + ClusterID, used when TCSSScope=0). The input parameter set has a capacity limit of 3000 (truncated to retain the first 3000 items if exceeded)</p>
+    * <p>List of clusters to take effect (each item contains AppId + ClusterID, used when TCSSScope=0). Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p>
     */
     @SerializedName("ClusterIDsWithAppId")
     @Expose
     private ClusterIDWithAppIdItem [] ClusterIDsWithAppId;
 
     /**
-    * <p>Cluster exclusion list (each item contains AppId + ClusterID); input parameter set capacity limit: 3000 (truncate and retain the first 3000 items if exceeded)</p>
+    * <p>List of clusters to exclude (each item contains AppId + ClusterID). Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p>
     */
     @SerializedName("ExcludeClusterIDsWithAppId")
     @Expose
     private ClusterIDWithAppIdItem [] ExcludeClusterIDsWithAppId;
 
     /**
-    * <p>Directly select images (each item contains AppId + ImageID, and filter further on the basis of the cluster). In multi-account scenarios, each account only stores its own images. The input parameter set capacity limit is 3000 (truncate and retain the first 3000 items if exceeded)</p>
+    * <p>Directly selected images (each item contains AppId + ImageID, further filtered on top of clusters). In multi-account scenarios, each account only stores its own images. Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p>
     */
     @SerializedName("ImageIDsWithAppId")
     @Expose
     private ImageIDWithAppIdItem [] ImageIDsWithAppId;
 
     /**
-    * <p>Container condition matching</p>
+    * <p>Container condition matching.</p>
     */
     @SerializedName("ConditionMatches")
     @Expose
     private ConditionMatch [] ConditionMatches;
 
     /**
-    * <p>File operation rules, populated when ContentType=file_operation (file path regex AND any selected action)</p>
+    * <p>File operation rules, filled when ContentType=file_operation (regular expression for file paths AND multiple selected actions with OR logic).</p>
     */
     @SerializedName("FileOperationRules")
     @Expose
     private RuleContentFileOperation FileOperationRules;
 
     /**
-    * <p>K8s API rule passed when ContentType=k8s_api. Values of all non-empty fields must be Base64-encoded, and k8s_api rules apply only per cluster.</p>
+    * K8s API rules passed when ContentType=k8s_api. Values of non-empty fields must be Base64-encoded. k8s_api rules take effect only at the cluster level.
     */
     @SerializedName("K8sApiRule")
     @Expose
     private RuleContentK8sAPI K8sApiRule;
 
     /**
-     * Get <p>Policy type / Rule Type: 0-System policy/System Rule, 1-Custom policy/Custom Rule</p> 
-     * @return RuleType <p>Policy type / Rule Type: 0-System policy/System Rule, 1-Custom policy/Custom Rule</p>
+    * <p>Container escape allowlist rules (passed/returned when ContentType=container_escape).</p>
+    */
+    @SerializedName("ContainerEscapeRules")
+    @Expose
+    private RuleContentContainerEscape ContainerEscapeRules;
+
+    /**
+    * <p>Memory trojan scan allowlist content.</p>
+    */
+    @SerializedName("MemShellScanRule")
+    @Expose
+    private RuleContentMemShellScan MemShellScanRule;
+
+    /**
+    * <p>Allowlist content for vulnerability defense and memory trojan injection.</p>
+    */
+    @SerializedName("RaspAllowRule")
+    @Expose
+    private RuleContentRaspAllow RaspAllowRule;
+
+    /**
+    * <p>Advanced container configuration - Directly select container nodes.</p>
+    */
+    @SerializedName("ContainerNodeInstanceIDsWithAppId")
+    @Expose
+    private InstanceIDWithAppIdItem [] ContainerNodeInstanceIDsWithAppId;
+
+    /**
+    * <p>Advanced container configuration - Directly select super nodes.</p>
+    */
+    @SerializedName("SuperNodeUniqueIDsWithAppId")
+    @Expose
+    private SuperNodeWithAppIdItem [] SuperNodeUniqueIDsWithAppId;
+
+    /**
+     * Get <p>Policy type / Rule Type: 0 - System policy / System Rule, 1 - Custom policy / Custom Rule</p> 
+     * @return RuleType <p>Policy type / Rule Type: 0 - System policy / System Rule, 1 - Custom policy / Custom Rule</p>
      */
     public Long getRuleType() {
         return this.RuleType;
     }
 
     /**
-     * Set <p>Policy type / Rule Type: 0-System policy/System Rule, 1-Custom policy/Custom Rule</p>
-     * @param RuleType <p>Policy type / Rule Type: 0-System policy/System Rule, 1-Custom policy/Custom Rule</p>
+     * Set <p>Policy type / Rule Type: 0 - System policy / System Rule, 1 - Custom policy / Custom Rule</p>
+     * @param RuleType <p>Policy type / Rule Type: 0 - System policy / System Rule, 1 - Custom policy / Custom Rule</p>
      */
     public void setRuleType(Long RuleType) {
         this.RuleType = RuleType;
     }
 
     /**
-     * Get <p>Execution action / Action: 0-Alert, 1-Allow, 2-Alert and Block</p> 
-     * @return AlertAction <p>Execution action / Action: 0-Alert, 1-Allow, 2-Alert and Block</p>
+     * Get <p>Action: 0-Alert, 1-Allow, 2-Alert and Block</p> 
+     * @return AlertAction <p>Action: 0-Alert, 1-Allow, 2-Alert and Block</p>
      */
     public Long getAlertAction() {
         return this.AlertAction;
     }
 
     /**
-     * Set <p>Execution action / Action: 0-Alert, 1-Allow, 2-Alert and Block</p>
-     * @param AlertAction <p>Execution action / Action: 0-Alert, 1-Allow, 2-Alert and Block</p>
+     * Set <p>Action: 0-Alert, 1-Allow, 2-Alert and Block</p>
+     * @param AlertAction <p>Action: 0-Alert, 1-Allow, 2-Alert and Block</p>
      */
     public void setAlertAction(Long AlertAction) {
         this.AlertAction = AlertAction;
@@ -326,32 +361,32 @@ public class ModifyEDRRuleRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Switch / Status: 0-Enabled, 1-Disabled</p> 
-     * @return Status <p>Switch / Status: 0-Enabled, 1-Disabled</p>
+     * Get <p>Status: 0-Enabled, 1-Disabled</p> 
+     * @return Status <p>Status: 0-Enabled, 1-Disabled</p>
      */
     public Long getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>Switch / Status: 0-Enabled, 1-Disabled</p>
-     * @param Status <p>Switch / Status: 0-Enabled, 1-Disabled</p>
+     * Set <p>Status: 0-Enabled, 1-Disabled</p>
+     * @param Status <p>Status: 0-Enabled, 1-Disabled</p>
      */
     public void setStatus(Long Status) {
         this.Status = Status;
     }
 
     /**
-     * Get <p>Group account member id</p> 
-     * @return MemberId <p>Group account member id</p>
+     * Get <p>Member id of the group account.</p> 
+     * @return MemberId <p>Member id of the group account.</p>
      */
     public String [] getMemberId() {
         return this.MemberId;
     }
 
     /**
-     * Set <p>Group account member id</p>
-     * @param MemberId <p>Group account member id</p>
+     * Set <p>Member id of the group account.</p>
+     * @param MemberId <p>Member id of the group account.</p>
      */
     public void setMemberId(String [] MemberId) {
         this.MemberId = MemberId;
@@ -390,48 +425,48 @@ public class ModifyEDRRuleRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Alarm Level: 1-High risk, 2-Medium risk, 3-Low risk, 4-Notification</p> 
-     * @return Level <p>Alarm Level: 1-High risk, 2-Medium risk, 3-Low risk, 4-Notification</p>
+     * Get <p>Alert Level: 1-High, 2-Medium, 3-Low, 4-Reminder</p> 
+     * @return Level <p>Alert Level: 1-High, 2-Medium, 3-Low, 4-Reminder</p>
      */
     public Long getLevel() {
         return this.Level;
     }
 
     /**
-     * Set <p>Alarm Level: 1-High risk, 2-Medium risk, 3-Low risk, 4-Notification</p>
-     * @param Level <p>Alarm Level: 1-High risk, 2-Medium risk, 3-Low risk, 4-Notification</p>
+     * Set <p>Alert Level: 1-High, 2-Medium, 3-Low, 4-Reminder</p>
+     * @param Level <p>Alert Level: 1-High, 2-Medium, 3-Low, 4-Reminder</p>
      */
     public void setLevel(Long Level) {
         this.Level = Level;
     }
 
     /**
-     * Get <p>Detection Mode: 0-Precise, 1-Balanced, 2-Deep</p> 
-     * @return DetectMode <p>Detection Mode: 0-Precise, 1-Balanced, 2-Deep</p>
+     * Get <p>Detect Mode: 0-Precise, 1-Balanced, 2-Deep</p> 
+     * @return DetectMode <p>Detect Mode: 0-Precise, 1-Balanced, 2-Deep</p>
      */
     public Long getDetectMode() {
         return this.DetectMode;
     }
 
     /**
-     * Set <p>Detection Mode: 0-Precise, 1-Balanced, 2-Deep</p>
-     * @param DetectMode <p>Detection Mode: 0-Precise, 1-Balanced, 2-Deep</p>
+     * Set <p>Detect Mode: 0-Precise, 1-Balanced, 2-Deep</p>
+     * @param DetectMode <p>Detect Mode: 0-Precise, 1-Balanced, 2-Deep</p>
      */
     public void setDetectMode(Long DetectMode) {
         this.DetectMode = DetectMode;
     }
 
     /**
-     * Get <p>Attack phase</p> 
-     * @return AttackStage <p>Attack phase</p>
+     * Get <p>Attack stage.</p> 
+     * @return AttackStage <p>Attack stage.</p>
      */
     public String getAttackStage() {
         return this.AttackStage;
     }
 
     /**
-     * Set <p>Attack phase</p>
-     * @param AttackStage <p>Attack phase</p>
+     * Set <p>Attack stage.</p>
+     * @param AttackStage <p>Attack stage.</p>
      */
     public void setAttackStage(String AttackStage) {
         this.AttackStage = AttackStage;
@@ -454,16 +489,16 @@ public class ModifyEDRRuleRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Policy description</p> 
-     * @return Description <p>Policy description</p>
+     * Get <p>Policy description.</p> 
+     * @return Description <p>Policy description.</p>
      */
     public String getDescription() {
         return this.Description;
     }
 
     /**
-     * Set <p>Policy description</p>
-     * @param Description <p>Policy description</p>
+     * Set <p>Policy description.</p>
+     * @param Description <p>Policy description.</p>
      */
     public void setDescription(String Description) {
         this.Description = Description;
@@ -486,323 +521,403 @@ public class ModifyEDRRuleRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>List of MD5 values passed in when ContentType=md5</p> 
-     * @return Md5List <p>List of MD5 values passed in when ContentType=md5</p>
+     * Get <p>List of MD5 values to pass in when ContentType=md5.</p> 
+     * @return Md5List <p>List of MD5 values to pass in when ContentType=md5.</p>
      */
     public String [] getMd5List() {
         return this.Md5List;
     }
 
     /**
-     * Set <p>List of MD5 values passed in when ContentType=md5</p>
-     * @param Md5List <p>List of MD5 values passed in when ContentType=md5</p>
+     * Set <p>List of MD5 values to pass in when ContentType=md5.</p>
+     * @param Md5List <p>List of MD5 values to pass in when ContentType=md5.</p>
      */
     public void setMd5List(String [] Md5List) {
         this.Md5List = Md5List;
     }
 
     /**
-     * Get <p>List of file names passed in when ContentType=custom_file (Base64 code)</p> 
-     * @return FileName <p>List of file names passed in when ContentType=custom_file (Base64 code)</p>
+     * Get <p>List of file names to pass in when ContentType=custom_file (Base64-encoded).</p> 
+     * @return FileName <p>List of file names to pass in when ContentType=custom_file (Base64-encoded).</p>
      */
     public String [] getFileName() {
         return this.FileName;
     }
 
     /**
-     * Set <p>List of file names passed in when ContentType=custom_file (Base64 code)</p>
-     * @param FileName <p>List of file names passed in when ContentType=custom_file (Base64 code)</p>
+     * Set <p>List of file names to pass in when ContentType=custom_file (Base64-encoded).</p>
+     * @param FileName <p>List of file names to pass in when ContentType=custom_file (Base64-encoded).</p>
      */
     public void setFileName(String [] FileName) {
         this.FileName = FileName;
     }
 
     /**
-     * Get <p>Directory list of files passed in when ContentType=custom_file (Base64-encoded)</p> 
-     * @return FileDirectory <p>Directory list of files passed in when ContentType=custom_file (Base64-encoded)</p>
+     * Get <p>List of file directories to pass in when ContentType=custom_file (Base64-encoded).</p> 
+     * @return FileDirectory <p>List of file directories to pass in when ContentType=custom_file (Base64-encoded).</p>
      */
     public String [] getFileDirectory() {
         return this.FileDirectory;
     }
 
     /**
-     * Set <p>Directory list of files passed in when ContentType=custom_file (Base64-encoded)</p>
-     * @param FileDirectory <p>Directory list of files passed in when ContentType=custom_file (Base64-encoded)</p>
+     * Set <p>List of file directories to pass in when ContentType=custom_file (Base64-encoded).</p>
+     * @param FileDirectory <p>List of file directories to pass in when ContentType=custom_file (Base64-encoded).</p>
      */
     public void setFileDirectory(String [] FileDirectory) {
         this.FileDirectory = FileDirectory;
     }
 
     /**
-     * Get <p>Command line rule passed in when ContentType=cmdline. The Exe/Cmdline fields of Process/PProcess/AProcess need to be Base64 encoded</p> 
-     * @return CmdLineRules <p>Command line rule passed in when ContentType=cmdline. The Exe/Cmdline fields of Process/PProcess/AProcess need to be Base64 encoded</p>
+     * Get <p>Command line rules to pass in when ContentType=cmdline. The Exe/Cmdline fields of Process/PProcess/AProcess need to be Base64-encoded.</p> 
+     * @return CmdLineRules <p>Command line rules to pass in when ContentType=cmdline. The Exe/Cmdline fields of Process/PProcess/AProcess need to be Base64-encoded.</p>
      */
     public RuleContentCmdLine getCmdLineRules() {
         return this.CmdLineRules;
     }
 
     /**
-     * Set <p>Command line rule passed in when ContentType=cmdline. The Exe/Cmdline fields of Process/PProcess/AProcess need to be Base64 encoded</p>
-     * @param CmdLineRules <p>Command line rule passed in when ContentType=cmdline. The Exe/Cmdline fields of Process/PProcess/AProcess need to be Base64 encoded</p>
+     * Set <p>Command line rules to pass in when ContentType=cmdline. The Exe/Cmdline fields of Process/PProcess/AProcess need to be Base64-encoded.</p>
+     * @param CmdLineRules <p>Command line rules to pass in when ContentType=cmdline. The Exe/Cmdline fields of Process/PProcess/AProcess need to be Base64-encoded.</p>
      */
     public void setCmdLineRules(RuleContentCmdLine CmdLineRules) {
         this.CmdLineRules = CmdLineRules;
     }
 
     /**
-     * Get <p>List of domain names passed in when ContentType=dns (Base64-encoded)</p> 
-     * @return Domains <p>List of domain names passed in when ContentType=dns (Base64-encoded)</p>
+     * Get <p>List of domain names to pass in when ContentType=dns (Base64-encoded).</p> 
+     * @return Domains <p>List of domain names to pass in when ContentType=dns (Base64-encoded).</p>
      */
     public String [] getDomains() {
         return this.Domains;
     }
 
     /**
-     * Set <p>List of domain names passed in when ContentType=dns (Base64-encoded)</p>
-     * @param Domains <p>List of domain names passed in when ContentType=dns (Base64-encoded)</p>
+     * Set <p>List of domain names to pass in when ContentType=dns (Base64-encoded).</p>
+     * @param Domains <p>List of domain names to pass in when ContentType=dns (Base64-encoded).</p>
      */
     public void setDomains(String [] Domains) {
         this.Domains = Domains;
     }
 
     /**
-     * Get <p>Outbound IP list passed in when ContentType=ip_outbound (Base64-encoded)</p> 
-     * @return OutboundIP <p>Outbound IP list passed in when ContentType=ip_outbound (Base64-encoded)</p>
+     * Get <p>List of outbound IP addresses to pass in when ContentType=ip_outbound (Base64-encoded).</p> 
+     * @return OutboundIP <p>List of outbound IP addresses to pass in when ContentType=ip_outbound (Base64-encoded).</p>
      */
     public String [] getOutboundIP() {
         return this.OutboundIP;
     }
 
     /**
-     * Set <p>Outbound IP list passed in when ContentType=ip_outbound (Base64-encoded)</p>
-     * @param OutboundIP <p>Outbound IP list passed in when ContentType=ip_outbound (Base64-encoded)</p>
+     * Set <p>List of outbound IP addresses to pass in when ContentType=ip_outbound (Base64-encoded).</p>
+     * @param OutboundIP <p>List of outbound IP addresses to pass in when ContentType=ip_outbound (Base64-encoded).</p>
      */
     public void setOutboundIP(String [] OutboundIP) {
         this.OutboundIP = OutboundIP;
     }
 
     /**
-     * Get <p>Inbound IP list passed in when ContentType=ip_inbound (Base64-encoded)</p> 
-     * @return InboundIP <p>Inbound IP list passed in when ContentType=ip_inbound (Base64-encoded)</p>
+     * Get <p>List of inbound IP addresses to pass in when ContentType=ip_inbound (Base64-encoded).</p> 
+     * @return InboundIP <p>List of inbound IP addresses to pass in when ContentType=ip_inbound (Base64-encoded).</p>
      */
     public String [] getInboundIP() {
         return this.InboundIP;
     }
 
     /**
-     * Set <p>Inbound IP list passed in when ContentType=ip_inbound (Base64-encoded)</p>
-     * @param InboundIP <p>Inbound IP list passed in when ContentType=ip_inbound (Base64-encoded)</p>
+     * Set <p>List of inbound IP addresses to pass in when ContentType=ip_inbound (Base64-encoded).</p>
+     * @param InboundIP <p>List of inbound IP addresses to pass in when ContentType=ip_inbound (Base64-encoded).</p>
      */
     public void setInboundIP(String [] InboundIP) {
         this.InboundIP = InboundIP;
     }
 
     /**
-     * Get <p>Image ID list / Image IDs (when TCSSScope=0)</p> 
-     * @return ImageIDs <p>Image ID list / Image IDs (when TCSSScope=0)</p>
+     * Get <p>Image IDs / Image IDs (when TCSSScope=0)</p> 
+     * @return ImageIDs <p>Image IDs / Image IDs (when TCSSScope=0)</p>
      */
     public String [] getImageIDs() {
         return this.ImageIDs;
     }
 
     /**
-     * Set <p>Image ID list / Image IDs (when TCSSScope=0)</p>
-     * @param ImageIDs <p>Image ID list / Image IDs (when TCSSScope=0)</p>
+     * Set <p>Image IDs / Image IDs (when TCSSScope=0)</p>
+     * @param ImageIDs <p>Image IDs / Image IDs (when TCSSScope=0)</p>
      */
     public void setImageIDs(String [] ImageIDs) {
         this.ImageIDs = ImageIDs;
     }
 
     /**
-     * Get <p>Process network rule passed in when ContentType=process_network</p> 
-     * @return ProcessNetworkRules <p>Process network rule passed in when ContentType=process_network</p>
+     * Get <p>Process network rules to pass in when ContentType=process_network.</p> 
+     * @return ProcessNetworkRules <p>Process network rules to pass in when ContentType=process_network.</p>
      */
     public RuleContentProcessNetwork getProcessNetworkRules() {
         return this.ProcessNetworkRules;
     }
 
     /**
-     * Set <p>Process network rule passed in when ContentType=process_network</p>
-     * @param ProcessNetworkRules <p>Process network rule passed in when ContentType=process_network</p>
+     * Set <p>Process network rules to pass in when ContentType=process_network.</p>
+     * @param ProcessNetworkRules <p>Process network rules to pass in when ContentType=process_network.</p>
      */
     public void setProcessNetworkRules(RuleContentProcessNetwork ProcessNetworkRules) {
         this.ProcessNetworkRules = ProcessNetworkRules;
     }
 
     /**
-     * Get <p>APPID of the selected accounts</p> 
-     * @return TargetAppIDs <p>APPID of the selected accounts</p>
+     * Get <p>APPID of the selected multiple accounts.</p> 
+     * @return TargetAppIDs <p>APPID of the selected multiple accounts.</p>
      */
     public Long [] getTargetAppIDs() {
         return this.TargetAppIDs;
     }
 
     /**
-     * Set <p>APPID of the selected accounts</p>
-     * @param TargetAppIDs <p>APPID of the selected accounts</p>
+     * Set <p>APPID of the selected multiple accounts.</p>
+     * @param TargetAppIDs <p>APPID of the selected multiple accounts.</p>
      */
     public void setTargetAppIDs(Long [] TargetAppIDs) {
         this.TargetAppIDs = TargetAppIDs;
     }
 
     /**
-     * Get <p>Allowlisted target machine information of the alarm</p> 
-     * @return Target <p>Allowlisted target machine information of the alarm</p>
+     * Get <p>Information about the target machines to be allowlisted for the alert.</p> 
+     * @return Target <p>Information about the target machines to be allowlisted for the alert.</p>
      */
     public EdrAlertTarget getTarget() {
         return this.Target;
     }
 
     /**
-     * Set <p>Allowlisted target machine information of the alarm</p>
-     * @param Target <p>Allowlisted target machine information of the alarm</p>
+     * Set <p>Information about the target machines to be allowlisted for the alert.</p>
+     * @param Target <p>Information about the target machines to be allowlisted for the alert.</p>
      */
     public void setTarget(EdrAlertTarget Target) {
         this.Target = Target;
     }
 
     /**
-     * Get <p>Instance ID and APPID corresponding to the custom asset</p> 
-     * @return InstanceIDsWithAppId <p>Instance ID and APPID corresponding to the custom asset</p>
+     * Get <p>Instance ID and APPID corresponding to the selected asset.</p> 
+     * @return InstanceIDsWithAppId <p>Instance ID and APPID corresponding to the selected asset.</p>
      */
     public InstanceIDWithAppIdItem [] getInstanceIDsWithAppId() {
         return this.InstanceIDsWithAppId;
     }
 
     /**
-     * Set <p>Instance ID and APPID corresponding to the custom asset</p>
-     * @param InstanceIDsWithAppId <p>Instance ID and APPID corresponding to the custom asset</p>
+     * Set <p>Instance ID and APPID corresponding to the selected asset.</p>
+     * @param InstanceIDsWithAppId <p>Instance ID and APPID corresponding to the selected asset.</p>
      */
     public void setInstanceIDsWithAppId(InstanceIDWithAppIdItem [] InstanceIDsWithAppId) {
         this.InstanceIDsWithAppId = InstanceIDsWithAppId;
     }
 
     /**
-     * Get <p>Select all instance IDs and APPIDs excluded from assets</p> 
-     * @return ExcludeInstanceIDsWithAppId <p>Select all instance IDs and APPIDs excluded from assets</p>
+     * Get <p>Instance IDs and APPIDs excluded from the all-selected assets.</p> 
+     * @return ExcludeInstanceIDsWithAppId <p>Instance IDs and APPIDs excluded from the all-selected assets.</p>
      */
     public InstanceIDWithAppIdItem [] getExcludeInstanceIDsWithAppId() {
         return this.ExcludeInstanceIDsWithAppId;
     }
 
     /**
-     * Set <p>Select all instance IDs and APPIDs excluded from assets</p>
-     * @param ExcludeInstanceIDsWithAppId <p>Select all instance IDs and APPIDs excluded from assets</p>
+     * Set <p>Instance IDs and APPIDs excluded from the all-selected assets.</p>
+     * @param ExcludeInstanceIDsWithAppId <p>Instance IDs and APPIDs excluded from the all-selected assets.</p>
      */
     public void setExcludeInstanceIDsWithAppId(InstanceIDWithAppIdItem [] ExcludeInstanceIDsWithAppId) {
         this.ExcludeInstanceIDsWithAppId = ExcludeInstanceIDsWithAppId;
     }
 
     /**
-     * Get <p>Security center tag ID list (host asset scope "Select by tag", only applicable to hosts); capacity limit 100 (truncate if exceeded). Tag source API: DescribeAssetTagTree</p> 
-     * @return TagIDs <p>Security center tag ID list (host asset scope "Select by tag", only applicable to hosts); capacity limit 100 (truncate if exceeded). Tag source API: DescribeAssetTagTree</p>
+     * Get <p>List of Security Center tag IDs (host asset scope "Select by tag", effective only for hosts); Upper limit: 100 (truncated if exceeded). Tag source API: DescribeAssetTagTree.</p> 
+     * @return TagIDs <p>List of Security Center tag IDs (host asset scope "Select by tag", effective only for hosts); Upper limit: 100 (truncated if exceeded). Tag source API: DescribeAssetTagTree.</p>
      */
     public String [] getTagIDs() {
         return this.TagIDs;
     }
 
     /**
-     * Set <p>Security center tag ID list (host asset scope "Select by tag", only applicable to hosts); capacity limit 100 (truncate if exceeded). Tag source API: DescribeAssetTagTree</p>
-     * @param TagIDs <p>Security center tag ID list (host asset scope "Select by tag", only applicable to hosts); capacity limit 100 (truncate if exceeded). Tag source API: DescribeAssetTagTree</p>
+     * Set <p>List of Security Center tag IDs (host asset scope "Select by tag", effective only for hosts); Upper limit: 100 (truncated if exceeded). Tag source API: DescribeAssetTagTree.</p>
+     * @param TagIDs <p>List of Security Center tag IDs (host asset scope "Select by tag", effective only for hosts); Upper limit: 100 (truncated if exceeded). Tag source API: DescribeAssetTagTree.</p>
      */
     public void setTagIDs(String [] TagIDs) {
         this.TagIDs = TagIDs;
     }
 
     /**
-     * Get <p>Specify the cluster list to take effect (each item includes AppId + ClusterID, used when TCSSScope=0). The input parameter set has a capacity limit of 3000 (truncated to retain the first 3000 items if exceeded)</p> 
-     * @return ClusterIDsWithAppId <p>Specify the cluster list to take effect (each item includes AppId + ClusterID, used when TCSSScope=0). The input parameter set has a capacity limit of 3000 (truncated to retain the first 3000 items if exceeded)</p>
+     * Get <p>List of clusters to take effect (each item contains AppId + ClusterID, used when TCSSScope=0). Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p> 
+     * @return ClusterIDsWithAppId <p>List of clusters to take effect (each item contains AppId + ClusterID, used when TCSSScope=0). Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p>
      */
     public ClusterIDWithAppIdItem [] getClusterIDsWithAppId() {
         return this.ClusterIDsWithAppId;
     }
 
     /**
-     * Set <p>Specify the cluster list to take effect (each item includes AppId + ClusterID, used when TCSSScope=0). The input parameter set has a capacity limit of 3000 (truncated to retain the first 3000 items if exceeded)</p>
-     * @param ClusterIDsWithAppId <p>Specify the cluster list to take effect (each item includes AppId + ClusterID, used when TCSSScope=0). The input parameter set has a capacity limit of 3000 (truncated to retain the first 3000 items if exceeded)</p>
+     * Set <p>List of clusters to take effect (each item contains AppId + ClusterID, used when TCSSScope=0). Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p>
+     * @param ClusterIDsWithAppId <p>List of clusters to take effect (each item contains AppId + ClusterID, used when TCSSScope=0). Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p>
      */
     public void setClusterIDsWithAppId(ClusterIDWithAppIdItem [] ClusterIDsWithAppId) {
         this.ClusterIDsWithAppId = ClusterIDsWithAppId;
     }
 
     /**
-     * Get <p>Cluster exclusion list (each item contains AppId + ClusterID); input parameter set capacity limit: 3000 (truncate and retain the first 3000 items if exceeded)</p> 
-     * @return ExcludeClusterIDsWithAppId <p>Cluster exclusion list (each item contains AppId + ClusterID); input parameter set capacity limit: 3000 (truncate and retain the first 3000 items if exceeded)</p>
+     * Get <p>List of clusters to exclude (each item contains AppId + ClusterID). Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p> 
+     * @return ExcludeClusterIDsWithAppId <p>List of clusters to exclude (each item contains AppId + ClusterID). Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p>
      */
     public ClusterIDWithAppIdItem [] getExcludeClusterIDsWithAppId() {
         return this.ExcludeClusterIDsWithAppId;
     }
 
     /**
-     * Set <p>Cluster exclusion list (each item contains AppId + ClusterID); input parameter set capacity limit: 3000 (truncate and retain the first 3000 items if exceeded)</p>
-     * @param ExcludeClusterIDsWithAppId <p>Cluster exclusion list (each item contains AppId + ClusterID); input parameter set capacity limit: 3000 (truncate and retain the first 3000 items if exceeded)</p>
+     * Set <p>List of clusters to exclude (each item contains AppId + ClusterID). Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p>
+     * @param ExcludeClusterIDsWithAppId <p>List of clusters to exclude (each item contains AppId + ClusterID). Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p>
      */
     public void setExcludeClusterIDsWithAppId(ClusterIDWithAppIdItem [] ExcludeClusterIDsWithAppId) {
         this.ExcludeClusterIDsWithAppId = ExcludeClusterIDsWithAppId;
     }
 
     /**
-     * Get <p>Directly select images (each item contains AppId + ImageID, and filter further on the basis of the cluster). In multi-account scenarios, each account only stores its own images. The input parameter set capacity limit is 3000 (truncate and retain the first 3000 items if exceeded)</p> 
-     * @return ImageIDsWithAppId <p>Directly select images (each item contains AppId + ImageID, and filter further on the basis of the cluster). In multi-account scenarios, each account only stores its own images. The input parameter set capacity limit is 3000 (truncate and retain the first 3000 items if exceeded)</p>
+     * Get <p>Directly selected images (each item contains AppId + ImageID, further filtered on top of clusters). In multi-account scenarios, each account only stores its own images. Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p> 
+     * @return ImageIDsWithAppId <p>Directly selected images (each item contains AppId + ImageID, further filtered on top of clusters). In multi-account scenarios, each account only stores its own images. Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p>
      */
     public ImageIDWithAppIdItem [] getImageIDsWithAppId() {
         return this.ImageIDsWithAppId;
     }
 
     /**
-     * Set <p>Directly select images (each item contains AppId + ImageID, and filter further on the basis of the cluster). In multi-account scenarios, each account only stores its own images. The input parameter set capacity limit is 3000 (truncate and retain the first 3000 items if exceeded)</p>
-     * @param ImageIDsWithAppId <p>Directly select images (each item contains AppId + ImageID, and filter further on the basis of the cluster). In multi-account scenarios, each account only stores its own images. The input parameter set capacity limit is 3000 (truncate and retain the first 3000 items if exceeded)</p>
+     * Set <p>Directly selected images (each item contains AppId + ImageID, further filtered on top of clusters). In multi-account scenarios, each account only stores its own images. Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p>
+     * @param ImageIDsWithAppId <p>Directly selected images (each item contains AppId + ImageID, further filtered on top of clusters). In multi-account scenarios, each account only stores its own images. Upper limit of the input array: 3000 (truncated to the first 3000 items if exceeded).</p>
      */
     public void setImageIDsWithAppId(ImageIDWithAppIdItem [] ImageIDsWithAppId) {
         this.ImageIDsWithAppId = ImageIDsWithAppId;
     }
 
     /**
-     * Get <p>Container condition matching</p> 
-     * @return ConditionMatches <p>Container condition matching</p>
+     * Get <p>Container condition matching.</p> 
+     * @return ConditionMatches <p>Container condition matching.</p>
      */
     public ConditionMatch [] getConditionMatches() {
         return this.ConditionMatches;
     }
 
     /**
-     * Set <p>Container condition matching</p>
-     * @param ConditionMatches <p>Container condition matching</p>
+     * Set <p>Container condition matching.</p>
+     * @param ConditionMatches <p>Container condition matching.</p>
      */
     public void setConditionMatches(ConditionMatch [] ConditionMatches) {
         this.ConditionMatches = ConditionMatches;
     }
 
     /**
-     * Get <p>File operation rules, populated when ContentType=file_operation (file path regex AND any selected action)</p> 
-     * @return FileOperationRules <p>File operation rules, populated when ContentType=file_operation (file path regex AND any selected action)</p>
+     * Get <p>File operation rules, filled when ContentType=file_operation (regular expression for file paths AND multiple selected actions with OR logic).</p> 
+     * @return FileOperationRules <p>File operation rules, filled when ContentType=file_operation (regular expression for file paths AND multiple selected actions with OR logic).</p>
      */
     public RuleContentFileOperation getFileOperationRules() {
         return this.FileOperationRules;
     }
 
     /**
-     * Set <p>File operation rules, populated when ContentType=file_operation (file path regex AND any selected action)</p>
-     * @param FileOperationRules <p>File operation rules, populated when ContentType=file_operation (file path regex AND any selected action)</p>
+     * Set <p>File operation rules, filled when ContentType=file_operation (regular expression for file paths AND multiple selected actions with OR logic).</p>
+     * @param FileOperationRules <p>File operation rules, filled when ContentType=file_operation (regular expression for file paths AND multiple selected actions with OR logic).</p>
      */
     public void setFileOperationRules(RuleContentFileOperation FileOperationRules) {
         this.FileOperationRules = FileOperationRules;
     }
 
     /**
-     * Get <p>K8s API rule passed when ContentType=k8s_api. Values of all non-empty fields must be Base64-encoded, and k8s_api rules apply only per cluster.</p> 
-     * @return K8sApiRule <p>K8s API rule passed when ContentType=k8s_api. Values of all non-empty fields must be Base64-encoded, and k8s_api rules apply only per cluster.</p>
+     * Get K8s API rules passed when ContentType=k8s_api. Values of non-empty fields must be Base64-encoded. k8s_api rules take effect only at the cluster level. 
+     * @return K8sApiRule K8s API rules passed when ContentType=k8s_api. Values of non-empty fields must be Base64-encoded. k8s_api rules take effect only at the cluster level.
      */
     public RuleContentK8sAPI getK8sApiRule() {
         return this.K8sApiRule;
     }
 
     /**
-     * Set <p>K8s API rule passed when ContentType=k8s_api. Values of all non-empty fields must be Base64-encoded, and k8s_api rules apply only per cluster.</p>
-     * @param K8sApiRule <p>K8s API rule passed when ContentType=k8s_api. Values of all non-empty fields must be Base64-encoded, and k8s_api rules apply only per cluster.</p>
+     * Set K8s API rules passed when ContentType=k8s_api. Values of non-empty fields must be Base64-encoded. k8s_api rules take effect only at the cluster level.
+     * @param K8sApiRule K8s API rules passed when ContentType=k8s_api. Values of non-empty fields must be Base64-encoded. k8s_api rules take effect only at the cluster level.
      */
     public void setK8sApiRule(RuleContentK8sAPI K8sApiRule) {
         this.K8sApiRule = K8sApiRule;
+    }
+
+    /**
+     * Get <p>Container escape allowlist rules (passed/returned when ContentType=container_escape).</p> 
+     * @return ContainerEscapeRules <p>Container escape allowlist rules (passed/returned when ContentType=container_escape).</p>
+     */
+    public RuleContentContainerEscape getContainerEscapeRules() {
+        return this.ContainerEscapeRules;
+    }
+
+    /**
+     * Set <p>Container escape allowlist rules (passed/returned when ContentType=container_escape).</p>
+     * @param ContainerEscapeRules <p>Container escape allowlist rules (passed/returned when ContentType=container_escape).</p>
+     */
+    public void setContainerEscapeRules(RuleContentContainerEscape ContainerEscapeRules) {
+        this.ContainerEscapeRules = ContainerEscapeRules;
+    }
+
+    /**
+     * Get <p>Memory trojan scan allowlist content.</p> 
+     * @return MemShellScanRule <p>Memory trojan scan allowlist content.</p>
+     */
+    public RuleContentMemShellScan getMemShellScanRule() {
+        return this.MemShellScanRule;
+    }
+
+    /**
+     * Set <p>Memory trojan scan allowlist content.</p>
+     * @param MemShellScanRule <p>Memory trojan scan allowlist content.</p>
+     */
+    public void setMemShellScanRule(RuleContentMemShellScan MemShellScanRule) {
+        this.MemShellScanRule = MemShellScanRule;
+    }
+
+    /**
+     * Get <p>Allowlist content for vulnerability defense and memory trojan injection.</p> 
+     * @return RaspAllowRule <p>Allowlist content for vulnerability defense and memory trojan injection.</p>
+     */
+    public RuleContentRaspAllow getRaspAllowRule() {
+        return this.RaspAllowRule;
+    }
+
+    /**
+     * Set <p>Allowlist content for vulnerability defense and memory trojan injection.</p>
+     * @param RaspAllowRule <p>Allowlist content for vulnerability defense and memory trojan injection.</p>
+     */
+    public void setRaspAllowRule(RuleContentRaspAllow RaspAllowRule) {
+        this.RaspAllowRule = RaspAllowRule;
+    }
+
+    /**
+     * Get <p>Advanced container configuration - Directly select container nodes.</p> 
+     * @return ContainerNodeInstanceIDsWithAppId <p>Advanced container configuration - Directly select container nodes.</p>
+     */
+    public InstanceIDWithAppIdItem [] getContainerNodeInstanceIDsWithAppId() {
+        return this.ContainerNodeInstanceIDsWithAppId;
+    }
+
+    /**
+     * Set <p>Advanced container configuration - Directly select container nodes.</p>
+     * @param ContainerNodeInstanceIDsWithAppId <p>Advanced container configuration - Directly select container nodes.</p>
+     */
+    public void setContainerNodeInstanceIDsWithAppId(InstanceIDWithAppIdItem [] ContainerNodeInstanceIDsWithAppId) {
+        this.ContainerNodeInstanceIDsWithAppId = ContainerNodeInstanceIDsWithAppId;
+    }
+
+    /**
+     * Get <p>Advanced container configuration - Directly select super nodes.</p> 
+     * @return SuperNodeUniqueIDsWithAppId <p>Advanced container configuration - Directly select super nodes.</p>
+     */
+    public SuperNodeWithAppIdItem [] getSuperNodeUniqueIDsWithAppId() {
+        return this.SuperNodeUniqueIDsWithAppId;
+    }
+
+    /**
+     * Set <p>Advanced container configuration - Directly select super nodes.</p>
+     * @param SuperNodeUniqueIDsWithAppId <p>Advanced container configuration - Directly select super nodes.</p>
+     */
+    public void setSuperNodeUniqueIDsWithAppId(SuperNodeWithAppIdItem [] SuperNodeUniqueIDsWithAppId) {
+        this.SuperNodeUniqueIDsWithAppId = SuperNodeUniqueIDsWithAppId;
     }
 
     public ModifyEDRRuleRequest() {
@@ -963,6 +1078,27 @@ public class ModifyEDRRuleRequest extends AbstractModel {
         if (source.K8sApiRule != null) {
             this.K8sApiRule = new RuleContentK8sAPI(source.K8sApiRule);
         }
+        if (source.ContainerEscapeRules != null) {
+            this.ContainerEscapeRules = new RuleContentContainerEscape(source.ContainerEscapeRules);
+        }
+        if (source.MemShellScanRule != null) {
+            this.MemShellScanRule = new RuleContentMemShellScan(source.MemShellScanRule);
+        }
+        if (source.RaspAllowRule != null) {
+            this.RaspAllowRule = new RuleContentRaspAllow(source.RaspAllowRule);
+        }
+        if (source.ContainerNodeInstanceIDsWithAppId != null) {
+            this.ContainerNodeInstanceIDsWithAppId = new InstanceIDWithAppIdItem[source.ContainerNodeInstanceIDsWithAppId.length];
+            for (int i = 0; i < source.ContainerNodeInstanceIDsWithAppId.length; i++) {
+                this.ContainerNodeInstanceIDsWithAppId[i] = new InstanceIDWithAppIdItem(source.ContainerNodeInstanceIDsWithAppId[i]);
+            }
+        }
+        if (source.SuperNodeUniqueIDsWithAppId != null) {
+            this.SuperNodeUniqueIDsWithAppId = new SuperNodeWithAppIdItem[source.SuperNodeUniqueIDsWithAppId.length];
+            for (int i = 0; i < source.SuperNodeUniqueIDsWithAppId.length; i++) {
+                this.SuperNodeUniqueIDsWithAppId[i] = new SuperNodeWithAppIdItem(source.SuperNodeUniqueIDsWithAppId[i]);
+            }
+        }
     }
 
 
@@ -1004,6 +1140,11 @@ public class ModifyEDRRuleRequest extends AbstractModel {
         this.setParamArrayObj(map, prefix + "ConditionMatches.", this.ConditionMatches);
         this.setParamObj(map, prefix + "FileOperationRules.", this.FileOperationRules);
         this.setParamObj(map, prefix + "K8sApiRule.", this.K8sApiRule);
+        this.setParamObj(map, prefix + "ContainerEscapeRules.", this.ContainerEscapeRules);
+        this.setParamObj(map, prefix + "MemShellScanRule.", this.MemShellScanRule);
+        this.setParamObj(map, prefix + "RaspAllowRule.", this.RaspAllowRule);
+        this.setParamArrayObj(map, prefix + "ContainerNodeInstanceIDsWithAppId.", this.ContainerNodeInstanceIDsWithAppId);
+        this.setParamArrayObj(map, prefix + "SuperNodeUniqueIDsWithAppId.", this.SuperNodeUniqueIDsWithAppId);
 
     }
 }

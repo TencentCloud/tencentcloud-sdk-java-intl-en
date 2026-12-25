@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DomainInfo extends AbstractModel {
 
     /**
-    * <p>Domain name</p>
+    * <p>Domain.</p>
     */
     @SerializedName("Domain")
     @Expose
     private String Domain;
 
     /**
-    * <p>Analysis time</p>
+    * <p>Analysis time.</p>
     */
     @SerializedName("AnalysisTime")
     @Expose
@@ -45,32 +45,32 @@ public class DomainInfo extends AbstractModel {
     private String [] Tags;
 
     /**
-     * Get <p>Domain name</p> 
-     * @return Domain <p>Domain name</p>
+     * Get <p>Domain.</p> 
+     * @return Domain <p>Domain.</p>
      */
     public String getDomain() {
         return this.Domain;
     }
 
     /**
-     * Set <p>Domain name</p>
-     * @param Domain <p>Domain name</p>
+     * Set <p>Domain.</p>
+     * @param Domain <p>Domain.</p>
      */
     public void setDomain(String Domain) {
         this.Domain = Domain;
     }
 
     /**
-     * Get <p>Analysis time</p> 
-     * @return AnalysisTime <p>Analysis time</p>
+     * Get <p>Analysis time.</p> 
+     * @return AnalysisTime <p>Analysis time.</p>
      */
     public String getAnalysisTime() {
         return this.AnalysisTime;
     }
 
     /**
-     * Set <p>Analysis time</p>
-     * @param AnalysisTime <p>Analysis time</p>
+     * Set <p>Analysis time.</p>
+     * @param AnalysisTime <p>Analysis time.</p>
      */
     public void setAnalysisTime(String AnalysisTime) {
         this.AnalysisTime = AnalysisTime;

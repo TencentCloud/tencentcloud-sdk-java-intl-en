@@ -24,92 +24,92 @@ import java.util.HashMap;
 public class DescribeAIScheduleListRequest extends AbstractModel {
 
     /**
-    * <p>Pagination offset. Default: 0.</p>
+    * <p>Pagination offset. Default value: 0.</p>
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * <p>Pagination size. Default: 20. Maximum: 100.</p>
+    * <p>Pagination size. Default value: 20. Maximum value: 100.</p>
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-    * <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
+    * <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
     */
     @SerializedName("Status")
     @Expose
     private Long Status;
 
     /**
-    * <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
+    * <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
     */
     @SerializedName("ScheduleId")
     @Expose
     private String ScheduleId;
 
     /**
-     * Get <p>Pagination offset. Default: 0.</p> 
-     * @return Offset <p>Pagination offset. Default: 0.</p>
+     * Get <p>Pagination offset. Default value: 0.</p> 
+     * @return Offset <p>Pagination offset. Default value: 0.</p>
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set <p>Pagination offset. Default: 0.</p>
-     * @param Offset <p>Pagination offset. Default: 0.</p>
+     * Set <p>Pagination offset. Default value: 0.</p>
+     * @param Offset <p>Pagination offset. Default value: 0.</p>
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get <p>Pagination size. Default: 20. Maximum: 100.</p> 
-     * @return Limit <p>Pagination size. Default: 20. Maximum: 100.</p>
+     * Get <p>Pagination size. Default value: 20. Maximum value: 100.</p> 
+     * @return Limit <p>Pagination size. Default value: 20. Maximum value: 100.</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set <p>Pagination size. Default: 20. Maximum: 100.</p>
-     * @param Limit <p>Pagination size. Default: 20. Maximum: 100.</p>
+     * Set <p>Pagination size. Default value: 20. Maximum value: 100.</p>
+     * @param Limit <p>Pagination size. Default value: 20. Maximum value: 100.</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
     }
 
     /**
-     * Get <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p> 
-     * @return Status <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
+     * Get <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p> 
+     * @return Status <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
      */
     public Long getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
-     * @param Status <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
+     * Set <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
+     * @param Status <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
      */
     public void setStatus(Long Status) {
         this.Status = Status;
     }
 
     /**
-     * Get <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p> 
-     * @return ScheduleId <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
+     * Get <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p> 
+     * @return ScheduleId <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
      */
     public String getScheduleId() {
         return this.ScheduleId;
     }
 
     /**
-     * Set <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
-     * @param ScheduleId <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
+     * Set <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
+     * @param ScheduleId <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
      */
     public void setScheduleId(String ScheduleId) {
         this.ScheduleId = ScheduleId;

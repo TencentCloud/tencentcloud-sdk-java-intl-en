@@ -24,92 +24,92 @@ import java.util.HashMap;
 public class RuleContentProcessNetwork extends AbstractModel {
 
     /**
-    * <p>Current process</p>
+    * <p>Current process.</p>
     */
     @SerializedName("Process")
     @Expose
     private RuleContentProcessInfo Process;
 
     /**
-    * <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
+    * <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
     */
     @SerializedName("DstIP")
     @Expose
     private String DstIP;
 
     /**
-    * <p>Parent process</p>
+    * <p>Parent process.</p>
     */
     @SerializedName("ParentProcess")
     @Expose
     private RuleContentProcessInfo ParentProcess;
 
     /**
-    * <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
+    * <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
     */
     @SerializedName("DstPorts")
     @Expose
     private Long [] DstPorts;
 
     /**
-     * Get <p>Current process</p> 
-     * @return Process <p>Current process</p>
+     * Get <p>Current process.</p> 
+     * @return Process <p>Current process.</p>
      */
     public RuleContentProcessInfo getProcess() {
         return this.Process;
     }
 
     /**
-     * Set <p>Current process</p>
-     * @param Process <p>Current process</p>
+     * Set <p>Current process.</p>
+     * @param Process <p>Current process.</p>
      */
     public void setProcess(RuleContentProcessInfo Process) {
         this.Process = Process;
     }
 
     /**
-     * Get <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p> 
-     * @return DstIP <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
+     * Get <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p> 
+     * @return DstIP <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
      */
     public String getDstIP() {
         return this.DstIP;
     }
 
     /**
-     * Set <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
-     * @param DstIP <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
+     * Set <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
+     * @param DstIP <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
      */
     public void setDstIP(String DstIP) {
         this.DstIP = DstIP;
     }
 
     /**
-     * Get <p>Parent process</p> 
-     * @return ParentProcess <p>Parent process</p>
+     * Get <p>Parent process.</p> 
+     * @return ParentProcess <p>Parent process.</p>
      */
     public RuleContentProcessInfo getParentProcess() {
         return this.ParentProcess;
     }
 
     /**
-     * Set <p>Parent process</p>
-     * @param ParentProcess <p>Parent process</p>
+     * Set <p>Parent process.</p>
+     * @param ParentProcess <p>Parent process.</p>
      */
     public void setParentProcess(RuleContentProcessInfo ParentProcess) {
         this.ParentProcess = ParentProcess;
     }
 
     /**
-     * Get <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p> 
-     * @return DstPorts <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
+     * Get <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p> 
+     * @return DstPorts <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
      */
     public Long [] getDstPorts() {
         return this.DstPorts;
     }
 
     /**
-     * Set <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
-     * @param DstPorts <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
+     * Set <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
+     * @param DstPorts <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
      */
     public void setDstPorts(Long [] DstPorts) {
         this.DstPorts = DstPorts;

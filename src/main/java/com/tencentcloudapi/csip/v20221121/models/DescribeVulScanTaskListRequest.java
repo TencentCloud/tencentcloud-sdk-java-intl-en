@@ -31,28 +31,28 @@ public class DescribeVulScanTaskListRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-    * <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
+    * <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
     */
     @SerializedName("Filters")
     @Expose
     private Filters [] Filters;
 
     /**
-    * <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
+    * <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-    * <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
+    * <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
+    * <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
     */
     @SerializedName("Order")
     @Expose
@@ -82,64 +82,64 @@ public class DescribeVulScanTaskListRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p> 
-     * @return Filters <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
+     * Get <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p> 
+     * @return Filters <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
      */
     public Filters [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
-     * @param Filters <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
+     * Set <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
+     * @param Filters <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
      */
     public void setFilters(Filters [] Filters) {
         this.Filters = Filters;
     }
 
     /**
-     * Get <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p> 
-     * @return Limit <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
+     * Get <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p> 
+     * @return Limit <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
-     * @param Limit <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
+     * Set <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
+     * @param Limit <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
     }
 
     /**
-     * Get <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p> 
-     * @return Offset <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
+     * Get <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p> 
+     * @return Offset <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
-     * @param Offset <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
+     * Set <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
+     * @param Offset <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul> 
-     * @return Order <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
+     * Get <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul> 
+     * @return Order <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
      */
     public String getOrder() {
         return this.Order;
     }
 
     /**
-     * Set <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
-     * @param Order <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
+     * Set <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
+     * @param Order <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
      */
     public void setOrder(String Order) {
         this.Order = Order;

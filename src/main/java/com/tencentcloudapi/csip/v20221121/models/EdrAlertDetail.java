@@ -38,21 +38,21 @@ public class EdrAlertDetail extends AbstractModel {
     private Long AppId;
 
     /**
-    * <p>Alarm unique ID</p>
+    * <p>Unique alert ID</p>
     */
     @SerializedName("AlertId")
     @Expose
     private String AlertId;
 
     /**
-    * <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+    * <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
     */
     @SerializedName("AlertCategory")
     @Expose
     private String AlertCategory;
 
     /**
-    * <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
+    * <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
     */
     @SerializedName("AlertSubType")
     @Expose
@@ -66,35 +66,35 @@ public class EdrAlertDetail extends AbstractModel {
     private String RuleId;
 
     /**
-    * <p>Rule type: 0 - system rule; 1 - user-customized</p>
+    * <p>Rule type: 0 - system rule, 1 - user-defined</p>
     */
     @SerializedName("RuleType")
     @Expose
     private Long RuleType;
 
     /**
-    * <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+    * <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
     */
     @SerializedName("Level")
     @Expose
     private String Level;
 
     /**
-    * <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+    * <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
     */
     @SerializedName("Status")
     @Expose
     private String Status;
 
     /**
-    * <p>ATT&amp;CK attack stages</p>
+    * <p>ATT&amp;CK attack phase</p>
     */
     @SerializedName("AttackStage")
     @Expose
     private String AttackStage;
 
     /**
-    * <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
+    * <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
     */
     @SerializedName("DetectMode")
     @Expose
@@ -115,28 +115,28 @@ public class EdrAlertDetail extends AbstractModel {
     private String Quuid;
 
     /**
-    * <p>Number of aggregations</p>
+    * <p>Number of aggregated events</p>
     */
     @SerializedName("EventCount")
     @Expose
     private Long EventCount;
 
     /**
-    * <p>Whether it is a paid edition</p>
+    * <p>Whether it is the paid edition</p>
     */
     @SerializedName("IsProVersion")
     @Expose
     private Long IsProVersion;
 
     /**
-    * <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
+    * <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
     */
     @SerializedName("AlertSource")
     @Expose
     private String AlertSource;
 
     /**
-    * <p>Container image ID (reserved field, always an empty string).</p>
+    * <p>Container image ID (reserved field, always an empty string)</p>
     */
     @SerializedName("ImageId")
     @Expose
@@ -164,7 +164,7 @@ public class EdrAlertDetail extends AbstractModel {
     private String FirstDetectTime;
 
     /**
-    * <p>Most recent discovery time</p>
+    * <p>Latest discovery time</p>
     */
     @SerializedName("LatestDetectTime")
     @Expose
@@ -192,49 +192,49 @@ public class EdrAlertDetail extends AbstractModel {
     private String InstanceName;
 
     /**
-    * <p>Public IP address (asset enrichment)</p>
+    * <p>Public IP (asset enrichment)</p>
     */
     @SerializedName("PublicIp")
     @Expose
     private String PublicIp;
 
     /**
-    * <p>Private IP address (asset enrichment)</p>
+    * <p>Private IP (asset enrichment)</p>
     */
     @SerializedName("PrivateIp")
     @Expose
     private String PrivateIp;
 
     /**
-    * <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
+    * <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
     */
     @SerializedName("Content")
     @Expose
     private String Content;
 
     /**
-    * <p>Alarm name (Chinese and English name of the sub-type)</p>
+    * <p>Alert name (Chinese and English names of the subtype)</p>
     */
     @SerializedName("AlertName")
     @Expose
     private String AlertName;
 
     /**
-    * <p>Security center tag</p>
+    * <p>Security Center tag</p>
     */
     @SerializedName("CSIPTags")
     @Expose
     private CSIPTag [] CSIPTags;
 
     /**
-    * <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
+    * <p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
     */
     @SerializedName("HarmDesc")
     @Expose
     private String HarmDesc;
 
     /**
-    * <p>Repair advice (unified field)</p>
+    * <p>Repair suggestion (unified field)</p>
     */
     @SerializedName("SuggestScheme")
     @Expose
@@ -248,77 +248,77 @@ public class EdrAlertDetail extends AbstractModel {
     private String HarmDescSource;
 
     /**
-    * <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
+    * <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
     */
     @SerializedName("ThreatTags")
     @Expose
     private String [] ThreatTags;
 
     /**
-    * <p>Base64-decoded command (unique to high-risk command sub-type)</p>
+    * <p>Base64-decoded command (unique to the high-risk command subtype)</p>
     */
     @SerializedName("BashCmdDecoded")
     @Expose
     private String BashCmdDecoded;
 
     /**
-    * <p>Vulnerability name (unique to network attack sub-type)</p>
+    * <p>Vulnerability name (unique to the network attack subtype)</p>
     */
     @SerializedName("NetVulName")
     @Expose
     private String NetVulName;
 
     /**
-    * <p>CVE ID (unique to network attack sub-type)</p>
+    * <p>CVE number (unique to the network attack subtype)</p>
     */
     @SerializedName("NetCVEId")
     @Expose
     private String NetCVEId;
 
     /**
-    * <p>Exception behavior (unique to network attack sub-type)</p>
+    * <p>Abnormal behavior (unique to the network attack subtype)</p>
     */
     @SerializedName("NetAbnormalAction")
     @Expose
     private String NetAbnormalAction;
 
     /**
-    * <p>IP intelligence information (do not return if empty)</p>
+    * <p>IP intelligence information (not returned if empty)</p>
     */
     @SerializedName("IPIntel")
     @Expose
     private IPIntelInfo IPIntel;
 
     /**
-    * <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
+    * <p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
     */
     @SerializedName("MultiBehaviorDetectionMode")
     @Expose
     private String MultiBehaviorDetectionMode;
 
     /**
-    * <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
+    * <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
     */
     @SerializedName("SourceDesc")
     @Expose
     private String SourceDesc;
 
     /**
-    * <p>Time parameter format to process: 2026-05-26 19:45:48</p>
+    * <p>Processing time parameter format: 2026-05-26 19:45:48</p>
     */
     @SerializedName("ModifyTime")
     @Expose
     private String ModifyTime;
 
     /**
-    * <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
+    * <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
     */
     @SerializedName("IntelSource")
     @Expose
     private String IntelSource;
 
     /**
-    * <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
+    * <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
     */
     @SerializedName("Verdict")
     @Expose
@@ -346,14 +346,14 @@ public class EdrAlertDetail extends AbstractModel {
     private String VirusFamily;
 
     /**
-    * <p>NetResponsePayload response packet (base64 encoded string)</p>
+    * <p>NetResponsePayload response packet (Base64-encoded string)</p>
     */
     @SerializedName("NetResponsePayload")
     @Expose
     private String NetResponsePayload;
 
     /**
-    * <p>Service process information (JSON string after base64 encoding)</p>
+    * <p>Service process information (Base64-encoded JSON string)</p>
     */
     @SerializedName("NetSvcPs")
     @Expose
@@ -381,14 +381,14 @@ public class EdrAlertDetail extends AbstractModel {
     private String ClusterName;
 
     /**
-    * <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
+    * <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
     */
     @SerializedName("RunStatus")
     @Expose
     private String RunStatus;
 
     /**
-    * <p>POD Name</p>
+    * <p>POD name</p>
     */
     @SerializedName("PodName")
     @Expose
@@ -416,18 +416,32 @@ public class EdrAlertDetail extends AbstractModel {
     private String PodWorkloadType;
 
     /**
-    * <p>Cluster ca cert md5</p>
+    * <p>md5 of the cluster ca certificate</p>
     */
     @SerializedName("ClusterCaMD5")
     @Expose
     private String ClusterCaMD5;
 
     /**
-    * <p>POD Unique id</p>
+    * <p>Unique POD id</p>
     */
     @SerializedName("PodUniqueId")
     @Expose
     private String PodUniqueId;
+
+    /**
+    * <p>Name of the application vulnerability/attack type</p>
+    */
+    @SerializedName("RaspAttackType")
+    @Expose
+    private String RaspAttackType;
+
+    /**
+    * <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
+    */
+    @SerializedName("MemshellTypeName")
+    @Expose
+    private String MemshellTypeName;
 
     /**
      * Get <p>Primary key ID</p> 
@@ -462,48 +476,48 @@ public class EdrAlertDetail extends AbstractModel {
     }
 
     /**
-     * Get <p>Alarm unique ID</p> 
-     * @return AlertId <p>Alarm unique ID</p>
+     * Get <p>Unique alert ID</p> 
+     * @return AlertId <p>Unique alert ID</p>
      */
     public String getAlertId() {
         return this.AlertId;
     }
 
     /**
-     * Set <p>Alarm unique ID</p>
-     * @param AlertId <p>Alarm unique ID</p>
+     * Set <p>Unique alert ID</p>
+     * @param AlertId <p>Unique alert ID</p>
      */
     public void setAlertId(String AlertId) {
         this.AlertId = AlertId;
     }
 
     /**
-     * Get <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p> 
-     * @return AlertCategory <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+     * Get <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p> 
+     * @return AlertCategory <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
      */
     public String getAlertCategory() {
         return this.AlertCategory;
     }
 
     /**
-     * Set <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
-     * @param AlertCategory <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+     * Set <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+     * @param AlertCategory <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
      */
     public void setAlertCategory(String AlertCategory) {
         this.AlertCategory = AlertCategory;
     }
 
     /**
-     * Get <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p> 
-     * @return AlertSubType <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
+     * Get <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul> 
+     * @return AlertSubType <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
      */
     public String getAlertSubType() {
         return this.AlertSubType;
     }
 
     /**
-     * Set <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
-     * @param AlertSubType <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
+     * Set <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
+     * @param AlertSubType <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
      */
     public void setAlertSubType(String AlertSubType) {
         this.AlertSubType = AlertSubType;
@@ -526,80 +540,80 @@ public class EdrAlertDetail extends AbstractModel {
     }
 
     /**
-     * Get <p>Rule type: 0 - system rule; 1 - user-customized</p> 
-     * @return RuleType <p>Rule type: 0 - system rule; 1 - user-customized</p>
+     * Get <p>Rule type: 0 - system rule, 1 - user-defined</p> 
+     * @return RuleType <p>Rule type: 0 - system rule, 1 - user-defined</p>
      */
     public Long getRuleType() {
         return this.RuleType;
     }
 
     /**
-     * Set <p>Rule type: 0 - system rule; 1 - user-customized</p>
-     * @param RuleType <p>Rule type: 0 - system rule; 1 - user-customized</p>
+     * Set <p>Rule type: 0 - system rule, 1 - user-defined</p>
+     * @param RuleType <p>Rule type: 0 - system rule, 1 - user-defined</p>
      */
     public void setRuleType(Long RuleType) {
         this.RuleType = RuleType;
     }
 
     /**
-     * Get <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p> 
-     * @return Level <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+     * Get <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p> 
+     * @return Level <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
      */
     public String getLevel() {
         return this.Level;
     }
 
     /**
-     * Set <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
-     * @param Level <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+     * Set <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+     * @param Level <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
      */
     public void setLevel(String Level) {
         this.Level = Level;
     }
 
     /**
-     * Get <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p> 
-     * @return Status <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+     * Get <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p> 
+     * @return Status <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
      */
     public String getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
-     * @param Status <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+     * Set <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+     * @param Status <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
      */
     public void setStatus(String Status) {
         this.Status = Status;
     }
 
     /**
-     * Get <p>ATT&amp;CK attack stages</p> 
-     * @return AttackStage <p>ATT&amp;CK attack stages</p>
+     * Get <p>ATT&amp;CK attack phase</p> 
+     * @return AttackStage <p>ATT&amp;CK attack phase</p>
      */
     public String getAttackStage() {
         return this.AttackStage;
     }
 
     /**
-     * Set <p>ATT&amp;CK attack stages</p>
-     * @param AttackStage <p>ATT&amp;CK attack stages</p>
+     * Set <p>ATT&amp;CK attack phase</p>
+     * @param AttackStage <p>ATT&amp;CK attack phase</p>
      */
     public void setAttackStage(String AttackStage) {
         this.AttackStage = AttackStage;
     }
 
     /**
-     * Get <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p> 
-     * @return DetectMode <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
+     * Get <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p> 
+     * @return DetectMode <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
      */
     public String getDetectMode() {
         return this.DetectMode;
     }
 
     /**
-     * Set <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
-     * @param DetectMode <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
+     * Set <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
+     * @param DetectMode <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
      */
     public void setDetectMode(String DetectMode) {
         this.DetectMode = DetectMode;
@@ -638,64 +652,64 @@ public class EdrAlertDetail extends AbstractModel {
     }
 
     /**
-     * Get <p>Number of aggregations</p> 
-     * @return EventCount <p>Number of aggregations</p>
+     * Get <p>Number of aggregated events</p> 
+     * @return EventCount <p>Number of aggregated events</p>
      */
     public Long getEventCount() {
         return this.EventCount;
     }
 
     /**
-     * Set <p>Number of aggregations</p>
-     * @param EventCount <p>Number of aggregations</p>
+     * Set <p>Number of aggregated events</p>
+     * @param EventCount <p>Number of aggregated events</p>
      */
     public void setEventCount(Long EventCount) {
         this.EventCount = EventCount;
     }
 
     /**
-     * Get <p>Whether it is a paid edition</p> 
-     * @return IsProVersion <p>Whether it is a paid edition</p>
+     * Get <p>Whether it is the paid edition</p> 
+     * @return IsProVersion <p>Whether it is the paid edition</p>
      */
     public Long getIsProVersion() {
         return this.IsProVersion;
     }
 
     /**
-     * Set <p>Whether it is a paid edition</p>
-     * @param IsProVersion <p>Whether it is a paid edition</p>
+     * Set <p>Whether it is the paid edition</p>
+     * @param IsProVersion <p>Whether it is the paid edition</p>
      */
     public void setIsProVersion(Long IsProVersion) {
         this.IsProVersion = IsProVersion;
     }
 
     /**
-     * Get <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p> 
-     * @return AlertSource <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
+     * Get <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p> 
+     * @return AlertSource <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
      */
     public String getAlertSource() {
         return this.AlertSource;
     }
 
     /**
-     * Set <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
-     * @param AlertSource <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
+     * Set <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
+     * @param AlertSource <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
      */
     public void setAlertSource(String AlertSource) {
         this.AlertSource = AlertSource;
     }
 
     /**
-     * Get <p>Container image ID (reserved field, always an empty string).</p> 
-     * @return ImageId <p>Container image ID (reserved field, always an empty string).</p>
+     * Get <p>Container image ID (reserved field, always an empty string)</p> 
+     * @return ImageId <p>Container image ID (reserved field, always an empty string)</p>
      */
     public String getImageId() {
         return this.ImageId;
     }
 
     /**
-     * Set <p>Container image ID (reserved field, always an empty string).</p>
-     * @param ImageId <p>Container image ID (reserved field, always an empty string).</p>
+     * Set <p>Container image ID (reserved field, always an empty string)</p>
+     * @param ImageId <p>Container image ID (reserved field, always an empty string)</p>
      */
     public void setImageId(String ImageId) {
         this.ImageId = ImageId;
@@ -750,16 +764,16 @@ public class EdrAlertDetail extends AbstractModel {
     }
 
     /**
-     * Get <p>Most recent discovery time</p> 
-     * @return LatestDetectTime <p>Most recent discovery time</p>
+     * Get <p>Latest discovery time</p> 
+     * @return LatestDetectTime <p>Latest discovery time</p>
      */
     public String getLatestDetectTime() {
         return this.LatestDetectTime;
     }
 
     /**
-     * Set <p>Most recent discovery time</p>
-     * @param LatestDetectTime <p>Most recent discovery time</p>
+     * Set <p>Latest discovery time</p>
+     * @param LatestDetectTime <p>Latest discovery time</p>
      */
     public void setLatestDetectTime(String LatestDetectTime) {
         this.LatestDetectTime = LatestDetectTime;
@@ -814,112 +828,112 @@ public class EdrAlertDetail extends AbstractModel {
     }
 
     /**
-     * Get <p>Public IP address (asset enrichment)</p> 
-     * @return PublicIp <p>Public IP address (asset enrichment)</p>
+     * Get <p>Public IP (asset enrichment)</p> 
+     * @return PublicIp <p>Public IP (asset enrichment)</p>
      */
     public String getPublicIp() {
         return this.PublicIp;
     }
 
     /**
-     * Set <p>Public IP address (asset enrichment)</p>
-     * @param PublicIp <p>Public IP address (asset enrichment)</p>
+     * Set <p>Public IP (asset enrichment)</p>
+     * @param PublicIp <p>Public IP (asset enrichment)</p>
      */
     public void setPublicIp(String PublicIp) {
         this.PublicIp = PublicIp;
     }
 
     /**
-     * Get <p>Private IP address (asset enrichment)</p> 
-     * @return PrivateIp <p>Private IP address (asset enrichment)</p>
+     * Get <p>Private IP (asset enrichment)</p> 
+     * @return PrivateIp <p>Private IP (asset enrichment)</p>
      */
     public String getPrivateIp() {
         return this.PrivateIp;
     }
 
     /**
-     * Set <p>Private IP address (asset enrichment)</p>
-     * @param PrivateIp <p>Private IP address (asset enrichment)</p>
+     * Set <p>Private IP (asset enrichment)</p>
+     * @param PrivateIp <p>Private IP (asset enrichment)</p>
      */
     public void setPrivateIp(String PrivateIp) {
         this.PrivateIp = PrivateIp;
     }
 
     /**
-     * Get <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p> 
-     * @return Content <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
+     * Get <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p> 
+     * @return Content <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
      */
     public String getContent() {
         return this.Content;
     }
 
     /**
-     * Set <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
-     * @param Content <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
+     * Set <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
+     * @param Content <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
      */
     public void setContent(String Content) {
         this.Content = Content;
     }
 
     /**
-     * Get <p>Alarm name (Chinese and English name of the sub-type)</p> 
-     * @return AlertName <p>Alarm name (Chinese and English name of the sub-type)</p>
+     * Get <p>Alert name (Chinese and English names of the subtype)</p> 
+     * @return AlertName <p>Alert name (Chinese and English names of the subtype)</p>
      */
     public String getAlertName() {
         return this.AlertName;
     }
 
     /**
-     * Set <p>Alarm name (Chinese and English name of the sub-type)</p>
-     * @param AlertName <p>Alarm name (Chinese and English name of the sub-type)</p>
+     * Set <p>Alert name (Chinese and English names of the subtype)</p>
+     * @param AlertName <p>Alert name (Chinese and English names of the subtype)</p>
      */
     public void setAlertName(String AlertName) {
         this.AlertName = AlertName;
     }
 
     /**
-     * Get <p>Security center tag</p> 
-     * @return CSIPTags <p>Security center tag</p>
+     * Get <p>Security Center tag</p> 
+     * @return CSIPTags <p>Security Center tag</p>
      */
     public CSIPTag [] getCSIPTags() {
         return this.CSIPTags;
     }
 
     /**
-     * Set <p>Security center tag</p>
-     * @param CSIPTags <p>Security center tag</p>
+     * Set <p>Security Center tag</p>
+     * @param CSIPTags <p>Security Center tag</p>
      */
     public void setCSIPTags(CSIPTag [] CSIPTags) {
         this.CSIPTags = CSIPTags;
     }
 
     /**
-     * Get <p>Severity description (unified field, merged from original independent fields of sub-types)</p> 
-     * @return HarmDesc <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
+     * Get <p>Hazard description (unified field that merges the original independent fields of each subtype)</p> 
+     * @return HarmDesc <p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
      */
     public String getHarmDesc() {
         return this.HarmDesc;
     }
 
     /**
-     * Set <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
-     * @param HarmDesc <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
+     * Set <p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
+     * @param HarmDesc <p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
      */
     public void setHarmDesc(String HarmDesc) {
         this.HarmDesc = HarmDesc;
     }
 
     /**
-     * Get <p>Repair advice (unified field)</p> 
-     * @return SuggestScheme <p>Repair advice (unified field)</p>
+     * Get <p>Repair suggestion (unified field)</p> 
+     * @return SuggestScheme <p>Repair suggestion (unified field)</p>
      */
     public String getSuggestScheme() {
         return this.SuggestScheme;
     }
 
     /**
-     * Set <p>Repair advice (unified field)</p>
-     * @param SuggestScheme <p>Repair advice (unified field)</p>
+     * Set <p>Repair suggestion (unified field)</p>
+     * @param SuggestScheme <p>Repair suggestion (unified field)</p>
      */
     public void setSuggestScheme(String SuggestScheme) {
         this.SuggestScheme = SuggestScheme;
@@ -942,176 +956,176 @@ public class EdrAlertDetail extends AbstractModel {
     }
 
     /**
-     * Get <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p> 
-     * @return ThreatTags <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
+     * Get <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p> 
+     * @return ThreatTags <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
      */
     public String [] getThreatTags() {
         return this.ThreatTags;
     }
 
     /**
-     * Set <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
-     * @param ThreatTags <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
+     * Set <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
+     * @param ThreatTags <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
      */
     public void setThreatTags(String [] ThreatTags) {
         this.ThreatTags = ThreatTags;
     }
 
     /**
-     * Get <p>Base64-decoded command (unique to high-risk command sub-type)</p> 
-     * @return BashCmdDecoded <p>Base64-decoded command (unique to high-risk command sub-type)</p>
+     * Get <p>Base64-decoded command (unique to the high-risk command subtype)</p> 
+     * @return BashCmdDecoded <p>Base64-decoded command (unique to the high-risk command subtype)</p>
      */
     public String getBashCmdDecoded() {
         return this.BashCmdDecoded;
     }
 
     /**
-     * Set <p>Base64-decoded command (unique to high-risk command sub-type)</p>
-     * @param BashCmdDecoded <p>Base64-decoded command (unique to high-risk command sub-type)</p>
+     * Set <p>Base64-decoded command (unique to the high-risk command subtype)</p>
+     * @param BashCmdDecoded <p>Base64-decoded command (unique to the high-risk command subtype)</p>
      */
     public void setBashCmdDecoded(String BashCmdDecoded) {
         this.BashCmdDecoded = BashCmdDecoded;
     }
 
     /**
-     * Get <p>Vulnerability name (unique to network attack sub-type)</p> 
-     * @return NetVulName <p>Vulnerability name (unique to network attack sub-type)</p>
+     * Get <p>Vulnerability name (unique to the network attack subtype)</p> 
+     * @return NetVulName <p>Vulnerability name (unique to the network attack subtype)</p>
      */
     public String getNetVulName() {
         return this.NetVulName;
     }
 
     /**
-     * Set <p>Vulnerability name (unique to network attack sub-type)</p>
-     * @param NetVulName <p>Vulnerability name (unique to network attack sub-type)</p>
+     * Set <p>Vulnerability name (unique to the network attack subtype)</p>
+     * @param NetVulName <p>Vulnerability name (unique to the network attack subtype)</p>
      */
     public void setNetVulName(String NetVulName) {
         this.NetVulName = NetVulName;
     }
 
     /**
-     * Get <p>CVE ID (unique to network attack sub-type)</p> 
-     * @return NetCVEId <p>CVE ID (unique to network attack sub-type)</p>
+     * Get <p>CVE number (unique to the network attack subtype)</p> 
+     * @return NetCVEId <p>CVE number (unique to the network attack subtype)</p>
      */
     public String getNetCVEId() {
         return this.NetCVEId;
     }
 
     /**
-     * Set <p>CVE ID (unique to network attack sub-type)</p>
-     * @param NetCVEId <p>CVE ID (unique to network attack sub-type)</p>
+     * Set <p>CVE number (unique to the network attack subtype)</p>
+     * @param NetCVEId <p>CVE number (unique to the network attack subtype)</p>
      */
     public void setNetCVEId(String NetCVEId) {
         this.NetCVEId = NetCVEId;
     }
 
     /**
-     * Get <p>Exception behavior (unique to network attack sub-type)</p> 
-     * @return NetAbnormalAction <p>Exception behavior (unique to network attack sub-type)</p>
+     * Get <p>Abnormal behavior (unique to the network attack subtype)</p> 
+     * @return NetAbnormalAction <p>Abnormal behavior (unique to the network attack subtype)</p>
      */
     public String getNetAbnormalAction() {
         return this.NetAbnormalAction;
     }
 
     /**
-     * Set <p>Exception behavior (unique to network attack sub-type)</p>
-     * @param NetAbnormalAction <p>Exception behavior (unique to network attack sub-type)</p>
+     * Set <p>Abnormal behavior (unique to the network attack subtype)</p>
+     * @param NetAbnormalAction <p>Abnormal behavior (unique to the network attack subtype)</p>
      */
     public void setNetAbnormalAction(String NetAbnormalAction) {
         this.NetAbnormalAction = NetAbnormalAction;
     }
 
     /**
-     * Get <p>IP intelligence information (do not return if empty)</p> 
-     * @return IPIntel <p>IP intelligence information (do not return if empty)</p>
+     * Get <p>IP intelligence information (not returned if empty)</p> 
+     * @return IPIntel <p>IP intelligence information (not returned if empty)</p>
      */
     public IPIntelInfo getIPIntel() {
         return this.IPIntel;
     }
 
     /**
-     * Set <p>IP intelligence information (do not return if empty)</p>
-     * @param IPIntel <p>IP intelligence information (do not return if empty)</p>
+     * Set <p>IP intelligence information (not returned if empty)</p>
+     * @param IPIntel <p>IP intelligence information (not returned if empty)</p>
      */
     public void setIPIntel(IPIntelInfo IPIntel) {
         this.IPIntel = IPIntel;
     }
 
     /**
-     * Get <p>Multi-act attack rule type categorization: sequence/threshold/command</p> 
-     * @return MultiBehaviorDetectionMode <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
+     * Get <p>Multi-behavior attack rule type classification: sequence/threshold/command</p> 
+     * @return MultiBehaviorDetectionMode <p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
      */
     public String getMultiBehaviorDetectionMode() {
         return this.MultiBehaviorDetectionMode;
     }
 
     /**
-     * Set <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
-     * @param MultiBehaviorDetectionMode <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
+     * Set <p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
+     * @param MultiBehaviorDetectionMode <p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
      */
     public void setMultiBehaviorDetectionMode(String MultiBehaviorDetectionMode) {
         this.MultiBehaviorDetectionMode = MultiBehaviorDetectionMode;
     }
 
     /**
-     * Get <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p> 
-     * @return SourceDesc <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
+     * Get <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p> 
+     * @return SourceDesc <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
      */
     public String getSourceDesc() {
         return this.SourceDesc;
     }
 
     /**
-     * Set <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
-     * @param SourceDesc <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
+     * Set <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
+     * @param SourceDesc <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
      */
     public void setSourceDesc(String SourceDesc) {
         this.SourceDesc = SourceDesc;
     }
 
     /**
-     * Get <p>Time parameter format to process: 2026-05-26 19:45:48</p> 
-     * @return ModifyTime <p>Time parameter format to process: 2026-05-26 19:45:48</p>
+     * Get <p>Processing time parameter format: 2026-05-26 19:45:48</p> 
+     * @return ModifyTime <p>Processing time parameter format: 2026-05-26 19:45:48</p>
      */
     public String getModifyTime() {
         return this.ModifyTime;
     }
 
     /**
-     * Set <p>Time parameter format to process: 2026-05-26 19:45:48</p>
-     * @param ModifyTime <p>Time parameter format to process: 2026-05-26 19:45:48</p>
+     * Set <p>Processing time parameter format: 2026-05-26 19:45:48</p>
+     * @param ModifyTime <p>Processing time parameter format: 2026-05-26 19:45:48</p>
      */
     public void setModifyTime(String ModifyTime) {
         this.ModifyTime = ModifyTime;
     }
 
     /**
-     * Get <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p> 
-     * @return IntelSource <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
+     * Get <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p> 
+     * @return IntelSource <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
      */
     public String getIntelSource() {
         return this.IntelSource;
     }
 
     /**
-     * Set <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
-     * @param IntelSource <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
+     * Set <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
+     * @param IntelSource <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
      */
     public void setIntelSource(String IntelSource) {
         this.IntelSource = IntelSource;
     }
 
     /**
-     * Get <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p> 
-     * @return Verdict <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
+     * Get <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p> 
+     * @return Verdict <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
      */
     public String getVerdict() {
         return this.Verdict;
     }
 
     /**
-     * Set <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
-     * @param Verdict <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
+     * Set <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
+     * @param Verdict <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
      */
     public void setVerdict(String Verdict) {
         this.Verdict = Verdict;
@@ -1166,32 +1180,32 @@ public class EdrAlertDetail extends AbstractModel {
     }
 
     /**
-     * Get <p>NetResponsePayload response packet (base64 encoded string)</p> 
-     * @return NetResponsePayload <p>NetResponsePayload response packet (base64 encoded string)</p>
+     * Get <p>NetResponsePayload response packet (Base64-encoded string)</p> 
+     * @return NetResponsePayload <p>NetResponsePayload response packet (Base64-encoded string)</p>
      */
     public String getNetResponsePayload() {
         return this.NetResponsePayload;
     }
 
     /**
-     * Set <p>NetResponsePayload response packet (base64 encoded string)</p>
-     * @param NetResponsePayload <p>NetResponsePayload response packet (base64 encoded string)</p>
+     * Set <p>NetResponsePayload response packet (Base64-encoded string)</p>
+     * @param NetResponsePayload <p>NetResponsePayload response packet (Base64-encoded string)</p>
      */
     public void setNetResponsePayload(String NetResponsePayload) {
         this.NetResponsePayload = NetResponsePayload;
     }
 
     /**
-     * Get <p>Service process information (JSON string after base64 encoding)</p> 
-     * @return NetSvcPs <p>Service process information (JSON string after base64 encoding)</p>
+     * Get <p>Service process information (Base64-encoded JSON string)</p> 
+     * @return NetSvcPs <p>Service process information (Base64-encoded JSON string)</p>
      */
     public String getNetSvcPs() {
         return this.NetSvcPs;
     }
 
     /**
-     * Set <p>Service process information (JSON string after base64 encoding)</p>
-     * @param NetSvcPs <p>Service process information (JSON string after base64 encoding)</p>
+     * Set <p>Service process information (Base64-encoded JSON string)</p>
+     * @param NetSvcPs <p>Service process information (Base64-encoded JSON string)</p>
      */
     public void setNetSvcPs(String NetSvcPs) {
         this.NetSvcPs = NetSvcPs;
@@ -1246,32 +1260,32 @@ public class EdrAlertDetail extends AbstractModel {
     }
 
     /**
-     * Get <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul> 
-     * @return RunStatus <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
+     * Get <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul> 
+     * @return RunStatus <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
      */
     public String getRunStatus() {
         return this.RunStatus;
     }
 
     /**
-     * Set <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
-     * @param RunStatus <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
+     * Set <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
+     * @param RunStatus <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
      */
     public void setRunStatus(String RunStatus) {
         this.RunStatus = RunStatus;
     }
 
     /**
-     * Get <p>POD Name</p> 
-     * @return PodName <p>POD Name</p>
+     * Get <p>POD name</p> 
+     * @return PodName <p>POD name</p>
      */
     public String getPodName() {
         return this.PodName;
     }
 
     /**
-     * Set <p>POD Name</p>
-     * @param PodName <p>POD Name</p>
+     * Set <p>POD name</p>
+     * @param PodName <p>POD name</p>
      */
     public void setPodName(String PodName) {
         this.PodName = PodName;
@@ -1326,35 +1340,67 @@ public class EdrAlertDetail extends AbstractModel {
     }
 
     /**
-     * Get <p>Cluster ca cert md5</p> 
-     * @return ClusterCaMD5 <p>Cluster ca cert md5</p>
+     * Get <p>md5 of the cluster ca certificate</p> 
+     * @return ClusterCaMD5 <p>md5 of the cluster ca certificate</p>
      */
     public String getClusterCaMD5() {
         return this.ClusterCaMD5;
     }
 
     /**
-     * Set <p>Cluster ca cert md5</p>
-     * @param ClusterCaMD5 <p>Cluster ca cert md5</p>
+     * Set <p>md5 of the cluster ca certificate</p>
+     * @param ClusterCaMD5 <p>md5 of the cluster ca certificate</p>
      */
     public void setClusterCaMD5(String ClusterCaMD5) {
         this.ClusterCaMD5 = ClusterCaMD5;
     }
 
     /**
-     * Get <p>POD Unique id</p> 
-     * @return PodUniqueId <p>POD Unique id</p>
+     * Get <p>Unique POD id</p> 
+     * @return PodUniqueId <p>Unique POD id</p>
      */
     public String getPodUniqueId() {
         return this.PodUniqueId;
     }
 
     /**
-     * Set <p>POD Unique id</p>
-     * @param PodUniqueId <p>POD Unique id</p>
+     * Set <p>Unique POD id</p>
+     * @param PodUniqueId <p>Unique POD id</p>
      */
     public void setPodUniqueId(String PodUniqueId) {
         this.PodUniqueId = PodUniqueId;
+    }
+
+    /**
+     * Get <p>Name of the application vulnerability/attack type</p> 
+     * @return RaspAttackType <p>Name of the application vulnerability/attack type</p>
+     */
+    public String getRaspAttackType() {
+        return this.RaspAttackType;
+    }
+
+    /**
+     * Set <p>Name of the application vulnerability/attack type</p>
+     * @param RaspAttackType <p>Name of the application vulnerability/attack type</p>
+     */
+    public void setRaspAttackType(String RaspAttackType) {
+        this.RaspAttackType = RaspAttackType;
+    }
+
+    /**
+     * Get <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p> 
+     * @return MemshellTypeName <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
+     */
+    public String getMemshellTypeName() {
+        return this.MemshellTypeName;
+    }
+
+    /**
+     * Set <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
+     * @param MemshellTypeName <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
+     */
+    public void setMemshellTypeName(String MemshellTypeName) {
+        this.MemshellTypeName = MemshellTypeName;
     }
 
     public EdrAlertDetail() {
@@ -1545,6 +1591,12 @@ public class EdrAlertDetail extends AbstractModel {
         if (source.PodUniqueId != null) {
             this.PodUniqueId = new String(source.PodUniqueId);
         }
+        if (source.RaspAttackType != null) {
+            this.RaspAttackType = new String(source.RaspAttackType);
+        }
+        if (source.MemshellTypeName != null) {
+            this.MemshellTypeName = new String(source.MemshellTypeName);
+        }
     }
 
 
@@ -1610,6 +1662,8 @@ public class EdrAlertDetail extends AbstractModel {
         this.setParamSimple(map, prefix + "PodWorkloadType", this.PodWorkloadType);
         this.setParamSimple(map, prefix + "ClusterCaMD5", this.ClusterCaMD5);
         this.setParamSimple(map, prefix + "PodUniqueId", this.PodUniqueId);
+        this.setParamSimple(map, prefix + "RaspAttackType", this.RaspAttackType);
+        this.setParamSimple(map, prefix + "MemshellTypeName", this.MemshellTypeName);
 
     }
 }

@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeEdrAlertInfoResponse extends AbstractModel {
 
     /**
-    * <p>Alert details</p>
+    * <p>Alert details.</p>
     */
     @SerializedName("Alert")
     @Expose
@@ -38,16 +38,16 @@ public class DescribeEdrAlertInfoResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Alert details</p> 
-     * @return Alert <p>Alert details</p>
+     * Get <p>Alert details.</p> 
+     * @return Alert <p>Alert details.</p>
      */
     public EdrAlertDetail getAlert() {
         return this.Alert;
     }
 
     /**
-     * Set <p>Alert details</p>
-     * @param Alert <p>Alert details</p>
+     * Set <p>Alert details.</p>
+     * @param Alert <p>Alert details.</p>
      */
     public void setAlert(EdrAlertDetail Alert) {
         this.Alert = Alert;

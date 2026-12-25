@@ -24,161 +24,161 @@ import java.util.HashMap;
 public class IPIntelInfo extends AbstractModel {
 
     /**
-    * <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
+    * <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
     */
     @SerializedName("Tags")
     @Expose
     private String [] Tags;
 
     /**
-    * <p>Analysis basis</p>
+    * <p>Analysis basis.</p>
     */
     @SerializedName("Basis")
     @Expose
     private String Basis;
 
     /**
-    * <p>Associated operator</p>
+    * <p>ISP.</p>
     */
     @SerializedName("ISP")
     @Expose
     private String ISP;
 
     /**
-    * <p>Location</p>
+    * <p>Geolocation.</p>
     */
     @SerializedName("Location")
     @Expose
     private String Location;
 
     /**
-    * <p>Family gang</p>
+    * <p>Family or gang.</p>
     */
     @SerializedName("Characteristic")
     @Expose
     private String Characteristic;
 
     /**
-    * <p>IP profiling</p>
+    * <p>IP profile.</p>
     */
     @SerializedName("Purpose")
     @Expose
     private String Purpose;
 
     /**
-    * <p>Reverse-check domain name list</p>
+    * <p>List of reverse-resolved domain names.</p>
     */
     @SerializedName("Referer")
     @Expose
     private DomainInfo [] Referer;
 
     /**
-     * Get <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p> 
-     * @return Tags <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
+     * Get <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p> 
+     * @return Tags <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
      */
     public String [] getTags() {
         return this.Tags;
     }
 
     /**
-     * Set <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
-     * @param Tags <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
+     * Set <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
+     * @param Tags <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
      */
     public void setTags(String [] Tags) {
         this.Tags = Tags;
     }
 
     /**
-     * Get <p>Analysis basis</p> 
-     * @return Basis <p>Analysis basis</p>
+     * Get <p>Analysis basis.</p> 
+     * @return Basis <p>Analysis basis.</p>
      */
     public String getBasis() {
         return this.Basis;
     }
 
     /**
-     * Set <p>Analysis basis</p>
-     * @param Basis <p>Analysis basis</p>
+     * Set <p>Analysis basis.</p>
+     * @param Basis <p>Analysis basis.</p>
      */
     public void setBasis(String Basis) {
         this.Basis = Basis;
     }
 
     /**
-     * Get <p>Associated operator</p> 
-     * @return ISP <p>Associated operator</p>
+     * Get <p>ISP.</p> 
+     * @return ISP <p>ISP.</p>
      */
     public String getISP() {
         return this.ISP;
     }
 
     /**
-     * Set <p>Associated operator</p>
-     * @param ISP <p>Associated operator</p>
+     * Set <p>ISP.</p>
+     * @param ISP <p>ISP.</p>
      */
     public void setISP(String ISP) {
         this.ISP = ISP;
     }
 
     /**
-     * Get <p>Location</p> 
-     * @return Location <p>Location</p>
+     * Get <p>Geolocation.</p> 
+     * @return Location <p>Geolocation.</p>
      */
     public String getLocation() {
         return this.Location;
     }
 
     /**
-     * Set <p>Location</p>
-     * @param Location <p>Location</p>
+     * Set <p>Geolocation.</p>
+     * @param Location <p>Geolocation.</p>
      */
     public void setLocation(String Location) {
         this.Location = Location;
     }
 
     /**
-     * Get <p>Family gang</p> 
-     * @return Characteristic <p>Family gang</p>
+     * Get <p>Family or gang.</p> 
+     * @return Characteristic <p>Family or gang.</p>
      */
     public String getCharacteristic() {
         return this.Characteristic;
     }
 
     /**
-     * Set <p>Family gang</p>
-     * @param Characteristic <p>Family gang</p>
+     * Set <p>Family or gang.</p>
+     * @param Characteristic <p>Family or gang.</p>
      */
     public void setCharacteristic(String Characteristic) {
         this.Characteristic = Characteristic;
     }
 
     /**
-     * Get <p>IP profiling</p> 
-     * @return Purpose <p>IP profiling</p>
+     * Get <p>IP profile.</p> 
+     * @return Purpose <p>IP profile.</p>
      */
     public String getPurpose() {
         return this.Purpose;
     }
 
     /**
-     * Set <p>IP profiling</p>
-     * @param Purpose <p>IP profiling</p>
+     * Set <p>IP profile.</p>
+     * @param Purpose <p>IP profile.</p>
      */
     public void setPurpose(String Purpose) {
         this.Purpose = Purpose;
     }
 
     /**
-     * Get <p>Reverse-check domain name list</p> 
-     * @return Referer <p>Reverse-check domain name list</p>
+     * Get <p>List of reverse-resolved domain names.</p> 
+     * @return Referer <p>List of reverse-resolved domain names.</p>
      */
     public DomainInfo [] getReferer() {
         return this.Referer;
     }
 
     /**
-     * Set <p>Reverse-check domain name list</p>
-     * @param Referer <p>Reverse-check domain name list</p>
+     * Set <p>List of reverse-resolved domain names.</p>
+     * @param Referer <p>List of reverse-resolved domain names.</p>
      */
     public void setReferer(DomainInfo [] Referer) {
         this.Referer = Referer;

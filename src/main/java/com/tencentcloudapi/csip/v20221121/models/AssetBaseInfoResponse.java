@@ -38,7 +38,7 @@ public class AssetBaseInfoResponse extends AbstractModel {
     private String VpcName;
 
     /**
-    * Asset name
+    * Asset name.
     */
     @SerializedName("AssetName")
     @Expose
@@ -73,7 +73,7 @@ public class AssetBaseInfoResponse extends AbstractModel {
     private String Region;
 
     /**
-    * Asset type
+    * Asset type.
     */
     @SerializedName("AssetType")
     @Expose
@@ -259,16 +259,16 @@ public class AssetBaseInfoResponse extends AbstractModel {
     }
 
     /**
-     * Get Asset name 
-     * @return AssetName Asset name
+     * Get Asset name. 
+     * @return AssetName Asset name.
      */
     public String getAssetName() {
         return this.AssetName;
     }
 
     /**
-     * Set Asset name
-     * @param AssetName Asset name
+     * Set Asset name.
+     * @param AssetName Asset name.
      */
     public void setAssetName(String AssetName) {
         this.AssetName = AssetName;
@@ -339,16 +339,16 @@ public class AssetBaseInfoResponse extends AbstractModel {
     }
 
     /**
-     * Get Asset type 
-     * @return AssetType Asset type
+     * Get Asset type. 
+     * @return AssetType Asset type.
      */
     public String getAssetType() {
         return this.AssetType;
     }
 
     /**
-     * Set Asset type
-     * @param AssetType Asset type
+     * Set Asset type.
+     * @param AssetType Asset type.
      */
     public void setAssetType(String AssetType) {
         this.AssetType = AssetType;

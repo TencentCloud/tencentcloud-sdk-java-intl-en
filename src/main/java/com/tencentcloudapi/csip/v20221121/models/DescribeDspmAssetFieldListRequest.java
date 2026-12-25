@@ -24,21 +24,21 @@ import java.util.HashMap;
 public class DescribeDspmAssetFieldListRequest extends AbstractModel {
 
     /**
-    * Asset instance ID
+    * <p>Asset instance id</p>
     */
     @SerializedName("AssetId")
     @Expose
     private String AssetId;
 
     /**
-    * Database name.
+    * <p>Database name</p>
     */
     @SerializedName("DbName")
     @Expose
     private String DbName;
 
     /**
-    * Table name
+    * <p>Table name.</p>
     */
     @SerializedName("TableName")
     @Expose
@@ -52,55 +52,62 @@ public class DescribeDspmAssetFieldListRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-    * Filter items.
+    * <p>Filter item</p>
     */
     @SerializedName("Filter")
     @Expose
     private Filter Filter;
 
     /**
-     * Get Asset instance ID 
-     * @return AssetId Asset instance ID
+    * <p>SchemaName</p>
+    */
+    @SerializedName("SchemaName")
+    @Expose
+    private String SchemaName;
+
+    /**
+     * Get <p>Asset instance id</p> 
+     * @return AssetId <p>Asset instance id</p>
      */
     public String getAssetId() {
         return this.AssetId;
     }
 
     /**
-     * Set Asset instance ID
-     * @param AssetId Asset instance ID
+     * Set <p>Asset instance id</p>
+     * @param AssetId <p>Asset instance id</p>
      */
     public void setAssetId(String AssetId) {
         this.AssetId = AssetId;
     }
 
     /**
-     * Get Database name. 
-     * @return DbName Database name.
+     * Get <p>Database name</p> 
+     * @return DbName <p>Database name</p>
      */
     public String getDbName() {
         return this.DbName;
     }
 
     /**
-     * Set Database name.
-     * @param DbName Database name.
+     * Set <p>Database name</p>
+     * @param DbName <p>Database name</p>
      */
     public void setDbName(String DbName) {
         this.DbName = DbName;
     }
 
     /**
-     * Get Table name 
-     * @return TableName Table name
+     * Get <p>Table name.</p> 
+     * @return TableName <p>Table name.</p>
      */
     public String getTableName() {
         return this.TableName;
     }
 
     /**
-     * Set Table name
-     * @param TableName Table name
+     * Set <p>Table name.</p>
+     * @param TableName <p>Table name.</p>
      */
     public void setTableName(String TableName) {
         this.TableName = TableName;
@@ -123,19 +130,35 @@ public class DescribeDspmAssetFieldListRequest extends AbstractModel {
     }
 
     /**
-     * Get Filter items. 
-     * @return Filter Filter items.
+     * Get <p>Filter item</p> 
+     * @return Filter <p>Filter item</p>
      */
     public Filter getFilter() {
         return this.Filter;
     }
 
     /**
-     * Set Filter items.
-     * @param Filter Filter items.
+     * Set <p>Filter item</p>
+     * @param Filter <p>Filter item</p>
      */
     public void setFilter(Filter Filter) {
         this.Filter = Filter;
+    }
+
+    /**
+     * Get <p>SchemaName</p> 
+     * @return SchemaName <p>SchemaName</p>
+     */
+    public String getSchemaName() {
+        return this.SchemaName;
+    }
+
+    /**
+     * Set <p>SchemaName</p>
+     * @param SchemaName <p>SchemaName</p>
+     */
+    public void setSchemaName(String SchemaName) {
+        this.SchemaName = SchemaName;
     }
 
     public DescribeDspmAssetFieldListRequest() {
@@ -164,6 +187,9 @@ public class DescribeDspmAssetFieldListRequest extends AbstractModel {
         if (source.Filter != null) {
             this.Filter = new Filter(source.Filter);
         }
+        if (source.SchemaName != null) {
+            this.SchemaName = new String(source.SchemaName);
+        }
     }
 
 
@@ -176,6 +202,7 @@ public class DescribeDspmAssetFieldListRequest extends AbstractModel {
         this.setParamSimple(map, prefix + "TableName", this.TableName);
         this.setParamArraySimple(map, prefix + "MemberId.", this.MemberId);
         this.setParamObj(map, prefix + "Filter.", this.Filter);
+        this.setParamSimple(map, prefix + "SchemaName", this.SchemaName);
 
     }
 }

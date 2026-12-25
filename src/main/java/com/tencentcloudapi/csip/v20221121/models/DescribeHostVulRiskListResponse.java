@@ -24,14 +24,14 @@ import java.util.HashMap;
 public class DescribeHostVulRiskListResponse extends AbstractModel {
 
     /**
-    * <p>Host vulnerability risk list (aggregated by vulnerability)</p>
+    * <p>Host vulnerability risk list (aggregated by vulnerability dimension)</p>
     */
     @SerializedName("List")
     @Expose
     private HostVulRisk [] List;
 
     /**
-    * <p>Total number of secrets.</p>
+    * <p>Total number of secrets</p>
     */
     @SerializedName("TotalCount")
     @Expose
@@ -45,32 +45,32 @@ public class DescribeHostVulRiskListResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Host vulnerability risk list (aggregated by vulnerability)</p> 
-     * @return List <p>Host vulnerability risk list (aggregated by vulnerability)</p>
+     * Get <p>Host vulnerability risk list (aggregated by vulnerability dimension)</p> 
+     * @return List <p>Host vulnerability risk list (aggregated by vulnerability dimension)</p>
      */
     public HostVulRisk [] getList() {
         return this.List;
     }
 
     /**
-     * Set <p>Host vulnerability risk list (aggregated by vulnerability)</p>
-     * @param List <p>Host vulnerability risk list (aggregated by vulnerability)</p>
+     * Set <p>Host vulnerability risk list (aggregated by vulnerability dimension)</p>
+     * @param List <p>Host vulnerability risk list (aggregated by vulnerability dimension)</p>
      */
     public void setList(HostVulRisk [] List) {
         this.List = List;
     }
 
     /**
-     * Get <p>Total number of secrets.</p> 
-     * @return TotalCount <p>Total number of secrets.</p>
+     * Get <p>Total number of secrets</p> 
+     * @return TotalCount <p>Total number of secrets</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set <p>Total number of secrets.</p>
-     * @param TotalCount <p>Total number of secrets.</p>
+     * Set <p>Total number of secrets</p>
+     * @param TotalCount <p>Total number of secrets</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;

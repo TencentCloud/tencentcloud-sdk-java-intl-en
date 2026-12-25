@@ -24,253 +24,253 @@ import java.util.HashMap;
 public class RuleContentK8sAPI extends AbstractModel {
 
     /**
-    * 
+    * <p>Requested resource.</p>
     */
     @SerializedName("RequestURI")
     @Expose
     private String RequestURI;
 
     /**
-    * 
+    * <p>Operation type.</p>
     */
     @SerializedName("Verb")
     @Expose
     private String Verb;
 
     /**
-    * 
+    * <p>User who initiated the request.</p>
     */
     @SerializedName("RequestUser")
     @Expose
     private String RequestUser;
 
     /**
-    * 
+    * <p>User agent.</p>
     */
     @SerializedName("UserAgent")
     @Expose
     private String UserAgent;
 
     /**
-    * 
+    * <p>Source IP.</p>
     */
     @SerializedName("SourceIPS")
     @Expose
     private String SourceIPS;
 
     /**
-    * 
+    * <p>Response status code.</p>
     */
     @SerializedName("ResponseStatusCode")
     @Expose
     private String ResponseStatusCode;
 
     /**
-    * 
+    * <p>Request data.</p>
     */
     @SerializedName("RequestObject")
     @Expose
     private String RequestObject;
 
     /**
-    * 
+    * <p>Response data.</p>
     */
     @SerializedName("ResponseObject")
     @Expose
     private String ResponseObject;
 
     /**
-    * 
+    * <p>Mount a host directory.</p>
     */
     @SerializedName("MountHostDir")
     @Expose
     private String MountHostDir;
 
     /**
-    * 
+    * <p>Pod name or IP.</p>
     */
     @SerializedName("PodNameIP")
     @Expose
     private String PodNameIP;
 
     /**
-    * 
+    * <p>Audit log ID.</p>
     */
     @SerializedName("AuditID")
     @Expose
     private String AuditID;
 
     /**
-     * Get  
-     * @return RequestURI 
+     * Get <p>Requested resource.</p> 
+     * @return RequestURI <p>Requested resource.</p>
      */
     public String getRequestURI() {
         return this.RequestURI;
     }
 
     /**
-     * Set 
-     * @param RequestURI 
+     * Set <p>Requested resource.</p>
+     * @param RequestURI <p>Requested resource.</p>
      */
     public void setRequestURI(String RequestURI) {
         this.RequestURI = RequestURI;
     }
 
     /**
-     * Get  
-     * @return Verb 
+     * Get <p>Operation type.</p> 
+     * @return Verb <p>Operation type.</p>
      */
     public String getVerb() {
         return this.Verb;
     }
 
     /**
-     * Set 
-     * @param Verb 
+     * Set <p>Operation type.</p>
+     * @param Verb <p>Operation type.</p>
      */
     public void setVerb(String Verb) {
         this.Verb = Verb;
     }
 
     /**
-     * Get  
-     * @return RequestUser 
+     * Get <p>User who initiated the request.</p> 
+     * @return RequestUser <p>User who initiated the request.</p>
      */
     public String getRequestUser() {
         return this.RequestUser;
     }
 
     /**
-     * Set 
-     * @param RequestUser 
+     * Set <p>User who initiated the request.</p>
+     * @param RequestUser <p>User who initiated the request.</p>
      */
     public void setRequestUser(String RequestUser) {
         this.RequestUser = RequestUser;
     }
 
     /**
-     * Get  
-     * @return UserAgent 
+     * Get <p>User agent.</p> 
+     * @return UserAgent <p>User agent.</p>
      */
     public String getUserAgent() {
         return this.UserAgent;
     }
 
     /**
-     * Set 
-     * @param UserAgent 
+     * Set <p>User agent.</p>
+     * @param UserAgent <p>User agent.</p>
      */
     public void setUserAgent(String UserAgent) {
         this.UserAgent = UserAgent;
     }
 
     /**
-     * Get  
-     * @return SourceIPS 
+     * Get <p>Source IP.</p> 
+     * @return SourceIPS <p>Source IP.</p>
      */
     public String getSourceIPS() {
         return this.SourceIPS;
     }
 
     /**
-     * Set 
-     * @param SourceIPS 
+     * Set <p>Source IP.</p>
+     * @param SourceIPS <p>Source IP.</p>
      */
     public void setSourceIPS(String SourceIPS) {
         this.SourceIPS = SourceIPS;
     }
 
     /**
-     * Get  
-     * @return ResponseStatusCode 
+     * Get <p>Response status code.</p> 
+     * @return ResponseStatusCode <p>Response status code.</p>
      */
     public String getResponseStatusCode() {
         return this.ResponseStatusCode;
     }
 
     /**
-     * Set 
-     * @param ResponseStatusCode 
+     * Set <p>Response status code.</p>
+     * @param ResponseStatusCode <p>Response status code.</p>
      */
     public void setResponseStatusCode(String ResponseStatusCode) {
         this.ResponseStatusCode = ResponseStatusCode;
     }
 
     /**
-     * Get  
-     * @return RequestObject 
+     * Get <p>Request data.</p> 
+     * @return RequestObject <p>Request data.</p>
      */
     public String getRequestObject() {
         return this.RequestObject;
     }
 
     /**
-     * Set 
-     * @param RequestObject 
+     * Set <p>Request data.</p>
+     * @param RequestObject <p>Request data.</p>
      */
     public void setRequestObject(String RequestObject) {
         this.RequestObject = RequestObject;
     }
 
     /**
-     * Get  
-     * @return ResponseObject 
+     * Get <p>Response data.</p> 
+     * @return ResponseObject <p>Response data.</p>
      */
     public String getResponseObject() {
         return this.ResponseObject;
     }
 
     /**
-     * Set 
-     * @param ResponseObject 
+     * Set <p>Response data.</p>
+     * @param ResponseObject <p>Response data.</p>
      */
     public void setResponseObject(String ResponseObject) {
         this.ResponseObject = ResponseObject;
     }
 
     /**
-     * Get  
-     * @return MountHostDir 
+     * Get <p>Mount a host directory.</p> 
+     * @return MountHostDir <p>Mount a host directory.</p>
      */
     public String getMountHostDir() {
         return this.MountHostDir;
     }
 
     /**
-     * Set 
-     * @param MountHostDir 
+     * Set <p>Mount a host directory.</p>
+     * @param MountHostDir <p>Mount a host directory.</p>
      */
     public void setMountHostDir(String MountHostDir) {
         this.MountHostDir = MountHostDir;
     }
 
     /**
-     * Get  
-     * @return PodNameIP 
+     * Get <p>Pod name or IP.</p> 
+     * @return PodNameIP <p>Pod name or IP.</p>
      */
     public String getPodNameIP() {
         return this.PodNameIP;
     }
 
     /**
-     * Set 
-     * @param PodNameIP 
+     * Set <p>Pod name or IP.</p>
+     * @param PodNameIP <p>Pod name or IP.</p>
      */
     public void setPodNameIP(String PodNameIP) {
         this.PodNameIP = PodNameIP;
     }
 
     /**
-     * Get  
-     * @return AuditID 
+     * Get <p>Audit log ID.</p> 
+     * @return AuditID <p>Audit log ID.</p>
      */
     public String getAuditID() {
         return this.AuditID;
     }
 
     /**
-     * Set 
-     * @param AuditID 
+     * Set <p>Audit log ID.</p>
+     * @param AuditID <p>Audit log ID.</p>
      */
     public void setAuditID(String AuditID) {
         this.AuditID = AuditID;

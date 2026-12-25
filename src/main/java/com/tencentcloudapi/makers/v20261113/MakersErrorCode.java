@@ -24,6 +24,9 @@ public enum MakersErrorCode {
      /* Invalid parameter value, or the requested resource does not belong to the current account. */
      INVALIDPARAMETER_SECURITY("InvalidParameter.Security"),
      
+     /* Parameter value error. */
+     INVALIDPARAMETERVALUE("InvalidParameterValue"),
+     
      /* The quota limit is exceeded. */
      LIMITEXCEEDED("LimitExceeded"),
      
@@ -35,6 +38,9 @@ public enum MakersErrorCode {
      
      /* The current plan does not support this operation, or the plan quota limit has been reached. */
      LIMITEXCEEDED_QUOTA("LimitExceeded.Quota"),
+     
+     /* Missing parameter error. */
+     MISSINGPARAMETER("MissingParameter"),
      
      /* OperationDenied.DatabaseAccessNotApproved */
      OPERATIONDENIED_DATABASEACCESSNOTAPPROVED("OperationDenied.DatabaseAccessNotApproved"),
@@ -61,7 +67,10 @@ public enum MakersErrorCode {
      RESOURCEUNAVAILABLE("ResourceUnavailable"),
      
      /* Unauthorized operation. */
-     UNAUTHORIZEDOPERATION("UnauthorizedOperation");
+     UNAUTHORIZEDOPERATION("UnauthorizedOperation"),
+     
+     /* Unknown parameter error. */
+     UNKNOWNPARAMETER("UnknownParameter");
      
     private String value;
     private MakersErrorCode (String value){

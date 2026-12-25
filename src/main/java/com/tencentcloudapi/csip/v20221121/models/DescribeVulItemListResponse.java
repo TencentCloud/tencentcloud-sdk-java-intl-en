@@ -31,7 +31,7 @@ public class DescribeVulItemListResponse extends AbstractModel {
     private VulDetailInfo [] List;
 
     /**
-    * <p>Total number of secrets.</p>
+    * <p>Total number of secrets</p>
     */
     @SerializedName("TotalCount")
     @Expose
@@ -61,16 +61,16 @@ public class DescribeVulItemListResponse extends AbstractModel {
     }
 
     /**
-     * Get <p>Total number of secrets.</p> 
-     * @return TotalCount <p>Total number of secrets.</p>
+     * Get <p>Total number of secrets</p> 
+     * @return TotalCount <p>Total number of secrets</p>
      */
     public Long getTotalCount() {
         return this.TotalCount;
     }
 
     /**
-     * Set <p>Total number of secrets.</p>
-     * @param TotalCount <p>Total number of secrets.</p>
+     * Set <p>Total number of secrets</p>
+     * @param TotalCount <p>Total number of secrets</p>
      */
     public void setTotalCount(Long TotalCount) {
         this.TotalCount = TotalCount;

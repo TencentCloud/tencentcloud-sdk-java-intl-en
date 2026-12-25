@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class VulVendorProduct extends AbstractModel {
 
     /**
-    * <p>supplier</p>
+    * <p>Supplier</p>
     */
     @SerializedName("Vendor")
     @Expose
@@ -38,23 +38,23 @@ public class VulVendorProduct extends AbstractModel {
     private String Product;
 
     /**
-    * <p>Affected version</p>
+    * <p>Affected versions</p>
     */
     @SerializedName("VersionRange")
     @Expose
     private String [] VersionRange;
 
     /**
-     * Get <p>supplier</p> 
-     * @return Vendor <p>supplier</p>
+     * Get <p>Supplier</p> 
+     * @return Vendor <p>Supplier</p>
      */
     public String getVendor() {
         return this.Vendor;
     }
 
     /**
-     * Set <p>supplier</p>
-     * @param Vendor <p>supplier</p>
+     * Set <p>Supplier</p>
+     * @param Vendor <p>Supplier</p>
      */
     public void setVendor(String Vendor) {
         this.Vendor = Vendor;
@@ -77,16 +77,16 @@ public class VulVendorProduct extends AbstractModel {
     }
 
     /**
-     * Get <p>Affected version</p> 
-     * @return VersionRange <p>Affected version</p>
+     * Get <p>Affected versions</p> 
+     * @return VersionRange <p>Affected versions</p>
      */
     public String [] getVersionRange() {
         return this.VersionRange;
     }
 
     /**
-     * Set <p>Affected version</p>
-     * @param VersionRange <p>Affected version</p>
+     * Set <p>Affected versions</p>
+     * @param VersionRange <p>Affected versions</p>
      */
     public void setVersionRange(String [] VersionRange) {
         this.VersionRange = VersionRange;

@@ -226,6 +226,17 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to delete the platform request middleware.
+     * @param req DeletePlatformMiddlewareRequest
+     * @return DeletePlatformMiddlewareResponse
+     * @throws TencentCloudSDKException
+     */
+    public DeletePlatformMiddlewareResponse DeletePlatformMiddleware(DeletePlatformMiddlewareRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DeletePlatformMiddleware", DeletePlatformMiddlewareResponse.class);
+    }
+
+    /**
      *Delete a project. In-progress builds prevent deletion.
      * @param req DeleteProjectRequest
      * @return DeleteProjectResponse
@@ -468,6 +479,28 @@ public class MakersClient extends AbstractClient{
     }
 
     /**
+     *This API is used to query the platform request middleware.
+     * @param req DescribePlatformMiddlewareRequest
+     * @return DescribePlatformMiddlewareResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribePlatformMiddlewareResponse DescribePlatformMiddleware(DescribePlatformMiddlewareRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribePlatformMiddleware", DescribePlatformMiddlewareResponse.class);
+    }
+
+    /**
+     *This API is used to query the upload Token of the platform middleware.
+     * @param req DescribePlatformMiddlewareTokenRequest
+     * @return DescribePlatformMiddlewareTokenResponse
+     * @throws TencentCloudSDKException
+     */
+    public DescribePlatformMiddlewareTokenResponse DescribePlatformMiddlewareToken(DescribePlatformMiddlewareTokenRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "DescribePlatformMiddlewareToken", DescribePlatformMiddlewareTokenResponse.class);
+    }
+
+    /**
      *This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
      * @param req DescribeProjectDatabasesRequest
      * @return DescribeProjectDatabasesResponse
@@ -597,6 +630,24 @@ public class MakersClient extends AbstractClient{
     public ModifyEventSubscriptionsResponse ModifyEventSubscriptions(ModifyEventSubscriptionsRequest req) throws TencentCloudSDKException{
         req.setSkipSign(false);
         return this.internalRequest(req, "ModifyEventSubscriptions", ModifyEventSubscriptionsResponse.class);
+    }
+
+    /**
+     *This API is used to modify the platform request middleware.
+This API cannot be used to directly upload files or code content. The correct steps are as follows:
+
+1. First, use DescribePlatformMiddlewareToken to query the Tencent Cloud COS temporary secret key.
+2. Use the temporary secret key obtained in step 1 to upload the middleware content to the platform COS bucket.
+3. Call this API and pass in the SourceKey and FileName returned by DescribePlatformMiddlewareToken.
+
+Otherwise, this API reports an error.
+     * @param req ModifyPlatformMiddlewareRequest
+     * @return ModifyPlatformMiddlewareResponse
+     * @throws TencentCloudSDKException
+     */
+    public ModifyPlatformMiddlewareResponse ModifyPlatformMiddleware(ModifyPlatformMiddlewareRequest req) throws TencentCloudSDKException{
+        req.setSkipSign(false);
+        return this.internalRequest(req, "ModifyPlatformMiddleware", ModifyPlatformMiddlewareResponse.class);
     }
 
     /**

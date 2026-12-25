@@ -38,14 +38,14 @@ public class AiScheduleInfo extends AbstractModel {
     private String Name;
 
     /**
-    * <p>Execute the prompt content. Maximum 2048 characters.</p>
+    * <p>Execution prompt. Maximum 2048 characters.</p>
     */
     @SerializedName("Prompts")
     @Expose
     private String Prompts;
 
     /**
-    * <p>Status. Value: 1 (enabled), 2 (disabled).</p>
+    * <p>Status. Valid values: 1 (enabled) and 2 (disabled).</p>
     */
     @SerializedName("Status")
     @Expose
@@ -66,46 +66,60 @@ public class AiScheduleInfo extends AbstractModel {
     private Long MaxFireCount;
 
     /**
-    * <p>Trigger count.</p>
+    * <p>Triggered count.</p>
     */
     @SerializedName("CurrentFireCount")
     @Expose
     private Long CurrentFireCount;
 
     /**
-    * <p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p>
+    * <p>Effective start time, Unix timestamp in milliseconds. 0 indicates immediate effect.</p>
     */
     @SerializedName("StartTime")
     @Expose
     private Long StartTime;
 
     /**
-    * <p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p>
+    * <p>Effective end time, Unix timestamp in milliseconds. 0 indicates never expires.</p>
     */
     @SerializedName("EndTime")
     @Expose
     private Long EndTime;
 
     /**
-    * <p>Creation time, Unix millisecond timestamp.</p>
+    * <p>Creation time, Unix timestamp in milliseconds.</p>
     */
     @SerializedName("CreateTime")
     @Expose
     private Long CreateTime;
 
     /**
-    * <p>Update time, Unix millisecond timestamp.</p>
+    * <p>Update time, Unix timestamp in milliseconds.</p>
     */
     @SerializedName("UpdateTime")
     @Expose
     private Long UpdateTime;
 
     /**
-    * <p>Identity information</p>
+    * <p>Identity information.</p>
     */
     @SerializedName("Identity")
     @Expose
     private AIScheduleUserIdentity Identity;
+
+    /**
+    * <p>Scheduled task type. HUNT: scheduled task for hunting analysis. This field is not returned for general tasks (general tasks are used by default).</p><p>Valid values:</p><ul><li>HUNT: scheduled task for hunting analysis</li></ul><p>Default value: GENERAL</p>
+    */
+    @SerializedName("ScheduleType")
+    @Expose
+    private String ScheduleType;
+
+    /**
+    * <p>Primary key of the configuration for the scheduled hunting analysis task. Returned only when ScheduleType=HUNT. Used for displaying and locating the configuration record in edit mode.</p>
+    */
+    @SerializedName("ConfigId")
+    @Expose
+    private String ConfigId;
 
     /**
      * Get <p>AI scheduled task ID.</p> 
@@ -140,32 +154,32 @@ public class AiScheduleInfo extends AbstractModel {
     }
 
     /**
-     * Get <p>Execute the prompt content. Maximum 2048 characters.</p> 
-     * @return Prompts <p>Execute the prompt content. Maximum 2048 characters.</p>
+     * Get <p>Execution prompt. Maximum 2048 characters.</p> 
+     * @return Prompts <p>Execution prompt. Maximum 2048 characters.</p>
      */
     public String getPrompts() {
         return this.Prompts;
     }
 
     /**
-     * Set <p>Execute the prompt content. Maximum 2048 characters.</p>
-     * @param Prompts <p>Execute the prompt content. Maximum 2048 characters.</p>
+     * Set <p>Execution prompt. Maximum 2048 characters.</p>
+     * @param Prompts <p>Execution prompt. Maximum 2048 characters.</p>
      */
     public void setPrompts(String Prompts) {
         this.Prompts = Prompts;
     }
 
     /**
-     * Get <p>Status. Value: 1 (enabled), 2 (disabled).</p> 
-     * @return Status <p>Status. Value: 1 (enabled), 2 (disabled).</p>
+     * Get <p>Status. Valid values: 1 (enabled) and 2 (disabled).</p> 
+     * @return Status <p>Status. Valid values: 1 (enabled) and 2 (disabled).</p>
      */
     public Long getStatus() {
         return this.Status;
     }
 
     /**
-     * Set <p>Status. Value: 1 (enabled), 2 (disabled).</p>
-     * @param Status <p>Status. Value: 1 (enabled), 2 (disabled).</p>
+     * Set <p>Status. Valid values: 1 (enabled) and 2 (disabled).</p>
+     * @param Status <p>Status. Valid values: 1 (enabled) and 2 (disabled).</p>
      */
     public void setStatus(Long Status) {
         this.Status = Status;
@@ -204,99 +218,131 @@ public class AiScheduleInfo extends AbstractModel {
     }
 
     /**
-     * Get <p>Trigger count.</p> 
-     * @return CurrentFireCount <p>Trigger count.</p>
+     * Get <p>Triggered count.</p> 
+     * @return CurrentFireCount <p>Triggered count.</p>
      */
     public Long getCurrentFireCount() {
         return this.CurrentFireCount;
     }
 
     /**
-     * Set <p>Trigger count.</p>
-     * @param CurrentFireCount <p>Trigger count.</p>
+     * Set <p>Triggered count.</p>
+     * @param CurrentFireCount <p>Triggered count.</p>
      */
     public void setCurrentFireCount(Long CurrentFireCount) {
         this.CurrentFireCount = CurrentFireCount;
     }
 
     /**
-     * Get <p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p> 
-     * @return StartTime <p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p>
+     * Get <p>Effective start time, Unix timestamp in milliseconds. 0 indicates immediate effect.</p> 
+     * @return StartTime <p>Effective start time, Unix timestamp in milliseconds. 0 indicates immediate effect.</p>
      */
     public Long getStartTime() {
         return this.StartTime;
     }
 
     /**
-     * Set <p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p>
-     * @param StartTime <p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p>
+     * Set <p>Effective start time, Unix timestamp in milliseconds. 0 indicates immediate effect.</p>
+     * @param StartTime <p>Effective start time, Unix timestamp in milliseconds. 0 indicates immediate effect.</p>
      */
     public void setStartTime(Long StartTime) {
         this.StartTime = StartTime;
     }
 
     /**
-     * Get <p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p> 
-     * @return EndTime <p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p>
+     * Get <p>Effective end time, Unix timestamp in milliseconds. 0 indicates never expires.</p> 
+     * @return EndTime <p>Effective end time, Unix timestamp in milliseconds. 0 indicates never expires.</p>
      */
     public Long getEndTime() {
         return this.EndTime;
     }
 
     /**
-     * Set <p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p>
-     * @param EndTime <p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p>
+     * Set <p>Effective end time, Unix timestamp in milliseconds. 0 indicates never expires.</p>
+     * @param EndTime <p>Effective end time, Unix timestamp in milliseconds. 0 indicates never expires.</p>
      */
     public void setEndTime(Long EndTime) {
         this.EndTime = EndTime;
     }
 
     /**
-     * Get <p>Creation time, Unix millisecond timestamp.</p> 
-     * @return CreateTime <p>Creation time, Unix millisecond timestamp.</p>
+     * Get <p>Creation time, Unix timestamp in milliseconds.</p> 
+     * @return CreateTime <p>Creation time, Unix timestamp in milliseconds.</p>
      */
     public Long getCreateTime() {
         return this.CreateTime;
     }
 
     /**
-     * Set <p>Creation time, Unix millisecond timestamp.</p>
-     * @param CreateTime <p>Creation time, Unix millisecond timestamp.</p>
+     * Set <p>Creation time, Unix timestamp in milliseconds.</p>
+     * @param CreateTime <p>Creation time, Unix timestamp in milliseconds.</p>
      */
     public void setCreateTime(Long CreateTime) {
         this.CreateTime = CreateTime;
     }
 
     /**
-     * Get <p>Update time, Unix millisecond timestamp.</p> 
-     * @return UpdateTime <p>Update time, Unix millisecond timestamp.</p>
+     * Get <p>Update time, Unix timestamp in milliseconds.</p> 
+     * @return UpdateTime <p>Update time, Unix timestamp in milliseconds.</p>
      */
     public Long getUpdateTime() {
         return this.UpdateTime;
     }
 
     /**
-     * Set <p>Update time, Unix millisecond timestamp.</p>
-     * @param UpdateTime <p>Update time, Unix millisecond timestamp.</p>
+     * Set <p>Update time, Unix timestamp in milliseconds.</p>
+     * @param UpdateTime <p>Update time, Unix timestamp in milliseconds.</p>
      */
     public void setUpdateTime(Long UpdateTime) {
         this.UpdateTime = UpdateTime;
     }
 
     /**
-     * Get <p>Identity information</p> 
-     * @return Identity <p>Identity information</p>
+     * Get <p>Identity information.</p> 
+     * @return Identity <p>Identity information.</p>
      */
     public AIScheduleUserIdentity getIdentity() {
         return this.Identity;
     }
 
     /**
-     * Set <p>Identity information</p>
-     * @param Identity <p>Identity information</p>
+     * Set <p>Identity information.</p>
+     * @param Identity <p>Identity information.</p>
      */
     public void setIdentity(AIScheduleUserIdentity Identity) {
         this.Identity = Identity;
+    }
+
+    /**
+     * Get <p>Scheduled task type. HUNT: scheduled task for hunting analysis. This field is not returned for general tasks (general tasks are used by default).</p><p>Valid values:</p><ul><li>HUNT: scheduled task for hunting analysis</li></ul><p>Default value: GENERAL</p> 
+     * @return ScheduleType <p>Scheduled task type. HUNT: scheduled task for hunting analysis. This field is not returned for general tasks (general tasks are used by default).</p><p>Valid values:</p><ul><li>HUNT: scheduled task for hunting analysis</li></ul><p>Default value: GENERAL</p>
+     */
+    public String getScheduleType() {
+        return this.ScheduleType;
+    }
+
+    /**
+     * Set <p>Scheduled task type. HUNT: scheduled task for hunting analysis. This field is not returned for general tasks (general tasks are used by default).</p><p>Valid values:</p><ul><li>HUNT: scheduled task for hunting analysis</li></ul><p>Default value: GENERAL</p>
+     * @param ScheduleType <p>Scheduled task type. HUNT: scheduled task for hunting analysis. This field is not returned for general tasks (general tasks are used by default).</p><p>Valid values:</p><ul><li>HUNT: scheduled task for hunting analysis</li></ul><p>Default value: GENERAL</p>
+     */
+    public void setScheduleType(String ScheduleType) {
+        this.ScheduleType = ScheduleType;
+    }
+
+    /**
+     * Get <p>Primary key of the configuration for the scheduled hunting analysis task. Returned only when ScheduleType=HUNT. Used for displaying and locating the configuration record in edit mode.</p> 
+     * @return ConfigId <p>Primary key of the configuration for the scheduled hunting analysis task. Returned only when ScheduleType=HUNT. Used for displaying and locating the configuration record in edit mode.</p>
+     */
+    public String getConfigId() {
+        return this.ConfigId;
+    }
+
+    /**
+     * Set <p>Primary key of the configuration for the scheduled hunting analysis task. Returned only when ScheduleType=HUNT. Used for displaying and locating the configuration record in edit mode.</p>
+     * @param ConfigId <p>Primary key of the configuration for the scheduled hunting analysis task. Returned only when ScheduleType=HUNT. Used for displaying and locating the configuration record in edit mode.</p>
+     */
+    public void setConfigId(String ConfigId) {
+        this.ConfigId = ConfigId;
     }
 
     public AiScheduleInfo() {
@@ -346,6 +392,12 @@ public class AiScheduleInfo extends AbstractModel {
         if (source.Identity != null) {
             this.Identity = new AIScheduleUserIdentity(source.Identity);
         }
+        if (source.ScheduleType != null) {
+            this.ScheduleType = new String(source.ScheduleType);
+        }
+        if (source.ConfigId != null) {
+            this.ConfigId = new String(source.ConfigId);
+        }
     }
 
 
@@ -365,6 +417,8 @@ public class AiScheduleInfo extends AbstractModel {
         this.setParamSimple(map, prefix + "CreateTime", this.CreateTime);
         this.setParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
         this.setParamObj(map, prefix + "Identity.", this.Identity);
+        this.setParamSimple(map, prefix + "ScheduleType", this.ScheduleType);
+        this.setParamSimple(map, prefix + "ConfigId", this.ConfigId);
 
     }
 }

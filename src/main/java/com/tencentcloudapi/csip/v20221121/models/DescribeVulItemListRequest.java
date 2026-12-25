@@ -24,115 +24,115 @@ import java.util.HashMap;
 public class DescribeVulItemListRequest extends AbstractModel {
 
     /**
-    * <p>Filter condition array. Multi-condition with each other is AND relationship<br>SUPPORTED Filter.Name:<br>Keyword: Fuzzy search by Keyword (fuzzy matching for vulnerability Name/CVE/VulID)<br>Category: Vulnerability Category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: Threat Level<br>VPRLevel: VPR rating<br>Label: Risk tag<br>CheckMethod: Detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: Vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: Whether one-click repair is SUPPORTED (true/false)<br>EMERGENCY: EMERGENCY vulnerability query (0/1)<br>Top5HotVul: Top 5 hotspot vulnerabilities (0/1)</p>
+    * <p>Filter criteria array. Multiple criteria are in an AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching on vulnerability name/CVE/VulID)<br>Category: vulnerability category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: threat level<br>VPRLevel: VPR rating<br>Label: risk tag<br>CheckMethod: detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: whether one-click repair is supported (true/false)<br>Emergency: query emergency vulnerabilities (0/1)<br>Top5HotVul: top 5 hotspot vulnerabilities (0/1)</p>
     */
     @SerializedName("Filters")
     @Expose
     private Filters [] Filters;
 
     /**
-    * <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+    * <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
     */
     @SerializedName("Limit")
     @Expose
     private Long Limit;
 
     /**
-    * <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+    * <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
     */
     @SerializedName("Offset")
     @Expose
     private Long Offset;
 
     /**
-    * <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+    * <p>Sorting order<br>Enumeration values:<br>ASC: in ascending order<br>DESC: in descending order<br>Default value: DESC</p>
     */
     @SerializedName("Order")
     @Expose
     private String Order;
 
     /**
-    * <p>Sorting field<br>Enumeration value:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
+    * <p>Sorting field<br>Enumeration values:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
     */
     @SerializedName("By")
     @Expose
     private String By;
 
     /**
-     * Get <p>Filter condition array. Multi-condition with each other is AND relationship<br>SUPPORTED Filter.Name:<br>Keyword: Fuzzy search by Keyword (fuzzy matching for vulnerability Name/CVE/VulID)<br>Category: Vulnerability Category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: Threat Level<br>VPRLevel: VPR rating<br>Label: Risk tag<br>CheckMethod: Detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: Vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: Whether one-click repair is SUPPORTED (true/false)<br>EMERGENCY: EMERGENCY vulnerability query (0/1)<br>Top5HotVul: Top 5 hotspot vulnerabilities (0/1)</p> 
-     * @return Filters <p>Filter condition array. Multi-condition with each other is AND relationship<br>SUPPORTED Filter.Name:<br>Keyword: Fuzzy search by Keyword (fuzzy matching for vulnerability Name/CVE/VulID)<br>Category: Vulnerability Category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: Threat Level<br>VPRLevel: VPR rating<br>Label: Risk tag<br>CheckMethod: Detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: Vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: Whether one-click repair is SUPPORTED (true/false)<br>EMERGENCY: EMERGENCY vulnerability query (0/1)<br>Top5HotVul: Top 5 hotspot vulnerabilities (0/1)</p>
+     * Get <p>Filter criteria array. Multiple criteria are in an AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching on vulnerability name/CVE/VulID)<br>Category: vulnerability category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: threat level<br>VPRLevel: VPR rating<br>Label: risk tag<br>CheckMethod: detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: whether one-click repair is supported (true/false)<br>Emergency: query emergency vulnerabilities (0/1)<br>Top5HotVul: top 5 hotspot vulnerabilities (0/1)</p> 
+     * @return Filters <p>Filter criteria array. Multiple criteria are in an AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching on vulnerability name/CVE/VulID)<br>Category: vulnerability category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: threat level<br>VPRLevel: VPR rating<br>Label: risk tag<br>CheckMethod: detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: whether one-click repair is supported (true/false)<br>Emergency: query emergency vulnerabilities (0/1)<br>Top5HotVul: top 5 hotspot vulnerabilities (0/1)</p>
      */
     public Filters [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set <p>Filter condition array. Multi-condition with each other is AND relationship<br>SUPPORTED Filter.Name:<br>Keyword: Fuzzy search by Keyword (fuzzy matching for vulnerability Name/CVE/VulID)<br>Category: Vulnerability Category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: Threat Level<br>VPRLevel: VPR rating<br>Label: Risk tag<br>CheckMethod: Detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: Vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: Whether one-click repair is SUPPORTED (true/false)<br>EMERGENCY: EMERGENCY vulnerability query (0/1)<br>Top5HotVul: Top 5 hotspot vulnerabilities (0/1)</p>
-     * @param Filters <p>Filter condition array. Multi-condition with each other is AND relationship<br>SUPPORTED Filter.Name:<br>Keyword: Fuzzy search by Keyword (fuzzy matching for vulnerability Name/CVE/VulID)<br>Category: Vulnerability Category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: Threat Level<br>VPRLevel: VPR rating<br>Label: Risk tag<br>CheckMethod: Detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: Vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: Whether one-click repair is SUPPORTED (true/false)<br>EMERGENCY: EMERGENCY vulnerability query (0/1)<br>Top5HotVul: Top 5 hotspot vulnerabilities (0/1)</p>
+     * Set <p>Filter criteria array. Multiple criteria are in an AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching on vulnerability name/CVE/VulID)<br>Category: vulnerability category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: threat level<br>VPRLevel: VPR rating<br>Label: risk tag<br>CheckMethod: detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: whether one-click repair is supported (true/false)<br>Emergency: query emergency vulnerabilities (0/1)<br>Top5HotVul: top 5 hotspot vulnerabilities (0/1)</p>
+     * @param Filters <p>Filter criteria array. Multiple criteria are in an AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching on vulnerability name/CVE/VulID)<br>Category: vulnerability category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: threat level<br>VPRLevel: VPR rating<br>Label: risk tag<br>CheckMethod: detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: whether one-click repair is supported (true/false)<br>Emergency: query emergency vulnerabilities (0/1)<br>Top5HotVul: top 5 hotspot vulnerabilities (0/1)</p>
      */
     public void setFilters(Filters [] Filters) {
         this.Filters = Filters;
     }
 
     /**
-     * Get <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p> 
-     * @return Limit <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+     * Get <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p> 
+     * @return Limit <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
-     * @param Limit <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+     * Set <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+     * @param Limit <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
     }
 
     /**
-     * Get <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p> 
-     * @return Offset <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+     * Get <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p> 
+     * @return Offset <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
      */
     public Long getOffset() {
         return this.Offset;
     }
 
     /**
-     * Set <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
-     * @param Offset <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+     * Set <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
+     * @param Offset <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
      */
     public void setOffset(Long Offset) {
         this.Offset = Offset;
     }
 
     /**
-     * Get <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p> 
-     * @return Order <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+     * Get <p>Sorting order<br>Enumeration values:<br>ASC: in ascending order<br>DESC: in descending order<br>Default value: DESC</p> 
+     * @return Order <p>Sorting order<br>Enumeration values:<br>ASC: in ascending order<br>DESC: in descending order<br>Default value: DESC</p>
      */
     public String getOrder() {
         return this.Order;
     }
 
     /**
-     * Set <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
-     * @param Order <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+     * Set <p>Sorting order<br>Enumeration values:<br>ASC: in ascending order<br>DESC: in descending order<br>Default value: DESC</p>
+     * @param Order <p>Sorting order<br>Enumeration values:<br>ASC: in ascending order<br>DESC: in descending order<br>Default value: DESC</p>
      */
     public void setOrder(String Order) {
         this.Order = Order;
     }
 
     /**
-     * Get <p>Sorting field<br>Enumeration value:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p> 
-     * @return By <p>Sorting field<br>Enumeration value:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
+     * Get <p>Sorting field<br>Enumeration values:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p> 
+     * @return By <p>Sorting field<br>Enumeration values:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
      */
     public String getBy() {
         return this.By;
     }
 
     /**
-     * Set <p>Sorting field<br>Enumeration value:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
-     * @param By <p>Sorting field<br>Enumeration value:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
+     * Set <p>Sorting field<br>Enumeration values:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
+     * @param By <p>Sorting field<br>Enumeration values:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
      */
     public void setBy(String By) {
         this.By = By;

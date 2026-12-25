@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class HostVulComponent extends AbstractModel {
 
     /**
-    * <p>Host brief information</p>
+    * <p>Brief host information</p>
     */
     @SerializedName("HostInfo")
     @Expose
@@ -52,30 +52,30 @@ public class HostVulComponent extends AbstractModel {
     private String ProcessID;
 
     /**
-    * <p>Fix Command (only display)</p>
+    * <p>Fix command (only display)</p>
     */
     @SerializedName("FixCommand")
     @Expose
     private String FixCommand;
 
     /**
-    * <p>Component name.</p>
+    * <p>Component name</p>
     */
     @SerializedName("Name")
     @Expose
     private String Name;
 
     /**
-     * Get <p>Host brief information</p> 
-     * @return HostInfo <p>Host brief information</p>
+     * Get <p>Brief host information</p> 
+     * @return HostInfo <p>Brief host information</p>
      */
     public HostBriefInfo getHostInfo() {
         return this.HostInfo;
     }
 
     /**
-     * Set <p>Host brief information</p>
-     * @param HostInfo <p>Host brief information</p>
+     * Set <p>Brief host information</p>
+     * @param HostInfo <p>Brief host information</p>
      */
     public void setHostInfo(HostBriefInfo HostInfo) {
         this.HostInfo = HostInfo;
@@ -130,32 +130,32 @@ public class HostVulComponent extends AbstractModel {
     }
 
     /**
-     * Get <p>Fix Command (only display)</p> 
-     * @return FixCommand <p>Fix Command (only display)</p>
+     * Get <p>Fix command (only display)</p> 
+     * @return FixCommand <p>Fix command (only display)</p>
      */
     public String getFixCommand() {
         return this.FixCommand;
     }
 
     /**
-     * Set <p>Fix Command (only display)</p>
-     * @param FixCommand <p>Fix Command (only display)</p>
+     * Set <p>Fix command (only display)</p>
+     * @param FixCommand <p>Fix command (only display)</p>
      */
     public void setFixCommand(String FixCommand) {
         this.FixCommand = FixCommand;
     }
 
     /**
-     * Get <p>Component name.</p> 
-     * @return Name <p>Component name.</p>
+     * Get <p>Component name</p> 
+     * @return Name <p>Component name</p>
      */
     public String getName() {
         return this.Name;
     }
 
     /**
-     * Set <p>Component name.</p>
-     * @param Name <p>Component name.</p>
+     * Set <p>Component name</p>
+     * @param Name <p>Component name</p>
      */
     public void setName(String Name) {
         this.Name = Name;

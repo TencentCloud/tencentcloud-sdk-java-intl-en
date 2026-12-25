@@ -38,7 +38,7 @@ public class ModifyVulWhitelistSwitchRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-    * <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
+    * <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
     */
     @SerializedName("Switch")
     @Expose
@@ -77,16 +77,16 @@ public class ModifyVulWhitelistSwitchRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul> 
-     * @return Switch <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
+     * Get <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul> 
+     * @return Switch <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
      */
     public Long getSwitch() {
         return this.Switch;
     }
 
     /**
-     * Set <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
-     * @param Switch <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
+     * Set <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
+     * @param Switch <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
      */
     public void setSwitch(Long Switch) {
         this.Switch = Switch;

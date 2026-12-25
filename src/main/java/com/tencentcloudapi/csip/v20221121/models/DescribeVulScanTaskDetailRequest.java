@@ -38,14 +38,14 @@ public class DescribeVulScanTaskDetailRequest extends AbstractModel {
     private String [] MemberId;
 
     /**
-    * <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
+    * <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
     */
     @SerializedName("Filters")
     @Expose
     private Filters [] Filters;
 
     /**
-    * <p>Page size. Default: 10. Maximum: 100</p>
+    * <p>Pagination size. Default value: 10. Maximum value: 100</p>
     */
     @SerializedName("Limit")
     @Expose
@@ -59,14 +59,14 @@ public class DescribeVulScanTaskDetailRequest extends AbstractModel {
     private Long Offset;
 
     /**
-    * <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
+    * <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
     */
     @SerializedName("Order")
     @Expose
     private String Order;
 
     /**
-    * <p>Sorting field, default sorting order is creation time (CreateTime)</p>
+    * <p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
     */
     @SerializedName("By")
     @Expose
@@ -105,32 +105,32 @@ public class DescribeVulScanTaskDetailRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li> 
-     * @return Filters <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
+     * Get <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li> 
+     * @return Filters <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
      */
     public Filters [] getFilters() {
         return this.Filters;
     }
 
     /**
-     * Set <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
-     * @param Filters <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
+     * Set <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
+     * @param Filters <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
      */
     public void setFilters(Filters [] Filters) {
         this.Filters = Filters;
     }
 
     /**
-     * Get <p>Page size. Default: 10. Maximum: 100</p> 
-     * @return Limit <p>Page size. Default: 10. Maximum: 100</p>
+     * Get <p>Pagination size. Default value: 10. Maximum value: 100</p> 
+     * @return Limit <p>Pagination size. Default value: 10. Maximum value: 100</p>
      */
     public Long getLimit() {
         return this.Limit;
     }
 
     /**
-     * Set <p>Page size. Default: 10. Maximum: 100</p>
-     * @param Limit <p>Page size. Default: 10. Maximum: 100</p>
+     * Set <p>Pagination size. Default value: 10. Maximum value: 100</p>
+     * @param Limit <p>Pagination size. Default value: 10. Maximum value: 100</p>
      */
     public void setLimit(Long Limit) {
         this.Limit = Limit;
@@ -153,32 +153,32 @@ public class DescribeVulScanTaskDetailRequest extends AbstractModel {
     }
 
     /**
-     * Get <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p> 
-     * @return Order <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
+     * Get <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p> 
+     * @return Order <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
      */
     public String getOrder() {
         return this.Order;
     }
 
     /**
-     * Set <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
-     * @param Order <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
+     * Set <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
+     * @param Order <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
      */
     public void setOrder(String Order) {
         this.Order = Order;
     }
 
     /**
-     * Get <p>Sorting field, default sorting order is creation time (CreateTime)</p> 
-     * @return By <p>Sorting field, default sorting order is creation time (CreateTime)</p>
+     * Get <p>Sorting field. Sorted by creation time (CreateTime) by default.</p> 
+     * @return By <p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
      */
     public String getBy() {
         return this.By;
     }
 
     /**
-     * Set <p>Sorting field, default sorting order is creation time (CreateTime)</p>
-     * @param By <p>Sorting field, default sorting order is creation time (CreateTime)</p>
+     * Set <p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
+     * @param By <p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
      */
     public void setBy(String By) {
         this.By = By;

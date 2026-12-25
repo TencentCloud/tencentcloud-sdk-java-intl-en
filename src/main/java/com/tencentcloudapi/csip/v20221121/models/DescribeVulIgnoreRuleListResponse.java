@@ -24,7 +24,7 @@ import java.util.HashMap;
 public class DescribeVulIgnoreRuleListResponse extends AbstractModel {
 
     /**
-    * <p>Allowlist</p>
+    * <p>allowlist</p>
     */
     @SerializedName("List")
     @Expose
@@ -45,16 +45,16 @@ public class DescribeVulIgnoreRuleListResponse extends AbstractModel {
     private String RequestId;
 
     /**
-     * Get <p>Allowlist</p> 
-     * @return List <p>Allowlist</p>
+     * Get <p>allowlist</p> 
+     * @return List <p>allowlist</p>
      */
     public VulWhitelist [] getList() {
         return this.List;
     }
 
     /**
-     * Set <p>Allowlist</p>
-     * @param List <p>Allowlist</p>
+     * Set <p>allowlist</p>
+     * @param List <p>allowlist</p>
      */
     public void setList(VulWhitelist [] List) {
         this.List = List;

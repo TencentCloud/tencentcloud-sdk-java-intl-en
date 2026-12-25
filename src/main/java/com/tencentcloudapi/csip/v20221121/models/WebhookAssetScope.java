@@ -24,143 +24,141 @@ import java.util.HashMap;
 public class WebhookAssetScope extends AbstractModel {
 
     /**
-    * Asset scope type (aligned with NotifyAssetRange)
-Enumeration values:
-1: All hosts (removable)
-2: Specified hosts
-3: Select by tag
+    * <p>Asset scope type (aligned with NotifyAssetRange)<br>Enumeration values:<br>1: All hosts (removable)<br>2: Selected hosts<br>3: Select by tag</p>
     */
     @SerializedName("AssetRange")
     @Expose
     private Long AssetRange;
 
     /**
-    * quuid list of selected hosts. It takes effect only when AssetRange=2.
+    * <p>List of selected host QUUIDs. It takes effect only when AssetRange=2.</p>
     */
     @SerializedName("InstanceIds")
     @Expose
     private String [] InstanceIds;
 
     /**
-    * Excluded host quuid list. This parameter takes effect only when AssetRange is 1.
+    * <p>List of excluded host QUUIDs. It takes effect only when AssetRange=1</p>
     */
     @SerializedName("ExcludedInstanceIds")
     @Expose
     private String [] ExcludedInstanceIds;
 
     /**
-    * Security center tag ID list. It takes effect only when AssetRange is 3.
+    * <p>Security center tag ID list. It takes effect only when AssetRange=3.</p>
     */
     @SerializedName("TagIds")
     @Expose
     private Long [] TagIds;
 
     /**
-    * List of Tencent Cloud tags. It takes effect only when AssetRange is set to 3.
-Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be empty at the same time.
+    * <p>Tencent Cloud tag list. It takes effect only when AssetRange=3<br>Input limit: When AssetRange=3, TagIds and CloudTags cannot be empty at the same time</p>
     */
     @SerializedName("CloudTags")
     @Expose
     private String [] CloudTags;
 
     /**
-     * Get Asset scope type (aligned with NotifyAssetRange)
-Enumeration values:
-1: All hosts (removable)
-2: Specified hosts
-3: Select by tag 
-     * @return AssetRange Asset scope type (aligned with NotifyAssetRange)
-Enumeration values:
-1: All hosts (removable)
-2: Specified hosts
-3: Select by tag
+    * <p>Project ID</p>
+    */
+    @SerializedName("ProjectIds")
+    @Expose
+    private Long [] ProjectIds;
+
+    /**
+     * Get <p>Asset scope type (aligned with NotifyAssetRange)<br>Enumeration values:<br>1: All hosts (removable)<br>2: Selected hosts<br>3: Select by tag</p> 
+     * @return AssetRange <p>Asset scope type (aligned with NotifyAssetRange)<br>Enumeration values:<br>1: All hosts (removable)<br>2: Selected hosts<br>3: Select by tag</p>
      */
     public Long getAssetRange() {
         return this.AssetRange;
     }
 
     /**
-     * Set Asset scope type (aligned with NotifyAssetRange)
-Enumeration values:
-1: All hosts (removable)
-2: Specified hosts
-3: Select by tag
-     * @param AssetRange Asset scope type (aligned with NotifyAssetRange)
-Enumeration values:
-1: All hosts (removable)
-2: Specified hosts
-3: Select by tag
+     * Set <p>Asset scope type (aligned with NotifyAssetRange)<br>Enumeration values:<br>1: All hosts (removable)<br>2: Selected hosts<br>3: Select by tag</p>
+     * @param AssetRange <p>Asset scope type (aligned with NotifyAssetRange)<br>Enumeration values:<br>1: All hosts (removable)<br>2: Selected hosts<br>3: Select by tag</p>
      */
     public void setAssetRange(Long AssetRange) {
         this.AssetRange = AssetRange;
     }
 
     /**
-     * Get quuid list of selected hosts. It takes effect only when AssetRange=2. 
-     * @return InstanceIds quuid list of selected hosts. It takes effect only when AssetRange=2.
+     * Get <p>List of selected host QUUIDs. It takes effect only when AssetRange=2.</p> 
+     * @return InstanceIds <p>List of selected host QUUIDs. It takes effect only when AssetRange=2.</p>
      */
     public String [] getInstanceIds() {
         return this.InstanceIds;
     }
 
     /**
-     * Set quuid list of selected hosts. It takes effect only when AssetRange=2.
-     * @param InstanceIds quuid list of selected hosts. It takes effect only when AssetRange=2.
+     * Set <p>List of selected host QUUIDs. It takes effect only when AssetRange=2.</p>
+     * @param InstanceIds <p>List of selected host QUUIDs. It takes effect only when AssetRange=2.</p>
      */
     public void setInstanceIds(String [] InstanceIds) {
         this.InstanceIds = InstanceIds;
     }
 
     /**
-     * Get Excluded host quuid list. This parameter takes effect only when AssetRange is 1. 
-     * @return ExcludedInstanceIds Excluded host quuid list. This parameter takes effect only when AssetRange is 1.
+     * Get <p>List of excluded host QUUIDs. It takes effect only when AssetRange=1</p> 
+     * @return ExcludedInstanceIds <p>List of excluded host QUUIDs. It takes effect only when AssetRange=1</p>
      */
     public String [] getExcludedInstanceIds() {
         return this.ExcludedInstanceIds;
     }
 
     /**
-     * Set Excluded host quuid list. This parameter takes effect only when AssetRange is 1.
-     * @param ExcludedInstanceIds Excluded host quuid list. This parameter takes effect only when AssetRange is 1.
+     * Set <p>List of excluded host QUUIDs. It takes effect only when AssetRange=1</p>
+     * @param ExcludedInstanceIds <p>List of excluded host QUUIDs. It takes effect only when AssetRange=1</p>
      */
     public void setExcludedInstanceIds(String [] ExcludedInstanceIds) {
         this.ExcludedInstanceIds = ExcludedInstanceIds;
     }
 
     /**
-     * Get Security center tag ID list. It takes effect only when AssetRange is 3. 
-     * @return TagIds Security center tag ID list. It takes effect only when AssetRange is 3.
+     * Get <p>Security center tag ID list. It takes effect only when AssetRange=3.</p> 
+     * @return TagIds <p>Security center tag ID list. It takes effect only when AssetRange=3.</p>
      */
     public Long [] getTagIds() {
         return this.TagIds;
     }
 
     /**
-     * Set Security center tag ID list. It takes effect only when AssetRange is 3.
-     * @param TagIds Security center tag ID list. It takes effect only when AssetRange is 3.
+     * Set <p>Security center tag ID list. It takes effect only when AssetRange=3.</p>
+     * @param TagIds <p>Security center tag ID list. It takes effect only when AssetRange=3.</p>
      */
     public void setTagIds(Long [] TagIds) {
         this.TagIds = TagIds;
     }
 
     /**
-     * Get List of Tencent Cloud tags. It takes effect only when AssetRange is set to 3.
-Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be empty at the same time. 
-     * @return CloudTags List of Tencent Cloud tags. It takes effect only when AssetRange is set to 3.
-Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be empty at the same time.
+     * Get <p>Tencent Cloud tag list. It takes effect only when AssetRange=3<br>Input limit: When AssetRange=3, TagIds and CloudTags cannot be empty at the same time</p> 
+     * @return CloudTags <p>Tencent Cloud tag list. It takes effect only when AssetRange=3<br>Input limit: When AssetRange=3, TagIds and CloudTags cannot be empty at the same time</p>
      */
     public String [] getCloudTags() {
         return this.CloudTags;
     }
 
     /**
-     * Set List of Tencent Cloud tags. It takes effect only when AssetRange is set to 3.
-Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be empty at the same time.
-     * @param CloudTags List of Tencent Cloud tags. It takes effect only when AssetRange is set to 3.
-Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be empty at the same time.
+     * Set <p>Tencent Cloud tag list. It takes effect only when AssetRange=3<br>Input limit: When AssetRange=3, TagIds and CloudTags cannot be empty at the same time</p>
+     * @param CloudTags <p>Tencent Cloud tag list. It takes effect only when AssetRange=3<br>Input limit: When AssetRange=3, TagIds and CloudTags cannot be empty at the same time</p>
      */
     public void setCloudTags(String [] CloudTags) {
         this.CloudTags = CloudTags;
+    }
+
+    /**
+     * Get <p>Project ID</p> 
+     * @return ProjectIds <p>Project ID</p>
+     */
+    public Long [] getProjectIds() {
+        return this.ProjectIds;
+    }
+
+    /**
+     * Set <p>Project ID</p>
+     * @param ProjectIds <p>Project ID</p>
+     */
+    public void setProjectIds(Long [] ProjectIds) {
+        this.ProjectIds = ProjectIds;
     }
 
     public WebhookAssetScope() {
@@ -198,6 +196,12 @@ Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be em
                 this.CloudTags[i] = new String(source.CloudTags[i]);
             }
         }
+        if (source.ProjectIds != null) {
+            this.ProjectIds = new Long[source.ProjectIds.length];
+            for (int i = 0; i < source.ProjectIds.length; i++) {
+                this.ProjectIds[i] = new Long(source.ProjectIds[i]);
+            }
+        }
     }
 
 
@@ -210,6 +214,7 @@ Input parameter limitation: when AssetRange=3, TagIds and CloudTags cannot be em
         this.setParamArraySimple(map, prefix + "ExcludedInstanceIds.", this.ExcludedInstanceIds);
         this.setParamArraySimple(map, prefix + "TagIds.", this.TagIds);
         this.setParamArraySimple(map, prefix + "CloudTags.", this.CloudTags);
+        this.setParamArraySimple(map, prefix + "ProjectIds.", this.ProjectIds);
 
     }
 }
